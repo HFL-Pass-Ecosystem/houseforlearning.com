@@ -1,0 +1,3916 @@
+{
+ "version": "0.1.0",
+ "built": "2026-12-03",
+ "status": "DRAFT, demo data, not deployed",
+ "tenant": "AHFL/HFL",
+ "domain": {
+  "id": "D-LVP",
+  "name": "Low-voltage power distribution and protection"
+ },
+ "families": [
+  {
+   "id": "F-DEV",
+   "name": "Protection devices",
+   "about": "Devices that switch and protect circuits: breakers, residual current devices, trip units."
+  },
+  {
+   "id": "F-ENC",
+   "name": "Enclosures and distribution boards",
+   "about": "Boxes, boards and cabinets that hold the devices, from a home consumer unit to a main switchboard."
+  },
+  {
+   "id": "F-MCC",
+   "name": "Motor control",
+   "about": "Feeders and starters that run motors: direct-on-line, soft start, two-speed, reversing."
+  }
+ ],
+ "product_catalog": [
+  {
+   "id": "P-DEV-01",
+   "family": "F-DEV",
+   "name": "Miniature circuit-breakers (MCB)",
+   "rating": "up to 63 A, up to 25 kA",
+   "items": [
+    "Home range up to 6 kA",
+    "Commercial range up to 10 kA",
+    "Industrial range up to 25 kA",
+    "Selective MCB"
+   ],
+   "priced": true,
+   "segments": [
+    "Residential",
+    "Commercial",
+    "Industrial"
+   ],
+   "knowledge": [
+    "K-DEF-01",
+    "K-DEF-02",
+    "K-DEF-03",
+    "K-NOTE-03",
+    "K-NOTE-04",
+    "K-APP-02",
+    "K-APP-03",
+    "K-FORM-SR"
+   ],
+   "courses": [
+    "C-LVP-101",
+    "C-LVP-102",
+    "C-LVP-201"
+   ],
+   "earning": [
+    "E-REF-DEV-01",
+    "E-SPEC-DEV-01",
+    "E-SERV-DEV-01",
+    "E-TEACH-DEV-01",
+    "E-SURVEY-DEV-01"
+   ],
+   "roles": [
+    "R-01",
+    "R-02"
+   ],
+   "price": "staff price list (ref only, no figure here)",
+   "audience": "public"
+  },
+  {
+   "id": "P-DEV-02",
+   "family": "F-DEV",
+   "name": "Residual current devices (RCCB, RCBO, relays)",
+   "rating": "AC, A and B types",
+   "items": [
+    "RCCB 2P/4P",
+    "RCBO 1P+N",
+    "RCD block",
+    "Residual current relay with toroid"
+   ],
+   "priced": true,
+   "segments": [
+    "Residential",
+    "Commercial",
+    "Industrial",
+    "Healthcare"
+   ],
+   "knowledge": [
+    "K-DEF-02",
+    "K-DEF-03",
+    "K-NOTE-02",
+    "K-APP-01",
+    "K-FORM-SR"
+   ],
+   "courses": [
+    "C-LVP-101",
+    "C-LVP-102",
+    "C-LVP-201"
+   ],
+   "earning": [
+    "E-REF-DEV-02",
+    "E-SPEC-DEV-02",
+    "E-SERV-DEV-02",
+    "E-TEACH-DEV-02",
+    "E-SURVEY-DEV-02"
+   ],
+   "roles": [
+    "R-01",
+    "R-02"
+   ],
+   "price": "staff price list (ref only, no figure here)",
+   "audience": "public"
+  },
+  {
+   "id": "P-DEV-03",
+   "family": "F-DEV",
+   "name": "Moulded-case circuit-breakers (MCCB)",
+   "rating": "up to 1600 A",
+   "items": [
+    "Fixed",
+    "Plug-in",
+    "Withdrawable",
+    "Current-limiting"
+   ],
+   "priced": true,
+   "segments": [
+    "Commercial",
+    "Industrial",
+    "Utilities"
+   ],
+   "knowledge": [
+    "K-DEF-01",
+    "K-DEF-03",
+    "K-DEF-04",
+    "K-DEF-05",
+    "K-NOTE-04",
+    "K-APP-03",
+    "K-PUB-01",
+    "K-SUR-01",
+    "K-CMP-01"
+   ],
+   "courses": [
+    "C-LVP-101",
+    "C-LVP-202",
+    "C-LVP-301",
+    "C-LVP-304",
+    "C-LVP-402"
+   ],
+   "earning": [
+    "E-REF-DEV-03",
+    "E-SPEC-DEV-03",
+    "E-SERV-DEV-03",
+    "E-TEACH-DEV-03",
+    "E-SURVEY-DEV-03"
+   ],
+   "roles": [
+    "R-01",
+    "R-06",
+    "R-08",
+    "R-11",
+    "R-15"
+   ],
+   "price": "staff price list (ref only, no figure here)",
+   "audience": "public"
+  },
+  {
+   "id": "P-DEV-04",
+   "family": "F-DEV",
+   "name": "Air circuit-breakers (ACB)",
+   "rating": "800 A to 6300 A",
+   "items": [
+    "Fixed",
+    "Withdrawable",
+    "Category B selective"
+   ],
+   "priced": true,
+   "segments": [
+    "Industrial",
+    "Utilities",
+    "Data centres"
+   ],
+   "knowledge": [
+    "K-DEF-01",
+    "K-DEF-03",
+    "K-DEF-04",
+    "K-DEF-05",
+    "K-APP-03",
+    "K-SUR-01"
+   ],
+   "courses": [
+    "C-LVP-301",
+    "C-LVP-401"
+   ],
+   "earning": [
+    "E-REF-DEV-04",
+    "E-SPEC-DEV-04",
+    "E-SERV-DEV-04",
+    "E-TEACH-DEV-04",
+    "E-SURVEY-DEV-04"
+   ],
+   "roles": [
+    "R-06",
+    "R-09"
+   ],
+   "price": "staff price list (ref only, no figure here)",
+   "audience": "public"
+  },
+  {
+   "id": "P-DEV-05",
+   "family": "F-DEV",
+   "name": "Electronic trip units and releases",
+   "rating": "thermomagnetic, magnetic only, microprocessor",
+   "items": [
+    "Thermomagnetic release",
+    "Magnetic-only release",
+    "Microprocessor release",
+    "Residual current add-on"
+   ],
+   "priced": true,
+   "segments": [
+    "Industrial",
+    "Utilities",
+    "Data centres"
+   ],
+   "knowledge": [
+    "K-DEF-02",
+    "K-NOTE-01",
+    "K-APP-03",
+    "K-PUB-01",
+    "K-SUR-01"
+   ],
+   "courses": [
+    "C-LVP-202",
+    "C-LVP-301"
+   ],
+   "earning": [
+    "E-REF-DEV-05",
+    "E-SPEC-DEV-05",
+    "E-SERV-DEV-05",
+    "E-TEACH-DEV-05",
+    "E-SURVEY-DEV-05"
+   ],
+   "roles": [
+    "R-06",
+    "R-08",
+    "R-15"
+   ],
+   "price": "staff price list (ref only, no figure here)",
+   "audience": "public"
+  },
+  {
+   "id": "P-DEV-06",
+   "family": "F-DEV",
+   "name": "Switch-disconnectors",
+   "rating": "up to 3200 A",
+   "items": [
+    "Load break switch",
+    "Fused switch",
+    "Changeover switch"
+   ],
+   "priced": true,
+   "segments": [
+    "Commercial",
+    "Industrial"
+   ],
+   "knowledge": [
+    "K-DEF-01",
+    "K-DEF-05"
+   ],
+   "courses": [
+    "C-LVP-205"
+   ],
+   "earning": [
+    "E-REF-DEV-06",
+    "E-SPEC-DEV-06",
+    "E-SERV-DEV-06",
+    "E-TEACH-DEV-06",
+    "E-SURVEY-DEV-06"
+   ],
+   "roles": [
+    "R-04"
+   ],
+   "price": "staff price list (ref only, no figure here)",
+   "audience": "public"
+  },
+  {
+   "id": "P-ENC-01",
+   "family": "F-ENC",
+   "name": "Consumer units",
+   "rating": "up to 63 A",
+   "items": [
+    "Terminal blocks (screw and screwless)",
+    "Terminal block carriers",
+    "Prewired standard boards 12-54 modules",
+    "IP65 tough-site board"
+   ],
+   "priced": true,
+   "segments": [
+    "Residential",
+    "Small commercial"
+   ],
+   "knowledge": [
+    "K-APP-01",
+    "K-SUR-02",
+    "K-CMP-01",
+    "K-FORM-SR"
+   ],
+   "courses": [
+    "C-LVP-103",
+    "C-LVP-201",
+    "C-LVP-304",
+    "C-LVP-402"
+   ],
+   "earning": [
+    "E-REF-ENC-01",
+    "E-SPEC-ENC-01",
+    "E-BUILD-ENC-01",
+    "E-SERV-ENC-01",
+    "E-TEACH-ENC-01",
+    "E-SURVEY-ENC-01",
+    "E-INSPECT-ENC-01"
+   ],
+   "roles": [
+    "R-02",
+    "R-11"
+   ],
+   "price": "staff price list (ref only, no figure here)",
+   "audience": "public"
+  },
+  {
+   "id": "P-ENC-02",
+   "family": "F-ENC",
+   "name": "Distribution boards 63-160 A",
+   "rating": "63 A to 160 A",
+   "items": [
+    "Surface board",
+    "Flush board",
+    "Metering board"
+   ],
+   "priced": true,
+   "segments": [
+    "Commercial",
+    "Residential towers"
+   ],
+   "knowledge": [
+    "K-APP-02",
+    "K-SUR-02",
+    "K-CMP-01",
+    "K-FORM-JC"
+   ],
+   "courses": [
+    "C-LVP-103",
+    "C-LVP-203",
+    "C-LVP-402"
+   ],
+   "earning": [
+    "E-REF-ENC-02",
+    "E-SPEC-ENC-02",
+    "E-BUILD-ENC-02",
+    "E-SERV-ENC-02",
+    "E-TEACH-ENC-02",
+    "E-SURVEY-ENC-02",
+    "E-INSPECT-ENC-02"
+   ],
+   "roles": [
+    "R-03",
+    "R-04",
+    "R-11"
+   ],
+   "price": "staff price list (ref only, no figure here)",
+   "audience": "public"
+  },
+  {
+   "id": "P-ENC-03",
+   "family": "F-ENC",
+   "name": "Distribution boards 160-850 A",
+   "rating": "160 A to 850 A",
+   "items": [
+    "Floor-standing board",
+    "MCCB panel board"
+   ],
+   "priced": true,
+   "segments": [
+    "Commercial",
+    "Industrial"
+   ],
+   "knowledge": [
+    "K-APP-07",
+    "K-APP-08",
+    "K-SUR-02",
+    "K-CMP-01",
+    "K-FORM-JC",
+    "K-FORM-SI",
+    "K-FORM-DOC"
+   ],
+   "courses": [
+    "C-LVP-103",
+    "C-LVP-203",
+    "C-LVP-302",
+    "C-QMS-205",
+    "C-QMS-210"
+   ],
+   "earning": [
+    "E-REF-ENC-03",
+    "E-SPEC-ENC-03",
+    "E-BUILD-ENC-03",
+    "E-SERV-ENC-03",
+    "E-TEACH-ENC-03",
+    "E-SURVEY-ENC-03",
+    "E-INSPECT-ENC-03"
+   ],
+   "roles": [
+    "R-03",
+    "R-04",
+    "R-05",
+    "R-13",
+    "R-14"
+   ],
+   "price": "staff price list (ref only, no figure here)",
+   "audience": "public"
+  },
+  {
+   "id": "P-ENC-04",
+   "family": "F-ENC",
+   "name": "Main switchgear cabinets 850-4000 A",
+   "rating": "850 A to 4000 A",
+   "items": [
+    "Main LV switchboard",
+    "Type-tested assembly (IEC 61439)",
+    "Busbar system"
+   ],
+   "priced": false,
+   "segments": [
+    "Industrial",
+    "Utilities",
+    "Data centres"
+   ],
+   "why_unpriced": "Engineered to order: quote per project, not a list price.",
+   "knowledge": [
+    "K-APP-04",
+    "K-APP-05",
+    "K-APP-08",
+    "K-SUR-02",
+    "K-FORM-JC",
+    "K-FORM-SI",
+    "K-FORM-FAT",
+    "K-FORM-DOC"
+   ],
+   "courses": [
+    "C-LVP-103",
+    "C-LVP-302",
+    "C-LVP-401",
+    "C-QMS-205",
+    "C-QMS-210",
+    "C-QMS-220"
+   ],
+   "earning": [
+    "E-SPEC-ENC-04",
+    "E-BUILD-ENC-04",
+    "E-SERV-ENC-04",
+    "E-DESIGN-ENC-04",
+    "E-TEACH-ENC-04",
+    "E-SURVEY-ENC-04",
+    "E-INSPECT-ENC-04",
+    "E-ESTIMATE-ENC-04",
+    "E-DOCS-ENC-04"
+   ],
+   "roles": [
+    "R-05",
+    "R-09",
+    "R-13",
+    "R-14",
+    "R-15"
+   ],
+   "price": "quote per project",
+   "audience": "public"
+  },
+  {
+   "id": "P-ENC-05",
+   "family": "F-ENC",
+   "name": "Automation boards",
+   "rating": "project based",
+   "items": [
+    "PLC enclosure",
+    "Control desk",
+    "Marshalling cabinet"
+   ],
+   "priced": false,
+   "segments": [
+    "Industrial",
+    "Process"
+   ],
+   "why_unpriced": "Built to the customer's drawing.",
+   "knowledge": [
+    "K-APP-05",
+    "K-SUR-02",
+    "K-FORM-JC",
+    "K-FORM-SI",
+    "K-FORM-FAT"
+   ],
+   "courses": [
+    "C-LVP-303",
+    "C-QMS-210"
+   ],
+   "earning": [
+    "E-SPEC-ENC-05",
+    "E-BUILD-ENC-05",
+    "E-SERV-ENC-05",
+    "E-DESIGN-ENC-05",
+    "E-TEACH-ENC-05",
+    "E-SURVEY-ENC-05",
+    "E-INSPECT-ENC-05",
+    "E-ESTIMATE-ENC-05",
+    "E-DOCS-ENC-05"
+   ],
+   "roles": [
+    "R-07",
+    "R-14"
+   ],
+   "price": "quote per project",
+   "audience": "public"
+  },
+  {
+   "id": "P-ENC-06",
+   "family": "F-ENC",
+   "name": "Special cabinets",
+   "rating": "project based",
+   "items": [
+    "Outdoor kiosk",
+    "Stainless steel cabinet",
+    "Hazardous-area cabinet"
+   ],
+   "priced": false,
+   "segments": [
+    "Oil and gas",
+    "Marine",
+    "Food"
+   ],
+   "why_unpriced": "Built to order.",
+   "knowledge": [
+    "K-APP-04",
+    "K-SUR-02"
+   ],
+   "courses": [
+    "C-LVP-205"
+   ],
+   "earning": [
+    "E-SPEC-ENC-06",
+    "E-BUILD-ENC-06",
+    "E-SERV-ENC-06",
+    "E-DESIGN-ENC-06",
+    "E-TEACH-ENC-06",
+    "E-SURVEY-ENC-06",
+    "E-INSPECT-ENC-06",
+    "E-ESTIMATE-ENC-06",
+    "E-DOCS-ENC-06"
+   ],
+   "roles": [
+    "R-04"
+   ],
+   "price": "quote per project",
+   "audience": "public"
+  },
+  {
+   "id": "P-ENC-07",
+   "family": "F-ENC",
+   "name": "Junction boxes",
+   "rating": "small",
+   "items": [
+    "Plastic junction box",
+    "Metal junction box",
+    "IP66/67 box"
+   ],
+   "priced": true,
+   "segments": [
+    "All"
+   ],
+   "knowledge": [
+    "K-APP-04",
+    "K-SUR-02"
+   ],
+   "courses": [
+    "C-LVP-205"
+   ],
+   "earning": [
+    "E-REF-ENC-07",
+    "E-SPEC-ENC-07",
+    "E-BUILD-ENC-07",
+    "E-SERV-ENC-07",
+    "E-TEACH-ENC-07",
+    "E-SURVEY-ENC-07",
+    "E-INSPECT-ENC-07"
+   ],
+   "roles": [
+    "R-04"
+   ],
+   "price": "staff price list (ref only, no figure here)",
+   "audience": "public"
+  },
+  {
+   "id": "P-ENC-08",
+   "family": "F-ENC",
+   "name": "Trunking systems and wiring ducts",
+   "rating": "by metre",
+   "items": [
+    "Wiring duct",
+    "Cable trunking",
+    "DIN rail and accessories"
+   ],
+   "priced": true,
+   "segments": [
+    "All"
+   ],
+   "knowledge": [
+    "K-APP-05",
+    "K-SUR-02"
+   ],
+   "courses": [
+    "C-LVP-203"
+   ],
+   "earning": [
+    "E-REF-ENC-08",
+    "E-SPEC-ENC-08",
+    "E-BUILD-ENC-08",
+    "E-SERV-ENC-08",
+    "E-TEACH-ENC-08",
+    "E-SURVEY-ENC-08",
+    "E-INSPECT-ENC-08"
+   ],
+   "roles": [
+    "R-03",
+    "R-04"
+   ],
+   "price": "staff price list (ref only, no figure here)",
+   "audience": "public"
+  },
+  {
+   "id": "P-MCC-01",
+   "family": "F-MCC",
+   "name": "Direct-on-line starter feeder",
+   "rating": "sample 7.5 kW",
+   "items": [
+    "DOL feeder module"
+   ],
+   "priced": false,
+   "segments": [
+    "Industrial",
+    "Water"
+   ],
+   "why_unpriced": "Priced inside the MCC project quote.",
+   "knowledge": [
+    "K-APP-06",
+    "K-APP-07"
+   ],
+   "courses": [
+    "C-LVP-204",
+    "C-LVP-303"
+   ],
+   "earning": [
+    "E-SPEC-MCC-01",
+    "E-BUILD-MCC-01",
+    "E-SERV-MCC-01",
+    "E-DESIGN-MCC-01",
+    "E-TEACH-MCC-01",
+    "E-SURVEY-MCC-01",
+    "E-INSPECT-MCC-01",
+    "E-ESTIMATE-MCC-01",
+    "E-DOCS-MCC-01"
+   ],
+   "roles": [
+    "R-07"
+   ],
+   "price": "quote per project",
+   "audience": "public"
+  },
+  {
+   "id": "P-MCC-02",
+   "family": "F-MCC",
+   "name": "Soft starter feeders",
+   "rating": "samples 11, 22, 45 kW",
+   "items": [
+    "Soft starter 11 kW",
+    "Soft starter 22 kW",
+    "Soft starter 45 kW",
+    "Two-speed soft starter 22 kW",
+    "Reversing soft starter 22 kW"
+   ],
+   "priced": false,
+   "segments": [
+    "Industrial",
+    "Water",
+    "HVAC"
+   ],
+   "why_unpriced": "Priced inside the MCC project quote.",
+   "knowledge": [
+    "K-APP-06",
+    "K-FORM-FAT"
+   ],
+   "courses": [
+    "C-LVP-204",
+    "C-LVP-303",
+    "C-LVP-401",
+    "C-QMS-210",
+    "C-QMS-220"
+   ],
+   "earning": [
+    "E-SPEC-MCC-02",
+    "E-BUILD-MCC-02",
+    "E-SERV-MCC-02",
+    "E-DESIGN-MCC-02",
+    "E-TEACH-MCC-02",
+    "E-SURVEY-MCC-02",
+    "E-INSPECT-MCC-02",
+    "E-ESTIMATE-MCC-02",
+    "E-DOCS-MCC-02"
+   ],
+   "roles": [
+    "R-07",
+    "R-09",
+    "R-14",
+    "R-15"
+   ],
+   "price": "quote per project",
+   "audience": "public"
+  },
+  {
+   "id": "P-MCC-03",
+   "family": "F-MCC",
+   "name": "Outgoing feeder 100 A",
+   "rating": "100 A",
+   "items": [
+    "MCCB feeder module"
+   ],
+   "priced": false,
+   "segments": [
+    "Industrial"
+   ],
+   "why_unpriced": "Priced inside the MCC project quote.",
+   "knowledge": [
+    "K-APP-07"
+   ],
+   "courses": [
+    "C-LVP-204",
+    "C-LVP-303"
+   ],
+   "earning": [
+    "E-SPEC-MCC-03",
+    "E-BUILD-MCC-03",
+    "E-SERV-MCC-03",
+    "E-DESIGN-MCC-03",
+    "E-TEACH-MCC-03",
+    "E-SURVEY-MCC-03",
+    "E-INSPECT-MCC-03",
+    "E-ESTIMATE-MCC-03",
+    "E-DOCS-MCC-03"
+   ],
+   "roles": [
+    "R-07"
+   ],
+   "price": "quote per project",
+   "audience": "public"
+  }
+ ],
+ "knowledge": [
+  {
+   "id": "K-DEF-01",
+   "kind": "definition",
+   "title": "Device definitions (breaker, current-limiting, plug-in, withdrawable, disconnector, release)",
+   "lines": [
+    "P-DEV-01",
+    "P-DEV-03",
+    "P-DEV-04",
+    "P-DEV-06"
+   ],
+   "standard": "IEC 60947-1/-2/-3",
+   "audience": "public"
+  },
+  {
+   "id": "K-DEF-02",
+   "kind": "definition",
+   "title": "Fault types: overload, short-circuit, residual current",
+   "lines": [
+    "P-DEV-01",
+    "P-DEV-02",
+    "P-DEV-05"
+   ],
+   "standard": "IEC 60947-1",
+   "audience": "public"
+  },
+  {
+   "id": "K-DEF-03",
+   "kind": "definition",
+   "title": "Rated values: Ue, Ui, Uimp, In, IΔn",
+   "lines": [
+    "P-DEV-01",
+    "P-DEV-02",
+    "P-DEV-03",
+    "P-DEV-04"
+   ],
+   "standard": "IEC 60947-1",
+   "audience": "public"
+  },
+  {
+   "id": "K-DEF-04",
+   "kind": "definition",
+   "title": "Short-circuit ratings: Icu, Ics, Icw, Icm; categories A and B",
+   "lines": [
+    "P-DEV-03",
+    "P-DEV-04"
+   ],
+   "standard": "IEC 60947-2",
+   "audience": "public"
+  },
+  {
+   "id": "K-DEF-05",
+   "kind": "definition",
+   "title": "Mechanical and electrical durability",
+   "lines": [
+    "P-DEV-03",
+    "P-DEV-04",
+    "P-DEV-06"
+   ],
+   "standard": "IEC 60947-1",
+   "audience": "public"
+  },
+  {
+   "id": "K-NOTE-01",
+   "kind": "product-note",
+   "title": "Types of releases and how to choose them",
+   "lines": [
+    "P-DEV-05"
+   ],
+   "standard": "IEC 60947-2",
+   "audience": "public"
+  },
+  {
+   "id": "K-NOTE-02",
+   "kind": "product-note",
+   "title": "RCD types AC, A and B by wave form",
+   "lines": [
+    "P-DEV-02"
+   ],
+   "standard": "IEC 61008/61009",
+   "audience": "public"
+  },
+  {
+   "id": "K-NOTE-03",
+   "kind": "product-note",
+   "title": "MCB tripping curves B, C, D, K, Z",
+   "lines": [
+    "P-DEV-01"
+   ],
+   "standard": "IEC 60898-1",
+   "audience": "public"
+  },
+  {
+   "id": "K-NOTE-04",
+   "kind": "product-note",
+   "title": "Limitation curves and current-limiting breakers",
+   "lines": [
+    "P-DEV-03",
+    "P-DEV-01"
+   ],
+   "standard": "IEC 60947-2",
+   "audience": "public"
+  },
+  {
+   "id": "K-APP-01",
+   "kind": "application-note",
+   "title": "Protection of people (indirect contact, residual current)",
+   "lines": [
+    "P-DEV-02",
+    "P-ENC-01"
+   ],
+   "standard": "IEC 60364-4-41",
+   "audience": "public"
+  },
+  {
+   "id": "K-APP-02",
+   "kind": "application-note",
+   "title": "Lighting circuits: protection and command",
+   "lines": [
+    "P-DEV-01",
+    "P-ENC-02"
+   ],
+   "standard": "IEC 60364",
+   "audience": "public"
+  },
+  {
+   "id": "K-APP-03",
+   "kind": "application-note",
+   "title": "Protection coordination: discrimination and back-up",
+   "lines": [
+    "P-DEV-01",
+    "P-DEV-03",
+    "P-DEV-04",
+    "P-DEV-05"
+   ],
+   "standard": "IEC 60947-2 Annex A",
+   "audience": "public"
+  },
+  {
+   "id": "K-APP-04",
+   "kind": "application-note",
+   "title": "Use of heaters in panels",
+   "lines": [
+    "P-ENC-04",
+    "P-ENC-06",
+    "P-ENC-07"
+   ],
+   "standard": "IEC 61439",
+   "audience": "public"
+  },
+  {
+   "id": "K-APP-05",
+   "kind": "application-note",
+   "title": "Wiring inside switchgear",
+   "lines": [
+    "P-ENC-04",
+    "P-ENC-05",
+    "P-ENC-08"
+   ],
+   "standard": "IEC 61439",
+   "audience": "public"
+  },
+  {
+   "id": "K-APP-06",
+   "kind": "application-note",
+   "title": "Motor starters for heavy-duty starting",
+   "lines": [
+    "P-MCC-01",
+    "P-MCC-02"
+   ],
+   "standard": "IEC 60947-4",
+   "audience": "public"
+  },
+  {
+   "id": "K-APP-07",
+   "kind": "application-note",
+   "title": "Maximum cable lengths of consumer cables",
+   "lines": [
+    "P-MCC-01",
+    "P-MCC-03",
+    "P-ENC-03"
+   ],
+   "standard": "IEC 60364-5-52",
+   "audience": "public"
+  },
+  {
+   "id": "K-APP-08",
+   "kind": "application-note",
+   "title": "Type-tested assemblies and temperature-rise verification",
+   "lines": [
+    "P-ENC-03",
+    "P-ENC-04"
+   ],
+   "standard": "IEC 61439-1/-2",
+   "audience": "public"
+  },
+  {
+   "id": "K-PUB-01",
+   "kind": "publication",
+   "title": "Technical information library by product line and year",
+   "lines": [
+    "P-DEV-03",
+    "P-DEV-05"
+   ],
+   "standard": "",
+   "audience": "member"
+  },
+  {
+   "id": "K-PROC-01",
+   "kind": "template",
+   "title": "Roles and responsibilities chart",
+   "lines": [],
+   "standard": "ISO 9001 / 45001 / 14001 style",
+   "audience": "public"
+  },
+  {
+   "id": "K-PROC-02",
+   "kind": "template",
+   "title": "Risk register",
+   "lines": [],
+   "standard": "",
+   "audience": "public"
+  },
+  {
+   "id": "K-PROC-03",
+   "kind": "template",
+   "title": "Incident register",
+   "lines": [],
+   "standard": "",
+   "audience": "public"
+  },
+  {
+   "id": "K-PROC-04",
+   "kind": "template",
+   "title": "Internal audit checklist",
+   "lines": [],
+   "standard": "",
+   "audience": "public"
+  },
+  {
+   "id": "K-PROC-05",
+   "kind": "template",
+   "title": "Document master list",
+   "lines": [],
+   "standard": "",
+   "audience": "public"
+  },
+  {
+   "id": "K-FORM-JC",
+   "kind": "form",
+   "title": "Panel assembly job card",
+   "lines": [
+    "P-ENC-02",
+    "P-ENC-03",
+    "P-ENC-04",
+    "P-ENC-05"
+   ],
+   "standard": "IEC 61439",
+   "audience": "public"
+  },
+  {
+   "id": "K-FORM-SI",
+   "kind": "form",
+   "title": "Stage inspection sheet",
+   "lines": [
+    "P-ENC-03",
+    "P-ENC-04",
+    "P-ENC-05"
+   ],
+   "standard": "IEC 61439",
+   "audience": "public"
+  },
+  {
+   "id": "K-FORM-FAT",
+   "kind": "form",
+   "title": "Factory acceptance test certificate",
+   "lines": [
+    "P-ENC-04",
+    "P-ENC-05",
+    "P-MCC-02"
+   ],
+   "standard": "IEC 61439",
+   "audience": "public"
+  },
+  {
+   "id": "K-FORM-DOC",
+   "kind": "form",
+   "title": "Declaration of conformity",
+   "lines": [
+    "P-ENC-03",
+    "P-ENC-04"
+   ],
+   "standard": "IEC 61439",
+   "audience": "public"
+  },
+  {
+   "id": "K-FORM-SR",
+   "kind": "form",
+   "title": "Service report",
+   "lines": [
+    "P-DEV-01",
+    "P-DEV-02",
+    "P-ENC-01"
+   ],
+   "standard": "",
+   "audience": "public"
+  },
+  {
+   "id": "K-KPI-01",
+   "kind": "glossary",
+   "title": "Delivery KPI glossary (on-time-in-full, lead time, stock turns, complaint rate)",
+   "lines": [],
+   "standard": "",
+   "audience": "public"
+  }
+ ],
+ "learning_catalog": {
+  "courses": [
+   {
+    "id": "C-LVP-101",
+    "title": "Words of low-voltage protection",
+    "level": "L1",
+    "hours": 3,
+    "lines": [
+     "P-DEV-01",
+     "P-DEV-02",
+     "P-DEV-03"
+    ],
+    "knowledge": [
+     "K-DEF-01",
+     "K-DEF-02",
+     "K-DEF-03"
+    ],
+    "free": true,
+    "pathways": [
+     "CP-01",
+     "CP-02",
+     "CP-03",
+     "CP-04",
+     "CP-05",
+     "CP-06"
+    ],
+    "roles": [
+     "R-01"
+    ],
+    "earning": [
+     "E-REF-DEV-01",
+     "E-REF-DEV-02",
+     "E-REF-DEV-03",
+     "E-SPEC-DEV-01",
+     "E-SPEC-DEV-02",
+     "E-SPEC-DEV-03",
+     "E-SERV-DEV-01",
+     "E-SERV-DEV-02",
+     "E-SERV-DEV-03",
+     "E-TEACH-DEV-01",
+     "E-TEACH-DEV-02",
+     "E-TEACH-DEV-03",
+     "E-SURVEY-DEV-01",
+     "E-SURVEY-DEV-02",
+     "E-SURVEY-DEV-03"
+    ],
+    "price": "free",
+    "audience": "public"
+   },
+   {
+    "id": "C-LVP-102",
+    "title": "Breakers and RCDs: what each one does",
+    "level": "L1",
+    "hours": 4,
+    "lines": [
+     "P-DEV-01",
+     "P-DEV-02"
+    ],
+    "knowledge": [
+     "K-NOTE-02",
+     "K-NOTE-03"
+    ],
+    "free": true,
+    "pathways": [
+     "CP-01",
+     "CP-03",
+     "CP-06"
+    ],
+    "roles": [
+     "R-02"
+    ],
+    "earning": [
+     "E-REF-DEV-01",
+     "E-REF-DEV-02",
+     "E-SPEC-DEV-01",
+     "E-SPEC-DEV-02",
+     "E-SERV-DEV-01",
+     "E-SERV-DEV-02",
+     "E-TEACH-DEV-01",
+     "E-TEACH-DEV-02",
+     "E-SURVEY-DEV-01",
+     "E-SURVEY-DEV-02"
+    ],
+    "price": "free",
+    "audience": "public"
+   },
+   {
+    "id": "C-LVP-103",
+    "title": "Boards and enclosures: from home unit to main switchboard",
+    "level": "L1",
+    "hours": 3,
+    "lines": [
+     "P-ENC-01",
+     "P-ENC-02",
+     "P-ENC-03",
+     "P-ENC-04"
+    ],
+    "knowledge": [
+     "K-SUR-02"
+    ],
+    "free": true,
+    "pathways": [
+     "CP-01",
+     "CP-02",
+     "CP-05"
+    ],
+    "roles": [],
+    "earning": [
+     "E-REF-ENC-01",
+     "E-REF-ENC-02",
+     "E-REF-ENC-03",
+     "E-SPEC-ENC-01",
+     "E-SPEC-ENC-02",
+     "E-SPEC-ENC-03",
+     "E-SPEC-ENC-04",
+     "E-BUILD-ENC-01",
+     "E-BUILD-ENC-02",
+     "E-BUILD-ENC-03",
+     "E-BUILD-ENC-04",
+     "E-SERV-ENC-01",
+     "E-SERV-ENC-02",
+     "E-SERV-ENC-03",
+     "E-SERV-ENC-04",
+     "E-DESIGN-ENC-04",
+     "E-TEACH-ENC-01",
+     "E-TEACH-ENC-02",
+     "E-TEACH-ENC-03",
+     "E-TEACH-ENC-04",
+     "E-SURVEY-ENC-01",
+     "E-SURVEY-ENC-02",
+     "E-SURVEY-ENC-03",
+     "E-SURVEY-ENC-04",
+     "E-INSPECT-ENC-01",
+     "E-INSPECT-ENC-02",
+     "E-INSPECT-ENC-03",
+     "E-INSPECT-ENC-04",
+     "E-ESTIMATE-ENC-04",
+     "E-DOCS-ENC-04"
+    ],
+    "price": "free",
+    "audience": "public"
+   },
+   {
+    "id": "C-LVP-201",
+    "title": "Selecting MCBs and RCDs for homes and shops",
+    "level": "L2",
+    "hours": 6,
+    "lines": [
+     "P-DEV-01",
+     "P-DEV-02",
+     "P-ENC-01"
+    ],
+    "knowledge": [
+     "K-APP-01",
+     "K-APP-02",
+     "K-NOTE-03"
+    ],
+    "free": false,
+    "pathways": [
+     "CP-01"
+    ],
+    "roles": [
+     "R-02"
+    ],
+    "earning": [
+     "E-SPEC-DEV-01",
+     "E-SPEC-DEV-02",
+     "E-SPEC-ENC-01",
+     "E-BUILD-ENC-01",
+     "E-SERV-DEV-01",
+     "E-SERV-DEV-02",
+     "E-SERV-ENC-01",
+     "E-TEACH-DEV-01",
+     "E-TEACH-DEV-02",
+     "E-TEACH-ENC-01",
+     "E-SURVEY-DEV-01",
+     "E-SURVEY-DEV-02",
+     "E-SURVEY-ENC-01",
+     "E-INSPECT-ENC-01"
+    ],
+    "price": "seat price staff-only",
+    "audience": "public"
+   },
+   {
+    "id": "C-LVP-202",
+    "title": "Selecting MCCBs and trip units",
+    "level": "L2",
+    "hours": 8,
+    "lines": [
+     "P-DEV-03",
+     "P-DEV-05"
+    ],
+    "knowledge": [
+     "K-DEF-04",
+     "K-NOTE-01",
+     "K-NOTE-04"
+    ],
+    "free": false,
+    "pathways": [
+     "CP-03"
+    ],
+    "roles": [
+     "R-06",
+     "R-08",
+     "R-15"
+    ],
+    "earning": [
+     "E-REF-DEV-05",
+     "E-SPEC-DEV-03",
+     "E-SPEC-DEV-05",
+     "E-SERV-DEV-03",
+     "E-SERV-DEV-05",
+     "E-TEACH-DEV-03",
+     "E-TEACH-DEV-05",
+     "E-SURVEY-DEV-03",
+     "E-SURVEY-DEV-05"
+    ],
+    "price": "seat price staff-only",
+    "audience": "public"
+   },
+   {
+    "id": "C-LVP-203",
+    "title": "Panel wiring and assembly basics",
+    "level": "L2",
+    "hours": 8,
+    "lines": [
+     "P-ENC-02",
+     "P-ENC-03",
+     "P-ENC-08"
+    ],
+    "knowledge": [
+     "K-APP-05",
+     "K-APP-04"
+    ],
+    "free": false,
+    "pathways": [
+     "CP-01",
+     "CP-02"
+    ],
+    "roles": [
+     "R-03",
+     "R-04"
+    ],
+    "earning": [
+     "E-REF-ENC-08",
+     "E-SPEC-ENC-02",
+     "E-SPEC-ENC-03",
+     "E-SPEC-ENC-08",
+     "E-BUILD-ENC-02",
+     "E-BUILD-ENC-03",
+     "E-BUILD-ENC-08",
+     "E-SERV-ENC-02",
+     "E-SERV-ENC-03",
+     "E-SERV-ENC-08",
+     "E-TEACH-ENC-02",
+     "E-TEACH-ENC-03",
+     "E-TEACH-ENC-08",
+     "E-SURVEY-ENC-02",
+     "E-SURVEY-ENC-03",
+     "E-SURVEY-ENC-08",
+     "E-INSPECT-ENC-02",
+     "E-INSPECT-ENC-03",
+     "E-INSPECT-ENC-08"
+    ],
+    "price": "seat price staff-only",
+    "audience": "public"
+   },
+   {
+    "id": "C-LVP-204",
+    "title": "Motor feeders: DOL and soft start",
+    "level": "L2",
+    "hours": 6,
+    "lines": [
+     "P-MCC-01",
+     "P-MCC-02",
+     "P-MCC-03"
+    ],
+    "knowledge": [
+     "K-APP-06",
+     "K-APP-07"
+    ],
+    "free": false,
+    "pathways": [
+     "CP-04"
+    ],
+    "roles": [
+     "R-07"
+    ],
+    "earning": [
+     "E-SPEC-MCC-01",
+     "E-SPEC-MCC-02",
+     "E-SPEC-MCC-03",
+     "E-BUILD-MCC-01",
+     "E-BUILD-MCC-02",
+     "E-BUILD-MCC-03",
+     "E-SERV-MCC-01",
+     "E-SERV-MCC-02",
+     "E-SERV-MCC-03",
+     "E-DESIGN-MCC-01",
+     "E-DESIGN-MCC-02",
+     "E-DESIGN-MCC-03",
+     "E-TEACH-MCC-01",
+     "E-TEACH-MCC-02",
+     "E-TEACH-MCC-03",
+     "E-SURVEY-MCC-01",
+     "E-SURVEY-MCC-02",
+     "E-SURVEY-MCC-03",
+     "E-INSPECT-MCC-01",
+     "E-INSPECT-MCC-02",
+     "E-INSPECT-MCC-03",
+     "E-ESTIMATE-MCC-01",
+     "E-ESTIMATE-MCC-02",
+     "E-ESTIMATE-MCC-03",
+     "E-DOCS-MCC-01",
+     "E-DOCS-MCC-02",
+     "E-DOCS-MCC-03"
+    ],
+    "price": "seat price staff-only",
+    "audience": "public"
+   },
+   {
+    "id": "C-LVP-205",
+    "title": "Isolation, switching and small enclosures",
+    "level": "L2",
+    "hours": 5,
+    "lines": [
+     "P-DEV-06",
+     "P-ENC-06",
+     "P-ENC-07"
+    ],
+    "knowledge": [
+     "K-DEF-01",
+     "K-DEF-05",
+     "K-APP-04"
+    ],
+    "free": false,
+    "pathways": [
+     "CP-02"
+    ],
+    "roles": [
+     "R-04"
+    ],
+    "earning": [
+     "E-REF-DEV-06",
+     "E-REF-ENC-07",
+     "E-SPEC-DEV-06",
+     "E-SPEC-ENC-06",
+     "E-SPEC-ENC-07",
+     "E-BUILD-ENC-06",
+     "E-BUILD-ENC-07",
+     "E-SERV-DEV-06",
+     "E-SERV-ENC-06",
+     "E-SERV-ENC-07",
+     "E-DESIGN-ENC-06",
+     "E-TEACH-DEV-06",
+     "E-TEACH-ENC-06",
+     "E-TEACH-ENC-07",
+     "E-SURVEY-DEV-06",
+     "E-SURVEY-ENC-06",
+     "E-SURVEY-ENC-07",
+     "E-INSPECT-ENC-06",
+     "E-INSPECT-ENC-07",
+     "E-ESTIMATE-ENC-06",
+     "E-DOCS-ENC-06"
+    ],
+    "price": "seat price staff-only",
+    "audience": "public"
+   },
+   {
+    "id": "C-LVP-301",
+    "title": "Protection coordination: discrimination and back-up",
+    "level": "L3",
+    "hours": 10,
+    "lines": [
+     "P-DEV-03",
+     "P-DEV-04",
+     "P-DEV-05"
+    ],
+    "knowledge": [
+     "K-APP-03",
+     "K-DEF-04"
+    ],
+    "free": false,
+    "pathways": [
+     "CP-03"
+    ],
+    "roles": [
+     "R-06"
+    ],
+    "earning": [
+     "E-REF-DEV-04",
+     "E-SPEC-DEV-03",
+     "E-SPEC-DEV-04",
+     "E-SPEC-DEV-05",
+     "E-SERV-DEV-04",
+     "E-TEACH-DEV-03",
+     "E-TEACH-DEV-04",
+     "E-TEACH-DEV-05",
+     "E-SURVEY-DEV-03",
+     "E-SURVEY-DEV-04",
+     "E-SURVEY-DEV-05"
+    ],
+    "price": "seat price staff-only",
+    "audience": "public"
+   },
+   {
+    "id": "C-LVP-302",
+    "title": "Type-tested assemblies to IEC 61439",
+    "level": "L3",
+    "hours": 10,
+    "lines": [
+     "P-ENC-03",
+     "P-ENC-04"
+    ],
+    "knowledge": [
+     "K-APP-08",
+     "K-APP-04"
+    ],
+    "free": false,
+    "pathways": [
+     "CP-02"
+    ],
+    "roles": [
+     "R-05",
+     "R-14"
+    ],
+    "earning": [
+     "E-SPEC-ENC-03",
+     "E-SPEC-ENC-04",
+     "E-DESIGN-ENC-04",
+     "E-TEACH-ENC-03",
+     "E-TEACH-ENC-04",
+     "E-SURVEY-ENC-03",
+     "E-SURVEY-ENC-04",
+     "E-INSPECT-ENC-03",
+     "E-INSPECT-ENC-04",
+     "E-ESTIMATE-ENC-04",
+     "E-DOCS-ENC-04"
+    ],
+    "price": "seat price staff-only",
+    "audience": "public"
+   },
+   {
+    "id": "C-LVP-303",
+    "title": "Motor control centre design",
+    "level": "L3",
+    "hours": 12,
+    "lines": [
+     "P-MCC-01",
+     "P-MCC-02",
+     "P-MCC-03",
+     "P-ENC-05"
+    ],
+    "knowledge": [
+     "K-APP-06",
+     "K-APP-07"
+    ],
+    "free": false,
+    "pathways": [
+     "CP-04"
+    ],
+    "roles": [
+     "R-07"
+    ],
+    "earning": [
+     "E-SPEC-ENC-05",
+     "E-SPEC-MCC-01",
+     "E-SPEC-MCC-02",
+     "E-SPEC-MCC-03",
+     "E-BUILD-ENC-05",
+     "E-SERV-ENC-05",
+     "E-DESIGN-ENC-05",
+     "E-DESIGN-MCC-01",
+     "E-DESIGN-MCC-02",
+     "E-DESIGN-MCC-03",
+     "E-TEACH-ENC-05",
+     "E-TEACH-MCC-01",
+     "E-TEACH-MCC-02",
+     "E-TEACH-MCC-03",
+     "E-SURVEY-ENC-05",
+     "E-SURVEY-MCC-01",
+     "E-SURVEY-MCC-02",
+     "E-SURVEY-MCC-03",
+     "E-INSPECT-ENC-05",
+     "E-INSPECT-MCC-01",
+     "E-INSPECT-MCC-02",
+     "E-INSPECT-MCC-03",
+     "E-ESTIMATE-ENC-05",
+     "E-ESTIMATE-MCC-01",
+     "E-ESTIMATE-MCC-02",
+     "E-ESTIMATE-MCC-03",
+     "E-DOCS-ENC-05",
+     "E-DOCS-MCC-01",
+     "E-DOCS-MCC-02",
+     "E-DOCS-MCC-03"
+    ],
+    "price": "seat price staff-only",
+    "audience": "public"
+   },
+   {
+    "id": "C-LVP-304",
+    "title": "Reading a market: segments, QFD and product mapping",
+    "level": "L3",
+    "hours": 6,
+    "lines": [
+     "P-ENC-01",
+     "P-DEV-03"
+    ],
+    "knowledge": [
+     "K-SUR-01",
+     "K-SUR-02"
+    ],
+    "free": false,
+    "pathways": [
+     "CP-05"
+    ],
+    "roles": [
+     "R-11"
+    ],
+    "earning": [
+     "E-SPEC-DEV-03",
+     "E-SPEC-ENC-01",
+     "E-TEACH-DEV-03",
+     "E-TEACH-ENC-01",
+     "E-SURVEY-DEV-03",
+     "E-SURVEY-ENC-01",
+     "E-INSPECT-ENC-01"
+    ],
+    "price": "seat price staff-only",
+    "audience": "public"
+   },
+   {
+    "id": "C-LVP-401",
+    "title": "Design review of LV distribution systems",
+    "level": "L4",
+    "hours": 16,
+    "lines": [
+     "P-DEV-04",
+     "P-ENC-04",
+     "P-MCC-02"
+    ],
+    "knowledge": [
+     "K-APP-03",
+     "K-APP-08"
+    ],
+    "free": false,
+    "pathways": [
+     "CP-03"
+    ],
+    "roles": [
+     "R-09"
+    ],
+    "earning": [
+     "E-DESIGN-ENC-04",
+     "E-DESIGN-MCC-02",
+     "E-TEACH-DEV-04",
+     "E-TEACH-ENC-04",
+     "E-TEACH-MCC-02"
+    ],
+    "price": "seat price staff-only",
+    "audience": "public"
+   },
+   {
+    "id": "C-LVP-403",
+    "title": "Teach and author: turning a product note into a lesson",
+    "level": "L4",
+    "hours": 8,
+    "lines": [],
+    "knowledge": [
+     "K-PUB-01"
+    ],
+    "free": false,
+    "pathways": [
+     "CP-06"
+    ],
+    "roles": [
+     "R-10"
+    ],
+    "earning": [],
+    "price": "seat price staff-only",
+    "audience": "public"
+   },
+   {
+    "id": "C-QMS-101",
+    "title": "Quality, safety and environment in plain words",
+    "level": "L1",
+    "hours": 3,
+    "lines": [],
+    "knowledge": [
+     "K-PROC-01",
+     "K-PROC-05"
+    ],
+    "free": true,
+    "track": "qms",
+    "pathways": [
+     "CP-07"
+    ],
+    "roles": [],
+    "earning": [],
+    "price": "free",
+    "audience": "public"
+   },
+   {
+    "id": "C-QMS-102",
+    "title": "Hazards, risk registers and incident reports",
+    "level": "L1",
+    "hours": 3,
+    "lines": [],
+    "knowledge": [
+     "K-PROC-02",
+     "K-PROC-03"
+    ],
+    "free": true,
+    "track": "qms",
+    "pathways": [
+     "CP-07"
+    ],
+    "roles": [],
+    "earning": [],
+    "price": "free",
+    "audience": "public"
+   },
+   {
+    "id": "C-QMS-201",
+    "title": "Internal auditor basics",
+    "level": "L2",
+    "hours": 8,
+    "lines": [],
+    "knowledge": [
+     "K-PROC-04"
+    ],
+    "free": false,
+    "track": "qms",
+    "pathways": [
+     "CP-07"
+    ],
+    "roles": [
+     "R-13"
+    ],
+    "earning": [
+     "E-AUDIT"
+    ],
+    "price": "seat price staff-only",
+    "audience": "public"
+   },
+   {
+    "id": "C-QMS-202",
+    "title": "Document control and records",
+    "level": "L2",
+    "hours": 5,
+    "lines": [],
+    "knowledge": [
+     "K-PROC-05"
+    ],
+    "free": false,
+    "track": "qms",
+    "pathways": [
+     "CP-07"
+    ],
+    "roles": [],
+    "earning": [],
+    "price": "seat price staff-only",
+    "audience": "public"
+   },
+   {
+    "id": "C-QMS-205",
+    "title": "Partner technical audit in five phases",
+    "level": "L3",
+    "hours": 8,
+    "lines": [
+     "P-ENC-03",
+     "P-ENC-04"
+    ],
+    "knowledge": [
+     "K-PROC-04"
+    ],
+    "free": false,
+    "track": "qms",
+    "pathways": [
+     "CP-07"
+    ],
+    "roles": [
+     "R-13"
+    ],
+    "earning": [
+     "E-SPEC-ENC-03",
+     "E-SPEC-ENC-04",
+     "E-DESIGN-ENC-04",
+     "E-TEACH-ENC-03",
+     "E-TEACH-ENC-04",
+     "E-SURVEY-ENC-03",
+     "E-SURVEY-ENC-04",
+     "E-INSPECT-ENC-03",
+     "E-INSPECT-ENC-04",
+     "E-ESTIMATE-ENC-04",
+     "E-DOCS-ENC-04",
+     "E-AUDIT"
+    ],
+    "price": "seat price staff-only",
+    "audience": "public"
+   },
+   {
+    "id": "C-QMS-210",
+    "title": "Panel inspection and factory testing",
+    "level": "L3",
+    "hours": 10,
+    "lines": [
+     "P-ENC-03",
+     "P-ENC-04",
+     "P-ENC-05",
+     "P-MCC-02"
+    ],
+    "knowledge": [
+     "K-FORM-JC",
+     "K-FORM-SI",
+     "K-FORM-FAT",
+     "K-FORM-DOC"
+    ],
+    "free": false,
+    "track": "qms",
+    "pathways": [],
+    "roles": [
+     "R-14"
+    ],
+    "earning": [
+     "E-SPEC-ENC-03",
+     "E-SPEC-ENC-04",
+     "E-SPEC-ENC-05",
+     "E-SPEC-MCC-02",
+     "E-DESIGN-ENC-04",
+     "E-DESIGN-ENC-05",
+     "E-DESIGN-MCC-02",
+     "E-TEACH-ENC-03",
+     "E-TEACH-ENC-04",
+     "E-TEACH-ENC-05",
+     "E-TEACH-MCC-02",
+     "E-SURVEY-ENC-03",
+     "E-SURVEY-ENC-04",
+     "E-SURVEY-ENC-05",
+     "E-SURVEY-MCC-02",
+     "E-INSPECT-ENC-03",
+     "E-INSPECT-ENC-04",
+     "E-INSPECT-ENC-05",
+     "E-INSPECT-MCC-02",
+     "E-ESTIMATE-ENC-04",
+     "E-ESTIMATE-ENC-05",
+     "E-ESTIMATE-MCC-02",
+     "E-DOCS-ENC-04",
+     "E-DOCS-ENC-05",
+     "E-DOCS-MCC-02"
+    ],
+    "price": "seat price staff-only",
+    "audience": "public"
+   },
+   {
+    "id": "C-QMS-220",
+    "title": "Estimation, bid or no-bid and risk review",
+    "level": "L3",
+    "hours": 8,
+    "lines": [
+     "P-ENC-04",
+     "P-MCC-02"
+    ],
+    "knowledge": [
+     "K-PROC-02"
+    ],
+    "free": false,
+    "track": "qms",
+    "pathways": [],
+    "roles": [
+     "R-15"
+    ],
+    "earning": [
+     "E-SPEC-ENC-04",
+     "E-SPEC-MCC-02",
+     "E-DESIGN-ENC-04",
+     "E-DESIGN-MCC-02",
+     "E-TEACH-ENC-04",
+     "E-TEACH-MCC-02",
+     "E-SURVEY-ENC-04",
+     "E-SURVEY-MCC-02",
+     "E-INSPECT-ENC-04",
+     "E-INSPECT-MCC-02",
+     "E-ESTIMATE-ENC-04",
+     "E-ESTIMATE-MCC-02",
+     "E-DOCS-ENC-04",
+     "E-DOCS-MCC-02"
+    ],
+    "price": "seat price staff-only",
+    "audience": "public"
+   },
+   {
+    "id": "C-QMS-230",
+    "title": "Supplier qualification and performance review",
+    "level": "L3",
+    "hours": 6,
+    "lines": [],
+    "knowledge": [
+     "K-KPI-01",
+     "K-PROC-04"
+    ],
+    "free": false,
+    "track": "qms",
+    "pathways": [],
+    "roles": [
+     "R-16"
+    ],
+    "earning": [],
+    "price": "seat price staff-only",
+    "audience": "public"
+   },
+   {
+    "id": "C-QMS-240",
+    "title": "Business continuity and emergency response",
+    "level": "L3",
+    "hours": 6,
+    "lines": [],
+    "knowledge": [
+     "K-PROC-02",
+     "K-PROC-03"
+    ],
+    "free": false,
+    "track": "qms",
+    "pathways": [],
+    "roles": [],
+    "earning": [
+     "E-DRILL"
+    ],
+    "price": "seat price staff-only",
+    "audience": "public"
+   },
+   {
+    "id": "C-QMS-401",
+    "title": "Running a management system and management review",
+    "level": "L4",
+    "hours": 12,
+    "lines": [],
+    "knowledge": [
+     "K-PROC-01",
+     "K-PROC-04",
+     "K-KPI-01"
+    ],
+    "free": false,
+    "track": "qms",
+    "pathways": [
+     "CP-07"
+    ],
+    "roles": [],
+    "earning": [],
+    "price": "seat price staff-only",
+    "audience": "public"
+   }
+  ],
+  "course_pathways": [
+   {
+    "id": "CP-01",
+    "name": "Home and building installer",
+    "courses": [
+     "C-LVP-101",
+     "C-LVP-102",
+     "C-LVP-103",
+     "C-LVP-201",
+     "C-LVP-203"
+    ]
+   },
+   {
+    "id": "CP-02",
+    "name": "Panel builder",
+    "courses": [
+     "C-LVP-101",
+     "C-LVP-103",
+     "C-LVP-203",
+     "C-LVP-205",
+     "C-LVP-302"
+    ]
+   },
+   {
+    "id": "CP-03",
+    "name": "Protection and application engineer",
+    "courses": [
+     "C-LVP-101",
+     "C-LVP-102",
+     "C-LVP-202",
+     "C-LVP-301",
+     "C-LVP-401"
+    ]
+   },
+   {
+    "id": "CP-04",
+    "name": "Motor control specialist",
+    "courses": [
+     "C-LVP-101",
+     "C-LVP-204",
+     "C-LVP-303"
+    ]
+   },
+   {
+    "id": "CP-05",
+    "name": "Product and market manager",
+    "courses": [
+     "C-LVP-101",
+     "C-LVP-103",
+     "C-LVP-304",
+     "C-LVP-402"
+    ]
+   },
+   {
+    "id": "CP-06",
+    "name": "Trainer and author",
+    "courses": [
+     "C-LVP-101",
+     "C-LVP-102",
+     "C-LVP-403"
+    ]
+   },
+   {
+    "id": "CP-07",
+    "name": "Quality and audit professional",
+    "courses": [
+     "C-QMS-101",
+     "C-QMS-102",
+     "C-QMS-201",
+     "C-QMS-202",
+     "C-QMS-205",
+     "C-QMS-401"
+    ]
+   }
+  ]
+ },
+ "career_pathways": [
+  {
+   "id": "R-01",
+   "title": "Electrical trainee",
+   "level": "L1",
+   "needs": [
+    "C-LVP-101"
+   ],
+   "next": [
+    "R-02",
+    "R-04"
+   ],
+   "earning": [
+    "E-REF"
+   ]
+  },
+  {
+   "id": "R-02",
+   "title": "Installer and wireman",
+   "level": "L2",
+   "needs": [
+    "C-LVP-102",
+    "C-LVP-201"
+   ],
+   "next": [
+    "R-03"
+   ],
+   "earning": [
+    "E-SERV"
+   ]
+  },
+  {
+   "id": "R-03",
+   "title": "Site supervisor",
+   "level": "L3",
+   "needs": [
+    "C-LVP-203"
+   ],
+   "next": [
+    "R-06"
+   ],
+   "earning": []
+  },
+  {
+   "id": "R-04",
+   "title": "Panel builder technician",
+   "level": "L2",
+   "needs": [
+    "C-LVP-203",
+    "C-LVP-205"
+   ],
+   "next": [
+    "R-05"
+   ],
+   "earning": [
+    "E-BUILD"
+   ]
+  },
+  {
+   "id": "R-05",
+   "title": "Panel test and quality lead",
+   "level": "L3",
+   "needs": [
+    "C-LVP-302"
+   ],
+   "next": [
+    "R-06",
+    "R-13",
+    "R-14"
+   ],
+   "earning": []
+  },
+  {
+   "id": "R-06",
+   "title": "Application engineer",
+   "level": "L3",
+   "needs": [
+    "C-LVP-202",
+    "C-LVP-301"
+   ],
+   "next": [
+    "R-07",
+    "R-08",
+    "R-10"
+   ],
+   "earning": [
+    "E-DOCS"
+   ]
+  },
+  {
+   "id": "R-07",
+   "title": "Motor control engineer",
+   "level": "L3",
+   "needs": [
+    "C-LVP-204",
+    "C-LVP-303"
+   ],
+   "next": [
+    "R-09"
+   ],
+   "earning": []
+  },
+  {
+   "id": "R-08",
+   "title": "Sales and specification engineer",
+   "level": "L3",
+   "needs": [
+    "C-LVP-202"
+   ],
+   "next": [
+    "R-11"
+   ],
+   "earning": [
+    "E-SPEC"
+   ]
+  },
+  {
+   "id": "R-09",
+   "title": "Design reviewer",
+   "level": "L4",
+   "needs": [
+    "C-LVP-401"
+   ],
+   "next": [
+    "R-12"
+   ],
+   "earning": [
+    "E-DESIGN"
+   ]
+  },
+  {
+   "id": "R-10",
+   "title": "Trainer and author",
+   "level": "L4",
+   "needs": [
+    "C-LVP-403"
+   ],
+   "next": [
+    "R-12"
+   ],
+   "earning": [
+    "E-TEACH"
+   ]
+  },
+  {
+   "id": "R-11",
+   "title": "Product and market manager",
+   "level": "L4",
+   "needs": [
+    "C-LVP-304",
+    "C-LVP-402"
+   ],
+   "next": [
+    "R-12"
+   ],
+   "earning": [
+    "E-SURVEY"
+   ]
+  },
+  {
+   "id": "R-12",
+   "title": "Technical guru (L5-L7, by body of work)",
+   "level": "L5+",
+   "needs": [],
+   "next": [],
+   "earning": []
+  },
+  {
+   "id": "R-13",
+   "title": "Internal auditor",
+   "level": "L3",
+   "needs": [
+    "C-QMS-201",
+    "C-QMS-205"
+   ],
+   "next": [
+    "R-12"
+   ],
+   "earning": [
+    "E-AUDIT",
+    "E-DRILL"
+   ]
+  },
+  {
+   "id": "R-14",
+   "title": "Inspection and test engineer",
+   "level": "L3",
+   "needs": [
+    "C-LVP-302",
+    "C-QMS-210"
+   ],
+   "next": [
+    "R-09"
+   ],
+   "earning": [
+    "E-INSPECT"
+   ]
+  },
+  {
+   "id": "R-15",
+   "title": "Estimation engineer",
+   "level": "L3",
+   "needs": [
+    "C-QMS-220",
+    "C-LVP-202"
+   ],
+   "next": [
+    "R-11"
+   ],
+   "earning": [
+    "E-ESTIMATE"
+   ]
+  },
+  {
+   "id": "R-16",
+   "title": "Supplier quality engineer",
+   "level": "L3",
+   "needs": [
+    "C-QMS-230"
+   ],
+   "next": [
+    "R-13"
+   ],
+   "earning": []
+  }
+ ],
+ "earning_catalog": {
+  "types": [
+   {
+    "code": "E-REF",
+    "name": "Refer a buyer (line-card order)",
+    "min_level": "L1",
+    "role": "R-01",
+    "applies": "priced",
+    "how": "Member shares a line card; the order comes in through the RFQ funnel; member earns a referral share."
+   },
+   {
+    "code": "E-SPEC",
+    "name": "Specify and select for a client",
+    "min_level": "L3",
+    "role": "R-08",
+    "applies": "all",
+    "how": "Member produces a selection sheet for a client project; paid per sheet after checker review."
+   },
+   {
+    "code": "E-BUILD",
+    "name": "Assemble and wire",
+    "min_level": "L2",
+    "role": "R-04",
+    "applies": "family:F-ENC,F-MCC",
+    "how": "Member takes a panel build job from the workplace board; paid per job after test sign-off."
+   },
+   {
+    "code": "E-SERV",
+    "name": "Install, test and maintain",
+    "min_level": "L2",
+    "role": "R-02",
+    "applies": "all",
+    "how": "Member takes a site visit job; paid per visit after the checklist is accepted."
+   },
+   {
+    "code": "E-DESIGN",
+    "name": "Design review",
+    "min_level": "L4",
+    "role": "R-09",
+    "applies": "unpriced",
+    "how": "Member reviews an engineered-to-order design; paid per review."
+   },
+   {
+    "code": "E-TEACH",
+    "name": "Teach or author a lesson",
+    "min_level": "L4",
+    "role": "R-10",
+    "applies": "all",
+    "how": "Member turns a knowledge asset into a lesson or runs a class; earns an author share on each seat sold."
+   },
+   {
+    "code": "E-INSPECT",
+    "name": "Stage inspection or factory test witness",
+    "min_level": "L3",
+    "role": "R-14",
+    "applies": "family:F-ENC,F-MCC",
+    "how": "Member runs the inspection checklist and signs the test certificate; paid after a staff checker accepts it."
+   },
+   {
+    "code": "E-ESTIMATE",
+    "name": "Prepare a bill of quantities and cost sheet",
+    "min_level": "L3",
+    "role": "R-15",
+    "applies": "unpriced",
+    "how": "Member prepares the estimate for an engineered-to-order job; paid when the quote is approved."
+   },
+   {
+    "code": "E-DOCS",
+    "name": "Prepare a submittal or compliance statement",
+    "min_level": "L3",
+    "role": "R-06",
+    "applies": "unpriced",
+    "how": "Member prepares the project documents; paid when the buyer accepts them."
+   },
+   {
+    "code": "E-AUDIT",
+    "name": "Audit a partner, supplier or member business",
+    "min_level": "L3",
+    "role": "R-13",
+    "applies": "standalone",
+    "unlock": [
+     "C-QMS-201",
+     "C-QMS-205"
+    ],
+    "how": "Member runs a five-phase audit; paid when the lead auditor accepts the report."
+   },
+   {
+    "code": "E-DRILL",
+    "name": "Run a continuity drill for a member business",
+    "min_level": "L3",
+    "role": "R-13",
+    "applies": "standalone",
+    "unlock": [
+     "C-QMS-240"
+    ],
+    "how": "Member runs the drill checklist with the business; paid when the drill record is accepted."
+   }
+  ],
+  "offers": [
+   {
+    "id": "E-REF-DEV-01",
+    "type": "E-REF",
+    "name": "Refer a buyer (line-card order): Miniature circuit-breakers (MCB)",
+    "line": "P-DEV-01",
+    "min_level": "L1",
+    "role": "R-01",
+    "how": "Member shares a line card; the order comes in through the RFQ funnel; member earns a referral share.",
+    "unlock_courses": [
+     "C-LVP-101",
+     "C-LVP-102"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-REF-DEV-02",
+    "type": "E-REF",
+    "name": "Refer a buyer (line-card order): Residual current devices (RCCB, RCBO, relays)",
+    "line": "P-DEV-02",
+    "min_level": "L1",
+    "role": "R-01",
+    "how": "Member shares a line card; the order comes in through the RFQ funnel; member earns a referral share.",
+    "unlock_courses": [
+     "C-LVP-101",
+     "C-LVP-102"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-REF-DEV-03",
+    "type": "E-REF",
+    "name": "Refer a buyer (line-card order): Moulded-case circuit-breakers (MCCB)",
+    "line": "P-DEV-03",
+    "min_level": "L1",
+    "role": "R-01",
+    "how": "Member shares a line card; the order comes in through the RFQ funnel; member earns a referral share.",
+    "unlock_courses": [
+     "C-LVP-101"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-REF-DEV-04",
+    "type": "E-REF",
+    "name": "Refer a buyer (line-card order): Air circuit-breakers (ACB)",
+    "line": "P-DEV-04",
+    "min_level": "L1",
+    "role": "R-01",
+    "how": "Member shares a line card; the order comes in through the RFQ funnel; member earns a referral share.",
+    "unlock_courses": [
+     "C-LVP-301"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-REF-DEV-05",
+    "type": "E-REF",
+    "name": "Refer a buyer (line-card order): Electronic trip units and releases",
+    "line": "P-DEV-05",
+    "min_level": "L1",
+    "role": "R-01",
+    "how": "Member shares a line card; the order comes in through the RFQ funnel; member earns a referral share.",
+    "unlock_courses": [
+     "C-LVP-202"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-REF-DEV-06",
+    "type": "E-REF",
+    "name": "Refer a buyer (line-card order): Switch-disconnectors",
+    "line": "P-DEV-06",
+    "min_level": "L1",
+    "role": "R-01",
+    "how": "Member shares a line card; the order comes in through the RFQ funnel; member earns a referral share.",
+    "unlock_courses": [
+     "C-LVP-205"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-REF-ENC-01",
+    "type": "E-REF",
+    "name": "Refer a buyer (line-card order): Consumer units",
+    "line": "P-ENC-01",
+    "min_level": "L1",
+    "role": "R-01",
+    "how": "Member shares a line card; the order comes in through the RFQ funnel; member earns a referral share.",
+    "unlock_courses": [
+     "C-LVP-103"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-REF-ENC-02",
+    "type": "E-REF",
+    "name": "Refer a buyer (line-card order): Distribution boards 63-160 A",
+    "line": "P-ENC-02",
+    "min_level": "L1",
+    "role": "R-01",
+    "how": "Member shares a line card; the order comes in through the RFQ funnel; member earns a referral share.",
+    "unlock_courses": [
+     "C-LVP-103"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-REF-ENC-03",
+    "type": "E-REF",
+    "name": "Refer a buyer (line-card order): Distribution boards 160-850 A",
+    "line": "P-ENC-03",
+    "min_level": "L1",
+    "role": "R-01",
+    "how": "Member shares a line card; the order comes in through the RFQ funnel; member earns a referral share.",
+    "unlock_courses": [
+     "C-LVP-103"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-REF-ENC-07",
+    "type": "E-REF",
+    "name": "Refer a buyer (line-card order): Junction boxes",
+    "line": "P-ENC-07",
+    "min_level": "L1",
+    "role": "R-01",
+    "how": "Member shares a line card; the order comes in through the RFQ funnel; member earns a referral share.",
+    "unlock_courses": [
+     "C-LVP-205"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-REF-ENC-08",
+    "type": "E-REF",
+    "name": "Refer a buyer (line-card order): Trunking systems and wiring ducts",
+    "line": "P-ENC-08",
+    "min_level": "L1",
+    "role": "R-01",
+    "how": "Member shares a line card; the order comes in through the RFQ funnel; member earns a referral share.",
+    "unlock_courses": [
+     "C-LVP-203"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SPEC-DEV-01",
+    "type": "E-SPEC",
+    "name": "Specify and select for a client: Miniature circuit-breakers (MCB)",
+    "line": "P-DEV-01",
+    "min_level": "L3",
+    "role": "R-08",
+    "how": "Member produces a selection sheet for a client project; paid per sheet after checker review.",
+    "unlock_courses": [
+     "C-LVP-101",
+     "C-LVP-102",
+     "C-LVP-201"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SPEC-DEV-02",
+    "type": "E-SPEC",
+    "name": "Specify and select for a client: Residual current devices (RCCB, RCBO, relays)",
+    "line": "P-DEV-02",
+    "min_level": "L3",
+    "role": "R-08",
+    "how": "Member produces a selection sheet for a client project; paid per sheet after checker review.",
+    "unlock_courses": [
+     "C-LVP-101",
+     "C-LVP-102",
+     "C-LVP-201"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SPEC-DEV-03",
+    "type": "E-SPEC",
+    "name": "Specify and select for a client: Moulded-case circuit-breakers (MCCB)",
+    "line": "P-DEV-03",
+    "min_level": "L3",
+    "role": "R-08",
+    "how": "Member produces a selection sheet for a client project; paid per sheet after checker review.",
+    "unlock_courses": [
+     "C-LVP-101",
+     "C-LVP-202",
+     "C-LVP-301",
+     "C-LVP-304"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SPEC-DEV-04",
+    "type": "E-SPEC",
+    "name": "Specify and select for a client: Air circuit-breakers (ACB)",
+    "line": "P-DEV-04",
+    "min_level": "L3",
+    "role": "R-08",
+    "how": "Member produces a selection sheet for a client project; paid per sheet after checker review.",
+    "unlock_courses": [
+     "C-LVP-301"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SPEC-DEV-05",
+    "type": "E-SPEC",
+    "name": "Specify and select for a client: Electronic trip units and releases",
+    "line": "P-DEV-05",
+    "min_level": "L3",
+    "role": "R-08",
+    "how": "Member produces a selection sheet for a client project; paid per sheet after checker review.",
+    "unlock_courses": [
+     "C-LVP-202",
+     "C-LVP-301"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SPEC-DEV-06",
+    "type": "E-SPEC",
+    "name": "Specify and select for a client: Switch-disconnectors",
+    "line": "P-DEV-06",
+    "min_level": "L3",
+    "role": "R-08",
+    "how": "Member produces a selection sheet for a client project; paid per sheet after checker review.",
+    "unlock_courses": [
+     "C-LVP-205"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SPEC-ENC-01",
+    "type": "E-SPEC",
+    "name": "Specify and select for a client: Consumer units",
+    "line": "P-ENC-01",
+    "min_level": "L3",
+    "role": "R-08",
+    "how": "Member produces a selection sheet for a client project; paid per sheet after checker review.",
+    "unlock_courses": [
+     "C-LVP-103",
+     "C-LVP-201",
+     "C-LVP-304"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SPEC-ENC-02",
+    "type": "E-SPEC",
+    "name": "Specify and select for a client: Distribution boards 63-160 A",
+    "line": "P-ENC-02",
+    "min_level": "L3",
+    "role": "R-08",
+    "how": "Member produces a selection sheet for a client project; paid per sheet after checker review.",
+    "unlock_courses": [
+     "C-LVP-103",
+     "C-LVP-203"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SPEC-ENC-03",
+    "type": "E-SPEC",
+    "name": "Specify and select for a client: Distribution boards 160-850 A",
+    "line": "P-ENC-03",
+    "min_level": "L3",
+    "role": "R-08",
+    "how": "Member produces a selection sheet for a client project; paid per sheet after checker review.",
+    "unlock_courses": [
+     "C-LVP-103",
+     "C-LVP-203",
+     "C-LVP-302",
+     "C-QMS-205",
+     "C-QMS-210"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SPEC-ENC-04",
+    "type": "E-SPEC",
+    "name": "Specify and select for a client: Main switchgear cabinets 850-4000 A",
+    "line": "P-ENC-04",
+    "min_level": "L3",
+    "role": "R-08",
+    "how": "Member produces a selection sheet for a client project; paid per sheet after checker review.",
+    "unlock_courses": [
+     "C-LVP-103",
+     "C-LVP-302",
+     "C-QMS-205",
+     "C-QMS-210",
+     "C-QMS-220"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SPEC-ENC-05",
+    "type": "E-SPEC",
+    "name": "Specify and select for a client: Automation boards",
+    "line": "P-ENC-05",
+    "min_level": "L3",
+    "role": "R-08",
+    "how": "Member produces a selection sheet for a client project; paid per sheet after checker review.",
+    "unlock_courses": [
+     "C-LVP-303",
+     "C-QMS-210"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SPEC-ENC-06",
+    "type": "E-SPEC",
+    "name": "Specify and select for a client: Special cabinets",
+    "line": "P-ENC-06",
+    "min_level": "L3",
+    "role": "R-08",
+    "how": "Member produces a selection sheet for a client project; paid per sheet after checker review.",
+    "unlock_courses": [
+     "C-LVP-205"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SPEC-ENC-07",
+    "type": "E-SPEC",
+    "name": "Specify and select for a client: Junction boxes",
+    "line": "P-ENC-07",
+    "min_level": "L3",
+    "role": "R-08",
+    "how": "Member produces a selection sheet for a client project; paid per sheet after checker review.",
+    "unlock_courses": [
+     "C-LVP-205"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SPEC-ENC-08",
+    "type": "E-SPEC",
+    "name": "Specify and select for a client: Trunking systems and wiring ducts",
+    "line": "P-ENC-08",
+    "min_level": "L3",
+    "role": "R-08",
+    "how": "Member produces a selection sheet for a client project; paid per sheet after checker review.",
+    "unlock_courses": [
+     "C-LVP-203"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SPEC-MCC-01",
+    "type": "E-SPEC",
+    "name": "Specify and select for a client: Direct-on-line starter feeder",
+    "line": "P-MCC-01",
+    "min_level": "L3",
+    "role": "R-08",
+    "how": "Member produces a selection sheet for a client project; paid per sheet after checker review.",
+    "unlock_courses": [
+     "C-LVP-204",
+     "C-LVP-303"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SPEC-MCC-02",
+    "type": "E-SPEC",
+    "name": "Specify and select for a client: Soft starter feeders",
+    "line": "P-MCC-02",
+    "min_level": "L3",
+    "role": "R-08",
+    "how": "Member produces a selection sheet for a client project; paid per sheet after checker review.",
+    "unlock_courses": [
+     "C-LVP-204",
+     "C-LVP-303",
+     "C-QMS-210",
+     "C-QMS-220"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SPEC-MCC-03",
+    "type": "E-SPEC",
+    "name": "Specify and select for a client: Outgoing feeder 100 A",
+    "line": "P-MCC-03",
+    "min_level": "L3",
+    "role": "R-08",
+    "how": "Member produces a selection sheet for a client project; paid per sheet after checker review.",
+    "unlock_courses": [
+     "C-LVP-204",
+     "C-LVP-303"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-BUILD-ENC-01",
+    "type": "E-BUILD",
+    "name": "Assemble and wire: Consumer units",
+    "line": "P-ENC-01",
+    "min_level": "L2",
+    "role": "R-04",
+    "how": "Member takes a panel build job from the workplace board; paid per job after test sign-off.",
+    "unlock_courses": [
+     "C-LVP-103",
+     "C-LVP-201"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-BUILD-ENC-02",
+    "type": "E-BUILD",
+    "name": "Assemble and wire: Distribution boards 63-160 A",
+    "line": "P-ENC-02",
+    "min_level": "L2",
+    "role": "R-04",
+    "how": "Member takes a panel build job from the workplace board; paid per job after test sign-off.",
+    "unlock_courses": [
+     "C-LVP-103",
+     "C-LVP-203"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-BUILD-ENC-03",
+    "type": "E-BUILD",
+    "name": "Assemble and wire: Distribution boards 160-850 A",
+    "line": "P-ENC-03",
+    "min_level": "L2",
+    "role": "R-04",
+    "how": "Member takes a panel build job from the workplace board; paid per job after test sign-off.",
+    "unlock_courses": [
+     "C-LVP-103",
+     "C-LVP-203"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-BUILD-ENC-04",
+    "type": "E-BUILD",
+    "name": "Assemble and wire: Main switchgear cabinets 850-4000 A",
+    "line": "P-ENC-04",
+    "min_level": "L2",
+    "role": "R-04",
+    "how": "Member takes a panel build job from the workplace board; paid per job after test sign-off.",
+    "unlock_courses": [
+     "C-LVP-103"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-BUILD-ENC-05",
+    "type": "E-BUILD",
+    "name": "Assemble and wire: Automation boards",
+    "line": "P-ENC-05",
+    "min_level": "L2",
+    "role": "R-04",
+    "how": "Member takes a panel build job from the workplace board; paid per job after test sign-off.",
+    "unlock_courses": [
+     "C-LVP-303"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-BUILD-ENC-06",
+    "type": "E-BUILD",
+    "name": "Assemble and wire: Special cabinets",
+    "line": "P-ENC-06",
+    "min_level": "L2",
+    "role": "R-04",
+    "how": "Member takes a panel build job from the workplace board; paid per job after test sign-off.",
+    "unlock_courses": [
+     "C-LVP-205"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-BUILD-ENC-07",
+    "type": "E-BUILD",
+    "name": "Assemble and wire: Junction boxes",
+    "line": "P-ENC-07",
+    "min_level": "L2",
+    "role": "R-04",
+    "how": "Member takes a panel build job from the workplace board; paid per job after test sign-off.",
+    "unlock_courses": [
+     "C-LVP-205"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-BUILD-ENC-08",
+    "type": "E-BUILD",
+    "name": "Assemble and wire: Trunking systems and wiring ducts",
+    "line": "P-ENC-08",
+    "min_level": "L2",
+    "role": "R-04",
+    "how": "Member takes a panel build job from the workplace board; paid per job after test sign-off.",
+    "unlock_courses": [
+     "C-LVP-203"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-BUILD-MCC-01",
+    "type": "E-BUILD",
+    "name": "Assemble and wire: Direct-on-line starter feeder",
+    "line": "P-MCC-01",
+    "min_level": "L2",
+    "role": "R-04",
+    "how": "Member takes a panel build job from the workplace board; paid per job after test sign-off.",
+    "unlock_courses": [
+     "C-LVP-204"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-BUILD-MCC-02",
+    "type": "E-BUILD",
+    "name": "Assemble and wire: Soft starter feeders",
+    "line": "P-MCC-02",
+    "min_level": "L2",
+    "role": "R-04",
+    "how": "Member takes a panel build job from the workplace board; paid per job after test sign-off.",
+    "unlock_courses": [
+     "C-LVP-204"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-BUILD-MCC-03",
+    "type": "E-BUILD",
+    "name": "Assemble and wire: Outgoing feeder 100 A",
+    "line": "P-MCC-03",
+    "min_level": "L2",
+    "role": "R-04",
+    "how": "Member takes a panel build job from the workplace board; paid per job after test sign-off.",
+    "unlock_courses": [
+     "C-LVP-204"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SERV-DEV-01",
+    "type": "E-SERV",
+    "name": "Install, test and maintain: Miniature circuit-breakers (MCB)",
+    "line": "P-DEV-01",
+    "min_level": "L2",
+    "role": "R-02",
+    "how": "Member takes a site visit job; paid per visit after the checklist is accepted.",
+    "unlock_courses": [
+     "C-LVP-101",
+     "C-LVP-102",
+     "C-LVP-201"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SERV-DEV-02",
+    "type": "E-SERV",
+    "name": "Install, test and maintain: Residual current devices (RCCB, RCBO, relays)",
+    "line": "P-DEV-02",
+    "min_level": "L2",
+    "role": "R-02",
+    "how": "Member takes a site visit job; paid per visit after the checklist is accepted.",
+    "unlock_courses": [
+     "C-LVP-101",
+     "C-LVP-102",
+     "C-LVP-201"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SERV-DEV-03",
+    "type": "E-SERV",
+    "name": "Install, test and maintain: Moulded-case circuit-breakers (MCCB)",
+    "line": "P-DEV-03",
+    "min_level": "L2",
+    "role": "R-02",
+    "how": "Member takes a site visit job; paid per visit after the checklist is accepted.",
+    "unlock_courses": [
+     "C-LVP-101",
+     "C-LVP-202"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SERV-DEV-04",
+    "type": "E-SERV",
+    "name": "Install, test and maintain: Air circuit-breakers (ACB)",
+    "line": "P-DEV-04",
+    "min_level": "L2",
+    "role": "R-02",
+    "how": "Member takes a site visit job; paid per visit after the checklist is accepted.",
+    "unlock_courses": [
+     "C-LVP-301"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SERV-DEV-05",
+    "type": "E-SERV",
+    "name": "Install, test and maintain: Electronic trip units and releases",
+    "line": "P-DEV-05",
+    "min_level": "L2",
+    "role": "R-02",
+    "how": "Member takes a site visit job; paid per visit after the checklist is accepted.",
+    "unlock_courses": [
+     "C-LVP-202"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SERV-DEV-06",
+    "type": "E-SERV",
+    "name": "Install, test and maintain: Switch-disconnectors",
+    "line": "P-DEV-06",
+    "min_level": "L2",
+    "role": "R-02",
+    "how": "Member takes a site visit job; paid per visit after the checklist is accepted.",
+    "unlock_courses": [
+     "C-LVP-205"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SERV-ENC-01",
+    "type": "E-SERV",
+    "name": "Install, test and maintain: Consumer units",
+    "line": "P-ENC-01",
+    "min_level": "L2",
+    "role": "R-02",
+    "how": "Member takes a site visit job; paid per visit after the checklist is accepted.",
+    "unlock_courses": [
+     "C-LVP-103",
+     "C-LVP-201"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SERV-ENC-02",
+    "type": "E-SERV",
+    "name": "Install, test and maintain: Distribution boards 63-160 A",
+    "line": "P-ENC-02",
+    "min_level": "L2",
+    "role": "R-02",
+    "how": "Member takes a site visit job; paid per visit after the checklist is accepted.",
+    "unlock_courses": [
+     "C-LVP-103",
+     "C-LVP-203"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SERV-ENC-03",
+    "type": "E-SERV",
+    "name": "Install, test and maintain: Distribution boards 160-850 A",
+    "line": "P-ENC-03",
+    "min_level": "L2",
+    "role": "R-02",
+    "how": "Member takes a site visit job; paid per visit after the checklist is accepted.",
+    "unlock_courses": [
+     "C-LVP-103",
+     "C-LVP-203"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SERV-ENC-04",
+    "type": "E-SERV",
+    "name": "Install, test and maintain: Main switchgear cabinets 850-4000 A",
+    "line": "P-ENC-04",
+    "min_level": "L2",
+    "role": "R-02",
+    "how": "Member takes a site visit job; paid per visit after the checklist is accepted.",
+    "unlock_courses": [
+     "C-LVP-103"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SERV-ENC-05",
+    "type": "E-SERV",
+    "name": "Install, test and maintain: Automation boards",
+    "line": "P-ENC-05",
+    "min_level": "L2",
+    "role": "R-02",
+    "how": "Member takes a site visit job; paid per visit after the checklist is accepted.",
+    "unlock_courses": [
+     "C-LVP-303"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SERV-ENC-06",
+    "type": "E-SERV",
+    "name": "Install, test and maintain: Special cabinets",
+    "line": "P-ENC-06",
+    "min_level": "L2",
+    "role": "R-02",
+    "how": "Member takes a site visit job; paid per visit after the checklist is accepted.",
+    "unlock_courses": [
+     "C-LVP-205"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SERV-ENC-07",
+    "type": "E-SERV",
+    "name": "Install, test and maintain: Junction boxes",
+    "line": "P-ENC-07",
+    "min_level": "L2",
+    "role": "R-02",
+    "how": "Member takes a site visit job; paid per visit after the checklist is accepted.",
+    "unlock_courses": [
+     "C-LVP-205"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SERV-ENC-08",
+    "type": "E-SERV",
+    "name": "Install, test and maintain: Trunking systems and wiring ducts",
+    "line": "P-ENC-08",
+    "min_level": "L2",
+    "role": "R-02",
+    "how": "Member takes a site visit job; paid per visit after the checklist is accepted.",
+    "unlock_courses": [
+     "C-LVP-203"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SERV-MCC-01",
+    "type": "E-SERV",
+    "name": "Install, test and maintain: Direct-on-line starter feeder",
+    "line": "P-MCC-01",
+    "min_level": "L2",
+    "role": "R-02",
+    "how": "Member takes a site visit job; paid per visit after the checklist is accepted.",
+    "unlock_courses": [
+     "C-LVP-204"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SERV-MCC-02",
+    "type": "E-SERV",
+    "name": "Install, test and maintain: Soft starter feeders",
+    "line": "P-MCC-02",
+    "min_level": "L2",
+    "role": "R-02",
+    "how": "Member takes a site visit job; paid per visit after the checklist is accepted.",
+    "unlock_courses": [
+     "C-LVP-204"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-SERV-MCC-03",
+    "type": "E-SERV",
+    "name": "Install, test and maintain: Outgoing feeder 100 A",
+    "line": "P-MCC-03",
+    "min_level": "L2",
+    "role": "R-02",
+    "how": "Member takes a site visit job; paid per visit after the checklist is accepted.",
+    "unlock_courses": [
+     "C-LVP-204"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-DESIGN-ENC-04",
+    "type": "E-DESIGN",
+    "name": "Design review: Main switchgear cabinets 850-4000 A",
+    "line": "P-ENC-04",
+    "min_level": "L4",
+    "role": "R-09",
+    "how": "Member reviews an engineered-to-order design; paid per review.",
+    "unlock_courses": [
+     "C-LVP-103",
+     "C-LVP-302",
+     "C-LVP-401",
+     "C-QMS-205",
+     "C-QMS-210",
+     "C-QMS-220"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-DESIGN-ENC-05",
+    "type": "E-DESIGN",
+    "name": "Design review: Automation boards",
+    "line": "P-ENC-05",
+    "min_level": "L4",
+    "role": "R-09",
+    "how": "Member reviews an engineered-to-order design; paid per review.",
+    "unlock_courses": [
+     "C-LVP-303",
+     "C-QMS-210"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-DESIGN-ENC-06",
+    "type": "E-DESIGN",
+    "name": "Design review: Special cabinets",
+    "line": "P-ENC-06",
+    "min_level": "L4",
+    "role": "R-09",
+    "how": "Member reviews an engineered-to-order design; paid per review.",
+    "unlock_courses": [
+     "C-LVP-205"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-DESIGN-MCC-01",
+    "type": "E-DESIGN",
+    "name": "Design review: Direct-on-line starter feeder",
+    "line": "P-MCC-01",
+    "min_level": "L4",
+    "role": "R-09",
+    "how": "Member reviews an engineered-to-order design; paid per review.",
+    "unlock_courses": [
+     "C-LVP-204",
+     "C-LVP-303"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-DESIGN-MCC-02",
+    "type": "E-DESIGN",
+    "name": "Design review: Soft starter feeders",
+    "line": "P-MCC-02",
+    "min_level": "L4",
+    "role": "R-09",
+    "how": "Member reviews an engineered-to-order design; paid per review.",
+    "unlock_courses": [
+     "C-LVP-204",
+     "C-LVP-303",
+     "C-LVP-401",
+     "C-QMS-210",
+     "C-QMS-220"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-DESIGN-MCC-03",
+    "type": "E-DESIGN",
+    "name": "Design review: Outgoing feeder 100 A",
+    "line": "P-MCC-03",
+    "min_level": "L4",
+    "role": "R-09",
+    "how": "Member reviews an engineered-to-order design; paid per review.",
+    "unlock_courses": [
+     "C-LVP-204",
+     "C-LVP-303"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-TEACH-DEV-01",
+    "type": "E-TEACH",
+    "name": "Teach or author a lesson: Miniature circuit-breakers (MCB)",
+    "line": "P-DEV-01",
+    "min_level": "L4",
+    "role": "R-10",
+    "how": "Member turns a knowledge asset into a lesson or runs a class; earns an author share on each seat sold.",
+    "unlock_courses": [
+     "C-LVP-101",
+     "C-LVP-102",
+     "C-LVP-201"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-TEACH-DEV-02",
+    "type": "E-TEACH",
+    "name": "Teach or author a lesson: Residual current devices (RCCB, RCBO, relays)",
+    "line": "P-DEV-02",
+    "min_level": "L4",
+    "role": "R-10",
+    "how": "Member turns a knowledge asset into a lesson or runs a class; earns an author share on each seat sold.",
+    "unlock_courses": [
+     "C-LVP-101",
+     "C-LVP-102",
+     "C-LVP-201"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-TEACH-DEV-03",
+    "type": "E-TEACH",
+    "name": "Teach or author a lesson: Moulded-case circuit-breakers (MCCB)",
+    "line": "P-DEV-03",
+    "min_level": "L4",
+    "role": "R-10",
+    "how": "Member turns a knowledge asset into a lesson or runs a class; earns an author share on each seat sold.",
+    "unlock_courses": [
+     "C-LVP-101",
+     "C-LVP-202",
+     "C-LVP-301",
+     "C-LVP-304",
+     "C-LVP-402"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-TEACH-DEV-04",
+    "type": "E-TEACH",
+    "name": "Teach or author a lesson: Air circuit-breakers (ACB)",
+    "line": "P-DEV-04",
+    "min_level": "L4",
+    "role": "R-10",
+    "how": "Member turns a knowledge asset into a lesson or runs a class; earns an author share on each seat sold.",
+    "unlock_courses": [
+     "C-LVP-301",
+     "C-LVP-401"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-TEACH-DEV-05",
+    "type": "E-TEACH",
+    "name": "Teach or author a lesson: Electronic trip units and releases",
+    "line": "P-DEV-05",
+    "min_level": "L4",
+    "role": "R-10",
+    "how": "Member turns a knowledge asset into a lesson or runs a class; earns an author share on each seat sold.",
+    "unlock_courses": [
+     "C-LVP-202",
+     "C-LVP-301"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-TEACH-DEV-06",
+    "type": "E-TEACH",
+    "name": "Teach or author a lesson: Switch-disconnectors",
+    "line": "P-DEV-06",
+    "min_level": "L4",
+    "role": "R-10",
+    "how": "Member turns a knowledge asset into a lesson or runs a class; earns an author share on each seat sold.",
+    "unlock_courses": [
+     "C-LVP-205"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-TEACH-ENC-01",
+    "type": "E-TEACH",
+    "name": "Teach or author a lesson: Consumer units",
+    "line": "P-ENC-01",
+    "min_level": "L4",
+    "role": "R-10",
+    "how": "Member turns a knowledge asset into a lesson or runs a class; earns an author share on each seat sold.",
+    "unlock_courses": [
+     "C-LVP-103",
+     "C-LVP-201",
+     "C-LVP-304",
+     "C-LVP-402"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-TEACH-ENC-02",
+    "type": "E-TEACH",
+    "name": "Teach or author a lesson: Distribution boards 63-160 A",
+    "line": "P-ENC-02",
+    "min_level": "L4",
+    "role": "R-10",
+    "how": "Member turns a knowledge asset into a lesson or runs a class; earns an author share on each seat sold.",
+    "unlock_courses": [
+     "C-LVP-103",
+     "C-LVP-203",
+     "C-LVP-402"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-TEACH-ENC-03",
+    "type": "E-TEACH",
+    "name": "Teach or author a lesson: Distribution boards 160-850 A",
+    "line": "P-ENC-03",
+    "min_level": "L4",
+    "role": "R-10",
+    "how": "Member turns a knowledge asset into a lesson or runs a class; earns an author share on each seat sold.",
+    "unlock_courses": [
+     "C-LVP-103",
+     "C-LVP-203",
+     "C-LVP-302",
+     "C-QMS-205",
+     "C-QMS-210"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-TEACH-ENC-04",
+    "type": "E-TEACH",
+    "name": "Teach or author a lesson: Main switchgear cabinets 850-4000 A",
+    "line": "P-ENC-04",
+    "min_level": "L4",
+    "role": "R-10",
+    "how": "Member turns a knowledge asset into a lesson or runs a class; earns an author share on each seat sold.",
+    "unlock_courses": [
+     "C-LVP-103",
+     "C-LVP-302",
+     "C-LVP-401",
+     "C-QMS-205",
+     "C-QMS-210",
+     "C-QMS-220"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-TEACH-ENC-05",
+    "type": "E-TEACH",
+    "name": "Teach or author a lesson: Automation boards",
+    "line": "P-ENC-05",
+    "min_level": "L4",
+    "role": "R-10",
+    "how": "Member turns a knowledge asset into a lesson or runs a class; earns an author share on each seat sold.",
+    "unlock_courses": [
+     "C-LVP-303",
+     "C-QMS-210"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-TEACH-ENC-06",
+    "type": "E-TEACH",
+    "name": "Teach or author a lesson: Special cabinets",
+    "line": "P-ENC-06",
+    "min_level": "L4",
+    "role": "R-10",
+    "how": "Member turns a knowledge asset into a lesson or runs a class; earns an author share on each seat sold.",
+    "unlock_courses": [
+     "C-LVP-205"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-TEACH-ENC-07",
+    "type": "E-TEACH",
+    "name": "Teach or author a lesson: Junction boxes",
+    "line": "P-ENC-07",
+    "min_level": "L4",
+    "role": "R-10",
+    "how": "Member turns a knowledge asset into a lesson or runs a class; earns an author share on each seat sold.",
+    "unlock_courses": [
+     "C-LVP-205"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-TEACH-ENC-08",
+    "type": "E-TEACH",
+    "name": "Teach or author a lesson: Trunking systems and wiring ducts",
+    "line": "P-ENC-08",
+    "min_level": "L4",
+    "role": "R-10",
+    "how": "Member turns a knowledge asset into a lesson or runs a class; earns an author share on each seat sold.",
+    "unlock_courses": [
+     "C-LVP-203"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-TEACH-MCC-01",
+    "type": "E-TEACH",
+    "name": "Teach or author a lesson: Direct-on-line starter feeder",
+    "line": "P-MCC-01",
+    "min_level": "L4",
+    "role": "R-10",
+    "how": "Member turns a knowledge asset into a lesson or runs a class; earns an author share on each seat sold.",
+    "unlock_courses": [
+     "C-LVP-204",
+     "C-LVP-303"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-TEACH-MCC-02",
+    "type": "E-TEACH",
+    "name": "Teach or author a lesson: Soft starter feeders",
+    "line": "P-MCC-02",
+    "min_level": "L4",
+    "role": "R-10",
+    "how": "Member turns a knowledge asset into a lesson or runs a class; earns an author share on each seat sold.",
+    "unlock_courses": [
+     "C-LVP-204",
+     "C-LVP-303",
+     "C-LVP-401",
+     "C-QMS-210",
+     "C-QMS-220"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-TEACH-MCC-03",
+    "type": "E-TEACH",
+    "name": "Teach or author a lesson: Outgoing feeder 100 A",
+    "line": "P-MCC-03",
+    "min_level": "L4",
+    "role": "R-10",
+    "how": "Member turns a knowledge asset into a lesson or runs a class; earns an author share on each seat sold.",
+    "unlock_courses": [
+     "C-LVP-204",
+     "C-LVP-303"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-INSPECT-ENC-01",
+    "type": "E-INSPECT",
+    "name": "Stage inspection or factory test witness: Consumer units",
+    "line": "P-ENC-01",
+    "min_level": "L3",
+    "role": "R-14",
+    "how": "Member runs the inspection checklist and signs the test certificate; paid after a staff checker accepts it.",
+    "unlock_courses": [
+     "C-LVP-103",
+     "C-LVP-201",
+     "C-LVP-304"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-INSPECT-ENC-02",
+    "type": "E-INSPECT",
+    "name": "Stage inspection or factory test witness: Distribution boards 63-160 A",
+    "line": "P-ENC-02",
+    "min_level": "L3",
+    "role": "R-14",
+    "how": "Member runs the inspection checklist and signs the test certificate; paid after a staff checker accepts it.",
+    "unlock_courses": [
+     "C-LVP-103",
+     "C-LVP-203"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-INSPECT-ENC-03",
+    "type": "E-INSPECT",
+    "name": "Stage inspection or factory test witness: Distribution boards 160-850 A",
+    "line": "P-ENC-03",
+    "min_level": "L3",
+    "role": "R-14",
+    "how": "Member runs the inspection checklist and signs the test certificate; paid after a staff checker accepts it.",
+    "unlock_courses": [
+     "C-LVP-103",
+     "C-LVP-203",
+     "C-LVP-302",
+     "C-QMS-205",
+     "C-QMS-210"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-INSPECT-ENC-04",
+    "type": "E-INSPECT",
+    "name": "Stage inspection or factory test witness: Main switchgear cabinets 850-4000 A",
+    "line": "P-ENC-04",
+    "min_level": "L3",
+    "role": "R-14",
+    "how": "Member runs the inspection checklist and signs the test certificate; paid after a staff checker accepts it.",
+    "unlock_courses": [
+     "C-LVP-103",
+     "C-LVP-302",
+     "C-QMS-205",
+     "C-QMS-210",
+     "C-QMS-220"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-INSPECT-ENC-05",
+    "type": "E-INSPECT",
+    "name": "Stage inspection or factory test witness: Automation boards",
+    "line": "P-ENC-05",
+    "min_level": "L3",
+    "role": "R-14",
+    "how": "Member runs the inspection checklist and signs the test certificate; paid after a staff checker accepts it.",
+    "unlock_courses": [
+     "C-LVP-303",
+     "C-QMS-210"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-INSPECT-ENC-06",
+    "type": "E-INSPECT",
+    "name": "Stage inspection or factory test witness: Special cabinets",
+    "line": "P-ENC-06",
+    "min_level": "L3",
+    "role": "R-14",
+    "how": "Member runs the inspection checklist and signs the test certificate; paid after a staff checker accepts it.",
+    "unlock_courses": [
+     "C-LVP-205"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-INSPECT-ENC-07",
+    "type": "E-INSPECT",
+    "name": "Stage inspection or factory test witness: Junction boxes",
+    "line": "P-ENC-07",
+    "min_level": "L3",
+    "role": "R-14",
+    "how": "Member runs the inspection checklist and signs the test certificate; paid after a staff checker accepts it.",
+    "unlock_courses": [
+     "C-LVP-205"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-INSPECT-ENC-08",
+    "type": "E-INSPECT",
+    "name": "Stage inspection or factory test witness: Trunking systems and wiring ducts",
+    "line": "P-ENC-08",
+    "min_level": "L3",
+    "role": "R-14",
+    "how": "Member runs the inspection checklist and signs the test certificate; paid after a staff checker accepts it.",
+    "unlock_courses": [
+     "C-LVP-203"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-INSPECT-MCC-01",
+    "type": "E-INSPECT",
+    "name": "Stage inspection or factory test witness: Direct-on-line starter feeder",
+    "line": "P-MCC-01",
+    "min_level": "L3",
+    "role": "R-14",
+    "how": "Member runs the inspection checklist and signs the test certificate; paid after a staff checker accepts it.",
+    "unlock_courses": [
+     "C-LVP-204",
+     "C-LVP-303"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-INSPECT-MCC-02",
+    "type": "E-INSPECT",
+    "name": "Stage inspection or factory test witness: Soft starter feeders",
+    "line": "P-MCC-02",
+    "min_level": "L3",
+    "role": "R-14",
+    "how": "Member runs the inspection checklist and signs the test certificate; paid after a staff checker accepts it.",
+    "unlock_courses": [
+     "C-LVP-204",
+     "C-LVP-303",
+     "C-QMS-210",
+     "C-QMS-220"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-INSPECT-MCC-03",
+    "type": "E-INSPECT",
+    "name": "Stage inspection or factory test witness: Outgoing feeder 100 A",
+    "line": "P-MCC-03",
+    "min_level": "L3",
+    "role": "R-14",
+    "how": "Member runs the inspection checklist and signs the test certificate; paid after a staff checker accepts it.",
+    "unlock_courses": [
+     "C-LVP-204",
+     "C-LVP-303"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-ESTIMATE-ENC-04",
+    "type": "E-ESTIMATE",
+    "name": "Prepare a bill of quantities and cost sheet: Main switchgear cabinets 850-4000 A",
+    "line": "P-ENC-04",
+    "min_level": "L3",
+    "role": "R-15",
+    "how": "Member prepares the estimate for an engineered-to-order job; paid when the quote is approved.",
+    "unlock_courses": [
+     "C-LVP-103",
+     "C-LVP-302",
+     "C-QMS-205",
+     "C-QMS-210",
+     "C-QMS-220"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-ESTIMATE-ENC-05",
+    "type": "E-ESTIMATE",
+    "name": "Prepare a bill of quantities and cost sheet: Automation boards",
+    "line": "P-ENC-05",
+    "min_level": "L3",
+    "role": "R-15",
+    "how": "Member prepares the estimate for an engineered-to-order job; paid when the quote is approved.",
+    "unlock_courses": [
+     "C-LVP-303",
+     "C-QMS-210"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-ESTIMATE-ENC-06",
+    "type": "E-ESTIMATE",
+    "name": "Prepare a bill of quantities and cost sheet: Special cabinets",
+    "line": "P-ENC-06",
+    "min_level": "L3",
+    "role": "R-15",
+    "how": "Member prepares the estimate for an engineered-to-order job; paid when the quote is approved.",
+    "unlock_courses": [
+     "C-LVP-205"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-ESTIMATE-MCC-01",
+    "type": "E-ESTIMATE",
+    "name": "Prepare a bill of quantities and cost sheet: Direct-on-line starter feeder",
+    "line": "P-MCC-01",
+    "min_level": "L3",
+    "role": "R-15",
+    "how": "Member prepares the estimate for an engineered-to-order job; paid when the quote is approved.",
+    "unlock_courses": [
+     "C-LVP-204",
+     "C-LVP-303"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-ESTIMATE-MCC-02",
+    "type": "E-ESTIMATE",
+    "name": "Prepare a bill of quantities and cost sheet: Soft starter feeders",
+    "line": "P-MCC-02",
+    "min_level": "L3",
+    "role": "R-15",
+    "how": "Member prepares the estimate for an engineered-to-order job; paid when the quote is approved.",
+    "unlock_courses": [
+     "C-LVP-204",
+     "C-LVP-303",
+     "C-QMS-210",
+     "C-QMS-220"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-ESTIMATE-MCC-03",
+    "type": "E-ESTIMATE",
+    "name": "Prepare a bill of quantities and cost sheet: Outgoing feeder 100 A",
+    "line": "P-MCC-03",
+    "min_level": "L3",
+    "role": "R-15",
+    "how": "Member prepares the estimate for an engineered-to-order job; paid when the quote is approved.",
+    "unlock_courses": [
+     "C-LVP-204",
+     "C-LVP-303"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-DOCS-ENC-04",
+    "type": "E-DOCS",
+    "name": "Prepare a submittal or compliance statement: Main switchgear cabinets 850-4000 A",
+    "line": "P-ENC-04",
+    "min_level": "L3",
+    "role": "R-06",
+    "how": "Member prepares the project documents; paid when the buyer accepts them.",
+    "unlock_courses": [
+     "C-LVP-103",
+     "C-LVP-302",
+     "C-QMS-205",
+     "C-QMS-210",
+     "C-QMS-220"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-DOCS-ENC-05",
+    "type": "E-DOCS",
+    "name": "Prepare a submittal or compliance statement: Automation boards",
+    "line": "P-ENC-05",
+    "min_level": "L3",
+    "role": "R-06",
+    "how": "Member prepares the project documents; paid when the buyer accepts them.",
+    "unlock_courses": [
+     "C-LVP-303",
+     "C-QMS-210"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-DOCS-ENC-06",
+    "type": "E-DOCS",
+    "name": "Prepare a submittal or compliance statement: Special cabinets",
+    "line": "P-ENC-06",
+    "min_level": "L3",
+    "role": "R-06",
+    "how": "Member prepares the project documents; paid when the buyer accepts them.",
+    "unlock_courses": [
+     "C-LVP-205"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-DOCS-MCC-01",
+    "type": "E-DOCS",
+    "name": "Prepare a submittal or compliance statement: Direct-on-line starter feeder",
+    "line": "P-MCC-01",
+    "min_level": "L3",
+    "role": "R-06",
+    "how": "Member prepares the project documents; paid when the buyer accepts them.",
+    "unlock_courses": [
+     "C-LVP-204",
+     "C-LVP-303"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-DOCS-MCC-02",
+    "type": "E-DOCS",
+    "name": "Prepare a submittal or compliance statement: Soft starter feeders",
+    "line": "P-MCC-02",
+    "min_level": "L3",
+    "role": "R-06",
+    "how": "Member prepares the project documents; paid when the buyer accepts them.",
+    "unlock_courses": [
+     "C-LVP-204",
+     "C-LVP-303",
+     "C-QMS-210",
+     "C-QMS-220"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-DOCS-MCC-03",
+    "type": "E-DOCS",
+    "name": "Prepare a submittal or compliance statement: Outgoing feeder 100 A",
+    "line": "P-MCC-03",
+    "min_level": "L3",
+    "role": "R-06",
+    "how": "Member prepares the project documents; paid when the buyer accepts them.",
+    "unlock_courses": [
+     "C-LVP-204",
+     "C-LVP-303"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-AUDIT",
+    "type": "E-AUDIT",
+    "name": "Audit a partner, supplier or member business",
+    "line": "",
+    "min_level": "L3",
+    "role": "R-13",
+    "how": "Member runs a five-phase audit; paid when the lead auditor accepts the report.",
+    "unlock_courses": [
+     "C-QMS-201",
+     "C-QMS-205"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   },
+   {
+    "id": "E-DRILL",
+    "type": "E-DRILL",
+    "name": "Run a continuity drill for a member business",
+    "line": "",
+    "min_level": "L3",
+    "role": "R-13",
+    "how": "Member runs the drill checklist with the business; paid when the drill record is accepted.",
+    "unlock_courses": [
+     "C-QMS-240"
+    ],
+    "share": "staff-only (see share rule)",
+    "audience": "member"
+   }
+  ],
+  "share_rule": "Shares are set per offer by staff."
+ }
+}
