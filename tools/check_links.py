@@ -12,7 +12,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = ROOT / 'site'
 ALLOWED_HOSTS = {'houseforlearning.com', 'www.houseforlearning.com', 'hfl-pass.com', 'www.hfl-pass.com',
                  'w3.org', 'www.w3.org', 'schema.org', 'fonts.googleapis.com', 'fonts.gstatic.com',
-                 'canada.ca', 'www.canada.ca'}  # canada.ca: official government sources cited on the Canada pages
+                 'canada.ca', 'www.canada.ca', 'archive.org', 'openlibrary.org', 'creativecommons.org'}  # public catalogs and rights records
 RUSSIA = re.compile(r'russia|[-/]ru[-.]', re.I)
 ATTR = re.compile(r'<(?:a|link|img|script|source|iframe|form|video|audio)\b[^>]*?\s(?:href|src|action|poster)\s*=\s*("([^"]*)"|\'([^\']*)\')', re.I | re.S)
 ATTR_ALL = re.compile(r'\s(href|src|action|poster)\s*=\s*(?:"([^"]*)"|\'([^\']*)\')', re.I)
