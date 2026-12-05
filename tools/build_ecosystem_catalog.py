@@ -42,33 +42,49 @@ SAFE = ('<p class="lux-note">Learning material, not a design or safety instructi
         'people following the maker\'s instructions and local rules.</p>')
 
 
+OFFER_IDS = {o['id'] for o in OFFERS}
+PATH_BY_ID = {p['id']: p for p in PATHS}
+
+
+def slug(id_):
+    """File name of the detail page of a catalogue id (None when the id has no published record)."""
+    if id_ in LINES or id_ in KNOW or id_ in COURSES or id_ in ROLES or id_ in PATH_BY_ID or id_ in TYPES:
+        return 'eco-' + id_.lower() + '.html'
+    return None
+
+
 def where(id_):
-    """Page and anchor for any catalogue id."""
-    if id_ in LINES: return 'eco-products.html#' + id_
-    if id_ in KNOW: return 'eco-knowledge.html#' + id_
-    if id_ in COURSES: return 'eco-courses.html#' + id_
-    if id_ in ROLES or id_.startswith('CP-'): return 'eco-pathways.html#' + id_
-    return 'eco-earning.html#' + id_
+    """Detail page for any published catalogue id."""
+    return slug(id_)
 
 
 def name(id_):
     for t in (LINES, KNOW, COURSES, ROLES):
         if id_ in t: return t[id_].get('name') or t[id_].get('title')
-    for p in PATHS:
-        if p['id'] == id_: return p['name']
+    if id_ in PATH_BY_ID: return PATH_BY_ID[id_]['name']
     if id_ in TYPES: return TYPES[id_]['name']
     return None
 
 
 def links(ids):
+    """Links to detail pages. An id with no published record is shown plainly as not yet published, never as a link."""
     out = []
     for x in ids:
         n = name(x)
         if n is None:
-            out.append('<span class="tag">staff-led course</span>')
+            out.append(f'<span class="tag tag-wait" title="This item is planned and has not been published yet">{e(x)}: not yet published</span>')
         else:
             out.append(f'<a href="{where(x)}">{e(n)}</a>')
     return ', '.join(out) if out else 'none yet'
+
+
+def offers_of(line_id):
+    return [o for o in OFFERS if o['line'] == line_id]
+
+
+def planned_only(line):
+    """Earning ids listed on a product line that have no published offer record."""
+    return [x for x in line['earning'] if x not in OFFER_IDS]
 
 
 def sec(alt, sid, kick, h2, inner):
@@ -83,21 +99,29 @@ def hero(kick, h1, lede, extra=''):
 
 def table(caption, head, rows):
     th = ''.join(f'<th scope="col">{h}</th>' for h in head)
-    body = ''.join('<tr id="{0}"><th scope="row">{1}</th>{2}</tr>'.format(r[0], r[1], ''.join(f'<td>{c}</td>' for c in r[2:])) for r in rows)
-    return f'<div class="scroll-x"><table class="ws-table"><caption>{caption}</caption><thead><tr>{th}</tr></thead><tbody>{body}</tbody></table></div>'
+    def first(r):
+        d = slug(r[0])
+        return f'<a class="row-open" href="{d}">{r[1]}</a>' if d else r[1]
+    body = ''.join('<tr id="{0}"><th scope="row">{1}</th>{2}</tr>'.format(r[0], first(r), ''.join(f'<td>{c}</td>' for c in r[2:])) for r in rows)
+    return f'<div class="scroll-x" tabindex="0" role="region" aria-label="{e(caption)} (scrolls sideways on small screens)"><table class="ws-table"><caption>{caption}</caption><thead><tr>{th}</tr></thead><tbody>{body}</tbody></table></div>'
 
 
-def page(slug, desc, body):
-    title, short = PAGES[slug]
+def page(slug, desc, body, title=None, short=None, parent=None, pager_on=True):
+    if title is None: title, short = PAGES[slug]
     h = HEAD.replace('Course and Career Pathways | House for Learning', f'{title} | House for Learning')
     hi = h.find('</head>')
-    top, rest = h[:hi], h[hi:]
+    top, rest = h[:hi] + '<link rel="stylesheet" href="assets/eco.css">\n', h[hi:]
     top = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{e(desc)}">', top)
     top = re.sub(r'content="[^"]*" name="description"', f'content="{e(desc)}" name="description"', top)
     top = top.replace('houseforlearning.com/career-pathways.html', f'houseforlearning.com/{slug}.html')
-    crumb = (f'<li aria-current="page">{short}</li>' if slug == 'ecosystem-catalog'
-             else f'<li><a href="ecosystem-catalog.html">Ecosystem catalogue</a></li><li aria-current="page">{short}</li>')
+    if slug == 'ecosystem-catalog': crumb = f'<li aria-current="page">{short}</li>'
+    elif parent: crumb = (f'<li><a href="ecosystem-catalog.html">Ecosystem catalogue</a></li><li><a href="{parent}.html">{PAGES[parent][1]}</a></li>'
+                          f'<li aria-current="page">{short}</li>')
+    else: crumb = f'<li><a href="ecosystem-catalog.html">Ecosystem catalogue</a></li><li aria-current="page">{short}</li>'
     rest = rest.replace('<li aria-current="page">Career pathways</li>', crumb)
+    if not pager_on:
+        open(os.path.join(SITE, slug + '.html'), 'w', encoding='utf-8').write(top + rest + '<main id="main" tabindex="-1">\n' + body + TAIL)
+        return
     k = ORDER.index(slug)
     prev = ORDER[k - 1] if k else 'catalogue'
     nxt = ORDER[k + 1] if k + 1 < len(ORDER) else 'marketplace'
@@ -107,6 +131,12 @@ def page(slug, desc, body):
              f'<a class="pager-link pager-next" href="{nxt}.html"><span class="pager-k">Next &rarr;</span><span class="pager-n">{pn(nxt)}</span></a></div></nav>\n')
     out = top + rest + '<main id="main" tabindex="-1">\n' + body + pager + TAIL
     open(os.path.join(SITE, slug + '.html'), 'w', encoding='utf-8').write(out)
+
+
+def earn_cell(l):
+    n = len(offers_of(l['id'])); w = len(planned_only(l))
+    t = f'<a href="eco-earning.html#for-{l["id"]}">{n} ways</a>'
+    return t + (f' <span class="tag tag-wait">{w} more not yet published</span>' if w else '')
 
 
 def status(l):
@@ -147,7 +177,7 @@ def products():
                 NOTE + SAFE + '<div class="ctas"><a class="btn" href="contact.html#message-form">Ask for a quote</a><a class="btn btn-ghost" href="ecosystem-catalog.html">Back to the catalogue</a></div>')
     for k, f in enumerate(C['families']):
         rows = [(l['id'], e(l['name']), e(l['rating']), status(l), e(', '.join(l['items'])), e(', '.join(l['segments'])),
-                 links(l['knowledge']), links(l['courses']), f'<a href="eco-earning.html#for-{l["id"]}">{len(l["earning"])} ways</a>')
+                 links(l['knowledge']), links(l['courses']), earn_cell(l))
                 for l in C['product_catalog'] if l['family'] == f['id']]
         body += sec(k % 2 == 0, f['id'], f'family {k + 1} of {len(FAM)}', e(f['name']),
                     f'<p>{e(f["about"])}</p>' + table(f['name'], ['Product line', 'Rating', 'Status', 'Items', 'Used in', 'Free knowledge', 'Courses', 'Earn'], rows))
@@ -187,7 +217,7 @@ def courses():
 def ladders():
     body = hero('course and career', 'Course and career ladders',
                 'A course pathway tells you which courses to take, in order. A career ladder shows the role each step opens and the paid work that role unlocks.', NOTE)
-    pl = ''.join(f'<li class="card" id="{p["id"]}"><span class="tag">{len(p["courses"])} steps</span><h3>{e(p["name"])}</h3><ol>'
+    pl = ''.join(f'<li class="card" id="{p["id"]}"><span class="tag">{len(p["courses"])} steps</span><h3><a href="{slug(p["id"])}">{e(p["name"])}</a></h3><ol>'
                  + ''.join(f'<li>{links([c])}</li>' for c in p['courses']) + '</ol></li>' for p in PATHS)
     body += sec(False, 'cp', f'{len(PATHS)} course pathways', 'Course pathways', f'<ul class="cards">{pl}</ul>')
     rows = [(r['id'], e(r['title']), r['level'], links(r['needs']), links(r['next']), links(r['earning'])) for r in C['career_pathways']]
@@ -206,10 +236,93 @@ def earning():
         unlock = sorted({c for o in offs for c in o['unlock_courses']})
         rows.append((code, e(t['name']), t['min_level'], links([t['role']]), e(t['how']), links(unlock), links(ln) if ln else 'any member business'))
     body += sec(False, 'types', f'{len(TYPES)} ways', 'Ways to earn', table('Ways to earn', ['Way to earn', 'From level', 'Role', 'How it works', 'Unlocked by', 'Product lines'], rows))
-    by = ''.join(f'<li class="card" id="for-{l["id"]}"><span class="tag">{e(FAM[l["family"]]["name"])}</span><h3>{e(l["name"])}</h3><p>'
-                 + links(sorted({o['type'] for o in OFFERS if o['line'] == l['id']})) + '</p></li>' for l in C['product_catalog'])
+    by = ''.join(f'<li class="card" id="for-{l["id"]}"><span class="tag">{e(FAM[l["family"]]["name"])}</span><h3><a href="{slug(l["id"])}">{e(l["name"])}</a></h3><p>{len(offers_of(l["id"]))} ways to earn: '
+                 + links(sorted({o['type'] for o in offers_of(l['id'])})) + (f' <span class="tag tag-wait">{len(planned_only(l))} more not yet published</span>' if planned_only(l) else '') + '</p></li>' for l in C['product_catalog'])
     body += sec(True, 'by-line', 'by product line', 'What you can earn on each product line', f'<ul class="cards">{by}</ul>')
     page('eco-earning', 'Paid work for members: refer, specify, build, service, inspect, audit, estimate and teach, each unlocked by courses.', body)
+
+
+# ------------------------------------------------------------------ detail pages: one per published record
+WAIT = ('<p class="lux-note wait-note"><strong>Not yet published:</strong> {0} The details above are what the catalogue holds today. '
+        'Nothing has been added to fill the gap.</p>')
+
+
+def dl(pairs):
+    return '<dl class="eco-dl">' + ''.join(f'<dt>{k}</dt><dd>{v}</dd>' for k, v in pairs) + '</dl>'
+
+
+def back(parent):
+    return (f'<p class="eco-back"><a class="btn btn-ghost" href="{parent}.html">&larr; Back to {PAGES[parent][1].lower()}</a> '
+            '<a class="btn btn-ghost" href="ecosystem-catalog.html">Whole catalogue</a></p>')
+
+
+def detail(id_, parent, kick, h1, lede, blocks, wait):
+    body = hero(kick, e(h1), lede, back(parent))
+    for k, (hid, h2, inner) in enumerate(blocks):
+        body += sec(k % 2 == 0, hid, '', h2, inner)
+    body += sec(False, 'status', 'status', 'What is published', WAIT.format(wait) + back(parent))
+    page(slug(id_)[:-5], f'{h1}: linked product lines, knowledge, courses, roles and ways to earn.', body,
+         title=h1, short=e(id_), parent=parent, pager_on=False)
+
+
+def detail_pages():
+    n = 0
+    for l in C['product_catalog']:
+        offs = offers_of(l['id'])
+        ow = ''.join(f'<li><strong>{e(o["name"])}</strong> (from {e(o["min_level"])}, role {links([o["role"]])}). {e(o["how"])} Unlocked by: {links(o["unlock_courses"])}.</li>' for o in offs)
+        if planned_only(l): ow += '<li><span class="tag tag-wait">' + e(', '.join(planned_only(l))) + ': not yet published</span></li>'
+        detail(l['id'], 'eco-products', 'product line', l['name'],
+               f'{e(FAM[l["family"]]["name"])}. {status(l)}. Prices are never shown here: members see list prices after sign-in.',
+               [('spec', 'Specification as published', dl([('Rating', e(l['rating'])), ('Items', e(', '.join(l['items']))), ('Used in', e(', '.join(l['segments']))),
+                                                           ('Family', e(FAM[l['family']]['name']))]) +
+                '<p><a class="btn" href="contact.html#message-form">Ask for a quote</a></p>'),
+                ('know', 'Free knowledge', f'<p>{links(l["knowledge"])}</p>'),
+                ('learn', 'Courses', f'<p>{links(l["courses"])}</p>'),
+                ('roles', 'Roles', f'<p>{links(l["roles"])}</p>'),
+                ('earn', f'Ways to earn ({len(offs)})', f'<ul>{ow}</ul>')],
+               'product images, drawings, datasheets and variant tables for this line.')
+        n += 1
+    for k in C['knowledge']:
+        cs = [c['id'] for c in C['learning_catalog']['courses'] if k['id'] in c['knowledge']]
+        detail(k['id'], 'eco-knowledge', 'free knowledge: ' + k['kind'].replace('-', ' '), k['title'],
+               'Free to read. This page shows where the item sits in the catalogue.',
+               [('about', 'About this item', dl([('Kind', e(k['kind'].replace('-', ' '))), ('Standard', e(k['standard'] or 'general')), ('Access', e(k['audience']))])),
+                ('lines', 'Product lines it supports', f'<p>{links(k["lines"])}</p>'),
+                ('courses', 'Courses that use it', f'<p>{links(cs)}</p>')],
+               'the full text of this ' + e(k['kind'].replace('-', ' ')) + '.')
+        n += 1
+    for c in C['learning_catalog']['courses']:
+        detail(c['id'], 'eco-courses', f'course, level {c["level"]}', c['title'],
+               f'{c["hours"]} hours. {"Free" if c["free"] else "Paid seat"}. Enrolment opens course by course.',
+               [('about', 'About this course', dl([('Level', e(c['level'])), ('Length', f'{c["hours"]} hours'), ('Access', 'Free' if c['free'] else 'Paid seat'),
+                                                    ('Pathways', links(c.get('pathways', [])))])),
+                ('lines', 'Product lines it teaches', f'<p>{links(c["lines"])}</p>'),
+                ('know', 'Free knowledge it uses', f'<p>{links(c["knowledge"])}</p>'),
+                ('roles', 'Counts for roles', f'<p>{links(c["roles"])}</p>'),
+                ('earn', 'Unlocks', f'<p>{links(sorted({o["type"] for o in OFFERS if c["id"] in o["unlock_courses"]}))}</p>')],
+               'the lessons, assessments and enrolment for this course. See the <a href="electrical-academy.html">Electrical academy</a> for lessons that are open today.')
+        n += 1
+    for p in PATHS:
+        detail(p['id'], 'eco-pathways', 'course pathway', p['name'], f'{len(p["courses"])} courses, in this order.',
+               [('steps', 'Courses in order', '<ol>' + ''.join(f'<li>{links([c])}</li>' for c in p['courses']) + '</ol>')],
+               'enrolment and assessment for this pathway; each course page says what is open.')
+        n += 1
+    for r in C['career_pathways']:
+        detail(r['id'], 'eco-pathways', f'role, level {r["level"]}', r['title'], 'A step on the career ladder.',
+               [('needs', 'Courses needed', f'<p>{links(r["needs"])}</p>'), ('next', 'Next roles', f'<p>{links(r["next"])}</p>'),
+                ('earn', 'Ways to earn', f'<p>{links(r["earning"])}</p>')],
+               'the full role description and assessment for this role.')
+        n += 1
+    for code, t in TYPES.items():
+        offs = [o for o in OFFERS if o['type'] == code]
+        lines = ''.join(f'<li><a href="{slug(o["line"])}">{e(LINES[o["line"]]["name"])}</a></li>' for o in offs if o['line'])
+        detail(code, 'eco-earning', 'way to earn', t['name'], e(t['how']),
+               [('about', 'About this work', dl([('From level', e(t['min_level'])), ('Role', links([t['role']])), ('Share', 'Agreed per job before work starts'),
+                                                 ('Unlocked by', links(sorted({c for o in offs for c in o['unlock_courses']})))])),
+                ('lines', f'Product lines ({len(offs)})', f'<ul>{lines}</ul>' if lines else '<p>Any member business.</p>')],
+               'job sheets and open jobs for this work; jobs are offered to members after sign-in.')
+        n += 1
+    return n
 
 
 MARK_A, MARK_B = '<!-- eco-catalog:start -->', '<!-- eco-catalog:end -->'
@@ -246,5 +359,5 @@ def inject():
 
 
 if __name__ == '__main__':
-    hub(); products(); knowledge(); courses(); ladders(); earning(); inject()
-    print('ecosystem catalogue: 6 pages, 5 linked sections')
+    hub(); products(); knowledge(); courses(); ladders(); earning(); nd = detail_pages(); inject()
+    print(f'ecosystem catalogue: 6 pages, {nd} detail pages, 5 linked sections')

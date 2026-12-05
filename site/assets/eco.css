@@ -1,0 +1,16 @@
+/* Catalogue pages: clear click targets, a visible destination when a link jumps to a row, and a plain not-yet-published tag. */
+.ws-table tbody tr:hover{background:color-mix(in srgb,var(--acc,#0B66AA) 7%,transparent)}
+.ws-table tbody tr:target{background:color-mix(in srgb,var(--acc,#0B66AA) 16%,transparent);outline:3px solid var(--acc,#0B66AA);outline-offset:-3px}
+.cards .card:target{outline:3px solid var(--acc,#0B66AA);outline-offset:2px}
+.row-open{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.row-open::after{content:" \203A";font-weight:700}
+.ws-table a:hover,.cards a:hover{text-decoration-thickness:2px}
+.scroll-x:focus-visible{outline:3px solid var(--acc,#0B66AA);outline-offset:2px}
+.tag-wait{display:inline-block;padding:1px 8px;border:1px dashed currentColor;border-radius:99px;font-size:.85em;opacity:.85}
+.wait-note{border-style:dashed}
+.eco-dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0 0 12px}
+.eco-dl dt{font-weight:600}.eco-dl dd{margin:0}
+.eco-back{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0}
+@media (max-width:600px){.eco-dl{grid-template-columns:1fr}}
+/* A link that jumps to a row or card must land below the sticky header, not under it */
+.ws-table tbody tr[id],.cards .card[id],.sec[id]{scroll-margin-top:150px}
