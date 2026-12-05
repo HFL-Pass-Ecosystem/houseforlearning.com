@@ -14,3 +14,18 @@
 @media (max-width:600px){.eco-dl{grid-template-columns:1fr}}
 /* A link that jumps to a row or card must land below the sticky header, not under it */
 .ws-table tbody tr[id],.cards .card[id],.sec[id]{scroll-margin-top:150px}
+
+/* Short screens and clips */
+.eco-screens{max-width:640px;margin:0 0 18px}
+.screens{list-style:none;margin:0;padding:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border:1.5px solid var(--line,#cfd6dc);border-radius:14px;background:var(--surface,#fff);-webkit-overflow-scrolling:touch}
+.screens:focus-visible{outline:3px solid var(--acc,#0B66AA);outline-offset:2px}
+.screens .sc{flex:0 0 100%;scroll-snap-align:start;padding:22px 22px 26px;min-height:190px;box-sizing:border-box}
+.screens .sc h3{margin:.2em 0 .4em;font-size:1.35rem}
+.sc-n{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted,#566);margin:0}
+.sc-ctl{display:flex;gap:10px;margin:10px 0 6px}
+.sc-take{margin:6px 0 0}
+.eco-clip{margin:0 0 16px;max-width:320px}
+.eco-clip video{width:100%;aspect-ratio:9/16;border-radius:14px;background:#14222e}
+.eco-clip figcaption{font-size:13px;color:var(--muted,#566)}
+.eco-cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 0}
+.eco-form td{height:30px}

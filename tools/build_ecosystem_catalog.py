@@ -6,7 +6,10 @@ career pathways and electrical academy pages.
 The data file is the public copy of the ecosystem catalog (product lines, free knowledge, courses, course pathways,
 career pathways and earning offers). Prices are never shown: a priced line shows its status only. Staff-only rows are
 already removed from the public file. Run after build_org_pages and before build_nav (see rebuild_all.py)."""
-import html, json, os, re
+import html, json, os, re, sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from eco_articles_data import A as ARTICLES
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 SITE = os.path.join(ROOT, 'site')
@@ -110,7 +113,7 @@ def page(slug, desc, body, title=None, short=None, parent=None, pager_on=True):
     if title is None: title, short = PAGES[slug]
     h = HEAD.replace('Course and Career Pathways | House for Learning', f'{title} | House for Learning')
     hi = h.find('</head>')
-    top, rest = h[:hi] + '<link rel="stylesheet" href="assets/eco.css">\n', h[hi:]
+    top, rest = h[:hi] + '<link rel="stylesheet" href="assets/eco.css"><script src="assets/eco.js" defer></script>\n', h[hi:]
     top = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{e(desc)}">', top)
     top = re.sub(r'content="[^"]*" name="description"', f'content="{e(desc)}" name="description"', top)
     top = top.replace('houseforlearning.com/career-pathways.html', f'houseforlearning.com/{slug}.html')
@@ -256,13 +259,51 @@ def back(parent):
             '<a class="btn btn-ghost" href="ecosystem-catalog.html">Whole catalogue</a></p>')
 
 
-def detail(id_, parent, kick, h1, lede, blocks, wait):
-    body = hero(kick, e(h1), lede, back(parent))
+def detail(id_, parent, kick, h1, lede, blocks, wait, first='', status_html=None):
+    body = hero(kick, e(h1), lede, back(parent)) + first
     for k, (hid, h2, inner) in enumerate(blocks):
         body += sec(k % 2 == 0, hid, '', h2, inner)
-    body += sec(False, 'status', 'status', 'What is published', WAIT.format(wait) + back(parent))
+    body += sec(False, 'status', 'status', 'What is published', (status_html or WAIT.format(wait)) + back(parent))
     page(slug(id_)[:-5], f'{h1}: linked product lines, knowledge, courses, roles and ways to earn.', body,
          title=h1, short=e(id_), parent=parent, pager_on=False)
+
+
+SIGN = '<a class="btn" href="login.html">Sign in free</a>'
+LEARN_NOTE = ('<p class="lux-note">A plain-language summary written for learning. It is not a design or safety instruction: '
+              'the standard and the maker\'s data decide, and qualified people do the work.</p>')
+
+
+def clip(id_):
+    f = id_.lower()
+    if not os.path.exists(os.path.join(SITE, 'assets', 'clips', f + '.mp4')): return ''
+    return (f'<figure class="eco-clip"><video controls muted playsinline preload="none" poster="assets/clips/{f}.jpg" '
+            f'aria-label="Short clip: {e(KNOW[id_]["title"] if id_ in KNOW else id_)}"><source src="assets/clips/{f}.mp4" type="video/mp4"></video>'
+            '<figcaption>Short clip, under 10 seconds. Share it.</figcaption></figure>')
+
+
+def screens(id_):
+    a = ARTICLES[id_]
+    n = len(a['screens'])
+    li = ''.join(f'<li class="sc" tabindex="-1"><p class="sc-n">{i + 1} of {n}</p><h3>{e(h)}</h3><p>{e(t)}</p></li>' for i, (h, t) in enumerate(a['screens']))
+    return ('<div class="eco-screens" data-screens><ol class="screens" tabindex="0" aria-label="Short screens: swipe, or use the buttons">' + li +
+            '</ol><p class="sc-ctl"><button type="button" class="btn btn-ghost btn-sm" data-sc="prev">&larr; Previous</button>'
+            '<button type="button" class="btn btn-sm" data-sc="next">Next screen &rarr;</button></p>'
+            f'<p class="sc-take"><strong>Remember:</strong> {e(a["takeaway"])}</p></div>')
+
+
+def fields_table(id_):
+    a = ARTICLES[id_]
+    if not a['fields']: return ''
+    th = ''.join(f'<th scope="col">{e(f)}</th>' for f in a['fields'])
+    blank = '<tr>' + ''.join('<td>&nbsp;</td>' for _ in a['fields']) + '</tr>'
+    return (f'<div class="scroll-x" tabindex="0" role="region" aria-label="Template columns (scrolls sideways on small screens)"><table class="ws-table eco-form">'
+            f'<caption>Template layout: print it or copy the columns</caption><thead><tr>{th}</tr></thead><tbody>{blank * 3}</tbody></table></div>')
+
+
+def teaser_card(k):
+    a = ARTICLES.get(k)
+    if not a: return ''
+    return f'<li class="card"><span class="tag">free</span><h3><a href="{slug(k)}">{e(KNOW[k]["title"])}</a></h3><p>{e(a["lead"])}</p></li>'
 
 
 def detail_pages():
@@ -271,6 +312,9 @@ def detail_pages():
         offs = offers_of(l['id'])
         ow = ''.join(f'<li><strong>{e(o["name"])}</strong> (from {e(o["min_level"])}, role {links([o["role"]])}). {e(o["how"])} Unlocked by: {links(o["unlock_courses"])}.</li>' for o in offs)
         if planned_only(l): ow += '<li><span class="tag tag-wait">' + e(', '.join(planned_only(l))) + ': not yet published</span></li>'
+        pfirst = sec(False, 'learn30', 'learn first, free', 'Understand this product in 30 seconds',
+                     f'<ul class="cards">{"".join(teaser_card(k) for k in l["knowledge"])}</ul>' +
+                     '<p class="eco-cta">' + SIGN + ' <a class="btn btn-ghost" href="contact.html#message-form">Ask for a quote</a></p>') if any(k in ARTICLES for k in l['knowledge']) else ''
         detail(l['id'], 'eco-products', 'product line', l['name'],
                f'{e(FAM[l["family"]]["name"])}. {status(l)}. Prices are never shown here: members see list prices after sign-in.',
                [('spec', 'Specification as published', dl([('Rating', e(l['rating'])), ('Items', e(', '.join(l['items']))), ('Used in', e(', '.join(l['segments']))),
@@ -280,16 +324,21 @@ def detail_pages():
                 ('learn', 'Courses', f'<p>{links(l["courses"])}</p>'),
                 ('roles', 'Roles', f'<p>{links(l["roles"])}</p>'),
                 ('earn', f'Ways to earn ({len(offs)})', f'<ul>{ow}</ul>')],
-               'product images, drawings, datasheets and variant tables for this line.')
+               'product images, drawings, datasheets and variant tables for this line.', first=pfirst)
         n += 1
     for k in C['knowledge']:
         cs = [c['id'] for c in C['learning_catalog']['courses'] if k['id'] in c['knowledge']]
-        detail(k['id'], 'eco-knowledge', 'free knowledge: ' + k['kind'].replace('-', ' '), k['title'],
-               'Free to read. This page shows where the item sits in the catalogue.',
-               [('about', 'About this item', dl([('Kind', e(k['kind'].replace('-', ' '))), ('Standard', e(k['standard'] or 'general')), ('Access', e(k['audience']))])),
+        art = ARTICLES[k['id']]
+        first = sec(False, 'read', 'free to read', 'Read it in ' + str(len(art['screens'])) + ' short screens',
+                    clip(k['id']) + screens(k['id']) + fields_table(k['id']) + LEARN_NOTE +
+                    '<p class="eco-cta">' + SIGN + ' <a class="btn btn-ghost" href="ecosystem-catalog.html">More free knowledge</a></p>')
+        detail(k['id'], 'eco-knowledge', 'free knowledge: ' + k['kind'].replace('-', ' '), k['title'], e(art['lead']),
+               [('about', 'About this item', dl([('Kind', e(k['kind'].replace('-', ' '))), ('Standard', e(k['standard'] or 'general')), ('Access', 'Free to read')])),
                 ('lines', 'Product lines it supports', f'<p>{links(k["lines"])}</p>'),
                 ('courses', 'Courses that use it', f'<p>{links(cs)}</p>')],
-               'the full text of this ' + e(k['kind'].replace('-', ' ')) + '.')
+               '', first=first,
+               status_html=('<p class="lux-note">Published: a plain-language summary. Maker data sheets and the full standards are not reproduced here. '
+                            'Check them for any design or safety decision.</p>'))
         n += 1
     for c in C['learning_catalog']['courses']:
         detail(c['id'], 'eco-courses', f'course, level {c["level"]}', c['title'],
@@ -300,7 +349,10 @@ def detail_pages():
                 ('know', 'Free knowledge it uses', f'<p>{links(c["knowledge"])}</p>'),
                 ('roles', 'Counts for roles', f'<p>{links(c["roles"])}</p>'),
                 ('earn', 'Unlocks', f'<p>{links(sorted({o["type"] for o in OFFERS if c["id"] in o["unlock_courses"]}))}</p>')],
-               'the lessons, assessments and enrolment for this course. See the <a href="electrical-academy.html">Electrical academy</a> for lessons that are open today.')
+               'the full lessons and assessments of this course. Sign in to be told when enrolment opens. See the <a href="electrical-academy.html">Electrical academy</a> for lessons that are open today.',
+               first=sec(False, 'preview', 'try before you sign in', 'Free lessons from this course',
+                         (f'<ul class="cards">{"".join(teaser_card(k) for k in c["knowledge"])}</ul>' if c['knowledge'] else '<p>The lesson list is not yet published.</p>') +
+                         '<p class="eco-cta">' + SIGN + ' <span class="tag">' + ('Free course' if c['free'] else 'Paid seat: sign in to see the price') + '</span></p>'))
         n += 1
     for p in PATHS:
         detail(p['id'], 'eco-pathways', 'course pathway', p['name'], f'{len(p["courses"])} courses, in this order.',
