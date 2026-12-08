@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "ods-mimo-market-intelligence-outcomes-pilot",
+  "title": "Outcome Driven Sales for Market Intelligence and Managed Outcomes",
+  "shortName": "ODS-MIMO",
+  "version": "0.1.0",
+  "status": "demonstration-pilot",
+  "taxonomy": {
+    "sectorCode": "S04",
+    "sector": "Commercial enterprises and management",
+    "pathwayCode": "P22",
+    "pathway": "Marketing and sales",
+    "careerRoles": ["Sales associate", "Marketing executive", "Head of marketing"]
+  },
+  "purpose": "Help a learner use market signals and customer evidence to agree an ethical, measurable next outcome.",
+  "scenario": {
+    "label": "Illustrative practice case — all figures are invented",
+    "context": "A facilities team is reviewing how it schedules routine equipment inspections across three sites.",
+    "facts": ["The team reports 28 service tickets in a typical month.", "No shared baseline for missed inspections has been collected."],
+    "unknowns": ["Which interruptions matter most to the team?", "What evidence would show that a different schedule helped?", "Who needs to approve a small trial?"]
+  },
+  "course": {
+    "id": "ODS-MIMO-01",
+    "title": "From market signal to managed outcome",
+    "level": "Professional foundation",
+    "durationHours": 3,
+    "audience": ["sales practitioners", "trainers", "workplace mentors"],
+    "outcomes": [
+      "Separate observed facts, interpretations and unanswered questions.",
+      "Co-define a customer outcome, a measure and a review point.",
+      "Connect a proposed capability to evidence and a testable next step.",
+      "Respond to a concern by clarifying, checking evidence and confirming understanding."
+    ],
+    "lessons": [
+      {"title": "Read the signal", "minutes": 35, "mode": "visual", "practice": "Sort the fictional case into observed facts, assumptions and questions."},
+      {"title": "Agree the outcome", "minutes": 45, "mode": "visual and aural", "practice": "Use a spoken teach-back to agree a desired change and a measure."},
+      {"title": "Test a useful next step", "minutes": 60, "mode": "kinesthetic", "practice": "Role-play a short discovery conversation and complete an outcome map."},
+      {"title": "Review and improve", "minutes": 40, "mode": "aural and kinesthetic", "practice": "Listen to a peer summary, name one evidence gap and revise the trial plan."}
+    ]
+  },
+  "competencies": [
+    {"id": "market-signal", "name": "Market signal interpretation", "evidence": "A marked-up signal map that distinguishes facts, assumptions and open questions."},
+    {"id": "outcome-framing", "name": "Customer outcome framing", "evidence": "A one-page agreement naming the change, measure, owner and review date."},
+    {"id": "evidence-led-recommendation", "name": "Evidence-led recommendation", "evidence": "A short explanation that links one relevant capability to a stated need and a way to test it."},
+    {"id": "learning-conversation", "name": "Ethical learning conversation", "evidence": "A peer-observed role-play showing listening, clarification and a checked summary."}
+  ],
+  "assessment": {
+    "scale": ["Not yet shown", "Shown with prompts", "Shown independently", "Shown and adapted to a new case"],
+    "criteria": ["Accuracy of evidence", "Customer-defined value", "Clarity of measure and owner", "Quality of listening and confirmation"],
+    "passRule": "Trainer and learner review evidence together; this pilot does not award a regulated or accredited credential."
+  },
+  "trainerPractice": [
+    "Show the outcome map and model one evidence-based example (visual).",
+    "Read the fictional customer prompt aloud and invite a learner teach-back (aural).",
+    "Have pairs run, observe and repeat a short role-play with feedback (kinesthetic).",
+    "Ask learners to replace assumptions with questions before proposing a solution."
+  ],
+  "careerConnections": {
+    "marketplace": {"label": "Explore HFL Marketplace", "href": "marketplace.html"},
+    "workplace": {"label": "Explore HFL Workplace", "href": "workplace.html"},
+    "careerPathway": {"label": "View career pathways", "href": "career-pathways.html"},
+    "note": "These links show related HFL destinations; participation or employment is not guaranteed."
+  },
+  "manavAi": {
+    "connection": "not-connected",
+    "notice": "No Manav AI service or account is connected in this pilot. The button prepares a privacy-safe prompt for the user to copy into an authorized assistant.",
+    "prompt": "Act as a learning practice partner for an Outcome Driven Sales conversation. Use only this fictional case: a facilities team across three sites reports 28 service tickets in a typical month and has no shared baseline for missed inspections. Help me distinguish known facts from assumptions, ask neutral discovery questions, and draft a small outcome test with a measure, owner and review point. Do not invent customer facts, make performance guarantees, or request real names, contact details, confidential information or learner records."
+  },
+  "rightsAndProvenance": {
+    "driveMaterial": "Private reference material was reviewed. Only generalized learning principles informed this pilot; source wording, recordings, images, participant information, client examples and original training assets are not included.",
+    "archivePolicy": "Search and display catalog metadata only. Reuse requires an explicit, verified rights basis. A Public Domain Mark is a rights signal that still needs jurisdiction and third-party-rights review.",
+    "openLibraryPolicy": "Use bibliographic records for discovery. Borrowable and print-disabled items remain lending or access-limited references. A public-access flag does not establish a reuse license.",
+    "curatedReference": {
+      "title": "Dari Mac: An Export Marketing Agency In Common For Dairy Cooperatives",
+      "recordUrl": "https://archive.org/details/rr-126-dari-mac-an-export-marketing-agency-in-common-for-dairy-cooperatives",
+      "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "rightsLabel": "Internet Archive metadata displays a Public Domain Mark; verify jurisdiction and any third-party rights before reuse.",
+      "use": "Linked metadata reference only; no report text or files are republished."
+    }
+  }
+}
