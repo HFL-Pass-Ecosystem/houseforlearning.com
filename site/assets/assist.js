@@ -40,6 +40,7 @@
     '.fab:hover{filter:brightness(1.12)}' +
     '.panel{position:fixed;' + (CFG.left ? 'left' : 'right') + ':20px;bottom:' + ((CFG.bottom || 20) + 66) + 'px;z-index:2147483001;width:min(410px,calc(100vw - 32px));height:min(640px,calc(100vh - 110px));display:none;flex-direction:column;background:var(--bg);color:var(--ink);border:2px solid var(--ink);border-radius:' + (CFG.radius || '12px') + ';overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.28);font:15px/1.45 var(--f)}' +
     '.panel.open{display:flex}.head{display:flex;align-items:center;gap:10px;padding:10px 12px;background:var(--ink);color:#fff}.head .ic svg{width:34px;height:34px;display:block}.head b{display:block;font:700 16px/1.15 var(--f)}.head span{font-size:12px;opacity:.85}' +
+    '.head .aj{margin-left:auto;background:#fff;border-radius:50%;padding:2px;flex:none}.head .aj+a{margin-left:8px}.head .aj+.x{margin-left:0}' +
     '.head a{color:#fff;font-size:12px;margin-left:auto;white-space:nowrap}.x{background:none;border:0;color:#fff;font-size:26px;line-height:1;cursor:pointer;width:38px;height:38px}' +
     '.log{flex:1;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:9px;min-height:0}' +
     '.m{max-width:88%;padding:8px 11px;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:10px}.m.bot{background:var(--soft);border-left:3px solid var(--acc);align-self:flex-start}.m.me{background:var(--ink);color:#fff;align-self:flex-end}.m.sys{align-self:center;font-size:13px;color:var(--mut);text-align:center}' +
@@ -64,7 +65,8 @@
     '<button class="fab" type="button" aria-expanded="false" aria-controls="p"><span class="ic">' + CFG.icon + '</span><span>' +
       (TAG ? '<i>' + esc(TAG) + '</i>' : '') + '<b>Ask ' + esc(NAME) + '</b><small>Any language · voice · files</small></span></button>' +
     '<section class="panel" id="p" role="dialog" aria-label="' + esc(NAME) + ', ' + esc(CFG.site) + '">' +
-    '<div class="head"><span class="ic">' + CFG.icon + '</span><div><b>' + esc(NAME) + '</b><span>' + esc(CFG.site) + (TAG ? ' · ' + esc(TAG) : '') + '</span></div>' +
+    '<div class="head"><span class="ic">' + CFG.icon + '</span><div><b>' + esc(NAME) + '</b><span>Manav AI · ' + esc(CFG.site) + (TAG ? ' · ' + esc(TAG) : '') + '</span></div>' +
+    '<img class="aj" src="' + esc(ME.replace(/assist\.js.*$/, 'ajan-sns-mark.png')) + '" alt="" width="30" height="30">' +
       (CFG.how ? '<a href="' + esc(CFG.how) + '">How it works</a>' : '') + '<button class="x" type="button" aria-label="Close">×</button></div>' +
     '<div class="log" aria-live="polite"></div><div class="chips"></div>' +
     '<form class="comp"><div class="opts fl"></div><div class="row"><label class="sr" for="q">Your message</label>' +
