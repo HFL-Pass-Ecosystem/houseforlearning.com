@@ -111,3 +111,8 @@ a{text-underline-offset:3px}
 .sec.op-host{overflow-x:clip}
 .tbl-wrap{overflow-x:auto;max-width:100%}.tbl-wrap table{border-collapse:collapse;width:100%;min-width:520px}.tbl-wrap caption{text-align:left;font-weight:600;padding:0 0 8px}.tbl-wrap th,.tbl-wrap td{border:1px solid #d9d3c0;padding:8px 10px;text-align:left;vertical-align:top}.tbl-wrap thead th{background:#f2eee2}
 .hero .ajan-tag{margin:-4px 0 14px;font:italic 500 clamp(19px,2vw,24px)/1.35 "Cormorant Garamond","Literata",Georgia,serif;letter-spacing:.01em;color:#E9C46A}
+
+/* Homepage lead visual (owner, 9 Dec 2026): original campus concept rendering with its caption */
+.hero-lux .hero-photo img.hp-campus{object-position:60% 50%}
+.hero-lux .hero-photo.lead-visual figcaption{position:absolute;right:16px;bottom:14px;max-width:340px;margin:0;padding:6px 10px;border-radius:8px;background:rgba(8,17,31,.62);color:#e9eef4;font-size:12px;line-height:1.4;z-index:1}
+@media (max-width:860px){.hero-lux .hero-photo.lead-visual figcaption{top:10px;bottom:auto;right:10px;left:10px;max-width:none}}
