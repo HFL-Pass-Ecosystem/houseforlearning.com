@@ -10,6 +10,8 @@
    The assistant only ever calls itself Manav AI. */
 (function () {
   if (document.getElementById('manav-ai')) return;
+  /* A site that already carries its own assistant (ask.js: Loka, Vidya, Ajan) keeps it: never a second window on the same page. */
+  if (document.getElementById('hx-ask') || document.querySelector('script[src*="/ask.js"],script[src$="ask.js"]')) return;
   function meta(n) { var m = document.querySelector('meta[name="' + n + '"]'); return m ? (m.getAttribute('content') || '') : ''; }
   /* Per-site settings come from meta tags, so one file serves every site:
      manav-brand (name shown), manav-desk (optional email), manav-contact (contact page), manav-how (optional page),
@@ -40,6 +42,7 @@
     '.ib{width:44px;height:44px;flex:none;display:grid;place-items:center;border:1.5px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer}.ib svg{width:20px;height:20px}.ib.on{background:var(--acc);border-color:var(--acc);color:#fff}.send{background:var(--ink);color:#fff}' +
     '.opts{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12px;color:var(--mut)}select{font:13px var(--f);color:var(--ink);background:#fff;border:1.5px solid var(--ink);padding:4px;min-height:32px}' +
     '.file{display:inline-flex;gap:5px;align-items:center;font:500 12px var(--fm);background:var(--soft);padding:2px 7px}.file button{border:0;background:none;cursor:pointer;font-size:15px;color:var(--ink)}' +
+    '.ajan{display:flex;align-items:center;gap:6px;padding:6px 12px;border-top:2px solid var(--ink);font:600 11px/1.2 var(--f);color:var(--mut)}.ajan svg{flex:none}' +
     '.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}' +
     'button:focus-visible,a:focus-visible,textarea:focus-visible,select:focus-visible,label:focus-within{outline:3px solid var(--acc);outline-offset:2px}' +
     '@media (max-width:480px){.fab{right:12px;bottom:12px}.fab small{display:none}.panel{right:8px;left:8px;width:auto;bottom:74px;height:calc(100vh - 90px)}}' +
@@ -59,7 +62,7 @@
     '<button type="button" class="ib mic" aria-label="Speak your inquiry" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>' +
     '<label class="ib" aria-label="Attach a file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11l-8.5 8.5a5 5 0 0 1-7-7L14 4a3.5 3.5 0 0 1 5 5l-8.5 8.5a2 2 0 0 1-3-3L15 7"/></svg><input type="file" class="sr up" multiple></label>' +
     '<button type="submit" class="ib send" aria-label="Send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12l16-8-6 16-2-7z"/></svg></button></div>' +
-    '<div class="opts"><label for="lg">Language</label><select id="lg"></select><span class="st" aria-live="polite"></span></div></form></section>';
+    '<div class="opts"><label for="lg">Language</label><select id="lg"></select><span class="st" aria-live="polite"></span></div></form>' + (meta('manav-ajan') ? '<div class="ajan"><svg viewBox="0 0 44 44" width="18" height="18" aria-hidden="true"><defs><linearGradient id="ajg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e08a1e"/><stop offset="1" stop-color="#0d6670"/></linearGradient></defs><rect x="2" y="4" width="40" height="15" rx="7.5" fill="url(#ajg)"/><rect x="2" y="25" width="40" height="15" rx="7.5" fill="url(#ajg)" opacity=".7"/></svg><span>Ajan SNS ecosystem</span></div>' : '') + '</section>';
 
   function $(s) { return R.querySelector(s); }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }

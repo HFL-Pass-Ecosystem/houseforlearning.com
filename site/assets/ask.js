@@ -1,4 +1,4 @@
-/* Site assistant for this site (this site carries only its own assistant).
+/* Site assistant for this site (this site carries only its own assistant; named Manav AI with Loka/Vidya/Ajan as its face, owner 9 Dec 2026).
    Add once per page, before </body>:  <script src="/assets/ask.js" defer></script>
    Picks the assistant from the body class. Fixed answers only; no calls out, nothing stored. */
 (function(S){
@@ -14,15 +14,15 @@ function url(p,fb){if(!p)return null;if(p.charAt(0)=='@')return A?A+p.slice(1):(
 var host=document.createElement('div');host.id='hx-ask';document.body.appendChild(host);
 var R=host.attachShadow({mode:'open'});
 /* The site's Content-Security-Policy has no 'unsafe-inline', so a <style> tag would be blocked: use a constructed stylesheet. */
-try{var sh=new CSSStyleSheet();sh.replaceSync(C.css);R.adoptedStyleSheets=[sh];}catch(e){}
+try{var sh=new CSSStyleSheet();sh.replaceSync(C.css+'.ajan{display:flex;align-items:center;gap:6px;padding:6px 12px;border-top:1px solid rgba(128,128,128,.3);font:600 11px/1.2 system-ui,sans-serif;opacity:.85}.ajan svg{flex:none}');R.adoptedStyleSheets=[sh];}catch(e){}
 R.innerHTML='<button class="btn" aria-expanded="false" aria-controls="p">'+C.icon+'<span>Ask '+C.name+'</span></button>'+
 '<section class="panel" id="p" role="dialog" aria-label="Ask '+C.name+'"><div class="head"><i class="ic"></i><div><b class="nm"></b><span class="sb"></span></div><button class="x" aria-label="Close">×</button></div>'+
-'<div class="log" aria-live="polite"></div><div class="chips"></div><div class="foot"><p class="small">'+C.foot+'</p><a class="person" href="'+C.person+'">Talk to a person</a></div></section>';
+'<div class="log" aria-live="polite"></div><div class="chips"></div><div class="foot"><p class="small">'+C.foot+'</p><a class="person" href="'+C.person+'">Talk to a person</a></div><div class="ajan"><svg viewBox="0 0 44 44" width="18" height="18" aria-hidden="true"><defs><linearGradient id="ajg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e08a1e"/><stop offset="1" stop-color="#0d6670"/></linearGradient></defs><rect x="2" y="4" width="40" height="15" rx="7.5" fill="url(#ajg)"/><rect x="2" y="25" width="40" height="15" rx="7.5" fill="url(#ajg)" opacity=".7"/></svg><span>Ajan SNS ecosystem</span></div></section>';
 var btn=R.querySelector('.btn'),P=R.querySelector('.panel'),log=R.querySelector('.log'),chips=R.querySelector('.chips'),started=false;
 function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.textContent=h;return e;}
 function say(who,txt,href,label){var b=el('div','bub '+who,txt);if(href){b.appendChild(document.createElement('br'));var a=el('a','go',(label||'Open')+' →');a.href=href;b.appendChild(a);}log.appendChild(b);log.scrollTop=log.scrollHeight;}
 function mode(m){var s=m=='alt'?C.alt:C;P.classList.toggle('alt',m=='alt');
- R.querySelector('.ic').innerHTML=s.icon;R.querySelector('.nm').textContent=s.name;R.querySelector('.sb').textContent=(s.sub||'AI assistant')+' · '+C.site;
+ R.querySelector('.ic').innerHTML=s.icon;R.querySelector('.nm').textContent=s.name;R.querySelector('.sb').textContent='Manav AI · '+(s.sub?s.sub+' · ':'')+C.site;
  chips.innerHTML='';s.chips.forEach(function(c){var h=c.href?url(c.href,c.fb):null;if(c.href&&!h)return;var b=el('button','chip'+(c.solid?' solid':''),c.t);
   b.onclick=function(){if(c.go){if(c.go=='alt')log.appendChild(el('div','hand',C.alt.handover));mode(c.go);say('bot',(c.go=='alt'?C.alt:C).greet);return;}say('me',c.t);say('bot',c.a,h,c.label);};chips.appendChild(b);});}
 function open(o){P.classList.toggle('open',o);btn.setAttribute('aria-expanded',o);if(o&&!started){started=true;mode('main');say('bot',C.greet);}if(o)R.querySelector('.x').focus();else btn.focus();}
