@@ -302,6 +302,13 @@ def main():
     for st in cfg.get('steps', []):
         if not resolves(st.get('k'), m, cfg):
             problems.append('Tour step "%s" points at %s, which is no longer in the menu. Browsers skip it; update the step.' % (st.get('t'), st.get('k')))
+    for w in cfg.get('ways', []):
+        for x in w.get('links', []):
+            h = x if isinstance(x, str) else x.get('href')
+            if isinstance(x, dict) and x.get('label'):
+                continue
+            if not resolves('href:' + h, m, cfg):
+                problems.append('"%s" links to %s, which is no longer in the menu. Browsers leave it out; update the link.' % (w.get('t'), h))
     now = outline(m)
     if a.accept:
         json.dump(now, open(a.outline, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

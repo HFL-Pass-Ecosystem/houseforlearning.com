@@ -153,7 +153,7 @@
     var a = assistantHost(); if (!a || a.root.querySelector('.sg-learn')) return !!a;
     var link = mk('link'); link.rel = 'stylesheet'; link.href = CSS; a.root.appendChild(link);
     var b = mk('button', 'sg-learn'); b.type = 'button';
-    b.appendChild(svg(IC.map)); b.appendChild(mk('span', null, CFG.learnLine || 'Learn how to use our platform'));
+    b.appendChild(svg(IC.map)); var lt = mk('span'); lt.appendChild(mk('b', null, (CFG.buttonLabel || 'The Way') + ': ')); lt.appendChild(document.createTextNode(CFG.learnLine || 'learn how to use our platform')); b.appendChild(lt);
     b.appendChild(mk('small', null, '30 s · 60 s · 90 s'));
     b.addEventListener('click', function () { open('tour', 30); });
     var head = a.root.querySelector('.panel .head');
@@ -173,8 +173,8 @@
   /* ---------- floating "Site guide" button ---------- */
   function addButton() {
     var b = mk('button', 'sg-btn'); b.type = 'button'; b.setAttribute('aria-haspopup', 'dialog');
-    b.setAttribute('aria-label', 'Site guide: how to use this site and a map of its pages');
-    b.appendChild(svg(IC.map)); b.appendChild(mk('span', 'sg-btn-t', CFG.buttonLabel || 'Site guide'));
+    b.setAttribute('aria-label', (CFG.buttonLabel || 'The Way') + ': how to use this site, help with what you came to do, and a map of its pages');
+    b.appendChild(svg(IC.map)); b.appendChild(mk('span', 'sg-btn-t', CFG.buttonLabel || 'The Way'));
     b.addEventListener('click', function () { open(lget('sg-seen-' + CFG.site) ? 'map' : 'tour', 30); });
     document.body.appendChild(b); ui.btn = b;
     placeButton(); lift();
@@ -213,18 +213,18 @@
     var top = mk('div', 'sg-top');
     var brand = mk('div', 'sg-brand');
     if (CFG.logo) { var im = mk('img', 'sg-logo'); im.src = CFG.logo.charAt(0) === '/' || /^https?:/.test(CFG.logo) ? CFG.logo : ME.replace(/[^/]*$/, '') + CFG.logo; im.alt = ''; brand.appendChild(im); }
-    var bt = mk('div'); var h = mk('h2', 'sg-title', 'How to use ' + CFG.name); h.id = 'sg-title'; bt.appendChild(h);
+    var bt = mk('div'); bt.appendChild(mk('span', 'sg-k', CFG.buttonLabel || 'The Way')); var h = mk('h2', 'sg-title', 'How to use ' + CFG.name); h.id = 'sg-title'; bt.appendChild(h);
     bt.appendChild(mk('p', 'sg-who', CFG.who || '')); brand.appendChild(bt); top.appendChild(brand);
     var x = mk('button', 'sg-x'); x.type = 'button'; x.setAttribute('aria-label', 'Close the site guide'); x.appendChild(svg(IC.close)); x.addEventListener('click', close); top.appendChild(x);
     box.appendChild(top);
     var tabs = mk('div', 'sg-tabs'); tabs.setAttribute('role', 'tablist');
-    [['tour', 'Quick tour'], ['map', 'Site map']].forEach(function (t) {
+    [['tour', 'Show me around'], ['help', 'Help me'], ['map', 'Where am I?']].filter(function (t) { return t[0] !== 'help' || (CFG.ways || []).length; }).forEach(function (t) {
       var b = mk('button', 'sg-tab', t[1]); b.type = 'button'; b.setAttribute('role', 'tab'); b.dataset.tab = t[0];
       b.addEventListener('click', function () { show(t[0]); }); tabs.appendChild(b);
     });
     box.appendChild(tabs);
-    ui.tour = mk('div', 'sg-pane sg-tourpane'); ui.map = mk('div', 'sg-pane sg-mappane');
-    box.appendChild(ui.tour); box.appendChild(ui.map);
+    ui.tour = mk('div', 'sg-pane sg-tourpane'); ui.help = mk('div', 'sg-pane sg-helppane'); ui.map = mk('div', 'sg-pane sg-mappane');
+    box.appendChild(ui.tour); box.appendChild(ui.help); box.appendChild(ui.map);
     d.appendChild(box);
     d.addEventListener('click', function (e) { if (e.target === d) close(); });
     d.addEventListener('keydown', function (e) {
@@ -251,8 +251,8 @@
   function show(which) {
     ui.cur = which;
     $$('.sg-tab', ui.tabs).forEach(function (t) { var on = t.dataset.tab === which; t.setAttribute('aria-selected', on ? 'true' : 'false'); t.tabIndex = on ? 0 : -1; });
-    ui.tour.hidden = which !== 'tour'; ui.map.hidden = which !== 'map';
-    if (which === 'tour') startTour(ui.len || 30); else { stopTour(); drawMap(); }
+    ui.tour.hidden = which !== 'tour'; ui.help.hidden = which !== 'help'; ui.map.hidden = which !== 'map';
+    if (which === 'tour') startTour(ui.len || 30); else { stopTour(); if (which === 'help') drawHelp(); else drawMap(); }
   }
 
   /* ---------- the tour ---------- */
@@ -277,7 +277,7 @@
     var pl = mk('button', 'sg-c sg-play'); pl.type = 'button'; pl.addEventListener('click', function () { tour.playing ? pause() : play(); });
     var nx = mk('button', 'sg-c'); nx.type = 'button'; nx.setAttribute('aria-label', 'Next step'); nx.appendChild(svg(IC.next)); nx.addEventListener('click', function () { step(1); });
     var showme = mk('button', 'sg-showme', 'Show me on this page'); showme.type = 'button'; showme.addEventListener('click', function () { var r = tour.list[tour.i].r; close(); spotlight(r); });
-    var tomap = mk('button', 'sg-link', 'Open the site map'); tomap.type = 'button'; tomap.addEventListener('click', function () { show('map'); });
+    var tomap = mk('button', 'sg-link', 'Where am I? Site map'); tomap.type = 'button'; tomap.addEventListener('click', function () { show('map'); });
     ctl.appendChild(pv); ctl.appendChild(pl); ctl.appendChild(nx); ctl.appendChild(showme); ctl.appendChild(tomap);
     p.appendChild(ctl);
     tour.stage = stage; tour.cap = cap; tour.bars = bars; tour.pl = pl; tour.showme = showme;
@@ -354,7 +354,7 @@
     if (r.kind === 'footer') hot = foot;
     var aiSide = sideOfAssistant(), gSide = ui.btn && ui.btn.classList.contains('sg-right') ? 'right' : 'left';
     if (assistantHost()) { var ai = chip(mob ? 'AI' : 'Ask ' + (CFG.assistant || 'AI'), 'sg-w-fab sg-w-ai sg-w-' + (aiSide || (gSide === 'left' ? 'right' : 'left'))); w.appendChild(ai); if (r.kind === 'assistant') hot = ai; }
-    var gd = chip(mob ? 'Guide' : (CFG.buttonLabel || 'Site guide'), 'sg-w-fab sg-w-guide sg-w-' + gSide); w.appendChild(gd); if (r.kind === 'guide') hot = gd;
+    var gd = chip(CFG.buttonLabel || 'The Way', 'sg-w-fab sg-w-guide sg-w-' + gSide); w.appendChild(gd); if (r.kind === 'guide') hot = gd;
     /* open menu: desktop dropdown, phone sheet */
     if (sheet && (/^(menu|group|item|sub|lang)$/.test(r.kind) || (mob && r.kind === 'action'))) {
       drop = mk('div', 'sg-w-sheet' + (mob ? '' : ' sg-w-sheet-d'));
@@ -367,7 +367,7 @@
       drop = mk('div', 'sg-w-drop'); subRows(drop, hotItem, r.link); if (r.kind === 'sub' && drop.lastHot) hot = drop.lastHot; w.appendChild(drop);
     }
     var cur = mk('span', 'sg-w-cursor'); cur.appendChild(svg(IC.pointer)); w.appendChild(cur);
-    if (r.kind === 'intro' || r.kind === 'end') { var big = mk('div', 'sg-w-intro'); big.appendChild(mk('b', null, CFG.name)); big.appendChild(mk('span', null, r.kind === 'intro' ? (CFG.tagline || CFG.who || '') : 'You can open this guide again at any time.')); body.textContent = ''; body.appendChild(big); }
+    if (r.kind === 'intro' || r.kind === 'end') { var big = mk('div', 'sg-w-intro'); big.appendChild(mk('b', null, CFG.name)); big.appendChild(mk('span', null, r.kind === 'intro' ? (CFG.tagline || CFG.who || '') : 'You can open this guide again at any time.')); body.textContent = ''; body.appendChild(big); cur.hidden = true; }
     stage.appendChild(w);
     /* place the ring and move the pointer to it */
     requestAnimationFrame(function () {
@@ -394,10 +394,39 @@
     });
   }
 
+  /* ---------- "Help me": what the visitor came to do, linked to pages that are in the menu ---------- */
+  function findLink(href) { var hit = allLinks(MODEL).filter(function (x) { return hrefMatch(x.l, href); })[0]; return hit ? hit.l : null; }
+  function drawHelp() {
+    var p = ui.help; p.textContent = '';
+    p.appendChild(mk('p', 'sg-k', 'What would you like to do?'));
+    var grid = mk('div', 'sg-ways');
+    (CFG.ways || []).forEach(function (w) {
+      var links = (w.links || []).map(function (x) { var h = typeof x === 'string' ? x : x.href, l = findLink(h); return l ? { label: (x.label || l.label), href: l.href } : (x.label ? { label: x.label, href: h } : null); }).filter(Boolean);
+      if (!links.length) return;
+      var c = mk('section', 'sg-way'); c.appendChild(mk('h3', null, w.t)); if (w.d) c.appendChild(mk('p', null, w.d));
+      var ul = mk('ul'); links.forEach(function (l) { var li = mk('li'), a = mk('a', null, l.label); a.href = l.href; li.appendChild(a); ul.appendChild(li); }); c.appendChild(ul);
+      grid.appendChild(c);
+    });
+    p.appendChild(grid);
+    var more = mk('p', 'sg-help'); more.textContent = 'Not here? ' + (assistantHost() ? 'Ask ' + (CFG.assistant || 'our assistant') + ', or open' : 'Open') + ' Where am I? to see every page in the menu.'; p.appendChild(more);
+  }
+  function crumbs() {
+    var m = MODEL, out = [{ label: 'Home', href: CFG.home || '/' }], hit = null;
+    m.main.forEach(function (i) { if (i.type === 'link' && here(i.href)) hit = [{ label: i.label }]; else if (i.type === 'group') i.cols.forEach(function (c) { c.links.forEach(function (l) { if (!hit && here(l.href)) hit = [{ label: i.label }].concat(c.h && i.cols.length > 1 ? [{ label: c.h }] : []).concat([{ label: l.label }]); }); }); });
+    if (!hit) m.actions.concat(m.foot).forEach(function (l) { if (!hit && here(l.href)) hit = [{ label: l.label }]; });
+    if (!hit) { var t = (document.title || '').split(/ [|·–-] /)[0].trim(); hit = t ? [{ label: t }] : []; }
+    if (hit.length && /^home$/i.test(hit[hit.length - 1].label)) return out;
+    return out.concat(hit);
+  }
+
   /* ---------- the site map (always current) ---------- */
   function drawMap() {
     var p = ui.map; p.textContent = '';
     var m = MODEL;
+    var bc = mk('nav', 'sg-crumbs'); bc.setAttribute('aria-label', 'Where you are');
+    bc.appendChild(svg(IC.here));
+    crumbs().forEach(function (c, i, all) { if (i) bc.appendChild(mk('span', 'sg-sep', '›')); if (c.href && i < all.length - 1) { var a = mk('a', null, c.label); a.href = c.href; bc.appendChild(a); } else bc.appendChild(mk('b', null, c.label)); });
+    p.appendChild(bc);
     var f = mk('div', 'sg-find'); var lab = mk('label', 'sg-sr', 'Find a page'); lab.htmlFor = 'sg-q';
     var q = mk('input', 'sg-q'); q.id = 'sg-q'; q.type = 'search'; q.placeholder = 'Find a page, for example: ' + (CFG.findHint || 'contact'); q.autocomplete = 'off';
     f.appendChild(svg(IC.search)); f.appendChild(lab); f.appendChild(q); p.appendChild(f);
@@ -450,7 +479,6 @@
       });
       top.hidden = !!v; none.hidden = any;
     });
-    var cur = $('.sg-here', grid); if (cur) setTimeout(function () { cur.scrollIntoView({ block: 'center' }); p.scrollTop = Math.max(0, p.scrollTop - 10); }, 60);
   }
 
   /* ---------- "show me on this page" ---------- */
@@ -501,12 +529,12 @@
     sset('sg-nudged-' + CFG.site, why);
     var a = assistantHost(); if (a) { var l = a.root.querySelector('.sg-learn'); if (l) l.classList.add('sg-learn-hot'); }
     var n = mk('div', 'sg-nudge'); n.setAttribute('role', 'status');
-    var who = CFG.assistant && a ? CFG.assistant : (CFG.buttonLabel || 'Site guide');
+    var who = CFG.assistant && a ? CFG.assistant + ' · ' + (CFG.buttonLabel || 'The Way') : (CFG.buttonLabel || 'The Way');
     n.appendChild(mk('b', null, who));
     n.appendChild(mk('p', null, why === 'notfound' ? 'This page is not here. The site map shows every page in the menu, or take the 30-second tour.' : 'Finding your way? This short tour shows how ' + CFG.name + ' works, and the site map lists every page.'));
     var row = mk('div', 'sg-nrow');
     var b1 = mk('button', 'sg-nb', 'Play the 30 s tour'); b1.type = 'button'; b1.addEventListener('click', function () { open('tour', 30); });
-    var b2 = mk('button', 'sg-nb sg-nb2', 'Site map'); b2.type = 'button'; b2.addEventListener('click', function () { open('map'); });
+    var b2 = mk('button', 'sg-nb sg-nb2', (CFG.ways || []).length ? 'Help me' : 'Where am I?'); b2.type = 'button'; b2.addEventListener('click', function () { open((CFG.ways || []).length ? 'help' : 'map'); });
     var b3 = mk('button', 'sg-nx'); b3.type = 'button'; b3.setAttribute('aria-label', 'No thanks'); b3.appendChild(svg(IC.close));
     b3.addEventListener('click', function () { var k = 'sg-nodis-' + CFG.site, c = +(lget(k) || 0) + 1; lset(k, c); if (c >= 2) lset('sg-nonudge-' + CFG.site, '1'); hideNudge(); });
     row.appendChild(b1); row.appendChild(b2); n.appendChild(row); n.appendChild(b3);
