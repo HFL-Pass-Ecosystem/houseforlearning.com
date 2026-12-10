@@ -597,3 +597,17 @@
   });
 })();
 /* WARM:END */
+
+/* MEERA-VAANI:START - House for Learning voice assistant widget */
+(function () {
+  if (document.querySelector('script[data-meera-vaani]')) return;
+  var s = document.createElement('script');
+  s.src = 'https://meera-vaani.onrender.com/static/widget.js';
+  s.async = true;
+  s.setAttribute('data-meera-vaani', '1');
+  s.setAttribute('data-key', 'pk_ba78d3b98386496e811fb9fb0e9abf8b');
+  s.setAttribute('data-label', 'Talk to our guide');
+  s.setAttribute('data-bottom', '88px');
+  document.body.appendChild(s);
+})();
+/* MEERA-VAANI:END */
