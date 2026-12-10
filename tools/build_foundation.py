@@ -19,7 +19,7 @@ HUB = 'foundation.html'
 N = 7
 NOTE = ('<p class="lux-note">Learning material, not legal, financial, tax or medical advice, and no job or income is promised. '
         'Use practice data only. Check the rules where you live before you sell, hire or start work on a site.</p>')
-DRAFT = '<p class="ws-note">Draft for review. Not on sale yet: no payment is taken.</p>'
+DRAFT = '<p class="ws-note">Not on sale yet: no payment is taken.</p>'
 
 
 def page(slug, title, desc, body, prev, nxt, lesson=None):
