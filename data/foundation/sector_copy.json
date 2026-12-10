@@ -1,0 +1,2588 @@
+[
+ {
+  "slug": "edtech",
+  "name": "Education and EdTech campus",
+  "intro": "This sector covers schools, campuses, vocational and higher education, teacher training and online schooling. Schools can find courses, resources and services, learners can enrol in programmes, and educators can offer their own teaching here.",
+  "workforce": "It needs teachers, trainers, counsellors and learning technologists; newcomers often start as teaching assistants or online course support.",
+  "workflow": "Work runs from admissions and timetables through lesson plans, attendance registers and assessments to report cards and fee records.",
+  "marketplace": "Schools and families buy courses, lesson resources, learning platforms, teacher training, classroom equipment and campus services.",
+  "workplace": "Teaching happens in classrooms and labs, with planning, marking and online lessons done from home or a staff room.",
+  "value_chain": [
+   "Curriculum and syllabus planning",
+   "Teacher recruitment and training",
+   "Lesson and resource preparation",
+   "Classroom and online teaching",
+   "Assessment and feedback",
+   "Progress shared with families"
+  ],
+  "roles": [
+   "Trainee Teaching Assistant",
+   "Teaching Assistant",
+   "Teacher",
+   "Senior Teacher",
+   "Head of Department",
+   "Deputy Principal",
+   "Director of Education"
+  ],
+  "first_task": {
+   "task": "Plan one 40-minute lesson on a topic you know well for a class of 10-year-olds.",
+   "condition": "A free document editor, a blank lesson plan template and a practice class list of 25 learners.",
+   "standard": "The plan states one learning goal, has timed starter, main and closing activities adding up to 40 minutes, and includes three check questions with answers."
+  },
+  "measures": [
+   "attendance rate",
+   "learner progress against goals",
+   "re-enrolment rate"
+  ],
+  "rules": "Check local rules on school registration, child safeguarding, staff background checks, fire safety and learner data privacy.",
+  "checks": [
+   {
+    "q": "Name two records a school keeps from admission to report card.",
+    "a": "Attendance registers and assessment results."
+   },
+   {
+    "q": "Where do many newcomers start in education?",
+    "a": "As teaching assistants or online course support."
+   },
+   {
+    "q": "How long should the practice lesson plan run?",
+    "a": "40 minutes, split into starter, main and closing activities."
+   }
+  ]
+ },
+ {
+  "slug": "learning",
+  "name": "House for Learning courses and books",
+  "intro": "This sector holds our own courses, books and speaker training. Learners can take short courses and buy books, and authors and trainers can bring their course ideas, manuscripts and talks to the market.",
+  "workforce": "It needs course designers, writers, editors, illustrators and trainers; newcomers often start by proofreading or building simple course modules.",
+  "workflow": "Work moves from course outlines and manuscripts through editing, design and review to published listings, learner enrolments and sales records.",
+  "marketplace": "Courses, printed and digital books, workbooks, course design services and speaker coaching are bought and sold here.",
+  "workplace": "Most writing, editing and course building is digital and remote, with printing, launches and speaker sessions held in person.",
+  "value_chain": [
+   "Topic and learner research",
+   "Outline and manuscript writing",
+   "Editing and design",
+   "Review and approval",
+   "Publishing and listing",
+   "Learner or reader buys"
+  ],
+  "roles": [
+   "Trainee Content Assistant",
+   "Junior Editor",
+   "Course Designer",
+   "Senior Instructional Designer",
+   "Lead Editor",
+   "Publishing Manager",
+   "Director of Publishing and Learning"
+  ],
+  "first_task": {
+   "task": "Turn a 1,000-word practice article into a one-lesson mini course outline.",
+   "condition": "A free word processor and a practice article supplied with the course.",
+   "standard": "The outline has one stated outcome, three short sections and a five-question quiz with answers, and fits on two pages."
+  },
+  "measures": [
+   "course completion rate",
+   "copies sold per title",
+   "learner review score"
+  ],
+  "rules": "Check local rules on copyright and permissions, consumer refunds for digital goods, and data privacy for learner records.",
+  "checks": [
+   {
+    "q": "What comes between manuscript writing and publishing?",
+    "a": "Editing, design, and review and approval."
+   },
+   {
+    "q": "Name one measure a course seller watches.",
+    "a": "Course completion rate."
+   },
+   {
+    "q": "How many quiz questions does the practice outline need?",
+    "a": "Five, with answers."
+   }
+  ]
+ },
+ {
+  "slug": "steam",
+  "name": "STEAM, maths and abacus (Ganita Vatika)",
+  "intro": "This sector covers abacus and mental maths, hands-on STEAM labs and coaching for maths and science competitions. Parents and schools can book classes and buy kits, and trainers can offer sessions or set up learning zones.",
+  "workforce": "It needs maths and science tutors, lab facilitators and kit designers; newcomers often start as abacus class assistants or lab helpers.",
+  "workflow": "Work runs from level checks and class batches through lesson plans, practice sheets and progress logs to parent updates and fee records.",
+  "marketplace": "Abacus kits, STEAM lab kits, practice workbooks, class packages, competition coaching and school lab set-up services are bought and sold here.",
+  "workplace": "Classes run in learning centres, school labs and homes, with online practice and live classes for children who learn remotely.",
+  "value_chain": [
+   "Syllabus and level design",
+   "Kit and worksheet sourcing",
+   "Tutor hiring and training",
+   "Classes and lab sessions",
+   "Practice and level tests",
+   "Progress shared with parents"
+  ],
+  "roles": [
+   "Trainee Tutor",
+   "Assistant Tutor",
+   "Tutor",
+   "Senior Tutor",
+   "Centre Lead",
+   "Programme Manager",
+   "Director of STEAM Learning"
+  ],
+  "first_task": {
+   "task": "Build a 20-question mental maths practice sheet for one level, with an answer key.",
+   "condition": "A free spreadsheet and a practice level guide covering adding and taking away within 100.",
+   "standard": "All 20 questions match the level, the answer key is fully correct when checked, and the sheet prints on one page."
+  },
+  "measures": [
+   "learner level progress per term",
+   "class attendance rate",
+   "batch fill rate"
+  ],
+  "rules": "Check local rules on child safeguarding, tutor background checks, toy and kit safety, and centre fire safety.",
+  "checks": [
+   {
+    "q": "Name two records kept for each learner.",
+    "a": "Progress logs and practice sheets."
+   },
+   {
+    "q": "Where do newcomers often start in this sector?",
+    "a": "As abacus class assistants or lab helpers."
+   },
+   {
+    "q": "What makes the practice sheet complete?",
+    "a": "20 level-matched questions, a correct answer key, one printed page."
+   }
+  ]
+ },
+ {
+  "slug": "kids",
+  "name": "Children's play and parenting (Bala Krida, Palana)",
+  "intro": "This sector covers safe games for children, guidance for parents and early childhood programmes. Families can find games, play sessions and parenting support, and early years providers can list their programmes and resources.",
+  "workforce": "It needs early years educators, play leaders, game designers and parent coaches; newcomers often start as play assistants or nursery helpers.",
+  "workflow": "Work runs from age-group planning and safety checks through session plans, attendance and incident logs to parent feedback and booking records.",
+  "marketplace": "Age-appropriate games, play kits, parenting workshops, early years programmes and play session bookings are bought and sold here.",
+  "workplace": "Play happens in nurseries, play centres, parks and homes, with parenting workshops held in person or online.",
+  "value_chain": [
+   "Age-group needs research",
+   "Game and activity design",
+   "Safety review and testing",
+   "Play leader training",
+   "Sessions and workshops",
+   "Families play and learn"
+  ],
+  "roles": [
+   "Trainee Play Assistant",
+   "Play Assistant",
+   "Early Years Educator",
+   "Senior Early Years Educator",
+   "Room Leader",
+   "Centre Manager",
+   "Director of Early Childhood"
+  ],
+  "first_task": {
+   "task": "Design one 30-minute indoor play session for six children aged four to five.",
+   "condition": "A free document editor, a practice list of household play materials and a blank risk checklist.",
+   "standard": "The plan has three timed activities totalling 30 minutes, lists every material, and names at least five hazards with a control for each."
+  },
+  "measures": [
+   "session bookings per week",
+   "parent satisfaction score",
+   "incidents per 100 sessions"
+  ],
+  "rules": "Check local rules on childcare registration, child safeguarding, staff background checks, toy safety and first aid.",
+  "checks": [
+   {
+    "q": "Which log records accidents during play?",
+    "a": "The incident log."
+   },
+   {
+    "q": "What comes right after game and activity design?",
+    "a": "Safety review and testing."
+   },
+   {
+    "q": "How many hazards must the play plan name?",
+    "a": "At least five, each with a control."
+   }
+  ]
+ },
+ {
+  "slug": "careers",
+  "name": "Careers, HR and hybrid teams (Sahakara)",
+  "intro": "This sector covers recruitment and placement, HR letters, policies and pay, and teams where people work alongside AI agents. Employers can find hiring and HR services, job seekers can prepare for work, and HR professionals can offer their skills.",
+  "workforce": "It needs recruiters, HR administrators, payroll staff and team coordinators; newcomers often start as recruitment or HR assistants.",
+  "workflow": "Work runs from job descriptions and applications through interviews, offer letters and employee records to payroll, reviews and exit records.",
+  "marketplace": "Recruitment services, HR policy packs, letter templates, payroll support, interview training and set-up help for mixed human and AI teams.",
+  "workplace": "Most HR work is hybrid, with interviews and induction on site and records, payroll and screening handled digitally.",
+  "value_chain": [
+   "Workforce needs planning",
+   "Job posts and sourcing",
+   "Screening and interviews",
+   "Offer and onboarding",
+   "Pay and performance records",
+   "A settled, working team"
+  ],
+  "roles": [
+   "HR Trainee",
+   "HR Assistant",
+   "Recruiter",
+   "Senior Recruiter",
+   "HR Business Partner",
+   "HR Manager",
+   "Director of People"
+  ],
+  "first_task": {
+   "task": "Write a job description and a five-question interview scorecard for an office assistant role.",
+   "condition": "A free word processor and a practice company profile listing the role's main duties.",
+   "standard": "The description lists at least five duties and five skills, uses no age, gender or religion wording, and each question has a 1 to 5 rating guide."
+  },
+  "measures": [
+   "time to fill a role",
+   "offer acceptance rate",
+   "staff turnover rate"
+  ],
+  "rules": "Check local rules on employment contracts, wages and working hours, fair hiring, work permits and employee data privacy.",
+  "checks": [
+   {
+    "q": "Name two records in the HR workflow.",
+    "a": "Offer letters and employee records."
+   },
+   {
+    "q": "What does 'time to fill' measure?",
+    "a": "How long it takes to hire for an open role."
+   },
+   {
+    "q": "What wording must the practice job description avoid?",
+    "a": "Wording about age, gender or religion."
+   }
+  ]
+ },
+ {
+  "slug": "community",
+  "name": "Girl-child and community programmes (Kanya Kirana)",
+  "intro": "This sector covers scholarships, mentoring circles and health and safety programmes for girl children. Sponsors can fund places, mentors can volunteer, and partners can bring programmes to schools and communities.",
+  "workforce": "It needs programme coordinators, mentors, counsellors and fundraisers; newcomers often start as volunteer mentors or field assistants.",
+  "workflow": "Work runs from applications and consent forms through selection, mentoring logs and attendance to scholarship payments and sponsor reports.",
+  "marketplace": "Sponsors fund scholarships, and schools book mentoring circles and safety workshops, with health awareness sessions led by qualified professionals.",
+  "workplace": "Work happens in schools, community centres and homes, with mentoring calls, applications and reporting done online.",
+  "value_chain": [
+   "Community needs mapping",
+   "Sponsor and funding support",
+   "Applications and selection",
+   "Mentoring and safety sessions",
+   "Tracking each girl's progress",
+   "Girls and families supported"
+  ],
+  "roles": [
+   "Programme Trainee",
+   "Field Assistant",
+   "Programme Officer",
+   "Senior Programme Officer",
+   "Programme Lead",
+   "Programme Manager",
+   "Director of Community Programmes"
+  ],
+  "first_task": {
+   "task": "Draft a simple scholarship application form and a scoring sheet.",
+   "condition": "A free online form builder or word processor and three practice applications.",
+   "standard": "The form asks for parent or guardian consent and only essential data, and the sheet ranks all three applications using at least four stated criteria."
+  },
+  "measures": [
+   "girls supported per term",
+   "mentoring session attendance",
+   "share of funds reaching programmes"
+  ],
+  "rules": "Check local rules on child safeguarding, consent for minors, charity or trust registration, donation receipts and personal data privacy.",
+  "checks": [
+   {
+    "q": "Whose consent does a scholarship form need?",
+    "a": "A parent's or guardian's."
+   },
+   {
+    "q": "Who leads health awareness sessions?",
+    "a": "Qualified professionals."
+   },
+   {
+    "q": "Name one record sponsors receive.",
+    "a": "Sponsor reports."
+   }
+  ]
+ },
+ {
+  "slug": "lifelong",
+  "name": "Skills for the elderly and lifelong learning",
+  "intro": "We are opening this sector with digital skills for seniors, second-career support and learning clubs. People over 60 will be able to join friendly classes, and trainers and community groups can offer sessions as it grows.",
+  "workforce": "It needs patient trainers, club organisers and career coaches; newcomers often start as volunteer digital helpers or club assistants.",
+  "workflow": "Work runs from sign-ups and skill checks through class plans, attendance and practice logs to learner feedback and session records.",
+  "marketplace": "Digital skills classes, one-to-one help sessions, second-career coaching, learning club memberships and large-print guides are bought and sold here.",
+  "workplace": "Classes run in community halls, libraries and care homes, with gentle online sessions and phone support for those at home.",
+  "value_chain": [
+   "Learner needs and interests",
+   "Class and club design",
+   "Trainer preparation and practice",
+   "Small group sessions",
+   "Practice and one-to-one help",
+   "Seniors use new skills"
+  ],
+  "roles": [
+   "Trainee Digital Helper",
+   "Learning Assistant",
+   "Trainer",
+   "Senior Trainer",
+   "Centre Lead",
+   "Programme Manager",
+   "Director of Lifelong Learning"
+  ],
+  "first_task": {
+   "task": "Write a step-by-step guide that helps an older learner make a video call on a smartphone.",
+   "condition": "A free word processor, your own phone for screenshots and a large-print template.",
+   "standard": "The guide has no more than eight steps, one picture per step and text of at least 14 point, and a tester follows it without help."
+  },
+  "measures": [
+   "learners completing a course",
+   "returning learners per month",
+   "class satisfaction score"
+  ],
+  "rules": "Check local rules on safeguarding vulnerable adults, venue accessibility, fire safety and personal data privacy.",
+  "checks": [
+   {
+    "q": "Who is this sector for?",
+    "a": "People over 60."
+   },
+   {
+    "q": "What is the minimum text size in the practice guide?",
+    "a": "14 point."
+   },
+   {
+    "q": "Name one place classes run.",
+    "a": "Community halls, libraries or care homes."
+   }
+  ]
+ },
+ {
+  "slug": "energy",
+  "name": "Energy (renewables and power)",
+  "intro": "This sector covers solar and wind parks, energy audits and efficiency, storage and grid connection, and energy contracts. Buyers can find equipment and services, learners can build energy skills, and installers and consultants can sell their work.",
+  "workforce": "It needs electricians, technicians, energy auditors, engineers and contract analysts; newcomers often start as installation helpers or audit assistants.",
+  "workflow": "Work runs from site surveys and load data through designs, installation records and commissioning checks to meter readings, maintenance logs and billing.",
+  "marketplace": "Solar panels, inverters, batteries, energy audits, installation and maintenance services, and power contract support are bought and sold here.",
+  "workplace": "Work happens on rooftops, plant sites and substations, with design, monitoring and contract work done from offices or remotely.",
+  "value_chain": [
+   "Site and resource survey",
+   "System design and sizing",
+   "Equipment sourcing and delivery",
+   "Installation and commissioning",
+   "Operation and maintenance",
+   "Power reaches the customer"
+  ],
+  "roles": [
+   "Trainee Technician",
+   "Technician",
+   "Energy Engineer",
+   "Senior Energy Engineer",
+   "Project Lead",
+   "Operations Manager",
+   "Director of Energy"
+  ],
+  "first_task": {
+   "task": "Do a simple energy audit of one room and list three ways to cut use.",
+   "condition": "A notebook or free spreadsheet, appliance labels and a practice monthly electricity bill.",
+   "standard": "Every appliance is listed with wattage and daily hours, daily use is totalled in kilowatt-hours, and each idea shows an estimated saving in kilowatt-hours."
+  },
+  "measures": [
+   "energy generated per month",
+   "system uptime",
+   "cost per installed kilowatt"
+  ],
+  "rules": "Check local rules on electrical safety, grid connection approvals, installer licensing, working at height and land or roof permissions.",
+  "checks": [
+   {
+    "q": "What step comes before operation and maintenance?",
+    "a": "Installation and commissioning."
+   },
+   {
+    "q": "What unit is used to total daily energy use?",
+    "a": "Kilowatt-hours."
+   },
+   {
+    "q": "Name two records kept after a system is running.",
+    "a": "Meter readings and maintenance logs."
+   }
+  ]
+ },
+ {
+  "slug": "hydrogen",
+  "name": "Green hydrogen and clean fuels",
+  "intro": "We are opening this sector with electrolysis projects, biofuels and safe fuel storage. Project developers, suppliers and learners will find services, equipment and training here as the sector grows.",
+  "workforce": "It needs process engineers, safety officers, plant operators and technicians; newcomers often start as plant or lab assistants after safety training.",
+  "workflow": "Work runs from feasibility studies and feedstock plans through designs, safety assessments and permits to production logs, storage records and delivery notes.",
+  "marketplace": "Feasibility studies, electrolysers, biofuel feedstock, storage tanks, safety training and engineering services are bought and sold here.",
+  "workplace": "Work happens at plants, labs and storage sites under strict safety controls, with design and planning done in offices.",
+  "value_chain": [
+   "Feedstock and water supply",
+   "Power for production",
+   "Electrolysis or biofuel processing",
+   "Compression and safe storage",
+   "Transport and distribution",
+   "Fuel reaches industry users"
+  ],
+  "roles": [
+   "Trainee Plant Operator",
+   "Plant Operator",
+   "Process Engineer",
+   "Senior Process Engineer",
+   "Plant Lead",
+   "Plant Manager",
+   "Director of Clean Fuels"
+  ],
+  "first_task": {
+   "task": "Draw a simple process flow diagram for a small hydrogen production unit and mark its main hazards.",
+   "condition": "A free diagram tool or pen and paper, and a practice description of the unit's steps.",
+   "standard": "The diagram shows at least five steps in order with inputs and outputs, and marks at least four hazards, each with one control."
+  },
+  "measures": [
+   "output per day",
+   "energy used per kilogram of fuel",
+   "safety incidents per month"
+  ],
+  "rules": "Check local rules on hazardous materials, pressure equipment, fire and explosion safety, environmental permits and fuel transport.",
+  "checks": [
+   {
+    "q": "What must newcomers complete before plant work?",
+    "a": "Safety training."
+   },
+   {
+    "q": "Name two records kept at a fuel plant.",
+    "a": "Production logs and storage records."
+   },
+   {
+    "q": "How many hazards must the practice diagram mark?",
+    "a": "At least four, each with one control."
+   }
+  ]
+ },
+ {
+  "slug": "water",
+  "name": "Water and sanitation",
+  "intro": "We are opening this sector with water treatment, rainwater harvesting and reuse, and sanitation for campuses and towns. Buyers, suppliers and learners will find equipment, services and training here as the sector grows.",
+  "workforce": "It needs plant operators, plumbers, water quality technicians and engineers; newcomers often start as plant helpers or sampling assistants.",
+  "workflow": "Work runs from water source surveys and designs through installation, test results and operator logs to maintenance records and service billing.",
+  "marketplace": "Filters, treatment units, rainwater systems, testing kits, sanitation facilities, and operation and maintenance contracts are bought and sold here.",
+  "workplace": "Work happens at treatment plants, pump houses and campuses, with monitoring and reporting often done from a central control room.",
+  "value_chain": [
+   "Water source assessment",
+   "Collection and storage",
+   "Treatment and testing",
+   "Distribution to users",
+   "Wastewater collection and treatment",
+   "Safe reuse or discharge"
+  ],
+  "roles": [
+   "Trainee Plant Operator",
+   "Plant Operator",
+   "Water Quality Technician",
+   "Senior Water Engineer",
+   "Plant Lead",
+   "Operations Manager",
+   "Director of Water Services"
+  ],
+  "first_task": {
+   "task": "Estimate how much rainwater one roof could collect in a year.",
+   "condition": "A free spreadsheet, a tape measure or practice roof plan, and practice monthly rainfall figures.",
+   "standard": "Roof area, monthly rainfall and a collection factor are shown, the yearly total in litres is correct, and a reviewer can follow each step."
+  },
+  "measures": [
+   "litres treated per day",
+   "water quality test pass rate",
+   "cost per thousand litres"
+  ],
+  "rules": "Check local rules on drinking water quality, wastewater discharge permits, groundwater use and health and safety at plants.",
+  "checks": [
+   {
+    "q": "What happens to wastewater at the end of the chain?",
+    "a": "It is treated for safe reuse or discharge."
+   },
+   {
+    "q": "Name one measure a water business watches.",
+    "a": "Water quality test pass rate."
+   },
+   {
+    "q": "What three inputs go into the rainwater estimate?",
+    "a": "Roof area, monthly rainfall and a collection factor."
+   }
+  ]
+ },
+ {
+  "slug": "circular",
+  "name": "Waste, recycling and circular economy",
+  "intro": "We are opening this sector with waste collection and sorting, recycling plants, and e-waste and battery recovery. Businesses, collectors and recyclers will find services, equipment and buyers for sorted materials here as the sector grows.",
+  "workforce": "It needs collectors, sorters, plant operators and compliance officers; newcomers often start as sorting line or collection assistants.",
+  "workflow": "Work runs from collection routes and weighbridge tickets through sorting logs and processing records to sales of recovered material and disposal records.",
+  "marketplace": "Collection services, sorted plastics, paper and metals, recycled raw materials, balers and shredders, and e-waste recovery are bought and sold here.",
+  "workplace": "Work happens on collection routes, in sorting yards and at recycling plants, with routes, records and sales managed digitally.",
+  "value_chain": [
+   "Waste collected from sources",
+   "Weighing and sorting",
+   "Cleaning and processing",
+   "Recovering clean raw material",
+   "Sale to manufacturers",
+   "Recycled products reach customers"
+  ],
+  "roles": [
+   "Trainee Sorter",
+   "Sorting Operator",
+   "Shift Supervisor",
+   "Senior Shift Supervisor",
+   "Operations Lead",
+   "Plant Manager",
+   "Director of Recycling Operations"
+  ],
+  "first_task": {
+   "task": "Sort and weigh one day's waste from your home or a local shop into five streams.",
+   "condition": "Five bags or boxes, a kitchen scale and a free spreadsheet.",
+   "standard": "Every item is logged by stream with its weight, the stream percentages add up to 100, and two practical ideas to cut waste are listed."
+  },
+  "measures": [
+   "tonnes collected per month",
+   "share of material recovered",
+   "cost per tonne processed"
+  ],
+  "rules": "Check local rules on waste handling licences, hazardous and e-waste handling, battery storage, worker safety and pollution control.",
+  "checks": [
+   {
+    "q": "What record shows how much waste arrived?",
+    "a": "The weighbridge ticket."
+   },
+   {
+    "q": "Who buys recovered material?",
+    "a": "Manufacturers."
+   },
+   {
+    "q": "What must the five stream percentages add up to?",
+    "a": "100."
+   }
+  ]
+ },
+ {
+  "slug": "climate",
+  "name": "Climate and carbon markets",
+  "intro": "We are opening this sector with carbon accounting, carbon credit projects and climate reporting. Organisations, project developers and learners will find services and training here as the sector grows.",
+  "workforce": "It needs carbon accountants, data analysts, project developers and report writers; newcomers often start by collecting and checking emissions data.",
+  "workflow": "Work runs from activity data such as fuel and electricity bills through emission calculations and project records to reviewed reports and credit registers.",
+  "marketplace": "Carbon footprint assessments, reporting support, carbon credit project design, training and data collection services are bought and sold here.",
+  "workplace": "Most work is digital and desk based, with site visits to measure projects and gather data.",
+  "value_chain": [
+   "Activity data collection",
+   "Emission factor selection",
+   "Calculating the carbon footprint",
+   "Reduction or project plan",
+   "Independent review of results",
+   "Report shared with stakeholders"
+  ],
+  "roles": [
+   "Sustainability Trainee",
+   "Sustainability Assistant",
+   "Carbon Analyst",
+   "Senior Carbon Analyst",
+   "Sustainability Lead",
+   "Sustainability Manager",
+   "Director of Sustainability"
+  ],
+  "first_task": {
+   "task": "Work out a small office's monthly carbon footprint from electricity and fuel use.",
+   "condition": "A free spreadsheet, three months of practice bills and a supplied table of practice emission factors.",
+   "standard": "Each source shows quantity, unit and factor, monthly totals are in kilograms of carbon dioxide equivalent, and the formulas give the same totals when rechecked."
+  },
+  "measures": [
+   "emissions per unit of output",
+   "share of data from actual records",
+   "change in emissions against last year"
+  ],
+  "rules": "Check local rules on emissions reporting, carbon credit registration and green marketing claims; licensed professionals advise on any carbon trading or investment decision.",
+  "checks": [
+   {
+    "q": "What data starts a carbon footprint?",
+    "a": "Activity data such as fuel and electricity bills."
+   },
+   {
+    "q": "What step comes after calculating the footprint?",
+    "a": "A reduction or project plan."
+   },
+   {
+    "q": "Who advises on carbon trading decisions?",
+    "a": "Licensed professionals."
+   }
+  ]
+ },
+ {
+  "slug": "agri",
+  "name": "Agriculture and agri-tech",
+  "intro": "We are opening this sector with smart farming, farmer training, and post-harvest and cold chain services. Farmers, buyers and suppliers will find tools, training and services here as the sector grows.",
+  "workforce": "It needs farmers, field officers, agronomists, technicians and cold store staff; newcomers often start as farm hands or field data assistants.",
+  "workflow": "Work runs from soil tests and crop plans through input records and field logs to harvest weights, storage temperatures and sales records.",
+  "marketplace": "Seeds, tools, sensors, irrigation kits, farmer training, cold storage space and post-harvest handling services are bought and sold here.",
+  "workplace": "Work happens in fields, packhouses and cold stores, with weather, crop and sales data tracked on phones.",
+  "value_chain": [
+   "Soil and seed preparation",
+   "Planting and crop care",
+   "Harvest and grading",
+   "Cold storage and packing",
+   "Transport to market",
+   "Food reaches the buyer"
+  ],
+  "roles": [
+   "Farm Trainee",
+   "Farm Assistant",
+   "Field Officer",
+   "Senior Agronomist",
+   "Packhouse Lead",
+   "Farm Manager",
+   "Director of Agriculture"
+  ],
+  "first_task": {
+   "task": "Make a one-season crop calendar for one vegetable on a small plot.",
+   "condition": "A free spreadsheet, a practice plot size, a practice crop guide and a practice weather table.",
+   "standard": "Sowing, watering, feeding, pest checks and harvest are each dated by week, and the season length matches the crop guide."
+  },
+  "measures": [
+   "yield per acre",
+   "post-harvest loss rate",
+   "cost per kilogram produced"
+  ],
+  "rules": "Check local rules on pesticide use, seed quality, food safety, land use and cold storage hygiene.",
+  "checks": [
+   {
+    "q": "Name a record kept during storage.",
+    "a": "Storage temperatures."
+   },
+   {
+    "q": "What does post-harvest loss rate show?",
+    "a": "How much produce is lost after harvest."
+   },
+   {
+    "q": "Which five tasks go on the crop calendar?",
+    "a": "Sowing, watering, feeding, pest checks and harvest."
+   }
+  ]
+ },
+ {
+  "slug": "land",
+  "name": "Land, real estate and architecture",
+  "intro": "This sector covers land search and approvals, industrial and education parks, and architecture and design with partner architects. Buyers can find land and design services, learners can study the basics, and professionals can offer surveys and design work.",
+  "workforce": "It needs surveyors, planners, architects, draughtspeople and property advisers; newcomers often start as survey or drafting assistants.",
+  "workflow": "Work runs from land searches and title checks through surveys, site plans and approval files to designs, sale or lease agreements and handover records.",
+  "marketplace": "Land and plots, site surveys, feasibility studies, approval support, master plans and architectural design services are bought and sold here.",
+  "workplace": "Work mixes site visits and surveys with office and remote design work, plus meetings with landowners and planning offices.",
+  "value_chain": [
+   "Land search and shortlisting",
+   "Title and survey checks",
+   "Feasibility and master plan",
+   "Approvals and permits",
+   "Architectural and building design",
+   "Handover to owner or tenant"
+  ],
+  "roles": [
+   "Trainee Draughtsperson",
+   "Survey Assistant",
+   "Planner",
+   "Senior Architect",
+   "Design Lead",
+   "Projects Manager",
+   "Director of Real Estate and Design"
+  ],
+  "first_task": {
+   "task": "Prepare a one-page site checklist for a practice plot.",
+   "condition": "A free online map, a practice plot description and a blank checklist.",
+   "standard": "The checklist records area, road access, nearby utilities and five site risks, each with a note from the map or description, on one page."
+  },
+  "measures": [
+   "days from search to approval",
+   "cost per square metre",
+   "share of projects on schedule"
+  ],
+  "rules": "Check local rules on land titles, zoning and land use, building and planning permits, and environmental clearances; licensed lawyers and architects advise on each deal.",
+  "checks": [
+   {
+    "q": "What check comes right after land search?",
+    "a": "Title and survey checks."
+   },
+   {
+    "q": "Who advises on each land deal?",
+    "a": "Licensed lawyers and architects."
+   },
+   {
+    "q": "How many site risks does the practice checklist record?",
+    "a": "Five."
+   }
+  ]
+ },
+ {
+  "slug": "build",
+  "name": "Construction and project delivery",
+  "intro": "This sector covers contractors and turnkey project delivery, site health and safety, and project management. Clients can find builders and project managers, learners can study site safety and planning, and contractors can find work.",
+  "workforce": "It needs site engineers, supervisors, skilled trades, safety officers and planners; newcomers often start as site helpers or junior site engineers.",
+  "workflow": "Work runs from drawings and bills of quantities through schedules, daily site reports and safety checks to progress bills, snag lists and handover.",
+  "marketplace": "Construction contracts, building materials, equipment hire, safety training, site audits and project management services are bought and sold here.",
+  "workplace": "Work happens on site in all weathers, with planning, cost control and reporting done in site offices and online.",
+  "value_chain": [
+   "Design and drawings",
+   "Costing and tendering",
+   "Materials and labour planning",
+   "Construction on site",
+   "Quality and safety checks",
+   "Handover to the client"
+  ],
+  "roles": [
+   "Trainee Site Engineer",
+   "Junior Site Engineer",
+   "Site Engineer",
+   "Senior Site Engineer",
+   "Project Lead",
+   "Project Manager",
+   "Director of Projects"
+  ],
+  "first_task": {
+   "task": "Make a two-week schedule for building a small garden wall.",
+   "condition": "A free spreadsheet and a practice list of 10 tasks with durations.",
+   "standard": "All 10 tasks appear in a sensible order with start and end dates, dependent tasks do not overlap, and the finish date is shown."
+  },
+  "measures": [
+   "schedule variance",
+   "cost against budget",
+   "safety incidents per month"
+  ],
+  "rules": "Check local rules on building permits, site health and safety, worker welfare, contractor registration and environmental controls.",
+  "checks": [
+   {
+    "q": "What list records defects before handover?",
+    "a": "The snag list."
+   },
+   {
+    "q": "Name one measure a builder watches.",
+    "a": "Cost against budget."
+   },
+   {
+    "q": "What must not happen between dependent tasks in the schedule?",
+    "a": "They must not overlap."
+   }
+  ]
+ },
+ {
+  "slug": "smartcity",
+  "name": "Smart city and building automation",
+  "intro": "This sector covers building management systems, smart meters and utilities, and smart campuses. Building owners can find systems and services, learners can build automation skills, and installers can sell set-up and support.",
+  "workforce": "It needs controls technicians, electricians, network technicians and data analysts; newcomers often start as installation or monitoring assistants.",
+  "workflow": "Work runs from site surveys and device lists through wiring, set-up and testing records to alarm logs, meter data and maintenance tickets.",
+  "marketplace": "Sensors, controllers, smart meters, building management software, installation services and maintenance contracts are bought and sold here.",
+  "workplace": "Installation is on site in plant rooms and ceilings, while monitoring and support run from control rooms or remotely.",
+  "value_chain": [
+   "Site survey and needs",
+   "System design and planning",
+   "Device and software sourcing",
+   "Installation and testing",
+   "Monitoring and maintenance",
+   "Efficient building for users"
+  ],
+  "roles": [
+   "Trainee Controls Technician",
+   "Controls Technician",
+   "Building Systems Engineer",
+   "Senior Building Systems Engineer",
+   "Systems Lead",
+   "Facilities Technology Manager",
+   "Director of Smart Buildings"
+  ],
+  "first_task": {
+   "task": "Review a month of practice meter data and spot unusual use.",
+   "condition": "A free spreadsheet and a practice file of hourly electricity readings for one building.",
+   "standard": "A daily total chart is made, at least three unusual readings are flagged with date and time, and each has a likely cause noted."
+  },
+  "measures": [
+   "energy use per square metre",
+   "alarms resolved on time",
+   "system uptime"
+  ],
+  "rules": "Check local rules on electrical safety, fire alarm systems, building codes, metering approvals and privacy for sensor and camera data.",
+  "checks": [
+   {
+    "q": "Name two records a building system produces.",
+    "a": "Alarm logs and meter data."
+   },
+   {
+    "q": "Where does monitoring usually happen?",
+    "a": "In control rooms or remotely."
+   },
+   {
+    "q": "How many unusual readings must the practice task flag?",
+    "a": "At least three."
+   }
+  ]
+ },
+ {
+  "slug": "logistics",
+  "name": "Logistics, supply chain and ports",
+  "intro": "This sector covers port and logistics land, warehousing, freight and customs, and purchasing. Businesses can find storage, freight and buying services, learners can build supply chain skills, and providers can sell their services.",
+  "workforce": "It needs warehouse staff, freight forwarders, customs brokers, buyers and planners; newcomers often start as warehouse or shipping assistants.",
+  "workflow": "Work runs from purchase orders and supplier quotes through goods received notes, stock records and shipping documents to delivery notes and invoices.",
+  "marketplace": "Warehouse space, freight bookings, customs clearance, packaging, supplier sourcing and logistics land are bought and sold here.",
+  "workplace": "Work happens in warehouses, ports and yards, with bookings, tracking and purchasing handled at desks and online.",
+  "value_chain": [
+   "Supplier sourcing and buying",
+   "Inbound freight and customs",
+   "Warehousing and stock",
+   "Picking and packing",
+   "Outbound transport to customers",
+   "Delivery and proof of receipt"
+  ],
+  "roles": [
+   "Logistics Trainee",
+   "Warehouse Assistant",
+   "Logistics Coordinator",
+   "Senior Logistics Coordinator",
+   "Operations Lead",
+   "Logistics Manager",
+   "Director of Supply Chain"
+  ],
+  "first_task": {
+   "task": "Set up a simple stock register and reorder list for a small shop.",
+   "condition": "A free spreadsheet and a practice list of 20 items with stock, weekly sales and supplier lead times.",
+   "standard": "All 20 items are listed, a reorder point is worked out for each with one formula, and every item below its reorder point is flagged."
+  },
+  "measures": [
+   "on-time delivery rate",
+   "stock accuracy",
+   "cost per order shipped"
+  ],
+  "rules": "Check local rules on customs and import duties, dangerous goods, warehouse fire safety, vehicle and driver licensing and trade documents.",
+  "checks": [
+   {
+    "q": "Which document confirms goods have arrived at the warehouse?",
+    "a": "The goods received note."
+   },
+   {
+    "q": "What does on-time delivery rate show?",
+    "a": "The share of orders delivered when promised."
+   },
+   {
+    "q": "When is an item flagged in the practice stock register?",
+    "a": "When its stock falls below its reorder point."
+   }
+  ]
+ },
+ {
+  "slug": "emobility",
+  "name": "Electric mobility and charging",
+  "intro": "Electric mobility and charging covers electric vehicle fleets, charging points and battery care. We are opening this sector with courses, services and solutions for charging networks, fleet operations and battery service, so learners can build skills and sellers can list their offers.",
+  "workforce": "It needs electricians, fleet coordinators and battery technicians; newcomers often start with electrical safety basics and charger site checks.",
+  "workflow": "Work runs from site survey and installation to charging sessions, fleet schedules, battery health logs, maintenance tickets and usage billing.",
+  "marketplace": "Buyers look for charger installation, fleet planning, battery checks, maintenance contracts and training for technicians and fleet staff.",
+  "workplace": "Work happens on site at depots, car parks and workshops, with monitoring, scheduling and reporting done digitally.",
+  "value_chain": [
+   "Plan routes and charging needs",
+   "Survey and prepare sites",
+   "Install and commission chargers",
+   "Run fleets and charging sessions",
+   "Service and test batteries",
+   "Serve drivers and fleet owners"
+  ],
+  "roles": [
+   "EV service trainee",
+   "Charging technician",
+   "Fleet coordinator",
+   "Senior battery technician",
+   "Charging site supervisor",
+   "E-mobility operations manager",
+   "Director of electric mobility"
+  ],
+  "first_task": {
+   "task": "Plan a one-week charging schedule for a practice fleet of five delivery vans.",
+   "condition": "A free spreadsheet, a practice list of van routes and daily distances, and a set of practice charger time slots.",
+   "standard": "Every van has enough planned charge for each day's route, no charger slot is double-booked, and the plan fits on one page."
+  },
+  "measures": [
+   "charger uptime",
+   "cost per kilometre",
+   "vehicle availability rate"
+  ],
+  "rules": "Check local rules on electrical installation permits, vehicle and battery safety, used battery handling and the use of parking spaces.",
+  "checks": [
+   {
+    "q": "What are the three programmes in this sector?",
+    "a": "Charging networks, EV fleets and battery service."
+   },
+   {
+    "q": "Name one record kept in this sector.",
+    "a": "Battery health logs, charging sessions or maintenance tickets."
+   },
+   {
+    "q": "Where does most of the work happen?",
+    "a": "On site at depots, car parks and workshops."
+   }
+  ]
+ },
+ {
+  "slug": "telecom",
+  "name": "Telecom and connectivity",
+  "intro": "Telecom and connectivity covers networks for campuses, business parks and towns. We are opening this sector with courses, services and solutions for campus networks, rural connectivity and data centres, so buyers can plan coverage and learners can build practical skills.",
+  "workforce": "It needs network technicians, field engineers and support staff; newcomers often start with cabling, basic networking and site survey practice.",
+  "workflow": "Work runs from coverage survey and network design to installation, user accounts, fault tickets, uptime reports and service billing.",
+  "marketplace": "Buyers look for site surveys, network installation, Wi-Fi upgrades, data centre services, support contracts and technician training.",
+  "workplace": "Work mixes on-site cabling and installs at campuses and towns with remote monitoring and support from a network desk.",
+  "value_chain": [
+   "Survey users and coverage needs",
+   "Design the network",
+   "Install cables and equipment",
+   "Test and switch on service",
+   "Monitor and fix faults",
+   "Connect campuses, parks and homes"
+  ],
+  "roles": [
+   "Network trainee",
+   "Field technician",
+   "Network engineer",
+   "Senior network engineer",
+   "Network operations lead",
+   "Connectivity projects manager",
+   "Director of telecom and connectivity"
+  ],
+  "first_task": {
+   "task": "Map Wi-Fi signal strength in your home or a local shop and suggest where to place one extra access point.",
+   "condition": "A free signal-strength app on a phone, a hand-drawn floor plan and a free spreadsheet.",
+   "standard": "At least ten points are measured and marked on the plan, weak spots are highlighted, and the suggested position is explained in three sentences or fewer."
+  },
+  "measures": [
+   "network uptime",
+   "average time to fix a fault",
+   "cost per connected user"
+  ],
+  "rules": "Check local rules on spectrum and equipment approval, permission to work on poles, roofs and roads, safety at height, and data privacy.",
+  "checks": [
+   {
+    "q": "Name the three programmes in this sector.",
+    "a": "Campus networks, rural connectivity and data centres."
+   },
+   {
+    "q": "What is the first step in the value chain?",
+    "a": "Survey users and coverage needs."
+   },
+   {
+    "q": "Name one measure a small network business watches.",
+    "a": "Network uptime, time to fix a fault or cost per connected user."
+   }
+  ]
+ },
+ {
+  "slug": "aerospace",
+  "name": "Drones, aerospace and space services",
+  "intro": "Drones, aerospace and space services covers drone surveys, satellite data and aerospace services. We are opening this sector with courses and services in drone surveys and inspection, satellite data services and aerospace training, for learners, survey buyers and service providers.",
+  "workforce": "It needs drone pilots, mapping analysts and maintenance technicians; newcomers often start with flight safety basics and simple map work.",
+  "workflow": "Work runs from client brief and flight plan to permissions, flight logs, image capture, processed maps, inspection reports and invoices.",
+  "marketplace": "Buyers look for roof and site inspections, land and crop surveys, satellite map reports, data processing and pilot or analyst training.",
+  "workplace": "Flights happen outdoors on site, while planning, image processing and satellite data work happen at a desk or remotely.",
+  "value_chain": [
+   "Agree the client brief",
+   "Plan flights or data sources",
+   "Capture images and readings",
+   "Process maps and models",
+   "Write findings and reports",
+   "Deliver insights to the client"
+  ],
+  "roles": [
+   "Drone operations trainee",
+   "Drone pilot",
+   "Mapping and data analyst",
+   "Senior survey specialist",
+   "Flight operations lead",
+   "Aerospace services manager",
+   "Director of aerospace and space services"
+  ],
+  "first_task": {
+   "task": "Write a one-page flight plan and safety checklist for a practice roof inspection of a local building, without flying.",
+   "condition": "Free online maps or satellite views, a checklist template and practice weather details.",
+   "standard": "The plan marks take-off point, flight area and hazards, the checklist has at least ten items, and a reviewer can follow it without questions."
+  },
+  "measures": [
+   "jobs completed on schedule",
+   "flight hours per job",
+   "reports needing rework"
+  ],
+  "rules": "Check local rules on drone registration and pilot permits, no-fly zones, privacy when filming people and property, and data handling.",
+  "checks": [
+   {
+    "q": "Name one record kept on a drone job.",
+    "a": "Flight logs, inspection reports or processed maps."
+   },
+   {
+    "q": "Where does image processing usually happen?",
+    "a": "At a desk or remotely."
+   },
+   {
+    "q": "What should a first flight plan mark?",
+    "a": "Take-off point, flight area and hazards."
+   }
+  ]
+ },
+ {
+  "slug": "industry",
+  "name": "Industry 4.0 and 5.0 consulting",
+  "intro": "Industry 4.0 and 5.0 consulting helps factories plan digital upgrades, automation and people-centred ways of working. Here you can book digital factory roadmaps and automation audits, consult our expert panel, take training, or offer your own consulting services.",
+  "workforce": "It needs process engineers, automation specialists and change coaches; newcomers often start by mapping processes and collecting shop-floor data.",
+  "workflow": "Work runs from site visits and process maps to audit checklists, gap reports, roadmap plans, pilot results and progress reviews.",
+  "marketplace": "Buyers look for factory readiness audits, automation and robotics reviews, digital roadmaps, expert sessions and team training.",
+  "workplace": "Audits happen on the factory floor, while analysis, roadmaps and expert sessions run online or in hybrid workshops.",
+  "value_chain": [
+   "Understand the factory's goals",
+   "Visit and map processes",
+   "Audit machines, data and skills",
+   "Build a phased roadmap",
+   "Pilot and train the team",
+   "Track gains with the client"
+  ],
+  "roles": [
+   "Consulting trainee",
+   "Analyst",
+   "Consultant",
+   "Senior consultant",
+   "Engagement lead",
+   "Practice manager",
+   "Director of industry consulting"
+  ],
+  "first_task": {
+   "task": "Map one simple process at home or at a local business, such as making tea, and mark steps that could be automated.",
+   "condition": "Pen and paper or a free diagram tool, a phone stopwatch and a free spreadsheet.",
+   "standard": "Every step is shown with a timed duration, waiting time is marked, and at least two automation ideas are listed with a reason each."
+  },
+  "measures": [
+   "machine uptime",
+   "cost per unit",
+   "share of products right first time"
+  ],
+  "rules": "Check local rules on machine safety, workplace health and safety, consulting staff before changes, and data privacy when collecting shop-floor data.",
+  "checks": [
+   {
+    "q": "What are the three programmes in this sector?",
+    "a": "Digital factory roadmaps, automation and robotics audits, and expert panel and training."
+   },
+   {
+    "q": "Where do audits happen?",
+    "a": "On the factory floor."
+   },
+   {
+    "q": "What does a newcomer often start with?",
+    "a": "Mapping processes and collecting shop-floor data."
+   }
+  ]
+ },
+ {
+  "slug": "quality",
+  "name": "Quality, testing and certification",
+  "intro": "Quality, testing and certification covers metrology, homologation, research and development, labs, field testing and certification support. Buyers can book tests and lab services, learners can build measurement skills, and labs and testers can offer their services here.",
+  "workforce": "It needs lab technicians, test engineers and quality inspectors; newcomers often start with careful measurement, record keeping and calibration basics.",
+  "workflow": "Work runs from test requests and sample receipt to test plans, calibration records, raw readings, test reports and submission files.",
+  "marketplace": "Buyers look for calibration, lab tests, homologation support, field trials, research and development projects and quality training.",
+  "workplace": "Work happens in labs and on test sites, with planning, reporting and document reviews often done digitally.",
+  "value_chain": [
+   "Receive the test request",
+   "Plan tests and standards",
+   "Prepare samples and equipment",
+   "Run lab and field tests",
+   "Analyse results and report",
+   "Support the client's submission"
+  ],
+  "roles": [
+   "Quality trainee",
+   "Lab technician",
+   "Test engineer",
+   "Senior test engineer",
+   "Lab supervisor",
+   "Quality and testing manager",
+   "Director of quality and testing"
+  ],
+  "first_task": {
+   "task": "Measure ten similar household items, such as pencils or coins, and record and summarise the variation.",
+   "condition": "A ruler or kitchen scale, a free spreadsheet and a simple measurement record template.",
+   "standard": "All ten readings are recorded with units, the average and range are correct, and any reading outside a set tolerance is flagged."
+  },
+  "measures": [
+   "reports delivered on time",
+   "retest rate",
+   "share of equipment in calibration"
+  ],
+  "rules": "Check local rules on lab accreditation, product and vehicle approval, measurement standards, and safe handling of samples and chemicals.",
+  "checks": [
+   {
+    "q": "Name one record kept in testing work.",
+    "a": "Calibration records, raw readings or test reports."
+   },
+   {
+    "q": "Where does testing work happen?",
+    "a": "In labs and on test sites."
+   },
+   {
+    "q": "What makes a measurement record complete?",
+    "a": "Every reading is recorded with its units."
+   }
+  ]
+ },
+ {
+  "slug": "ai",
+  "name": "AI and software (Manav AI)",
+  "intro": "AI and software covers our assistant, its family of apps, and data and analytics work. You can use and buy apps, learn app building and data skills, commission AI agents for your business, or offer your own software services here.",
+  "workforce": "It needs developers, data analysts, testers and product people; newcomers often start with spreadsheets, simple scripts and clear problem descriptions.",
+  "workflow": "Work runs from user requests and requirements to design files, code, test cases, release notes, usage data and support tickets.",
+  "marketplace": "Buyers look for ready-made apps, custom app builds, AI agent set-ups, data dashboards, analytics projects and software training.",
+  "workplace": "Work is mostly digital and remote or hybrid, with on-site workshops when teams set up apps with a client.",
+  "value_chain": [
+   "Understand the user's problem",
+   "Write clear requirements",
+   "Design and build the app",
+   "Test with real users",
+   "Release and support",
+   "Improve from usage data"
+  ],
+  "roles": [
+   "Software trainee",
+   "Junior developer",
+   "Developer or data analyst",
+   "Senior developer",
+   "Tech lead",
+   "Product and engineering manager",
+   "Director of AI and software"
+  ],
+  "first_task": {
+   "task": "Turn a messy practice sales list into a clean table and a simple chart that answers one business question.",
+   "condition": "A free spreadsheet tool and a practice data file of about one hundred rows.",
+   "standard": "Duplicates and blanks are removed, totals match the source, and the chart has a title, labelled axes and a one-line answer."
+  },
+  "measures": [
+   "active users",
+   "support tickets resolved on time",
+   "defects found by users after release"
+  ],
+  "rules": "Check local rules on data privacy and consent, consumer protection, software licensing and the responsible use of automated decisions.",
+  "checks": [
+   {
+    "q": "What are the three programmes in this sector?",
+    "a": "App development, AI agents, and data and analytics."
+   },
+   {
+    "q": "Name one record kept in software work.",
+    "a": "Requirements, test cases, release notes or support tickets."
+   },
+   {
+    "q": "How does most work in this sector happen?",
+    "a": "Digitally, remote or hybrid."
+   }
+  ]
+ },
+ {
+  "slug": "cyber",
+  "name": "Cybersecurity and digital vault (Kosha)",
+  "intro": "Cybersecurity and digital vault covers passwords, identity and keeping data safe. Organisations can get help with identity and password set-up, security monitoring and privacy, learners can build security basics, and specialists can offer their services here.",
+  "workforce": "It needs security analysts, identity administrators and privacy officers; newcomers often start with password hygiene, access reviews and reading logs.",
+  "workflow": "Work runs from asset lists and access requests to user accounts, security alerts, incident logs, privacy records and review reports.",
+  "marketplace": "Buyers look for password and identity set-ups, security health checks, monitoring services, privacy reviews and staff awareness training.",
+  "workplace": "Work is mostly digital and can be remote, with on-site visits for device checks, audits and staff training.",
+  "value_chain": [
+   "List people, devices and data",
+   "Set up identity and access",
+   "Protect passwords and secrets",
+   "Monitor alerts and threats",
+   "Respond and recover",
+   "Keep customers' data safe"
+  ],
+  "roles": [
+   "Security trainee",
+   "Security support analyst",
+   "Security analyst",
+   "Senior security analyst",
+   "Security operations lead",
+   "Information security manager",
+   "Director of cybersecurity"
+  ],
+  "first_task": {
+   "task": "Run a simple access review for a practice small business with ten staff and five shared accounts.",
+   "condition": "A free spreadsheet and a practice list of staff, roles, accounts and last sign-in dates.",
+   "standard": "Every account has a named owner, leavers and unused accounts are flagged, and each finding has a clear next step."
+  },
+  "measures": [
+   "accounts using two-step sign-in",
+   "time to respond to an alert",
+   "open access issues"
+  ],
+  "rules": "Check local rules on data protection and privacy, breach reporting, record keeping, and consent for monitoring staff devices.",
+  "checks": [
+   {
+    "q": "What are the three programmes in this sector?",
+    "a": "Identity and passwords, security operations, and privacy and data protection."
+   },
+   {
+    "q": "What does a good access review show for every account?",
+    "a": "A named owner."
+   },
+   {
+    "q": "Name one record kept in security work.",
+    "a": "Security alerts, incident logs or privacy records."
+   }
+  ]
+ },
+ {
+  "slug": "meet",
+  "name": "Meetings and collaboration (Manav Meet)",
+  "intro": "Meetings and collaboration covers our own video meetings, meeting notes and insights, and event streaming. Teams can run and record meetings, organisers can stream events, learners can build hosting skills, and event providers can offer their services here.",
+  "workforce": "It needs meeting hosts, event producers and support staff; newcomers often start by running practice calls with clear agendas and notes.",
+  "workflow": "Work runs from bookings and invite lists to agendas, attendance records, recordings, meeting notes, action lists and follow-up reports.",
+  "marketplace": "Buyers look for meeting plans, hosted webinars, event streaming, note-taking support, room set-up and host training.",
+  "workplace": "Work is mostly digital and remote, with hybrid rooms and on-site crews for streamed events.",
+  "value_chain": [
+   "Plan the meeting or event",
+   "Invite and prepare people",
+   "Set up rooms and streams",
+   "Host and record",
+   "Share notes and actions",
+   "Follow up with attendees"
+  ],
+  "roles": [
+   "Meetings trainee",
+   "Meeting host",
+   "Event producer",
+   "Senior event producer",
+   "Collaboration team lead",
+   "Meetings and events manager",
+   "Director of meetings and collaboration"
+  ],
+  "first_task": {
+   "task": "Plan and host a 20-minute practice online meeting with two friends, then share notes and actions.",
+   "condition": "Any free video call tool, a one-page agenda template and a shared document.",
+   "standard": "The meeting starts and ends on time, every agenda item is covered, and notes listing each action with an owner and date are shared within one hour."
+  },
+  "measures": [
+   "meetings starting on time",
+   "attendance rate",
+   "actions completed by their due date"
+  ],
+  "rules": "Check local rules on consent for recording, data privacy, how long recordings are kept, and accessibility for public events.",
+  "checks": [
+   {
+    "q": "What are the three programmes in this sector?",
+    "a": "Video meetings, meeting notes and insights, and event streaming."
+   },
+   {
+    "q": "What should every action in meeting notes have?",
+    "a": "An owner and a date."
+   },
+   {
+    "q": "Name one record kept in this sector.",
+    "a": "Attendance records, recordings, meeting notes or action lists."
+   }
+  ]
+ },
+ {
+  "slug": "factory",
+  "name": "Smart manufacturing (own factories)",
+  "intro": "Smart manufacturing covers making our own products in smart factories. We are opening this sector with courses, services and solutions in assembly lines, maintenance and production planning, so learners can build shop-floor skills and suppliers can offer parts and services.",
+  "workforce": "It needs assembly operators, maintenance technicians and production planners; newcomers often start on the line with safety and standard work training.",
+  "workflow": "Work runs from orders and production plans to bills of materials, work orders, machine logs, quality checks and dispatch notes.",
+  "marketplace": "Buyers and suppliers trade parts, materials, spare parts, maintenance contracts, line set-up services and shop-floor training.",
+  "workplace": "Work happens on site in factories, with planning and machine monitoring increasingly done on screens.",
+  "value_chain": [
+   "Source parts and materials",
+   "Plan the production schedule",
+   "Assemble on the line",
+   "Check quality at each stage",
+   "Maintain machines and tools",
+   "Dispatch finished products"
+  ],
+  "roles": [
+   "Production trainee",
+   "Assembly operator",
+   "Maintenance technician",
+   "Senior production planner",
+   "Shift supervisor",
+   "Plant manager",
+   "Director of manufacturing"
+  ],
+  "first_task": {
+   "task": "Plan one week of production for three practice products on a single line with limited hours.",
+   "condition": "A free spreadsheet, practice orders, available line hours and changeover times.",
+   "standard": "Every order is scheduled by its due date or flagged, total hours stay within the limit, and changeover time is counted."
+  },
+  "measures": [
+   "cost per unit",
+   "on-time delivery rate",
+   "machine downtime hours"
+  ],
+  "rules": "Check local rules on factory licences, machine and worker safety, environmental permits and waste handling.",
+  "checks": [
+   {
+    "q": "What are the three programmes in this sector?",
+    "a": "Assembly lines, maintenance and production planning."
+   },
+   {
+    "q": "Name one record kept in a factory.",
+    "a": "Work orders, machine logs, quality checks or dispatch notes."
+   },
+   {
+    "q": "Where do newcomers often start?",
+    "a": "On the line, with safety and standard work training."
+   }
+  ]
+ },
+ {
+  "slug": "trade",
+  "name": "Sales and commerce (Phala Vanijya, Vyapara Setu)",
+  "intro": "Sales and commerce covers outcome-driven selling, our business chat and commerce app, and channel partners. Sellers can list offers and manage leads, buyers can reach suppliers, learners can build sales skills, and partners can join our channel network.",
+  "workforce": "It needs sales associates, account managers and partner coordinators; newcomers often start by qualifying leads and following up clearly.",
+  "workflow": "Work runs from leads and enquiries to chat conversations, quotes, orders, invoices, partner records and after-sales follow-ups.",
+  "marketplace": "Buyers and sellers trade products and services, plus sales training, lead handling support and partner programmes for reaching new customers.",
+  "workplace": "Work is hybrid, with chat and online selling done digitally and customer visits or partner meetings held in person.",
+  "value_chain": [
+   "Find and qualify leads",
+   "Understand the buyer's need",
+   "Share a clear quote",
+   "Close the order",
+   "Deliver through partners",
+   "Follow up after the sale"
+  ],
+  "roles": [
+   "Sales trainee",
+   "Sales associate",
+   "Sales executive",
+   "Senior account manager",
+   "Sales team lead",
+   "Sales and partnerships manager",
+   "Director of sales and commerce"
+  ],
+  "first_task": {
+   "task": "Build a simple lead tracker for a local shop and write three polite follow-up messages.",
+   "condition": "A free spreadsheet, a practice list of twenty enquiries and a message template.",
+   "standard": "Each lead has a status, next step and date, duplicates are removed, and each message is under 60 words and names the buyer's need."
+  },
+  "measures": [
+   "lead-to-order rate",
+   "average order value",
+   "repeat customer rate"
+  ],
+  "rules": "Check local rules on consumer protection, consent for business messaging, invoicing and tax registration, and data privacy.",
+  "checks": [
+   {
+    "q": "What are the three programmes in this sector?",
+    "a": "Outcome-driven sales, the business chat and commerce app, and channel partners."
+   },
+   {
+    "q": "What is the first step in the value chain?",
+    "a": "Find and qualify leads."
+   },
+   {
+    "q": "What should each lead in a tracker have?",
+    "a": "A status, a next step and a date."
+   }
+  ]
+ },
+ {
+  "slug": "shop",
+  "name": "Marketplace and e-commerce",
+  "intro": "Marketplace and e-commerce covers our own marketplace for books, courses and products. Buyers can browse and order, sellers can get onboarded and list their catalogue, and learners can build skills in listings, pricing and order handling.",
+  "workforce": "It needs catalogue executives, seller support staff and order coordinators; newcomers often start with product listings and customer queries.",
+  "workflow": "Work runs from seller onboarding and catalogue listings to price lists, orders, payments, delivery tracking, returns and seller payouts.",
+  "marketplace": "Buyers and sellers trade books, courses, learning kits and products, plus listing, product photography and delivery services.",
+  "workplace": "Work is mostly digital, with packing, delivery and seller visits done on site.",
+  "value_chain": [
+   "Onboard and verify sellers",
+   "List products and prices",
+   "Take orders and payments",
+   "Pack and dispatch",
+   "Deliver and handle returns",
+   "Serve and keep customers"
+  ],
+  "roles": [
+   "E-commerce trainee",
+   "Catalogue executive",
+   "Marketplace executive",
+   "Senior category specialist",
+   "Marketplace team lead",
+   "E-commerce manager",
+   "Director of marketplace and e-commerce"
+  ],
+  "first_task": {
+   "task": "Write five clear product listings for practice items, such as books or learning kits, with a simple price sheet.",
+   "condition": "A free spreadsheet, practice product details and a listing template with title, description and key facts.",
+   "standard": "Each listing has a title under 80 characters, at least three accurate key facts, a category, and a price that matches the sheet."
+  },
+  "measures": [
+   "order fulfilment time",
+   "return rate",
+   "share of visits that become orders"
+  ],
+  "rules": "Check local rules on consumer protection, product labelling, returns and refunds, online seller registration and data privacy.",
+  "checks": [
+   {
+    "q": "What are the three programmes in this sector?",
+    "a": "Seller onboarding, catalogue and pricing, and orders and delivery."
+   },
+   {
+    "q": "Name one record kept in e-commerce.",
+    "a": "Catalogue listings, orders, delivery tracking, returns or seller payouts."
+   },
+   {
+    "q": "What must a listing's price match?",
+    "a": "The price sheet."
+   }
+  ]
+ },
+ {
+  "slug": "finance",
+  "name": "Financial services and investment",
+  "intro": "Financial services and investment covers investment management, accounting and reporting, and treasury and banking support. The service helps organise records, reports and cash planning, and helps learners build sound bookkeeping skills; licensed professionals give any investment, tax or accounting advice.",
+  "workforce": "It needs accounts assistants, analysts and treasury staff; newcomers often start with bookkeeping, reconciliations and careful record keeping.",
+  "workflow": "Work runs from transactions and receipts to ledgers, reconciliations, cash forecasts, financial statements, portfolio records and review reports.",
+  "marketplace": "Buyers look for bookkeeping, reporting support, cash planning help, portfolio record keeping and finance training.",
+  "workplace": "Work is mostly digital and hybrid, with client meetings, audits and document checks sometimes held in person.",
+  "value_chain": [
+   "Collect transactions and receipts",
+   "Record in the ledger",
+   "Reconcile with bank statements",
+   "Prepare reports and forecasts",
+   "Review with licensed professionals",
+   "Share clear reports with clients"
+  ],
+  "roles": [
+   "Finance trainee",
+   "Accounts assistant",
+   "Accountant or analyst",
+   "Senior accountant",
+   "Finance team lead",
+   "Finance manager",
+   "Director of finance"
+  ],
+  "first_task": {
+   "task": "Reconcile one month of practice bank transactions against a simple cash book for a small shop.",
+   "condition": "A free spreadsheet, a practice bank statement and a practice cash book of about forty entries.",
+   "standard": "Every entry is matched or listed as a difference, closing balances agree after adjustments, and each difference has a one-line note."
+  },
+  "measures": [
+   "days to close the month",
+   "cash on hand against forecast",
+   "overdue amounts owed by customers"
+  ],
+  "rules": "Check local rules on licences for investment and advice services, accounting and audit standards, anti-money-laundering checks and data privacy.",
+  "checks": [
+   {
+    "q": "Who gives investment, tax or accounting advice?",
+    "a": "Licensed professionals."
+   },
+   {
+    "q": "Name one record kept in finance work.",
+    "a": "Ledgers, reconciliations, cash forecasts or financial statements."
+   },
+   {
+    "q": "What do you compare a cash book against in a reconciliation?",
+    "a": "The bank statement."
+   }
+  ]
+ },
+ {
+  "slug": "loans",
+  "name": "Support loans (Sahaya)",
+  "intro": "Support loans covers small support loans with care and counselling, from applications and credit checks to repayment support. The service helps applicants organise documents and repayment plans; licensed lenders make lending decisions and qualified counsellors give financial advice.",
+  "workforce": "It needs loan officers, credit assistants and counsellors; newcomers often start by checking documents kindly and accurately.",
+  "workflow": "Work runs from applications and identity documents to credit checks, loan agreements, repayment schedules, counselling notes and collection records.",
+  "marketplace": "Typical offers include application help, document checking, repayment planning sessions, counselling support and lending operations training.",
+  "workplace": "Work is hybrid, with applications and records handled digitally and counselling held in person or by phone.",
+  "value_chain": [
+   "Receive the loan application",
+   "Check documents and identity",
+   "Run credit checks",
+   "Agree terms and pay out",
+   "Track repayments each month",
+   "Counsel and support borrowers"
+  ],
+  "roles": [
+   "Lending trainee",
+   "Loan processing assistant",
+   "Loan officer",
+   "Senior credit officer",
+   "Lending team lead",
+   "Lending operations manager",
+   "Director of support lending"
+  ],
+  "first_task": {
+   "task": "Check five practice loan applications for missing documents and draft a kind message for each gap.",
+   "condition": "A free spreadsheet, five practice application files and a document checklist.",
+   "standard": "Every missing item is found, and each message is under 80 words, polite, and names the exact document needed."
+  },
+  "measures": [
+   "application processing time",
+   "on-time repayment rate",
+   "share of borrowers receiving counselling"
+  ],
+  "rules": "Check local rules on lending licences, fair lending and debt collection, disclosure of loan costs, consumer protection and data privacy.",
+  "checks": [
+   {
+    "q": "What are the three programmes in this sector?",
+    "a": "Loan applications, credit checks, and repayment and counselling."
+   },
+   {
+    "q": "Who makes lending decisions?",
+    "a": "Licensed lenders."
+   },
+   {
+    "q": "What should a message about a missing document name?",
+    "a": "The exact document needed."
+   }
+  ]
+ },
+ {
+  "slug": "insurance",
+  "name": "Insurance",
+  "intro": "Insurance covers policy revival, portfolio reviews and claims help. The service helps people organise policy papers, track renewals and prepare claims; learners can build servicing and claims skills, and licensed insurance advisers give any advice on cover.",
+  "workforce": "It needs policy servicing staff, claims assistants and licensed advisers; newcomers often start with document checks and customer follow-ups.",
+  "workflow": "Work runs from customer enquiries to policy records, premium due dates, revival requests, claim forms, supporting documents and claim status updates.",
+  "marketplace": "Typical offers include policy revival support, portfolio reviews with licensed advisers, claims paperwork help and insurance operations training.",
+  "workplace": "Work is hybrid, with records handled digitally and customer meetings or document collection done in person.",
+  "value_chain": [
+   "Gather policy documents",
+   "Review status with the customer",
+   "Arrange a licensed adviser review",
+   "Revive or renew policies",
+   "Prepare and track claims",
+   "Support customers to settlement"
+  ],
+  "roles": [
+   "Insurance trainee",
+   "Policy servicing assistant",
+   "Claims executive",
+   "Senior claims specialist",
+   "Servicing team lead",
+   "Insurance operations manager",
+   "Director of insurance services"
+  ],
+  "first_task": {
+   "task": "Build a policy tracker for a practice family with four policies and flag any that have lapsed or fall due soon.",
+   "condition": "A free spreadsheet and practice policy details with start dates, premium amounts and due dates.",
+   "standard": "All four policies show their next due date, lapsed policies and those due within 30 days are flagged, and the tracker gives no advice on cover."
+  },
+  "measures": [
+   "claims settled on time",
+   "policies revived",
+   "customer query response time"
+  ],
+  "rules": "Check local rules on licences for insurance intermediaries, fair selling and disclosure, claims handling and data privacy.",
+  "checks": [
+   {
+    "q": "Who gives advice on cover?",
+    "a": "Licensed insurance advisers."
+   },
+   {
+    "q": "Name one record kept in insurance work.",
+    "a": "Policy records, premium due dates, claim forms or claim status updates."
+   },
+   {
+    "q": "What should a policy tracker flag?",
+    "a": "Lapsed policies and those due soon."
+   }
+  ]
+ },
+ {
+  "slug": "food",
+  "name": "Food and beverage",
+  "intro": "Food and beverage covers kitchens and cafes, packaged food products, and catering and events. Buyers can order food products and catering, learners can build kitchen and food handling skills, and food businesses can sell their products and services here.",
+  "workforce": "It needs cooks, kitchen helpers, packers and event staff; newcomers often start with food hygiene, prep work and service basics.",
+  "workflow": "Work runs from menus and recipes to purchase orders, stock lists, temperature logs, batch records, customer orders and bills.",
+  "marketplace": "Buyers and sellers trade packaged foods, catering packages, cafe meals, ingredients, kitchen equipment and food hygiene courses.",
+  "workplace": "Work happens on site in kitchens, cafes, packing units and event venues, with orders and stock tracked digitally.",
+  "value_chain": [
+   "Source fresh ingredients",
+   "Plan menus and recipes",
+   "Prepare and cook safely",
+   "Pack, label or plate",
+   "Deliver or serve",
+   "Gather customer feedback"
+  ],
+  "roles": [
+   "Kitchen trainee",
+   "Commis cook",
+   "Chef de partie",
+   "Sous chef",
+   "Head chef",
+   "Food and beverage manager",
+   "Director of food and beverage"
+  ],
+  "first_task": {
+   "task": "Cost one simple recipe, such as a vegetable sandwich, and work out the cost per portion.",
+   "condition": "A home kitchen or local cafe, a free spreadsheet and practice ingredient prices.",
+   "standard": "Every ingredient is listed with quantity and cost, the cost per portion is correct, and expected waste is included."
+  },
+  "measures": [
+   "food cost per portion",
+   "food waste",
+   "order accuracy"
+  ],
+  "rules": "Check local rules on food business licences, food safety and hygiene, labelling and allergens, and fire safety.",
+  "checks": [
+   {
+    "q": "What are the three programmes in this sector?",
+    "a": "Kitchens and cafes, packaged food products, and catering and events."
+   },
+   {
+    "q": "Name one record kept in a kitchen.",
+    "a": "Temperature logs, batch records or stock lists."
+   },
+   {
+    "q": "What should a recipe costing include besides ingredients?",
+    "a": "Expected waste."
+   }
+  ]
+ },
+ {
+  "slug": "retail",
+  "name": "Retail stores",
+  "intro": "Retail stores covers our own shops for books, learning kits and products. We are opening this sector with courses, services and solutions in store operations, visual merchandising and stock control, so learners can build shop-floor skills and suppliers can offer their products.",
+  "workforce": "It needs store assistants, cashiers, merchandisers and stock keepers; newcomers often start on the shop floor helping customers.",
+  "workflow": "Work runs from purchase orders and deliveries to stock counts, shelf plans, till sales, returns and daily cash reports.",
+  "marketplace": "Buyers and suppliers trade books, learning kits, products, display fittings, merchandising services and store staff training.",
+  "workplace": "Work happens on site in physical shops, with stock, sales and reorders tracked digitally.",
+  "value_chain": [
+   "Choose products to stock",
+   "Order from suppliers",
+   "Receive and check deliveries",
+   "Display on shelves",
+   "Sell and serve customers",
+   "Reorder and handle returns"
+  ],
+  "roles": [
+   "Retail trainee",
+   "Store assistant",
+   "Senior sales associate",
+   "Visual merchandiser",
+   "Assistant store manager",
+   "Store manager",
+   "Director of retail"
+  ],
+  "first_task": {
+   "task": "Count the stock on one shelf section and compare it with a practice stock list.",
+   "condition": "A home bookshelf or a local shop shelf, a free spreadsheet and a practice stock list.",
+   "standard": "Every item is counted and recorded, differences from the list are shown, and the stock accuracy rate is calculated correctly."
+  },
+  "measures": [
+   "sales per square metre",
+   "stock accuracy",
+   "average basket value"
+  ],
+  "rules": "Check local rules on shop and trade licences, consumer protection, pricing and labelling, and fire and building safety.",
+  "checks": [
+   {
+    "q": "What are the three programmes in this sector?",
+    "a": "Store operations, visual merchandising and stock control."
+   },
+   {
+    "q": "Name one record kept in a shop.",
+    "a": "Stock counts, shelf plans, till sales or daily cash reports."
+   },
+   {
+    "q": "Where do newcomers often start?",
+    "a": "On the shop floor, helping customers."
+   }
+  ]
+ },
+ {
+  "slug": "fintech",
+  "name": "Fintech and digital payments",
+  "intro": "Fintech and digital payments covers payments, wallets and fee collection for our ecosystem. We are opening this sector with courses, services and solutions in payments, fee collection and fraud checks, so organisations can collect fees simply and learners can build payment operations skills.",
+  "workforce": "It needs payment operations staff, reconciliation analysts and fraud analysts; newcomers often start by matching transactions and answering payment queries.",
+  "workflow": "Work runs from invoices and payment requests to transactions, wallet balances, settlement reports, refunds, fraud alerts and reconciliations.",
+  "marketplace": "Typical offers include fee collection set-ups, payment links, reconciliation services, fraud check reviews and payment operations training.",
+  "workplace": "Work is mostly digital and can be remote, with on-site help when shops or campuses set up payment counters.",
+  "value_chain": [
+   "Raise the invoice or fee",
+   "Customer pays digitally",
+   "Check for fraud",
+   "Settle the funds",
+   "Reconcile and refund",
+   "Report to the organisation"
+  ],
+  "roles": [
+   "Payments trainee",
+   "Payments operations assistant",
+   "Payments analyst",
+   "Senior fraud analyst",
+   "Payments operations lead",
+   "Payments manager",
+   "Director of digital payments"
+  ],
+  "first_task": {
+   "task": "Match a practice list of fee payments against student invoices and flag any mismatches.",
+   "condition": "A free spreadsheet, fifty practice invoices and a practice payments file.",
+   "standard": "Every payment is matched or flagged, duplicate and short payments are listed, and totals agree with both files."
+  },
+  "measures": [
+   "payment success rate",
+   "time to settle funds",
+   "losses from fraud"
+  ],
+  "rules": "Check local rules on payment service licences, customer identity checks, anti-money-laundering, refunds and data security.",
+  "checks": [
+   {
+    "q": "What are the three programmes in this sector?",
+    "a": "Payments, fee collection and fraud checks."
+   },
+   {
+    "q": "Name one record kept in payments work.",
+    "a": "Transactions, wallet balances, settlement reports or fraud alerts."
+   },
+   {
+    "q": "What does a newcomer often start with?",
+    "a": "Matching transactions and answering payment queries."
+   }
+  ]
+ },
+ {
+  "slug": "health",
+  "name": "Healthcare and family wellness",
+  "intro": "This sector covers clinic partnerships, medical ID and records, and preventive wellness for families. Here you can find clinic services, learn front-desk and records skills, or offer support services to clinics, while doctors and licensed professionals give all medical advice.",
+  "workforce": "Clinics need receptionists, records staff, care coordinators and managers; newcomers often start at the front desk or in records.",
+  "workflow": "A visit runs from booking an appointment to check-in, consultation, patient records, billing and a follow-up reminder.",
+  "marketplace": "Clinic visits, health check packages, records services, wellness programmes and front-office training are bought and sold here.",
+  "workplace": "Care happens on site in clinics, while booking, records and reminders are handled digitally, often from a shared front office.",
+  "value_chain": [
+   "Patient books an appointment",
+   "Front desk checks in",
+   "Clinician sees the patient",
+   "Records and billing updated",
+   "Follow-up reminder sent"
+  ],
+  "roles": [
+   "Front desk trainee",
+   "Patient services assistant",
+   "Medical records officer",
+   "Care coordinator",
+   "Clinic operations supervisor",
+   "Clinic manager",
+   "Director of clinic operations"
+  ],
+  "first_task": {
+   "task": "Set up a one-week appointment book for a small practice clinic using made-up patients.",
+   "condition": "A free spreadsheet, 20 practice patients and a template with columns for time, name, reason, status and payment.",
+   "standard": "All 20 bookings fit with no double bookings, every row has a status and payment field, and no real patient data is used."
+  },
+  "measures": [
+   "no-show rate",
+   "average waiting time",
+   "appointments per day"
+  ],
+  "rules": "Check local rules on clinic registration, patient data privacy, record keeping and who may give medical advice.",
+  "checks": [
+   {
+    "q": "Who gives medical advice in this sector?",
+    "a": "Doctors and licensed professionals."
+   },
+   {
+    "q": "Name three records a clinic keeps.",
+    "a": "Appointments, patient records and billing."
+   },
+   {
+    "q": "What is one measure a clinic watches?",
+    "a": "The no-show rate."
+   }
+  ]
+ },
+ {
+  "slug": "life",
+  "name": "Life and work management (Manav AI My Top 5)",
+  "intro": "This sector covers personal dashboards that help you plan work, play, social time and personal life, plus family organising and calm wellbeing practices. You can learn to set up your own dashboard, buy ready-made planners, or offer coaching and organising services.",
+  "workforce": "It needs planners, organisers, coaches and simple dashboard builders; newcomers can start by building their own weekly dashboard.",
+  "workflow": "Work runs from setting goals to weekly plans, task lists, a shared family calendar, a weekly review and adjusted priorities.",
+  "marketplace": "Dashboard templates, planners, family organising sessions, coaching packages and short planning courses are bought and sold here.",
+  "workplace": "Mostly digital and from home, with some in-person coaching or family planning sessions in small groups.",
+  "value_chain": [
+   "Person names top priorities",
+   "Goals set for each area",
+   "Weekly plan and tasks",
+   "Shared calendar kept",
+   "Weekly review and adjust"
+  ],
+  "roles": [
+   "Planning assistant trainee",
+   "Personal organiser",
+   "Dashboard designer",
+   "Life planning coach",
+   "Senior coach",
+   "Programme lead",
+   "Director of personal services"
+  ],
+  "first_task": {
+   "task": "Build a one-page weekly dashboard with your top five priorities across work, play, social and personal life.",
+   "condition": "A free spreadsheet or paper template and a sample week of tasks and appointments.",
+   "standard": "Each of the four areas has at least one task, every task has a day and time, and the five priorities are listed at the top."
+  },
+  "measures": [
+   "tasks completed per week",
+   "client sessions per month",
+   "repeat client rate"
+  ],
+  "rules": "Check local rules on personal data privacy, consumer contracts and the line between coaching and health or counselling services.",
+  "checks": [
+   {
+    "q": "Which four areas does a personal dashboard cover?",
+    "a": "Work, play, social and personal life."
+   },
+   {
+    "q": "What closes the weekly cycle?",
+    "a": "A weekly review."
+   },
+   {
+    "q": "What is one measure a planning business watches?",
+    "a": "The repeat client rate."
+   }
+  ]
+ },
+ {
+  "slug": "global",
+  "name": "NRI and global mobility",
+  "intro": "This sector covers the NRI Gateway, visas and migration, and help with property, tax and family matters for people living across borders. You can find support services, learn case-handling skills, or offer document and relocation help, while licensed professionals give legal and tax advice.",
+  "workforce": "It needs case assistants, document officers, relocation coordinators and client managers; newcomers often start by checking and organising documents.",
+  "workflow": "A case runs from enquiry to document checklist, file preparation, submission tracking, client updates and case closure records.",
+  "marketplace": "Document preparation, relocation support, property care visits, appointment booking and referrals to licensed advisers are bought and sold here.",
+  "workplace": "Hybrid work: files and client calls are handled digitally, with office visits, property checks and appointments on site.",
+  "value_chain": [
+   "Client enquiry received",
+   "Needs and documents listed",
+   "File prepared and checked",
+   "Submitted or referred on",
+   "Progress tracked and updated",
+   "Case closed and archived"
+  ],
+  "roles": [
+   "Client services trainee",
+   "Document assistant",
+   "Case officer",
+   "Senior case officer",
+   "Team leader",
+   "Gateway services manager",
+   "Director of global mobility"
+  ],
+  "first_task": {
+   "task": "Create a document checklist and case tracker for three made-up families moving abroad.",
+   "condition": "A free spreadsheet, three practice client profiles and a list of common document types.",
+   "standard": "Each case has a complete checklist, a status and next-step date, and a note saying which items need a licensed adviser."
+  },
+  "measures": [
+   "cases closed per month",
+   "average days per case",
+   "client response time"
+  ],
+  "rules": "Check local rules on immigration advice, property dealings, tax advice, data privacy and who may act for clients.",
+  "checks": [
+   {
+    "q": "Who gives legal and tax advice here?",
+    "a": "Licensed professionals."
+   },
+   {
+    "q": "What is the first step in a case?",
+    "a": "A client enquiry."
+   },
+   {
+    "q": "Name one measure this sector watches.",
+    "a": "Average days per case."
+   }
+  ]
+ },
+ {
+  "slug": "eldercare",
+  "name": "Elder care and assisted living",
+  "intro": "This sector covers home care, assisted living and memory care for older people. We are opening it with care home listings, carer training and family support services you can buy, learn or offer.",
+  "workforce": "It needs carers, care assistants, activity staff, coordinators and managers; newcomers usually start as care assistants with close supervision.",
+  "workflow": "Care runs from assessment to a care plan, daily care notes, visit schedules, incident logs and regular family updates.",
+  "marketplace": "Home care visits, assisted living places, carer training, respite stays and family support sessions are bought and sold here.",
+  "workplace": "Mostly on site in homes and care homes, with rotas, care notes and family updates kept digitally.",
+  "value_chain": [
+   "Family asks for care",
+   "Care needs are assessed",
+   "Care plan agreed",
+   "Daily care delivered",
+   "Notes and family updates"
+  ],
+  "roles": [
+   "Care assistant trainee",
+   "Care assistant",
+   "Senior carer",
+   "Care coordinator",
+   "Deputy care manager",
+   "Care home manager",
+   "Director of care services"
+  ],
+  "first_task": {
+   "task": "Draft a weekly visit schedule and daily care note template for one made-up older person living at home.",
+   "condition": "A free spreadsheet or document, a practice care profile and a list of daily tasks.",
+   "standard": "Every day has visit times and named tasks, the note template has date, time, tasks done and concerns, and no real personal data is used."
+  },
+  "measures": [
+   "visits completed on time",
+   "staff turnover",
+   "family satisfaction score"
+  ],
+  "rules": "Check local rules on care home registration, carer background checks, safeguarding, health and safety and personal data privacy.",
+  "checks": [
+   {
+    "q": "What document guides daily care?",
+    "a": "The care plan."
+   },
+   {
+    "q": "Where do most newcomers start?",
+    "a": "As care assistants under supervision."
+   },
+   {
+    "q": "Name one measure a care business watches.",
+    "a": "Visits completed on time."
+   }
+  ]
+ },
+ {
+  "slug": "pharma",
+  "name": "Pharma and life sciences",
+  "intro": "This sector covers diagnostics, pharmacy and clinical research support. We are opening it with partner listings, support training and operations services, while doctors, pharmacists and licensed professionals give all medical advice.",
+  "workforce": "It needs pharmacy assistants, lab support staff, stock controllers and research coordinators; newcomers often start in stock or sample handling.",
+  "workflow": "Work runs from orders to stock records, sample or prescription logs, quality checks, dispatch records and invoices.",
+  "marketplace": "Diagnostic test bookings, pharmacy supplies, lab support services, research coordination and operations training are bought and sold here.",
+  "workplace": "Mostly on site in pharmacies, labs and research centres, with orders, stock and records handled digitally.",
+  "value_chain": [
+   "Supplier delivers stock",
+   "Stock checked and stored",
+   "Orders or samples logged",
+   "Quality check done",
+   "Dispatched to customer"
+  ],
+  "roles": [
+   "Pharmacy support trainee",
+   "Stock assistant",
+   "Lab support technician",
+   "Research coordinator",
+   "Operations supervisor",
+   "Operations manager",
+   "Director of operations"
+  ],
+  "first_task": {
+   "task": "Build a stock register for a small practice pharmacy store using made-up items.",
+   "condition": "A free spreadsheet and a list of 25 practice items with quantities and expiry dates.",
+   "standard": "All 25 items have quantity, batch and expiry, items within 90 days of expiry are flagged, and reorder levels are set."
+  },
+  "measures": [
+   "stock-outs per month",
+   "expired stock written off",
+   "order accuracy rate"
+  ],
+  "rules": "Check local rules on pharmacy and lab licences, medicine storage, research ethics approval and patient data privacy.",
+  "checks": [
+   {
+    "q": "Who gives medical advice in this sector?",
+    "a": "Doctors, pharmacists and licensed professionals."
+   },
+   {
+    "q": "What should a stock register flag?",
+    "a": "Items near their expiry date."
+   },
+   {
+    "q": "Name one measure here.",
+    "a": "Stock-outs per month."
+   }
+  ]
+ },
+ {
+  "slug": "sports",
+  "name": "Sports and fitness",
+  "intro": "This sector covers sports academies, fitness centres and school sports for all ages. We are opening it with academy and coach listings, coaching courses and kit and facility services you can buy, learn or offer.",
+  "workforce": "It needs coaches, fitness instructors, facility staff and programme managers; newcomers often start as assistant coaches.",
+  "workflow": "Work runs from sign-ups to class schedules, attendance registers, progress notes, fee records and event calendars.",
+  "marketplace": "Coaching sessions, memberships, holiday camps, school sports programmes, kit and coach training are bought and sold here.",
+  "workplace": "Mostly on site at grounds, gyms and schools, with booking, fees and schedules handled digitally.",
+  "value_chain": [
+   "Member signs up",
+   "Placed in a group",
+   "Sessions scheduled and run",
+   "Attendance and progress recorded",
+   "Fees and events managed"
+  ],
+  "roles": [
+   "Assistant coach trainee",
+   "Assistant coach",
+   "Coach",
+   "Head coach",
+   "Programme manager",
+   "Academy manager",
+   "Director of sport"
+  ],
+  "first_task": {
+   "task": "Plan a four-week beginner session timetable for a small community academy.",
+   "condition": "A free spreadsheet, a list of three age groups and two practice venues.",
+   "standard": "Each group has eight sessions with no venue clashes, every session has a coach and theme, and an attendance column is included."
+  },
+  "measures": [
+   "attendance rate",
+   "member renewal rate",
+   "sessions run per week"
+  ],
+  "rules": "Check local rules on child safeguarding, coach background checks, venue safety and first aid cover.",
+  "checks": [
+   {
+    "q": "Where do newcomers often start?",
+    "a": "As assistant coaches."
+   },
+   {
+    "q": "Which record shows who came to a session?",
+    "a": "The attendance register."
+   },
+   {
+    "q": "Name one measure an academy watches.",
+    "a": "Member renewal rate."
+   }
+  ]
+ },
+ {
+  "slug": "legal",
+  "name": "Legal services (Nyaya Kosha)",
+  "intro": "This sector covers contracts, the legal desk and compliance support for businesses and families. You can find legal support services, learn contract administration, or offer document services, while qualified lawyers give all legal advice.",
+  "workforce": "It needs legal assistants, paralegals, contract administrators and compliance officers; newcomers often start by organising files and contract registers.",
+  "workflow": "Work runs from a client request to intake notes, document drafts, lawyer review, signed contracts and a renewal register.",
+  "marketplace": "Contract templates, document reviews by qualified lawyers, compliance checklists and legal admin training are bought and sold here.",
+  "workplace": "Mostly digital and office-based, with client meetings in person or online.",
+  "value_chain": [
+   "Client request received",
+   "Intake and conflict check",
+   "Document draft is prepared",
+   "Lawyer reviews and advises",
+   "Signed and filed",
+   "Renewal dates are tracked"
+  ],
+  "roles": [
+   "Legal desk trainee",
+   "Legal assistant",
+   "Paralegal",
+   "Contract administrator",
+   "Senior paralegal",
+   "Legal operations manager",
+   "Director of legal services"
+  ],
+  "first_task": {
+   "task": "Build a contract register for ten made-up supplier contracts.",
+   "condition": "A free spreadsheet and ten practice contract summaries.",
+   "standard": "Every contract has parties, start date, end date, notice period and owner, and contracts ending within 90 days are flagged."
+  },
+  "measures": [
+   "turnaround time per request",
+   "contracts renewed on time",
+   "open matters per staff member"
+  ],
+  "rules": "Check local rules on who may give legal advice, client confidentiality, data privacy and document signing.",
+  "checks": [
+   {
+    "q": "Who gives legal advice here?",
+    "a": "Qualified lawyers."
+   },
+   {
+    "q": "What does a contract register flag?",
+    "a": "Contracts ending soon."
+   },
+   {
+    "q": "Name one measure here.",
+    "a": "Turnaround time per request."
+   }
+  ]
+ },
+ {
+  "slug": "boards",
+  "name": "Boards and governance",
+  "intro": "This sector covers board seats, director training and governance checks for companies, trusts and societies. You can learn how boards work, find board-ready people, or offer governance review services.",
+  "workforce": "It needs company secretaries, governance officers, board advisers and directors; newcomers can start as board meeting assistants.",
+  "workflow": "Work runs from the board calendar to agendas, board papers, minutes, action logs and the annual governance review.",
+  "marketplace": "Director training, board search, governance reviews, board paper support and minute-taking services are bought and sold here.",
+  "workplace": "Hybrid: board meetings are in person or online, with papers, minutes and action logs kept digitally.",
+  "value_chain": [
+   "Board calendar set",
+   "Agenda and papers prepared",
+   "Board meeting is held",
+   "Minutes and actions recorded",
+   "Actions followed up"
+  ],
+  "roles": [
+   "Board assistant trainee",
+   "Governance assistant",
+   "Governance officer",
+   "Company secretary",
+   "Head of governance",
+   "Board adviser",
+   "Director"
+  ],
+  "first_task": {
+   "task": "Prepare an agenda, minutes template and action log for a made-up one-hour board meeting.",
+   "condition": "A free document or spreadsheet and a practice meeting brief with five items.",
+   "standard": "All five items appear in order with an owner, the minutes template records decisions, and every action has an owner and due date."
+  },
+  "measures": [
+   "actions closed on time",
+   "board papers sent on time",
+   "meeting attendance rate"
+  ],
+  "rules": "Check local rules on company registration, director duties, filing deadlines, meeting records and conflicts of interest.",
+  "checks": [
+   {
+    "q": "What record tracks follow-up after a meeting?",
+    "a": "The action log."
+   },
+   {
+    "q": "What comes before the meeting?",
+    "a": "The agenda and board papers."
+   },
+   {
+    "q": "Name one measure here.",
+    "a": "Actions closed on time."
+   }
+  ]
+ },
+ {
+  "slug": "standards",
+  "name": "Business standards and templates",
+  "intro": "This sector covers letters, frame agreements, templates and a process library for everyday business. You can buy ready templates, learn to write clear processes, or offer template and process writing services.",
+  "workforce": "It needs document writers, process analysts, editors and librarians; newcomers can start by tidying and formatting existing templates.",
+  "workflow": "Work runs from a request to a draft template, review, version number, library entry and scheduled update.",
+  "marketplace": "Letter templates, frame agreement outlines, process maps, checklists and writing courses are bought and sold here.",
+  "workplace": "Mostly digital and remote, with occasional workshops at client offices.",
+  "value_chain": [
+   "Business need is identified",
+   "Template draft is written",
+   "Reviewed and approved",
+   "Versioned in the library",
+   "Used and updated"
+  ],
+  "roles": [
+   "Documentation trainee",
+   "Template assistant",
+   "Process writer",
+   "Process analyst",
+   "Senior process analyst",
+   "Library manager",
+   "Director of standards"
+  ],
+  "first_task": {
+   "task": "Write a one-page process for handling a customer complaint in a small shop.",
+   "condition": "A free word processor, a practice complaint scenario and a simple process template.",
+   "standard": "The process has a title, owner, version, five to eight numbered steps, and a colleague can follow it without questions."
+  },
+  "measures": [
+   "templates used per month",
+   "time to update a template",
+   "templates past review date"
+  ],
+  "rules": "Check local rules on contract formation, consumer rights, record keeping and data privacy before using any template.",
+  "checks": [
+   {
+    "q": "What does every library entry need?",
+    "a": "A version number."
+   },
+   {
+    "q": "How many steps should the practice process have?",
+    "a": "Five to eight."
+   },
+   {
+    "q": "Name one measure here.",
+    "a": "Templates past review date."
+   }
+  ]
+ },
+ {
+  "slug": "media",
+  "name": "Media and knowledge (Sara Sangraha)",
+  "intro": "This sector covers the monthly digest, the encyclopedia and the wiki. You can read and subscribe, learn research and writing skills, or contribute and sell articles, edits and summaries.",
+  "workforce": "It needs writers, researchers, editors, fact-checkers and community moderators; newcomers can start by writing short summaries or fixing wiki pages.",
+  "workflow": "Work runs from an editorial calendar to research notes, drafts, fact checks, edits, publication and reader feedback logs.",
+  "marketplace": "Subscriptions, articles, research summaries, editing services and writing courses are bought and sold here.",
+  "workplace": "Mostly digital and remote, with editorial meetings online and occasional events in person.",
+  "value_chain": [
+   "Topic is chosen",
+   "Research and sources gathered",
+   "First draft is written",
+   "Fact-checked and edited",
+   "Published to readers"
+  ],
+  "roles": [
+   "Contributor trainee",
+   "Junior writer",
+   "Writer",
+   "Sub-editor",
+   "Section editor",
+   "Managing editor",
+   "Editorial director"
+  ],
+  "first_task": {
+   "task": "Write a 300-word summary of a public topic with three cited sources.",
+   "condition": "A free word processor, a library or public website and a simple summary template.",
+   "standard": "The summary is 280 to 320 words, cites three sources, has a clear title and has no spelling errors."
+  },
+  "measures": [
+   "articles published per month",
+   "reader return rate",
+   "corrections needed per article"
+  ],
+  "rules": "Check local rules on copyright, defamation, privacy and the use of images and quotations.",
+  "checks": [
+   {
+    "q": "What step comes after drafting?",
+    "a": "Fact-checking and editing."
+   },
+   {
+    "q": "How many sources does the practice task need?",
+    "a": "Three."
+   },
+   {
+    "q": "Name one measure here.",
+    "a": "Corrections needed per article."
+   }
+  ]
+ },
+ {
+  "slug": "strategy",
+  "name": "Strategy and management consulting",
+  "intro": "This sector covers organisation design, the general manager's command centre and growth planning. You can buy consulting help, learn planning tools, or offer strategy and management services to small and growing firms.",
+  "workforce": "It needs analysts, consultants, project managers and advisers; newcomers often start as research or business analysts.",
+  "workflow": "Work runs from a client brief to research, analysis, options, an agreed plan, a dashboard and progress reviews.",
+  "marketplace": "Strategy workshops, organisation charts, growth plans, management dashboards and consulting courses are bought and sold here.",
+  "workplace": "Hybrid: workshops on client sites, with research, analysis and reviews done digitally.",
+  "value_chain": [
+   "Client brief agreed",
+   "Research and data gathered",
+   "Options are analysed",
+   "Plan is agreed",
+   "Progress is reviewed"
+  ],
+  "roles": [
+   "Analyst trainee",
+   "Business analyst",
+   "Consultant",
+   "Senior consultant",
+   "Engagement manager",
+   "Principal",
+   "Director of consulting"
+  ],
+  "first_task": {
+   "task": "Draw an organisation chart and one-page growth plan for a made-up 15-person business.",
+   "condition": "A free drawing or spreadsheet tool and a practice business profile.",
+   "standard": "All 15 roles report to one manager, the plan has three goals each with a measure, owner and date."
+  },
+  "measures": [
+   "projects delivered on time",
+   "client repeat rate",
+   "billable hours per week"
+  ],
+  "rules": "Check local rules on business contracts, data privacy, employment and competition before advising on changes.",
+  "checks": [
+   {
+    "q": "What does work start with?",
+    "a": "A client brief."
+   },
+   {
+    "q": "How many goals does the practice plan have?",
+    "a": "Three, each with a measure, owner and date."
+   },
+   {
+    "q": "Name one measure here.",
+    "a": "Projects delivered on time."
+   }
+  ]
+ },
+ {
+  "slug": "tourism",
+  "name": "Tourism and hospitality",
+  "intro": "This sector covers learning tours, guest houses, and conferences and events. We are opening it with tour and stay listings, hospitality training and event services you can buy, learn or offer.",
+  "workforce": "It needs guides, front-office staff, housekeepers, cooks and event planners; newcomers often start at reception or as event helpers.",
+  "workflow": "Work runs from enquiry to booking, confirmation, check-in, the stay or event itself, the guest bill and feedback.",
+  "marketplace": "Tours, room stays, event venues, conference packages and hospitality training are bought and sold here.",
+  "workplace": "Mostly on site at guest houses, venues and tour locations, with bookings and payments handled digitally.",
+  "value_chain": [
+   "Guest enquiry received",
+   "Booking is confirmed",
+   "Arrival and check-in",
+   "Stay, tour or event delivered",
+   "Bill settled and feedback"
+  ],
+  "roles": [
+   "Hospitality trainee",
+   "Front office assistant",
+   "Guest services officer",
+   "Event coordinator",
+   "Duty manager",
+   "Guest house or venue manager",
+   "Director of hospitality"
+  ],
+  "first_task": {
+   "task": "Plan a one-day learning tour itinerary for 12 made-up guests.",
+   "condition": "A free spreadsheet, a local map and a practice guest list.",
+   "standard": "Each stop has a time, place, transport and meal plan, the day fits within ten hours, and contact details for the lead guide are included."
+  },
+  "measures": [
+   "room occupancy rate",
+   "guest review score",
+   "repeat booking rate"
+  ],
+  "rules": "Check local rules on accommodation licensing, food safety, fire safety, tour guiding and guest data privacy.",
+  "checks": [
+   {
+    "q": "What step follows the stay or event?",
+    "a": "The bill and feedback."
+   },
+   {
+    "q": "Where do newcomers often start?",
+    "a": "At reception or as event helpers."
+   },
+   {
+    "q": "Name one measure here.",
+    "a": "Room occupancy rate."
+   }
+  ]
+ },
+ {
+  "slug": "arts",
+  "name": "Arts, culture and heritage",
+  "intro": "This sector covers music and performing arts, Sanskrit and languages, and crafts and heritage. We are opening it with classes, artisan listings and event support you can buy, learn or offer.",
+  "workforce": "It needs teachers, performers, artisans, curators and event staff; newcomers can start by assisting classes or workshops.",
+  "workflow": "Work runs from a class or show plan to enrolments, rehearsal or making schedules, the event, sales records and feedback.",
+  "marketplace": "Classes, performances, handmade crafts, heritage walks and language lessons are bought and sold here.",
+  "workplace": "Mixed: classes and crafts happen in studios and homes, with some lessons and sales online.",
+  "value_chain": [
+   "Artist or teacher plans",
+   "Learners or buyers enrol",
+   "Practice, rehearsal or making",
+   "Show, class or sale",
+   "Feedback and next season"
+  ],
+  "roles": [
+   "Studio assistant trainee",
+   "Workshop assistant",
+   "Teacher or artisan",
+   "Senior teacher or artisan",
+   "Programme coordinator",
+   "Centre manager",
+   "Director of arts"
+  ],
+  "first_task": {
+   "task": "Plan a two-hour beginners' craft or music workshop for ten people.",
+   "condition": "A free document, a practice venue and a list of simple materials.",
+   "standard": "The plan has timed sections, a materials list with quantities, a safety note and one finished outcome per learner."
+  },
+  "measures": [
+   "class attendance rate",
+   "items sold per event",
+   "learner return rate"
+  ],
+  "rules": "Check local rules on copyright and performance rights, event permits, child safeguarding and craft labelling.",
+  "checks": [
+   {
+    "q": "Name one programme in this sector.",
+    "a": "Crafts and heritage."
+   },
+   {
+    "q": "What must the workshop plan include for safety?",
+    "a": "A safety note."
+   },
+   {
+    "q": "Name one measure here.",
+    "a": "Learner return rate."
+   }
+  ]
+ },
+ {
+  "slug": "fashion",
+  "name": "Textiles and fashion",
+  "intro": "This sector covers uniforms, handloom and crafts, and fashion design. We are opening it with maker listings, design and tailoring courses and uniform supply services you can buy, learn or offer.",
+  "workforce": "It needs designers, pattern cutters, tailors, weavers and merchandisers; newcomers often start as sewing or production assistants.",
+  "workflow": "Work runs from an order to a size chart, fabric purchase, cutting, stitching, quality checks, dispatch and invoices.",
+  "marketplace": "Uniforms, handloom fabric, made-to-measure garments, design services and sewing courses are bought and sold here.",
+  "workplace": "Mostly on site in workshops and studios, with orders, design files and sales handled digitally.",
+  "value_chain": [
+   "Fabric and trims sourced",
+   "Design and pattern made",
+   "Cut and stitched",
+   "Quality is checked",
+   "Packed and delivered"
+  ],
+  "roles": [
+   "Production trainee",
+   "Sewing assistant",
+   "Tailor or pattern cutter",
+   "Designer",
+   "Production supervisor",
+   "Studio manager",
+   "Design director"
+  ],
+  "first_task": {
+   "task": "Prepare a size chart and order sheet for 30 made-up school uniforms.",
+   "condition": "A free spreadsheet, a practice class list with measurements and a standard size range.",
+   "standard": "All 30 pupils are given a size, totals by size are correct, and fabric needed is calculated for each item."
+  },
+  "measures": [
+   "cost per garment",
+   "on-time delivery rate",
+   "return or rework rate"
+  ],
+  "rules": "Check local rules on textile labelling, workshop safety, fair labour and consumer returns.",
+  "checks": [
+   {
+    "q": "What is checked before packing?",
+    "a": "Quality."
+   },
+   {
+    "q": "Where do newcomers often start?",
+    "a": "As sewing or production assistants."
+   },
+   {
+    "q": "Name one measure here.",
+    "a": "Cost per garment."
+   }
+  ]
+ },
+ {
+  "slug": "minerals",
+  "name": "Mining and critical minerals",
+  "intro": "This sector covers exploration partners, responsible sourcing and mine safety for minerals used in energy and chips. We are opening it with partner listings, safety and sourcing training and supply records services, while licensed professionals give technical and investment advice.",
+  "workforce": "It needs geologists, safety officers, supply chain analysts and site supervisors; newcomers can start in records, logistics or safety support.",
+  "workflow": "Work runs from survey records to permits, extraction logs, safety checks, chain-of-custody records and shipping papers.",
+  "marketplace": "Sourcing audits, safety training, survey support, chain-of-custody records and responsible supply services are bought and sold here.",
+  "workplace": "On remote sites for extraction and safety work, with tracing, reporting and planning done digitally.",
+  "value_chain": [
+   "Survey and exploration",
+   "Permits and planning",
+   "Extraction under safety checks",
+   "Processing and grading",
+   "Traced shipment to buyers"
+  ],
+  "roles": [
+   "Site support trainee",
+   "Safety assistant",
+   "Supply records officer",
+   "Site supervisor",
+   "Safety or sourcing manager",
+   "Operations manager",
+   "Director of sourcing"
+  ],
+  "first_task": {
+   "task": "Build a chain-of-custody log for five made-up mineral shipments.",
+   "condition": "A free spreadsheet and practice shipment notes with origin, weight and handlers.",
+   "standard": "Each shipment has origin, date, weight, every handler and a signed-off status, with gaps clearly flagged."
+  },
+  "measures": [
+   "safety incidents per month",
+   "shipments with complete records",
+   "cost per tonne"
+  ],
+  "rules": "Check local rules on mining permits, environmental protection, worker safety, export controls and responsible sourcing.",
+  "checks": [
+   {
+    "q": "Who gives technical and investment advice?",
+    "a": "Licensed professionals."
+   },
+   {
+    "q": "What record traces a shipment?",
+    "a": "The chain-of-custody log."
+   },
+   {
+    "q": "Name one measure here.",
+    "a": "Safety incidents per month."
+   }
+  ]
+ },
+ {
+  "slug": "giving",
+  "name": "Philanthropy and social enterprise",
+  "intro": "This sector covers grants and development goal funding, social enterprises and volunteering. We are opening it with grant listings, volunteering roles and short courses on running social businesses.",
+  "workforce": "It needs programme officers, fundraisers, grant writers and volunteer coordinators; newcomers often start as volunteers or programme assistants.",
+  "workflow": "Work runs from a funding call to applications, grant agreements, project plans, spending records, impact reports and donor updates.",
+  "marketplace": "Grant writing help, social enterprise products, volunteering placements, impact reports and training are offered here.",
+  "workplace": "Hybrid: field projects happen in communities, while applications, reports and donor updates are handled digitally.",
+  "value_chain": [
+   "Funds are raised",
+   "Grants are awarded",
+   "Projects run in communities",
+   "Results are recorded",
+   "Reports shared with donors"
+  ],
+  "roles": [
+   "Volunteer",
+   "Programme assistant",
+   "Programme officer",
+   "Grants manager",
+   "Programme manager",
+   "Head of programmes",
+   "Foundation director"
+  ],
+  "first_task": {
+   "task": "Draft a one-page grant application for a made-up community project.",
+   "condition": "A free word processor, a practice funding call and a simple budget template.",
+   "standard": "The page states the need, three outcomes with measures, a budget that adds up and a timeline, in under 500 words."
+  },
+  "measures": [
+   "funds raised per month",
+   "share of spending on programmes",
+   "volunteer hours logged"
+  ],
+  "rules": "Check local rules on charity registration, donation receipts, foreign funding, volunteer safety and data privacy.",
+  "checks": [
+   {
+    "q": "What comes after projects run?",
+    "a": "Results are recorded."
+   },
+   {
+    "q": "Where do newcomers often start?",
+    "a": "As volunteers or programme assistants."
+   },
+   {
+    "q": "Name one measure here.",
+    "a": "Volunteer hours logged."
+   }
+  ]
+ },
+ {
+  "slug": "yoga",
+  "name": "Yoga and wellness",
+  "intro": "This sector covers yoga classes, wellness retreats and teacher training. You can join a class, book a retreat, learn to teach, or offer studio and retreat services; yoga here is practice, not therapy.",
+  "workforce": "It needs teachers, studio assistants, retreat hosts and studio managers; newcomers can start as studio assistants while training.",
+  "workflow": "Work runs from class timetables to bookings, attendance, membership records, payments and student feedback.",
+  "marketplace": "Classes, memberships, retreats, teacher training courses and studio space are bought and sold here.",
+  "workplace": "On site in studios, parks and retreat venues, with some classes online and bookings handled digitally.",
+  "value_chain": [
+   "Teacher plans classes",
+   "Students book a place",
+   "Class or retreat held",
+   "Attendance and payment recorded",
+   "Feedback and next booking"
+  ],
+  "roles": [
+   "Studio assistant trainee",
+   "Studio assistant",
+   "Yoga teacher",
+   "Senior teacher",
+   "Teacher trainer",
+   "Studio manager",
+   "Director of wellness"
+  ],
+  "first_task": {
+   "task": "Plan a one-week class timetable and booking sheet for a small studio.",
+   "condition": "A free spreadsheet, two practice rooms and a list of class types.",
+   "standard": "Every class has a time, room, teacher and capacity, with no room clashes and a booking count column."
+  },
+  "measures": [
+   "class fill rate",
+   "membership renewal rate",
+   "cost per class"
+  ],
+  "rules": "Check local rules on studio premises, teacher qualifications, insurance, health and safety and student data privacy; health questions go to qualified health professionals.",
+  "checks": [
+   {
+    "q": "Is yoga in this sector therapy?",
+    "a": "No, it is practice, not therapy."
+   },
+   {
+    "q": "Where can newcomers start?",
+    "a": "As studio assistants."
+   },
+   {
+    "q": "Name one measure here.",
+    "a": "Class fill rate."
+   }
+  ]
+ }
+]
