@@ -114,3 +114,5 @@ a{text-underline-offset:3px}
 
 .hero-lux .hero-photo .lead-cap{position:absolute;right:16px;bottom:12px;z-index:2;max-width:34ch;margin:0;padding:5px 10px;border-radius:4px;font-size:12px;line-height:1.4;color:#f4ecdc;background:rgba(12,26,36,.72)}
 @media (max-width:860px){.hero-lux .hero-photo img.hp-lobby{object-position:50% 12%;-webkit-mask-image:linear-gradient(to bottom,#000 30%,transparent 82%);mask-image:linear-gradient(to bottom,#000 30%,transparent 82%)}.hero-lux .hero-photo .lead-cap{bottom:auto;top:12px;right:12px}}
+
+.lead-fig{margin:0}.lead-fig .art{display:block;width:100%;max-width:860px;height:auto;border-radius:10px}.lead-fig .lead-cap{margin:8px 0 0;font-size:13px;opacity:.85}
