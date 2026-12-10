@@ -1,0 +1,156 @@
+{
+ "site": "hfl",
+ "name": "House for Learning",
+ "short": "House for Learning",
+ "domain": "houseforlearning.com",
+ "who": "For learners, teams and institutions: short technical courses, blended learning and career pathways.",
+ "tagline": "Short units, pathways and live classes that train the head, the heart and the hands.",
+ "assistant": "Loka",
+ "colors": {
+  "ink": "#1d3550",
+  "acc": "#d0732f",
+  "soft": "#f3f0e6",
+  "on": "#ffffff",
+  "paper": "#ffffff"
+ },
+ "font": "\"Literata\",Georgia,serif",
+ "nav": "#site-nav",
+ "findHint": "pathways",
+ "steps": [
+  {
+   "k": "intro",
+   "at": 30,
+   "t": "Welcome to House for Learning",
+   "d": "Short technical courses, blended learning and career pathways. Here is how to find your way in under a minute."
+  },
+  {
+   "k": "group:Learn",
+   "at": 30,
+   "t": "Looking for a course? Open Learn",
+   "d": "The course catalogue, all courses, learning tracks and career pathways are under Learn."
+  },
+  {
+   "k": "href:join.html",
+   "at": 30,
+   "t": "Ready to start? Join",
+   "d": "Create your account in five short steps. Your learning record saves every step."
+  },
+  {
+   "k": "assistant",
+   "at": 30,
+   "t": "Ask Loka, in any language",
+   "d": "Type or speak your question. Loka points you to the right course, page or person."
+  },
+  {
+   "k": "guide",
+   "at": 30,
+   "t": "Lost? The Way is always here",
+   "d": "Tap The Way on any page to see this tour again, get help with what you came to do, or check where you are."
+  },
+  {
+   "k": "href:catalogue.html",
+   "at": 60,
+   "t": "The catalogue in one place",
+   "d": "Nine subject families and short units of 5 to 90 minutes, with who each is for."
+  },
+  {
+   "k": "href:career-pathways.html",
+   "at": 60,
+   "t": "Plan a career, not just a course",
+   "d": "Career pathways show the courses that lead to a role, step by step."
+  },
+  {
+   "k": "group:Organisations",
+   "at": 60,
+   "t": "Training a team or an institution?",
+   "d": "Organisations covers team programmes, technical academies, sectors and how to partner with us."
+  },
+  {
+   "k": "href:login.html",
+   "at": 60,
+   "t": "Members log in here",
+   "d": "See your own page: your plan and your learning record."
+  },
+  {
+   "k": "group:Membership",
+   "at": 90,
+   "t": "How membership works",
+   "d": "Membership explains joining, credits, credentials and payments."
+  },
+  {
+   "k": "group:Products",
+   "at": 90,
+   "t": "Studio, platform and marketplace",
+   "d": "Products lists every offer, including the Studio and the marketplace."
+  },
+  {
+   "k": "group:Help",
+   "at": 90,
+   "t": "Need help? Open Help",
+   "d": "Support, questions and answers, safety and contact. A person is always one step away."
+  },
+  {
+   "k": "lang",
+   "at": 90,
+   "t": "Read in your language",
+   "d": "Language changes the words on every page."
+  }
+ ],
+ "ways": [
+  {
+   "t": "Find my sector",
+   "d": "Training for your sector or segment.",
+   "links": [
+    "sectors.html",
+    "training-by-segment.html",
+    "academies.html"
+   ]
+  },
+  {
+   "t": "Find my level",
+   "d": "Tracks and pathways from first steps to advanced.",
+   "links": [
+    "learning-tracks.html",
+    "pathways.html",
+    "career-pathways.html"
+   ]
+  },
+  {
+   "t": "Help me buy",
+   "d": "Membership, joining and payments.",
+   "links": [
+    "membership.html",
+    "join.html",
+    "payments.html",
+    "products.html"
+   ]
+  },
+  {
+   "t": "Help me learn",
+   "d": "Courses, the catalogue and live sessions.",
+   "links": [
+    "catalogue.html",
+    "courses.html",
+    "webinars.html",
+    "how-learning-works.html"
+   ]
+  },
+  {
+   "t": "Help me create",
+   "d": "Author and build in the Studio.",
+   "links": [
+    "studio/index.html",
+    "platform.html"
+   ]
+  },
+  {
+   "t": "Help me work",
+   "d": "Workplace, services and partnering.",
+   "links": [
+    "workplace.html",
+    "services.html",
+    "partner.html"
+   ]
+  }
+ ]
+}
