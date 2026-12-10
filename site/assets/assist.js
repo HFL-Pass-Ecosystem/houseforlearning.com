@@ -32,7 +32,7 @@
   var C = CFG.colors;
   var CSS = '*{box-sizing:border-box}:host{--ink:' + C.ink + ';--bg:#fff;--soft:' + C.soft + ';--acc:' + C.acc + ';--on:' + (C.on || '#fff') + ';--mut:#59626d;--f:' + CFG.font + '}' +
     '.fab{position:fixed;' + (CFG.left ? 'left' : 'right') + ':20px;bottom:' + (CFG.bottom || 20) + 'px;z-index:2147483000;display:flex;align-items:center;gap:10px;min-height:54px;padding:7px 16px 7px 7px;background:var(--ink);color:#fff;border:0;border-radius:' + (CFG.radius || '12px') + ';cursor:pointer;font:700 14px/1.1 var(--f);text-align:left;box-shadow:inset 0 -4px 0 var(--acc),0 6px 22px rgba(0,0,0,.25)}' +
-    '.fab .ic{width:38px;height:38px;flex:none;display:block}.fab .ic svg{width:38px;height:38px;display:block}.fab b{display:block;font-size:15px;letter-spacing:.02em}.fab small{display:block;font:500 11px var(--f);opacity:.85;margin-top:3px}.fab i{display:block;font:600 10.5px var(--f);font-style:normal;opacity:.75;letter-spacing:.04em}' +
+    '.fab .ic{width:38px;height:38px;flex:none;display:block}.fab .ic svg{width:38px;height:38px;display:block}.fab b{display:block;font-size:15px;letter-spacing:.02em}.fab em{display:block;font:600 11px var(--f);font-style:normal;opacity:.9;margin-top:2px}.fab small{display:block;font:500 10.5px var(--f);opacity:.85;margin-top:2px}.fab i{display:block;font:600 10.5px var(--f);font-style:normal;opacity:.75;letter-spacing:.04em}' +
     '.fab:hover{filter:brightness(1.12)}' +
     '.panel{position:fixed;' + (CFG.left ? 'left' : 'right') + ':20px;bottom:' + ((CFG.bottom || 20) + 66) + 'px;z-index:2147483001;width:min(410px,calc(100vw - 32px));height:min(640px,calc(100vh - 110px));display:none;flex-direction:column;background:var(--bg);color:var(--ink);border:2px solid var(--ink);border-radius:' + (CFG.radius || '12px') + ';overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.28);font:15px/1.45 var(--f)}' +
     '.panel.open{display:flex}.head{display:flex;align-items:center;gap:10px;padding:10px 12px;background:var(--ink);color:#fff}.head .ic svg{width:34px;height:34px;display:block}.head b{display:block;font:700 16px/1.15 var(--f)}.head span{font-size:12px;opacity:.85}' +
@@ -49,7 +49,7 @@
     '.file{display:inline-flex;gap:5px;align-items:center;font:500 12px var(--f);background:var(--soft);padding:2px 7px;border-radius:6px}.file button{border:0;background:none;cursor:pointer;font-size:15px;color:var(--ink)}' +
     '.note{font-size:11.5px;color:var(--mut);margin:0}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}' +
     'button:focus-visible,a:focus-visible,textarea:focus-visible,select:focus-visible,label:focus-within{outline:3px solid var(--acc);outline-offset:2px}' +
-    '@media (max-width:480px){.fab{' + (CFG.left ? 'left' : 'right') + ':12px;bottom:12px}.fab small,.fab i{display:none}.panel{right:8px;left:8px;width:auto;bottom:76px;height:calc(100vh - 92px)}}' +
+    '@media (max-width:480px){.fab{' + (CFG.left ? 'left' : 'right') + ':12px;bottom:12px}.fab small,.fab em,.fab i{display:none}.panel{right:8px;left:8px;width:auto;bottom:76px;height:calc(100vh - 92px)}}' +
     '@media print{.fab,.panel{display:none!important}}' +
     '@media (prefers-reduced-motion:no-preference){.panel.open{animation:up .18s ease-out}@keyframes up{from{opacity:0;transform:translateY(8px)}}}';
 
@@ -59,7 +59,7 @@
   var wrap = el('div');
   wrap.innerHTML =
     '<button class="fab" type="button" aria-expanded="false" aria-controls="p"><span class="ic">' + CFG.icon + '</span><span>' +
-      (TAG ? '<i>' + esc(TAG) + '</i>' : '') + '<b>Ask ' + esc(NAME) + '</b><small>Any language · voice · files</small></span></button>' +
+      '<b>Ask ' + esc(NAME) + '</b><em>' + (NAME === 'Manav AI' ? esc(CFG.site) : 'Manav AI') + '</em><small>Any language · voice · files · contact</small></span></button>' +
     '<section class="panel" id="p" role="dialog" aria-label="' + esc(NAME) + ', ' + esc(CFG.site) + '">' +
     '<div class="head"><span class="ic">' + CFG.icon + '</span><div><b>' + esc(NAME) + '</b><span>Manav AI · ' + esc(CFG.site) + (TAG ? ' · ' + esc(TAG) : '') + '</span></div>' +
     '<img class="aj" src="' + esc(ME.replace(/assist\.js.*$/, 'ajan-sns-mark.png')) + '" alt="" width="30" height="30">' +
