@@ -76,7 +76,7 @@ def support():
         ("faculty", "Faculty", "Teach live classes, answer questions about a unit and give feedback."),
         ("coach", "Coach or mentor", "Helps you choose your next unit and keep going when it gets hard."),
         ("labs", "Lab supervisor", "A qualified person present for every hands-on unit on a training rig."),
-        ("coming soon", "Loka and Vidya", "Our AI guides: Loka (hfl-loka, Manav AI) for finding a path, Vidya (hfl-vidya, Manav AI) for study help. Both will say they are AI, and will hand you to a person when you ask."),
+        ("coming soon", "Loka and Vidya", "Our AI guides: Loka (hfl-loka, Ajan Manav AI) for finding a path, Vidya (hfl-vidya, Ajan Manav AI) for study help. Both will say they are AI, and will hand you to a person when you ask."),
     ]), alt=True)
     main += row("access", "accessibility", "Learning built for everyone", '<ul class="sx-cols">' + "".join(f"<li>{t}</li>" for t in [
         "Captions on every live session",
