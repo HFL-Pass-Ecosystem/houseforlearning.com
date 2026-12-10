@@ -114,5 +114,3 @@ a{text-underline-offset:3px}
 
 /* Homepage lead visual (owner, 9 Dec 2026): original campus concept rendering with its caption */
 .hero-lux .hero-photo img.hp-campus{object-position:60% 50%}
-.hero-lux .hero-photo.lead-visual figcaption{position:absolute;right:16px;bottom:14px;max-width:340px;margin:0;padding:6px 10px;border-radius:8px;background:rgba(8,17,31,.62);color:#e9eef4;font-size:12px;line-height:1.4;z-index:1}
-@media (max-width:860px){.hero-lux .hero-photo.lead-visual figcaption{top:10px;bottom:auto;right:10px;left:10px;max-width:none}}
