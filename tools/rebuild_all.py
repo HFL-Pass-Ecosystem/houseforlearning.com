@@ -35,6 +35,7 @@ STEPS = [
     'build_nav',               # site-wide navigation layer
     'add_hearyou',             # We Hear You: reaction, read ticks, typing and warm reply after a message goes through
     'atle_hfl',                # ATLE(it) ribbon and footer strip on every page, linking to the proofed atle.html
+    'add_site_guide',          # Site guide button, 30/60/90-second tour and live site map on every page (tools/site_guide/)
     'build_quizzes',           # final-check questions (assets/quiz) and answer keys (netlify/functions/quizkeys.json)
     'build_sitemap',           # sitemap from the indexable pages: after all page builders
     'build_seo',               # titles at most 70 characters, unique, and real meta descriptions: always last
