@@ -238,11 +238,11 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', cardsGo); else cardsGo();
 })({
-  id: 'hfl', name: 'Loka', site: 'House for Learning', global: 'LokaAI', bottom: 76,
+  id: 'hfl', name: 'Ajan Loka', site: 'House for Learning', global: 'LokaAI', bottom: 76,
   font: '"Literata",Georgia,serif', radius: '16px',
   colors: { ink: '#1d3550', acc: '#d0732f', soft: '#f3f0e6', on: '#fff' },
   icon: '<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#f3f0e6"/><path d="M10 13c0-2 2-3 4-3h12c2 0 4 1 4 3v9c0 2-2 3-4 3h-8l-6 5v-5c-1 0-2-1-2-3z" fill="#d0732f"/></svg>',
-  greet: "Hi, I'm Loka, the House for Learning AI assistant. Tell me what you want to learn or where you want your career to go, in any language, and I'll point you to a path. You can type, speak or attach a file.",
+  greet: "Hi, I'm Ajan Loka, the House for Learning AI assistant. Tell me what you want to learn or where you want your career to go, in any language, and I'll point you to a path. You can type, speak or attach a file.",
   chips: ['Find a course for me', 'Show me career pathways', 'What is blended learning?', 'How do I sign up?'],
   topicChips: ['Is {t} right for me?', 'How long does {t} take, and what does it lead to?', 'Please have a person contact me about {t}.'],
   answers: [
@@ -256,6 +256,6 @@
   ],
   cards: 'li.card, article.card, .course-card, .path-card',
   contact: 'contact.html',
-  foot: 'Loka is an AI assistant. A person reads every message sent to our desk. No prices or payments in chat.'
+  foot: 'Ajan Loka is an AI assistant. A person reads every message sent to our desk. No prices or payments in chat.'
 });
 

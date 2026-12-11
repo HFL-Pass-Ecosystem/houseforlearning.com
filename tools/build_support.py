@@ -87,7 +87,7 @@ def support():
         ("faculty", "Faculty", "Teach live classes, answer questions about a unit and give feedback."),
         ("coach", "Coach or mentor", "Helps you choose your next unit and keep going when it gets hard."),
         ("labs", "Lab supervisor", "A qualified person present for every hands-on unit on a training rig."),
-        ("coming soon", "Loka and Vidya", "Our AI guides: Loka for finding a path, Vidya for study help. Both will say they are AI, and will hand you to a person when you ask."),
+        ("coming soon", "Ajan Loka and Ajan Vidya", "Our AI guides: Ajan Loka for finding a path, Ajan Vidya for study help. Both will say they are AI, and will hand you to a person when you ask."),
     ]), alt=True)
     main += row("access", "accessibility", "Learning built for everyone", '<ul class="sx-cols">' + "".join(f"<li>{t}</li>" for t in [
         "Captions on every live session",
@@ -153,7 +153,7 @@ FAQ = [
         ("Can I get extra time or another format?", 'Yes. Ask learner support for an adjustment; you do not need to share medical details. See <a href="support.html#adjustments">adjustments</a>.'),
         ("I am a parent. What can my child do here?", 'Young learners can join with your consent if they are under 16, or the age set by local law. See <a href="support.html#parents">for parents and guardians</a>.'),
         ("Who can I talk to if something feels unsafe?", "Stop the task and tell learner support or the lab supervisor straight away. Anyone can stop a task they think is unsafe."),
-        ("Are Loka and Vidya real people?", "No. They are our AI guides and they will always say so. They are coming soon, and they will hand you to a person when you ask."),
+        ("Are Ajan Loka and Ajan Vidya real people?", "No. They are our AI guides and they will always say so. They are coming soon, and they will hand you to a person when you ask."),
     ]),
     ("member", "membership and payments", "Membership, payments and your data", [
         ("How much does it cost?", "Prices and eligibility are set out on the membership pages. Plans for organisations are shown after sign-in."),
@@ -322,7 +322,7 @@ def contact(old):
              '<aside class="sx-aside" aria-label="Other ways to reach us"><h3>Write to us</h3><dl class="details">'
              '<dt>Contact</dt><dd><a href="contact.html">Contact form</a></dd>'
              "<dt>Members</dt><dd>Members login opens with the members area. Until then, use this form.</dd>"
-             "<dt>Loka and Vidya</dt><dd>Our AI guides are coming soon.</dd></dl>"
+             "<dt>Ajan Loka and Ajan Vidya</dt><dd>Our AI guides are coming soon.</dd></dl>"
              '<h3>Before you write</h3><ul class="sx-plain">'
              "<li>We never ask for passwords, identity documents or bank details through this site</li>"
              "<li>Under 16? Ask a parent or guardian to write with you</li>"
