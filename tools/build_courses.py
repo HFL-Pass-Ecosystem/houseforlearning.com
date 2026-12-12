@@ -79,7 +79,7 @@ def lst(items):
 # Owner-approved starting prices (pricing-engine/config.demo.json fixed_price_products, owner 10-11 Dec 2026). Plain prices only.
 # Other currencies are added only while the exchange rates are fresh (36 h guard); until then the dirham price is shown alone.
 START = [('foundation', 'Foundation course', 'AED 49', 'Start here: a short guided course on one subject.'),
-         ('workshop', 'Workshop', 'AED 1,999', 'A live working session for a team, with a mentor.'),
+         ('workshop', 'Workshop', 'AED 1,999 per person', 'A live working session for a team, with a mentor.'),
          ('done-for-you', 'Done-for-you service', 'from AED 4,999', 'We do the work with you and hand it over finished.')]
 strip = ('<style>.sp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:0;padding:0;list-style:none}'
          '.sp-grid li{border:1px solid var(--line,#ddd);border-radius:10px;overflow:hidden;background:var(--surface,#fff)}'
