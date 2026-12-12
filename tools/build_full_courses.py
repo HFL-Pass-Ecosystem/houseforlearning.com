@@ -199,10 +199,10 @@ def card(c, aud=''):
             f'<p>{e(c["practice_70"][:140])}</p><p class="cm">{e(c["length"])}</p></a></li>')
 FILTER_JS = ('<script>(function(){var q=document.getElementById("q"),g=document.getElementById("g"),l=document.getElementById("l"),n=document.getElementById("n");'
              'function f(){var c=0;document.querySelectorAll("li.cc").forEach(function(x){var ok=(!q.value||x.dataset.t.indexOf(q.value.toLowerCase())>-1)&&(!g.value||x.dataset.g==g.value)&&(!l.value||x.dataset.l==l.value);x.hidden=!ok;if(ok)c++});n.textContent=c+" courses shown"}'
-             '[q,g,l].forEach(function(x){x.addEventListener("input",f)});f()})()</script>')
+             '[q,g,l].forEach(function(x){x.addEventListener("input",f)});q.form.addEventListener("submit",function(v){v.preventDefault()});f()})()</script>')
 def filters(lst):
     gs = sorted({c['grp'] for c in lst}); ls = sorted({c['level'] for c in lst})
-    return ('<form class="cf" onsubmit="return false"><label>Search <input id="q" type="search"></label>'
+    return ('<form class="cf"><label>Search <input id="q" type="search"></label>'
             '<label>Subject <select id="g"><option value="">All</option>' + ''.join(f'<option>{e(x)}</option>' for x in gs) + '</select></label>'
             '<label>Level <select id="l"><option value="">All</option>' + ''.join(f'<option value="{x}">{LNAME[x]}</option>' for x in ls) + '</select></label>'
             '<p id="n" class="note" aria-live="polite"></p></form>')
