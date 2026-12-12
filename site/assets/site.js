@@ -606,7 +606,7 @@
   s.async = true;
   s.setAttribute('data-meera-vaani', '1');
   s.setAttribute('data-key', 'pk_ba78d3b98386496e811fb9fb0e9abf8b');
-  s.setAttribute('data-label', 'Talk to our guide');
+  s.setAttribute('data-label', 'Talk to Ajan');
   s.setAttribute('data-bottom', '88px');
   document.body.appendChild(s);
 })();
