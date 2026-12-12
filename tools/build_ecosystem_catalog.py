@@ -217,10 +217,17 @@ def courses():
     page('eco-courses', 'Courses on low-voltage products and on quality, safety and environment, linked to roles and ways to earn.', body)
 
 
+def path_hours(p):
+    hours = {c['id']: c['hours'] for c in C['learning_catalog']['courses']}
+    known = [c for c in p['courses'] if c in hours]
+    total = sum(int(str(hours[c]).split()[0]) for c in known)
+    return f'{total} learning hours' + ('' if len(known) == len(p['courses']) else ' so far')
+
+
 def ladders():
     body = hero('course and career', 'Course and career ladders',
                 'A course pathway tells you which courses to take, in order. A career ladder shows the role each step opens and the paid work that role unlocks.', NOTE)
-    pl = ''.join(f'<li class="card" id="{p["id"]}"><span class="tag">{len(p["courses"])} steps</span><h3><a href="{slug(p["id"])}">{e(p["name"])}</a></h3><ol>'
+    pl = ''.join(f'<li class="card" id="{p["id"]}"><span class="tag">{len(p["courses"])} steps · {path_hours(p)}</span><h3><a href="{slug(p["id"])}">{e(p["name"])}</a></h3><ol>'
                  + ''.join(f'<li>{links([c])}</li>' for c in p['courses']) + '</ol></li>' for p in PATHS)
     body += sec(False, 'cp', f'{len(PATHS)} course pathways', 'Course pathways', f'<ul class="cards">{pl}</ul>')
     rows = [(r['id'], e(r['title']), r['level'], links(r['needs']), links(r['next']), links(r['earning'])) for r in C['career_pathways']]
@@ -355,7 +362,7 @@ def detail_pages():
                          '<p class="eco-cta">' + SIGN + ' <span class="tag">' + ('Free course' if c['free'] else 'Paid seat: sign in to see the price') + '</span></p>'))
         n += 1
     for p in PATHS:
-        detail(p['id'], 'eco-pathways', 'course pathway', p['name'], f'{len(p["courses"])} courses, in this order.',
+        detail(p['id'], 'eco-pathways', 'course pathway', p['name'], f'{len(p["courses"])} courses, in this order. {path_hours(p)}, practice included.',
                [('steps', 'Courses in order', '<ol>' + ''.join(f'<li>{links([c])}</li>' for c in p['courses']) + '</ol>')],
                'enrolment and assessment for this pathway; each course page says what is open.')
         n += 1

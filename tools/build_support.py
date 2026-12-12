@@ -134,7 +134,7 @@ def support():
 FAQ = [
     ("start", "getting started", "Getting started", [
         ("Where do I start?", 'Pick the subject family closest to your work in the <a href="catalogue.html">catalogue</a> and take its first unit. If you are unsure, our learner support desk will suggest one.'),
-        ("How long is a unit?", "Between 5 and 90 minutes. Most first units take 10 to 15 minutes."),
+        ("How long does learning take?", "A micro-learning takes 5, 10 or 15 minutes. One skill is one learning cycle: 30 to 90 minutes in class, then at least a week of practice, mock or live as you choose. Each pathway is counted in learning hours, practice included, and you set the pace."),
         ("Do I need to be near a campus?", "No. Most units work at a home study station. Hands-on units need a supervised practice station on a campus."),
         ("Where will " + NT + " be offered?", "Online, everywhere. We plan offices across India and hubs abroad that will serve learners worldwide with partners. Each location is announced when it opens."),
         ("What do head, heart and hands mean?", "Every unit has an outcome for what you know, why it matters to you, and what you can do."),
