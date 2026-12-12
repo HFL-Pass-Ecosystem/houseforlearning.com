@@ -1,0 +1,47 @@
+.pa-wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.pa-hero{padding:48px 0 28px;background:var(--pa-bg,#f5f8fb)}
+.pa-kicker{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#2b5d8a;margin:0 0 8px;font-weight:600}
+.pa-hero h1{font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.15;margin:0 0 12px;color:#17324d}
+.pa-hero p.lead{max-width:62ch;color:#334;margin:0 0 20px;font-size:1.05rem}
+.pa-stats{display:flex;flex-wrap:wrap;gap:12px}
+.pa-stat{background:#fff;border:1px solid #d7e2ec;border-radius:12px;padding:12px 18px;min-width:120px;color:#334}
+.pa-stat b{display:block;font-size:1.6rem;color:#17324d}
+.pa-sec{padding:36px 0}
+.pa-sec h2{font-size:1.5rem;margin:0 0 6px;color:#17324d}
+.pa-sec .sub{color:#4a5a68;margin:0 0 18px;max-width:70ch}
+.pa-grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.pa-tile{background:#fff;border:1px solid #d7e2ec;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.pa-tile h3{margin:0;font-size:1.1rem;color:#17324d}
+.pa-tile p{margin:0;color:#4a5a68;font-size:.95rem}
+.pa-badge{display:inline-block;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;background:#e6f1e9;color:#1d5b33;border-radius:999px;padding:3px 10px;align-self:flex-start}
+.pa-btn{font:inherit;cursor:pointer;background:#2b5d8a;color:#fff;border:0;border-radius:10px;padding:10px 14px;min-height:44px;align-self:flex-start}
+.pa-btn:focus-visible,.pa-ctrl:focus-visible,.pa-card summary:focus-visible{outline:3px solid #f0b429;outline-offset:2px}
+.pa-levels{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));padding:0;margin:0;list-style:none}
+.pa-levels li{background:#fff;border-left:5px solid #2b5d8a;border-radius:10px;padding:12px 14px;border-top:1px solid #d7e2ec;border-right:1px solid #d7e2ec;border-bottom:1px solid #d7e2ec}
+.pa-levels b{display:block;color:#17324d}
+.pa-levels span{font-size:.9rem;color:#4a5a68}
+.pa-controls{display:grid;gap:10px;grid-template-columns:1fr;margin-bottom:16px}
+@media (min-width:700px){.pa-controls{grid-template-columns:2fr 1fr}}
+.pa-ctrl{font:inherit;padding:12px 14px;min-height:44px;border:1px solid #9fb3c4;border-radius:10px;background:#fff;color:#17324d;width:100%;box-sizing:border-box}
+.pa-count{color:#4a5a68;margin:0 0 12px;font-size:.95rem}
+.pa-list{display:grid;gap:14px}
+.pa-card{background:#fff;border:1px solid #d7e2ec;border-radius:14px;padding:18px}
+.pa-card h3{margin:2px 0 4px;font-size:1.2rem;color:#17324d}
+.pa-card .sector{font-size:.85rem;color:#4a5a68;margin:0}
+.pa-trade{color:#334;margin:8px 0 10px;font-size:.95rem}
+.pa-ladder{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0 0 10px}
+.pa-ladder li{background:#eef4f9;color:#17324d;border-radius:8px;padding:6px 10px;font-size:.88rem}
+.pa-ladder li+li::before{content:"\2192";margin-right:6px;color:#2b5d8a}
+.pa-meta{font-size:.88rem;color:#4a5a68;margin:0 0 6px}
+.pa-card details summary{cursor:pointer;color:#2b5d8a;font-weight:600;padding:8px 0;min-height:44px;display:flex;align-items:center}
+.pa-lvl{margin:14px 0 6px;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:#4a5a68;font-weight:700}
+.pa-course{border-top:1px solid #e3ebf2;padding:10px 0}
+.pa-course b{color:#17324d}
+.pa-course ul{margin:6px 0 0 18px;padding:0;color:#334;font-size:.92rem}
+.pa-course small{display:block;color:#5a6a78;margin-top:4px;font-size:.82rem}
+.pa-empty{background:#fff;border:1px dashed #9fb3c4;border-radius:12px;padding:18px;color:#4a5a68}
+.pa-steps{counter-reset:s;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));padding:0;list-style:none;margin:0}
+.pa-steps li{counter-increment:s;background:#fff;border:1px solid #d7e2ec;border-radius:12px;padding:16px 16px 16px 56px;position:relative;color:#334}
+.pa-steps li::before{content:counter(s);position:absolute;left:14px;top:14px;width:30px;height:30px;border-radius:50%;background:#2b5d8a;color:#fff;display:grid;place-items:center;font-weight:700}
+.pa-note{font-size:.92rem;color:#4a5a68;max-width:75ch}
+@media (max-width:480px){.pa-hero{padding-top:32px}.pa-stat{flex:1 1 40%}}
