@@ -75,9 +75,22 @@ for c in D['courses']:
 
 def lst(items):
     return '<ul class="ws-plist cl">' + ''.join(f'<li><a href="{slug(c)}">{e(c["title"])}</a> <small>{e(c["length"].split(",")[0])}</small></li>' for c in items) + '</ul>'
+
+# Owner-approved starting prices (pricing-engine/config.demo.json fixed_price_products, owner 10-11 Dec 2026). Plain prices only.
+# Other currencies are added only while the exchange rates are fresh (36 h guard); until then the dirham price is shown alone.
+START = [('foundation', 'Foundation course', 'AED 49', 'Start here: a short guided course on one subject.'),
+         ('workshop', 'Workshop', 'AED 1,999', 'A live working session for a team, with a mentor.'),
+         ('done-for-you', 'Done-for-you service', 'from AED 4,999', 'We do the work with you and hand it over finished.')]
+strip = ('<style>.sp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:0;padding:0;list-style:none}'
+         '.sp-grid li{border:1px solid var(--line,#ddd);border-radius:10px;overflow:hidden;background:var(--surface,#fff)}'
+         '.sp-grid img{display:block;width:100%;height:130px;object-fit:cover}.sp-grid div{padding:12px 14px}'
+         '.sp-grid b{display:block;font-size:1.05rem}.sp-grid .sp-p{font-size:1.4rem;font-weight:700;margin:2px 0}.sp-grid small{color:var(--muted,#555)}</style>'
+         '<ul class="sp-grid">' + ''.join(f'<li><img src="assets/start/{k}.webp" alt="" width="320" height="130" loading="lazy"><div><b>{e(n)}</b>'
+         f'<p class="sp-p">{e(pr)}</p><small>{e(d)}</small></div></li>' for k, n, pr, d in START) + '</ul>'
+         '<p class="ws-note">Starting prices. Every course below is planned; ask us for the price of the one you want.</p>')
 groups = {}
 for c in D['courses']: groups.setdefault(c['group'], []).append(c)
-body = sec('', 'ch-h', f'{len(D["chapters"])} chapters', 'Chapters to open first', lst(D['chapters']))
+body = sec('alt', 'sp-h', 'starting prices', 'What you pay to begin', strip) + sec('', 'ch-h', f'{len(D["chapters"])} chapters', 'Chapters to open first', lst(D['chapters']))
 for i, (g, items) in enumerate(sorted(groups.items())):
     body += sec('alt' if i % 2 == 0 else '', f'g{i}', f'{len(items)} courses', g, lst(items))
 body += sec('', 'how-h', 'how every course is taught', 'Practice first, then study, with a mentor',
