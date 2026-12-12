@@ -168,8 +168,10 @@ var css=':host{all:initial;display:block;font:14px/1.4 system-ui,-apple-system,"
 '.tag{color:var(--mu);font-size:12.5px;display:flex;gap:6px 14px;flex-wrap:wrap}.tag b{color:var(--br);font-weight:600;letter-spacing:.02em}';
 function el(t,a,txt){var e=document.createElement(t);if(a)for(var k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;return e}
 function href(u){return new URL(u,root).href}
+// the site's security policy blocks <style> elements made by script; constructed style sheets are allowed
+function paint(r,text){var s=new CSSStyleSheet();s.replaceSync(text);r.adoptedStyleSheets=r.adoptedStyleSheets.concat(s)}
 // top bar
-var top=el('div',{'data-hfl-site':'bar'});var sr=top.attachShadow({mode:'open'});sr.appendChild(el('style',null,css));
+var top=el('div',{'data-hfl-site':'bar'});var sr=top.attachShadow({mode:'open'});paint(sr,css);
 var bar=el('nav',{'class':'bar','aria-label':'House for Learning'});
 var home=el('a',{'class':'home',href:href('index.html')});home.appendChild(el('span',{'class':'mk','aria-hidden':'true'},'HFL'));home.appendChild(el('span',null,'House for Learning'));bar.appendChild(home);
 var sec=el('span',{'class':'sec'});if(C){sec.textContent='· '+C.s.t+' · '+C.t}bar.appendChild(sec);
@@ -181,7 +183,7 @@ btn.addEventListener('click',function(){var o=panel.hidden;panel.hidden=!o;btn.s
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!panel.hidden){panel.hidden=true;btn.setAttribute('aria-expanded','false')}});
 document.body.insertBefore(top,document.body.firstChild);
 // footer
-var ft=el('div',{'data-hfl-site':'footer'});var fr=ft.attachShadow({mode:'open'});fr.appendChild(el('style',null,css));
+var ft=el('div',{'data-hfl-site':'footer'});var fr=ft.attachShadow({mode:'open'});paint(fr,css);
 var f=el('footer',{'class':'foot'});
 if(C){var pn=el('nav',{'class':'pn','aria-label':'Previous and next page'});
  function lk(i,cls,lab){var x=flat[(i+flat.length)%flat.length];var a=el('a',{href:href(x.u),'class':cls});a.appendChild(el('small',null,lab+' · '+x.s.t));a.appendChild(el('span',null,x.t));return a}
@@ -268,7 +270,7 @@ var css='.hflw-t{position:fixed;left:50%;top:calc(64px + env(safe-area-inset-top
 var toast,live,timer;
 function setup(){
   if(toast)return;
-  var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
+  var st=new CSSStyleSheet();st.replaceSync(css);document.adoptedStyleSheets=document.adoptedStyleSheets.concat(st);
   toast=document.createElement('div');toast.className='hflw-t';toast.setAttribute('data-hfl-warm','off');
   toast.innerHTML='<span class="hflw-e" aria-hidden="true"></span><span class="hflw-x"><span class="hflw-m"></span><small>'+TAG+'</small></span>';
   live=document.createElement('div');live.setAttribute('aria-live','polite');live.style.cssText='position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)';
