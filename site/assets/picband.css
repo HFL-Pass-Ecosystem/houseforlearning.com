@@ -1,0 +1,15 @@
+/* Picture bands: captioned, responsive pictures that sit under a page hero.
+   Overrides the global "main figure{display:none}" rule on purpose (class .pic). */
+main figure.pic{display:block;margin:0;min-width:0}
+.pic-band{padding:28px 0 8px}
+.pic-grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin:0;padding:0;list-style:none}
+.pic-grid.pic-2{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.pic-grid.pic-1{grid-template-columns:minmax(0,860px)}
+.pic-grid li{margin:0;min-width:0}
+main figure.pic img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border:1px solid var(--line,#d5d5d5);border-radius:var(--r-md,6px);background:var(--panel,#f4f4f4)}
+main figure.pic.pic-wide img{aspect-ratio:16/9}
+main figure.pic.pic-natural img{aspect-ratio:auto;object-fit:contain}
+main figure.pic figcaption{margin-top:8px;font-size:.9rem;line-height:1.45}
+main figure.pic figcaption strong{display:block}
+.pic-band h2{margin:0 0 14px}
+@media print{.pic-band{break-inside:avoid}}
