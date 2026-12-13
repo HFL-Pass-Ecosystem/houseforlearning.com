@@ -35,33 +35,48 @@
     for (var k2 = 0; k2 < list.length; k2++) list[k2].setAttribute("aria-current", k2 === i ? "true" : "false");
   }
 
-  function hush() {
-    if (nodes) { try { nodes.osc.forEach(function (o) { o.stop(); }); } catch (e) {} nodes = null; }
+  var SA = 261.63, RAGA = [1, 9 / 8, 5 / 4, 3 / 2, 5 / 3, 2, 9 / 4, 5 / 2], cache = {};
+  function string(freq) {
+    if (cache[freq]) return cache[freq];
+    var n = Math.round(ac.sampleRate * 2.6), p = Math.round(ac.sampleRate / freq);
+    var buf = ac.createBuffer(1, n, ac.sampleRate), y = buf.getChannelData(0), k;
+    for (k = 0; k < p; k++) y[k] = Math.random() * 2 - 1;
+    for (k = p + 1; k < n; k++) y[k] = 0.498 * (y[k - p] + y[k - p - 1]);
+    var fade = Math.round(ac.sampleRate * 0.3);
+    for (k = 0; k < fade; k++) y[n - 1 - k] *= k / fade;
+    return (cache[freq] = buf);
   }
-  function tone(kind, secs) {
-    hush();
-    if (mode() !== "breath" || !$("snSound").checked || !ac) return;
-    var now = ac.currentTime, g = ac.createGain();
-    var from = kind === "out" ? 1 : kind === "in" ? 0 : 0.35;
-    var to = kind === "out" ? 0 : kind === "in" ? 1 : 0.35;
-    g.gain.setValueAtTime(0, now);
-    g.gain.linearRampToValueAtTime(0.03 + 0.1 * from, now + 0.25);
-    g.gain.linearRampToValueAtTime(0.03 + 0.1 * to, now + secs - 0.25);
-    g.gain.linearRampToValueAtTime(0, now + secs);
-    g.connect(ac.destination);
-    nodes = { osc: [1, 1.5].map(function (mult) {
-      var o = ac.createOscillator();
-      o.frequency.setValueAtTime((196 + 66 * from) * mult, now);
-      o.frequency.linearRampToValueAtTime((196 + 66 * to) * mult, now + secs);
-      o.connect(g); o.start(now); o.stop(now + secs);
-      return o;
-    }) };
+  function hush() {
+    if (!nodes) return;
+    var old = nodes; nodes = null;
+    try {
+      old.out.gain.setTargetAtTime(0, ac.currentTime, 0.08);
+      old.src.forEach(function (s) { s.stop(ac.currentTime + 0.4); });
+    } catch (e) {}
+  }
+  /* Soft sitar-style notes: rising on the in-breath, falling on the out-breath. */
+  function tune(kind, secs) {
+    if (!$("snSound").checked || !ac) return;
+    var out = ac.createGain(), now = ac.currentTime + 0.05, count = Math.max(1, Math.floor(secs / 1.1));
+    out.connect(ac.destination);
+    nodes = { out: out, src: [] };
+    function note(at, freq, level) {
+      var s = ac.createBufferSource(), g = ac.createGain();
+      s.buffer = string(freq); g.gain.value = level;
+      s.connect(g); g.connect(out); s.start(now + at); nodes.src.push(s);
+    }
+    note(0, SA / 2, 0.16);
+    for (var k = 0; k < count; k++) {
+      var step = kind === "in" ? k : kind === "out" ? count - 1 - k : 2 + (k % 2);
+      note(k * secs / count, SA * RAGA[step % RAGA.length], 0.2);
+    }
   }
 
   function run() {
     clearTimeout(timer);
+    hush();
     var secs = seconds(), left = secs, br = poses[i].br;
-    tone(br, secs);
+    tune(br, secs);
     (function tick() {
       $("snLeft").textContent = left + " s";
       timer = setTimeout(function () {
@@ -92,7 +107,6 @@
     var breathing = mode() === "breath";
     $("snHoldL").hidden = breathing;
     $("snTempoL").hidden = !breathing;
-    $("snSoundL").hidden = !breathing;
     if (timer) run(); else hush();
   }
   ["snMode", "snHold", "snTempo", "snSound"].forEach(function (id) { $(id).addEventListener("change", swap); });
