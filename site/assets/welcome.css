@@ -77,3 +77,9 @@ footer{background:var(--navy);color:#fff;text-align:center;padding:20px}footer a
 .ticks{display:flex;justify-content:space-between;font-size:13px;opacity:.75}
 .era b{font-size:40px;color:var(--sun)}.era h3{margin:4px 0}.era a{color:var(--sun)}
 @media (max-width:1000px){.hero svg.city{min-height:260px}}
+
+.hero img.city{display:block;width:100%;height:auto;max-height:80vh;object-fit:cover}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;padding:16px;background:var(--navy);color:#fff}
+.chip{border:1px solid #ffffff66;background:transparent;color:#fff;border-radius:99px;padding:8px 14px;cursor:pointer;font:inherit}
+.chip:hover,.chip:focus{background:var(--sun);color:var(--navy)}
+.map{background:#0b1f3a;text-align:center;color:#fff;padding-top:16px}.map svg.city{display:block;width:100%;max-width:1200px;margin:0 auto;height:auto}
