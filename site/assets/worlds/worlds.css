@@ -43,3 +43,34 @@
 .wd-modes{z-index:2}.wd .wd-full{z-index:2}.wd button[hidden]{display:none}
 .wd-main{--t:0}.wd-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}.wd-photo[hidden]{display:none}
 .wd-text{position:relative;z-index:2;background:#fff}
+
+[data-places]{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(46%,230px),1fr));gap:14px;max-width:1500px;margin:0 auto;padding:20px 16px 28px}
+.box{display:grid;grid-template-columns:1fr auto;align-items:center;padding:0 0 4px;border:0;border-radius:12px;overflow:hidden;background:#fff;color:#0a2540;font:inherit;text-align:left;cursor:pointer;box-shadow:0 4px 14px #0003}
+.box img{grid-column:1/-1;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
+.box b{padding:10px 12px}.box span{padding:0 12px;font-size:24px}
+.box:hover,.box:focus-visible{outline:4px solid #ffb81c}
+
+/* the lotus: seven layers, L1 to L7 */
+.dg{width:min(1280px,96vw);height:min(820px,94vh);max-width:none;max-height:none;padding:0;border:0;border-radius:16px;overflow:hidden;background:#fff;color:#0a2540;font-family:inherit}
+.dg[open]{display:flex;flex-direction:column}.dg::backdrop{background:#06162bcc}
+.dg button{font:inherit;cursor:pointer;min-height:40px;border-radius:8px;border:1px solid #b9c4d1;background:#fff;color:#0a2540;padding:6px 14px}
+.dg button[hidden]{display:none}.dg :focus-visible{outline:3px solid #ffb81c;outline-offset:1px}
+.dg-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 14px;background:#0a2540;color:#fff}
+.dg-path{margin:0}.dg .dg-path button{background:none;border:0;color:#ffd470;text-decoration:underline;padding:4px;min-height:32px}
+.dg-body{flex:1;min-height:0;display:grid;grid-template-columns:190px minmax(0,1.1fr) minmax(0,1fr)}
+.dg-shaft{list-style:none;margin:0;padding:14px;display:flex;flex-direction:column;gap:6px;background:linear-gradient(#f2ead9,#b98b55 55%,#5b3a1e)}
+.dg-shaft li{flex:1;display:flex}.dg .dg-shaft button{flex:1;display:flex;gap:10px;align-items:center;text-align:left;border:0;background:#ffffffd9}
+.dg .dg-shaft .done{background:#d9f2dd}.dg .dg-shaft [aria-current]{background:#ffb81c;font-weight:700}
+.dg-flower{display:grid;place-items:center;min-height:0;padding:8px;background:#e4f1f7}.dg-flower svg{width:100%;height:100%;cursor:pointer}
+.dg-pond{fill:#cfe6f0}.dg-layer path{stroke:#fff;stroke-width:1.5;transition:transform .7s cubic-bezier(.2,.8,.3,1)}
+.dg-heart circle{fill:#ffb81c;transition:r .7s}.dg-heart text{text-anchor:middle;font-weight:800;font-size:18px;fill:#0a2540}
+.dg-heart.won circle{stroke:#fff3cf;stroke-width:10}
+.dg-say{overflow-y:auto;padding:18px 22px}.dg-say h2{margin:0 0 6px;font-size:26px}.dg-lv{margin:0 0 8px;font-weight:700;color:#8a4f00}.dg-tx{margin:0 0 14px;line-height:1.5}
+.dg-act{display:flex;flex-wrap:wrap;gap:8px;margin:0}.dg .dg-dig{background:#0a2540;color:#fff;font-weight:700}
+.dg-grow h3{margin:18px 0 8px;font-size:16px}.dg-buds{display:flex;flex-wrap:wrap;gap:8px}.dg .dg-buds button{border-left:6px solid var(--h);text-align:left}
+@media (max-width:800px){
+  .dg{width:100vw;height:100dvh;border-radius:0}.dg-body{grid-template-columns:1fr;grid-template-rows:auto 38% minmax(0,1fr)}
+  .dg-shaft{flex-direction:row;padding:6px;gap:4px;background:linear-gradient(90deg,#f2ead9,#b98b55 55%,#5b3a1e)}.dg .dg-shaft button{padding:4px;justify-content:center}.dg-shaft span{display:none}
+  .dg-say{padding:12px 14px}.dg-say h2{font-size:20px}
+}
+@media (prefers-reduced-motion:reduce){.dg-layer path,.dg-heart circle{transition:none}}

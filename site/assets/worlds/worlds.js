@@ -26,7 +26,7 @@
     "Approvers": ["Sign off the work. A named person decides.", "how-learning-works.html", "gate"],
     "Farm school": ["Learn food, water and land skills.", "sector-agriculture.html", "barn"]
   };
-  var PHOTOS = { "Library": "library", "Science labs": "science-labs" }; /* pictures in assets/worlds/img */
+  var PHOTOS = {}; Object.keys(PLACES).forEach(function (p) { PHOTOS[p] = p.toLowerCase().replace(/ /g, "-"); }); /* assets/worlds/img/<place>.jpg */
   var HUES = ["#3f8f4f", "#1f8a8a", "#b5672e", "#8a6d4b", "#3b62c4", "#c24f6b", "#7a5bb0", "#2e74b5", "#d0882b", "#54708c"];
   var GROUND = ["#7fae62", "#8fb39a", "#a9a7a1", "#c2ad86", "#8c9cc4", "#c9d6d2", "#b9b3c9", "#9fb0bd", "#cdb792", "#a5b0a0"];
 
@@ -261,6 +261,69 @@
     var r = dlg.querySelector('.wd-row[data-n="' + sector + '"]'); if (r) { r.focus({ preventScroll: true }); $(".wd-list").scrollTop = r.offsetTop - 60; }
   }
 
+  /* ---- the lotus: every sector opens in seven layers, L1 outside to L7 at the heart ----
+     GROWS: which sectors open out of which cell (sector numbers). Owner, 13 Dec 2026: new sectors grow from the first 30. */
+  var GROWS = { 1: [2, 5, 7], 8: [10], 9: [69], 11: [4], 14: [12, 66], 15: [16, 17, 18, 19, 20, 21], 23: [24, 28], 27: [22, 25, 26], 31: [29, 32, 33, 34], 36: [40], 37: [42], 39: [41], 44: [45], 46: [48], 50: [51, 52, 56], 52: [53, 54, 55], 58: [35], 61: [60], 62: [59], 65: [64], 70: [30, 68] };
+  var ROOT = {}; Object.keys(GROWS).forEach(function (k) { GROWS[k].forEach(function (n) { ROOT[n] = +k; }); });
+  var LEVELS = [
+    ["Learner", function (s) { return "Start one skill. A skill takes 30 to 90 minutes, then practice that is signed off. " + s.say; }],
+    ["Practitioner", function (s) { return "Practise on real tasks, with a checker beside you. " + s.i4; }],
+    ["Earner", function () { return "Take on paid work when your practice is signed off. Work and income are not promised; you build the skill and the record that help you ask for both."; }],
+    ["Trainer", function () { return "Teach what you do. Show a newer learner the task, watch them try, and give clear feedback."; }],
+    ["Author", function () { return "Write down what you know. Publish your own guide, lesson or course for this sector."; }],
+    ["Mentor", function (s) { return "Facilitate and supervise. Help others decide well. " + s.i5; }],
+    ["Team leader", function () { return "You have reached the heart. Lead your own team, set the standard, and sign off the work."; }]
+  ];
+  var dg = null, dug = 1, root = 1, DEEP = [128, 109, 91, 74, 58, 43];
+  function mix(h, t) { var c = rgb(h); return "rgb(" + c.map(function (v) { return Math.round((v * t + 1 - t) * 255); }).join(",") + ")"; }
+  function lotus() {
+    dg = el("dialog", "dg"); dg.setAttribute("aria-labelledby", "dg-h");
+    var petals = '<circle r="198" class="dg-pond"/><g class="dg-heart"><circle r="36"/><text y="6">L7</text></g>';
+    for (var k = 6; k > 0; k--) { petals += '<g class="dg-layer" data-l="' + k + '">'; for (var i = 0; i < 12; i++) petals += '<path d="M0 8C-24 -14 -20 -46 0 -66C20 -46 24 -14 0 8Z" data-a="' + (i * 30 + k % 2 * 15) + '"/>'; petals += "</g>"; }
+    dg.innerHTML = '<div class="dg-top"><p class="dg-path"></p><button type="button" class="dg-x">Close</button></div><div class="dg-body"><ol class="dg-shaft" aria-label="Seven levels"></ol>' +
+      '<div class="dg-flower"><svg viewBox="-200 -200 400 400" role="img" aria-label="A lotus that opens one layer at a time">' + petals + '</svg></div>' +
+      '<div class="dg-say"><h2 id="dg-h"></h2><p class="dg-lv"></p><p class="dg-tx" aria-live="polite"></p><p class="dg-act"><button type="button" class="dg-dig"></button><button type="button" class="dg-up">Back up</button><button type="button" class="dg-3d">Enter its 3D world</button></p>' +
+      '<div class="dg-grow"></div></div></div>';
+    document.body.appendChild(dg); var q = function (x) { return dg.querySelector(x); };
+    LEVELS.forEach(function (l, i) { var li = el("li"), b = el("button"); b.type = "button"; b.dataset.l = i + 1; b.appendChild(el("b", "", "L" + (i + 1))); b.appendChild(el("span", "", l[0])); li.appendChild(b); q(".dg-shaft").appendChild(li); });
+    dg.addEventListener("click", function (e) {
+      var t = e.target.closest("button, .dg-flower svg"); if (!t) return;
+      if (t.classList.contains("dg-x")) dg.close(); else if (t.classList.contains("dg-3d")) open(place, root);
+      else if (t.classList.contains("dg-up")) level(dug - 1); else if (t.dataset.l) level(+t.dataset.l); else if (t.dataset.g) dig(+t.dataset.g);
+      else if (t.classList.contains("dg-dig") && dug === 7) level(1); else level(Math.min(7, dug + 1));
+    });
+  }
+  function level(n) {
+    dug = Math.max(1, Math.min(7, n)); var s = DATA.sectors[root - 1], c = HUES[(root - 1) / 7 | 0], q = function (x) { return dg.querySelector(x); };
+    dg.querySelectorAll(".dg-layer").forEach(function (g) {
+      var k = +g.dataset.l, o = k < dug; g.classList.toggle("open", o);
+      g.querySelectorAll("path").forEach(function (p) { p.style.transform = "rotate(" + p.dataset.a + "deg) translateY(" + (o ? -DEEP[k - 1] : 0) + "px)"; p.style.fill = mix(c, .22 + k * .12); });
+    });
+    q(".dg-heart").classList.toggle("won", dug === 7);
+    dg.querySelectorAll(".dg-shaft button").forEach(function (b) { var l = +b.dataset.l; b.classList.toggle("done", l < dug); if (l === dug) b.setAttribute("aria-current", "step"); else b.removeAttribute("aria-current"); });
+    q(".dg-lv").textContent = "L" + dug + " " + LEVELS[dug - 1][0] + (dug === 7 ? ". The bottom of the sector is the top of the career." : ". Layer " + dug + " of 7.");
+    q(".dg-tx").textContent = LEVELS[dug - 1][1](s); q(".dg-dig").textContent = dug === 7 ? "Start again at L1" : "Dig deeper to L" + (dug + 1); q(".dg-up").hidden = dug === 1;
+  }
+  function dig(n) { /* open sector n as a lotus */
+    if (!DATA) return; if (!dg) lotus(); root = n; var s = DATA.sectors[n - 1], path = dg.querySelector(".dg-path"), grow = dg.querySelector(".dg-grow");
+    dg.style.setProperty("--h", HUES[(n - 1) / 7 | 0]); dg.querySelector("#dg-h").textContent = s.name;
+    path.textContent = ""; var up = [], k = n; while (ROOT[k]) { k = ROOT[k]; up.unshift(k); }
+    up.forEach(function (u) { var b = el("button", "", DATA.sectors[u - 1].name); b.type = "button"; b.dataset.g = u; path.appendChild(b); path.appendChild(document.createTextNode(" › ")); }); path.appendChild(el("b", "", s.name));
+    grow.textContent = "";
+    [["Grows from this cell", GROWS[n] || []], ["Works with", LINKS[n - 1].filter(function (x) { return (GROWS[n] || []).indexOf(x) < 0 && ROOT[n] !== x; })]].forEach(function (g) {
+      if (!g[1].length) return; grow.appendChild(el("h3", "", g[0])); var d = el("div", "dg-buds");
+      g[1].forEach(function (x) { var b = el("button", "", DATA.sectors[x - 1].name); b.type = "button"; b.dataset.g = x; b.style.setProperty("--h", HUES[(x - 1) / 7 | 0]); d.appendChild(b); }); grow.appendChild(d);
+    });
+    if (!dg.open) dg.showModal(); level(1); dg.querySelector(".dg-say").scrollTop = 0; dg.querySelector(".dg-dig").focus({ preventScroll: true });
+  }
+  function bud(cell, n) { /* small count on a cell that other sectors grow from */
+    var g = GROWS[n], p = cell.querySelector("polygon"); if (!g || !p) return; var NS = "http://www.w3.org/2000/svg", xs = [], ys = [];
+    p.getAttribute("points").trim().split(/\s+/).forEach(function (q) { q = q.split(","); xs.push(+q[0]); ys.push(+q[1]); });
+    var w = Math.max.apply(0, xs) - Math.min.apply(0, xs), x = (Math.max.apply(0, xs) + Math.min.apply(0, xs)) / 2, y = Math.max.apply(0, ys) - w * .1, c = document.createElementNS(NS, "circle"), t = document.createElementNS(NS, "text");
+    c.setAttribute("cx", x); c.setAttribute("cy", y); c.setAttribute("r", w * .12); c.setAttribute("fill", "#ffb81c"); t.setAttribute("x", x); t.setAttribute("y", y + w * .045); t.setAttribute("text-anchor", "middle"); t.setAttribute("fill", "#0a2540"); t.setAttribute("font-size", w * .12); t.setAttribute("font-weight", "700"); t.textContent = "+" + g.length;
+    cell.appendChild(c); cell.appendChild(t); cell.setAttribute("aria-label", cell.getAttribute("aria-label") + ". " + g.length + " more grow from it");
+  }
+
   /* ---- 70-sector honeycomb: ten combs of seven ---- */
   function comb(host) {
     var NS = "http://www.w3.org/2000/svg", wrap = el("div", "hx70");
@@ -272,8 +335,8 @@
         h.setAttribute("points", pts.join(" ")); h.setAttribute("fill", i ? "#fff" : HUES[f]); h.setAttribute("stroke", HUES[f]); g.appendChild(h);
         var words = s.name.split(" "), lines = [""]; words.forEach(function (w) { var l = lines.length - 1; if (lines[l] && (lines[l] + " " + w).length > 14) lines.push(w); else lines[l] += (lines[l] ? " " : "") + w; });
         lines.forEach(function (t, q) { var e = document.createElementNS(NS, "text"); e.setAttribute("x", x.toFixed(1)); e.setAttribute("y", (y + 4 + (q - (lines.length - 1) / 2) * 13).toFixed(1)); e.setAttribute("fill", i ? "#0a2540" : "#fff"); e.textContent = t; if (t.length > 16) e.setAttribute("textLength", "96"); g.appendChild(e); });
-        g.setAttribute("tabindex", "0"); g.setAttribute("role", "button"); g.setAttribute("aria-label", "Open the world of " + s.name);
-        g.addEventListener("click", function () { open(place, s.n); }); g.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(place, s.n); } });
+        g.setAttribute("tabindex", "0"); g.setAttribute("role", "button"); g.setAttribute("aria-label", "Open " + s.name);
+        bud(g, s.n); g.addEventListener("click", function () { dig(s.n); }); g.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); dig(s.n); } });
         svg.appendChild(g);
       })(i);
       fig.appendChild(svg); fig.appendChild(el("figcaption", "", fam)); wrap.appendChild(fig);
@@ -282,14 +345,14 @@
   }
 
   function chips(host) { /* one box per place, each with its down arrow */
-    Object.keys(PLACES).forEach(function (p) { var b = el("button", "chip", p + " "); b.type = "button"; b.dataset.spot = p; b.setAttribute("aria-haspopup", "dialog"); var i = el("span", "", "▾"); i.setAttribute("aria-hidden", "true"); b.appendChild(i); host.appendChild(b); });
+    Object.keys(PLACES).forEach(function (p) { var b = el("button", "box"), m = el("img"); m.src = BASE + "img/" + PHOTOS[p] + ".jpg"; m.alt = ""; m.loading = "lazy"; m.width = 1200; m.height = 675; b.appendChild(m); b.appendChild(el("b", "", p)); b.type = "button"; b.dataset.spot = p; b.setAttribute("aria-haspopup", "dialog"); var i = el("span", "", "▾"); i.setAttribute("aria-hidden", "true"); b.appendChild(i); host.appendChild(b); });
   }
   function boot() {
     document.querySelectorAll("[data-places]").forEach(chips);
     document.addEventListener("click", function (e) { var t = e.target.closest && e.target.closest("[data-spot]"); if (t) open(t.getAttribute("data-spot")); });
-    document.addEventListener("click", function (e) { var t = e.target.closest && e.target.closest("[data-world]"); if (t && DATA) { e.preventDefault(); open(place, +t.getAttribute("data-world")); } });
+    document.addEventListener("click", function (e) { var t = e.target.closest && e.target.closest("[data-world]"); if (t && DATA) { e.preventDefault(); var n = +t.getAttribute("data-world"); if (t.closest("svg")) dig(n); else open(place, n); } });
     document.addEventListener("keydown", function (e) { if (e.key !== "Enter" && e.key !== " ") return; var t = e.target.closest && e.target.closest("g[data-spot]"); if (t) { e.preventDefault(); open(t.getAttribute("data-spot")); } });
-    fetch(BASE + "sectors70.json").then(function (r) { return r.json(); }).then(function (d) { DATA = d; document.querySelectorAll("[data-honeycomb]").forEach(comb); window.HFLWorlds = { open: open }; });
+    fetch(BASE + "sectors70.json").then(function (r) { return r.json(); }).then(function (d) { DATA = d; document.querySelectorAll("[data-honeycomb]").forEach(comb); document.querySelectorAll("svg [data-world]").forEach(function (c) { bud(c, +c.getAttribute("data-world")); }); window.HFLWorlds = { open: open, dig: dig }; });
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot); else boot();
 })();
