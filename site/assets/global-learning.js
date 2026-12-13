@@ -18,7 +18,7 @@
       const matchPlace = fold(name).includes(q);
       let hits = 0;
       for (const row of rows) {
-        row.hidden = !eligible || !(matchPlace || fold(row.textContent).includes(q));
+        row.hidden = !eligible || !(matchPlace || fold(row.querySelector("a").textContent).includes(q));
         if (!row.hidden) hits++;
       }
       const preview = card.querySelector('p');
