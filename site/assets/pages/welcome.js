@@ -5,7 +5,7 @@
     e.preventDefault();
     var who = form.who.value, aim = form.aim.value, time = form.time.value;
     var pick = who === "teacher" ? ["author.html", "Start as an author"]
-      : who === "team" ? ["b2b.html", "See courses for teams"]
+      : who === "earner" ? ["atle.html", "See how to earn with ATLE"]
       : aim === "career" ? ["career-pathways.html", "Open career pathways"]
       : time === "micro" ? ["catalogue.html", "Browse short units"]
       : ["learning-tracks.html", "Choose a learning track"];
