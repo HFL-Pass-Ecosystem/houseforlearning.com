@@ -24,3 +24,15 @@
     document.querySelectorAll(".era").forEach(function (d) { d.hidden = d.getAttribute("data-era") !== slider.value; });
   });
 })();
+
+/* campus flight: plays over the photo, then gives the photo back */
+(function () {
+  var b = document.getElementById("fly"), v = null;
+  function stop() { if (v) v.remove(); v = null; b.textContent = "▶ Fly over the campus"; }
+  b.addEventListener("click", function () {
+    if (v) return stop();
+    v = document.createElement("video"); v.src = "assets/lead/campus-flight.mp4"; v.muted = true; v.playsInline = true; v.className = "fly";
+    v.addEventListener("ended", stop); v.addEventListener("error", stop);
+    b.before(v); b.textContent = "Back to the photo"; v.play().catch(stop);
+  });
+})();

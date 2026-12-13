@@ -26,6 +26,7 @@
     "Approvers": ["Sign off the work. A named person decides.", "how-learning-works.html", "gate"],
     "Farm school": ["Learn food, water and land skills.", "sector-agriculture.html", "barn"]
   };
+  var PHOTOS = { "Library": "library", "Science labs": "science-labs" }; /* pictures in assets/worlds/img */
   var HUES = ["#3f8f4f", "#1f8a8a", "#b5672e", "#8a6d4b", "#3b62c4", "#c24f6b", "#7a5bb0", "#2e74b5", "#d0882b", "#54708c"];
   var GROUND = ["#7fae62", "#8fb39a", "#a9a7a1", "#c2ad86", "#8c9cc4", "#c9d6d2", "#b9b3c9", "#9fb0bd", "#cdb792", "#a5b0a0"];
 
@@ -217,7 +218,7 @@
     dlg = el("dialog", "wd"); dlg.setAttribute("aria-labelledby", "wd-h");
     dlg.innerHTML = '<div class="wd-top"><label>Place <select class="wd-place"></select></label><label class="wd-find">Find a sector <input type="search" placeholder="Type a word"></label><button type="button" class="wd-x">Close</button></div>' +
       '<div class="wd-body"><div class="wd-list" role="listbox" aria-label="70 sectors" tabindex="-1"></div><div class="wd-main"><canvas tabindex="0" aria-label="3D world. Drag to look around, scroll to move closer."></canvas>' +
-      '<div class="wd-modes" role="group" aria-label="How sectors connect"><button type="button" data-m="independent">On its own</button><button type="button" data-m="interdependent">With partners</button><button type="button" data-m="interoperable">Whole family</button></div>' +
+      '<div class="wd-modes" role="group" aria-label="How sectors connect"><button type="button" data-m="independent">On its own</button><button type="button" data-m="interdependent">With partners</button><button type="button" data-m="interoperable">Whole family</button><button type="button" class="wd-pic" aria-pressed="false">Look inside</button></div><img class="wd-photo" alt="" hidden>' +
       '<button type="button" class="wd-full">Full screen</button><div class="wd-text"><p class="wd-k"></p><h2 id="wd-h"></h2><p class="wd-say"></p><div class="wd-two"><p class="wd-4"></p><p class="wd-5"></p></div><p class="wd-links"></p><p class="wd-act"><button type="button" class="wd-hear">Listen</button> <a class="wd-go"></a></p></div></div></div>';
     document.body.appendChild(dlg);
     Object.keys(PLACES).forEach(function (p) { $(".wd-place").appendChild(new Option(p, p)); });
@@ -232,7 +233,7 @@
     L.addEventListener("keydown", function (e) { var d = e.key === "ArrowDown" ? 1 : e.key === "ArrowUp" ? -1 : 0; if (!d) return; e.preventDefault(); var r = [].filter.call(L.querySelectorAll(".wd-row"), function (b) { return !b.hidden; }), n = r[r.indexOf(document.activeElement) + d]; if (n) n.focus(); });
     $(".wd-find input").addEventListener("input", function () { var q = this.value.trim().toLowerCase(); L.querySelectorAll(".wd-row").forEach(function (b) { b.hidden = q && b.textContent.toLowerCase().indexOf(q) < 0; }); L.querySelectorAll(".wd-fam").forEach(function (f) { f.hidden = !!q; }); });
     $(".wd-place").addEventListener("change", function () { place = this.value; show(sector, true); });
-    $(".wd-modes").addEventListener("click", function (e) { if (e.target.dataset.m) { mode = e.target.dataset.m; show(sector, true); } });
+    $(".wd-modes").addEventListener("click", function (e) { if (e.target.classList.contains("wd-pic")) { var ph = $(".wd-photo"); ph.hidden = !ph.hidden; e.target.setAttribute("aria-pressed", !ph.hidden); return; } if (e.target.dataset.m) { mode = e.target.dataset.m; show(sector, true); } });
     $(".wd-x").addEventListener("click", function () { dlg.close(); });
     dlg.addEventListener("close", function () { if (engine) engine.stop(); if (window.speechSynthesis) speechSynthesis.cancel(); });
     $(".wd-full").addEventListener("click", function () { var d = document; if (d.fullscreenElement) d.exitFullscreen(); else if (dlg.requestFullscreen) dlg.requestFullscreen().catch(function () { }); });
@@ -250,7 +251,8 @@
     $(".wd-links").textContent = mode === "independent" ? "This world stands on its own." : mode === "interdependent" ? "Works with: " + l.join(" and ") + "." : "All seven " + DATA.families[f].toLowerCase() + " worlds, joined by walkways.";
     var a = $(".wd-go"); a.href = /(^|\.)houseforlearning\.|127\.0\.0\.1|localhost/.test(location.hostname) || /--houseforlearning\./.test(location.hostname) ? P[1] : "https://houseforlearning.com/" + P[1]; a.textContent = "Go to " + place;
     dlg.querySelectorAll(".wd-row").forEach(function (b) { var on = +b.dataset.n === n; b.setAttribute("aria-selected", on); });
-    dlg.querySelectorAll(".wd-modes button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.m === mode); });
+    var im = $(".wd-photo"); im.hidden = true; $(".wd-pic").setAttribute("aria-pressed", false); $(".wd-pic").hidden = !PHOTOS[place]; if (PHOTOS[place]) { im.src = BASE + "img/" + PHOTOS[place] + ".jpg"; im.alt = "Artist's impression: " + place; }
+    dlg.querySelectorAll(".wd-modes [data-m]").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.m === mode); });
     if (engine) engine.load();
   }
   function open(p, n) {
@@ -285,6 +287,7 @@
   function boot() {
     document.querySelectorAll("[data-places]").forEach(chips);
     document.addEventListener("click", function (e) { var t = e.target.closest && e.target.closest("[data-spot]"); if (t) open(t.getAttribute("data-spot")); });
+    document.addEventListener("click", function (e) { var t = e.target.closest && e.target.closest("[data-world]"); if (t && DATA) { e.preventDefault(); open(place, +t.getAttribute("data-world")); } });
     document.addEventListener("keydown", function (e) { if (e.key !== "Enter" && e.key !== " ") return; var t = e.target.closest && e.target.closest("g[data-spot]"); if (t) { e.preventDefault(); open(t.getAttribute("data-spot")); } });
     fetch(BASE + "sectors70.json").then(function (r) { return r.json(); }).then(function (d) { DATA = d; document.querySelectorAll("[data-honeycomb]").forEach(comb); window.HFLWorlds = { open: open }; });
   }
