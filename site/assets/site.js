@@ -611,3 +611,18 @@
   document.body.appendChild(s);
 })();
 /* MEERA-VAANI:END */
+
+/* Return from a course preview to its practice plan. */
+(function () {
+  const id = location.pathname.replace(/\/$/,'').split('/').pop().replace(/\.html$/,'');
+  if (!/^learn-[a-z0-9-]+$/.test(id) || id.endsWith('-hub')) return;
+  const heading = document.querySelector('main h1');
+  if (!heading) return;
+  const link = document.createElement('a');
+  link.className = 'btn btn-ghost';
+  link.href = '/global-learning.html?course=' + encodeURIComponent(id) + '#explore';
+  link.textContent = 'Explore skill and career paths';
+  const row = document.createElement('p');
+  row.append(link);
+  heading.after(row);
+})();

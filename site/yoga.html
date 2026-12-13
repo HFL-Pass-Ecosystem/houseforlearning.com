@@ -29,6 +29,7 @@
 <meta name="twitter:description" content="A short daily yoga practice with a moving guide, breathing, a pose library and a six-week beginner course. Not medical advice.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://houseforlearning.com/yoga.html#page", "url": "https://houseforlearning.com/yoga.html", "name": "Yoga for Life: Practice Studio | House for Learning", "description": "A short daily yoga practice with a moving guide, breathing, a pose library and a six-week beginner course. Not medical advice.", "isPartOf": {"@type": "WebSite", "@id": "https://houseforlearning.com/#site", "name": "House for Learning", "url": "https://houseforlearning.com/"}, "inLanguage": "en"}]}</script>
 <link rel="stylesheet" href="assets/hearyou/hearyou.css"><link rel="stylesheet" href="assets/hearyou/theme.css"><script src="assets/hearyou/settings.js" defer></script><script src="assets/hearyou/hearyou.js" defer></script>
+<link rel="stylesheet" href="assets/surya.css">
 </head>
 <body class="learn yoga-lux-page">
 <a class="skip" href="#main">Skip to content</a><div class="atle-rib" data-atle="ribbon"><a href="atle.html" aria-label="ATLE(it): Author it, Train it, Learn it, Earn it"><img src="assets/atle/atle-logo.svg" alt="" width="60" height="22"><span>Author it, Train it, Learn it, Earn it</span></a></div>
@@ -64,6 +65,37 @@
       <button role="tab" data-p="poses" aria-selected="false">Pose library</button>
       <button role="tab" data-p="map" aria-selected="false">Lessons</button>
       <button role="tab" data-p="pyramid" aria-selected="false">Eight limbs and modern models</button>
+    </div>
+  </section>
+
+  <section class="sn" id="sn" aria-labelledby="snH">
+    <h2 id="snH">Surya Namaskara, 12 counts</h2>
+    <p>Press Start and follow the steps. Pause at any time. New practice pictures are being prepared.</p>
+    <div class="sn-stage">
+      <div aria-live="polite">
+        <div id="snCount"></div>
+        <h3 id="snName"></h3>
+        <div class="sn-breath" id="snBreath"></div>
+        <p id="snHow"></p>
+        <div class="sn-left" id="snLeft" aria-live="off"></div>
+      </div>
+    </div>
+    <div class="sn-ctl">
+      <button type="button" class="sn-go" id="snPlay">Start</button>
+      <button type="button" id="snPrev">Previous</button>
+      <button type="button" id="snNext">Next</button>
+      <button type="button" id="snRestart">Restart</button>
+      <label for="snMode">Way to practise<select id="snMode"><option value="hold">Hold each position</option><option value="breath">Follow my breathing</option></select></label>
+      <label for="snHold" id="snHoldL">Time on each position<select id="snHold"></select></label>
+      <label for="snTempo" id="snTempoL" hidden>Seconds for each breath in or out<select id="snTempo"></select></label>
+      <label class="sn-check" id="snSoundL" hidden><input type="checkbox" id="snSound" checked> Breathing sound</label>
+    </div>
+    <p class="sn-note">Recommended breathing pace as per yoga abhyasa: 3 to 12 seconds for each breath in or out. Begin at 3 or 5 and lengthen only when it feels easy. Never strain or hold your breath to keep up. Hold times up to 30 seconds are for those who are comfortable.</p>
+    <div class="sn-grid" id="snGrid"></div>
+    <div class="sn-media">
+      <h3>Listen: one guided round</h3>
+      <audio controls preload="none" src="assets/yoga/surya/surya-12-count.mp3"></audio>
+      <p>Before each round you may chant one of the twelve names of the sun, or simply take one quiet breath. General wellness practice, not medical advice.</p>
     </div>
   </section>
 
@@ -305,5 +337,7 @@
 <script src="assets/ask.js" defer></script>
 -->
 <script src="assets/assist.js" defer></script>
+<script src="assets/yoga/surya/poses.js" defer></script>
+<script src="assets/surya.js" defer></script>
 </body>
 </html>

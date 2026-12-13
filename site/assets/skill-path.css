@@ -1,0 +1,19 @@
+.gl .country li{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:1px solid #dfeae6;overflow-wrap:anywhere}
+.gl .open-path{flex:none;color:#07584f;background:#edf7f5;border:1px solid #92bbb4;padding:9px;border-radius:10px;cursor:pointer;font:600 .83rem system-ui}
+#skill{width:min(760px,94vw);max-height:90vh;max-height:90dvh;border:none;border-radius:20px;color:#103d42;padding:0 clamp(16px,4vw,36px) 28px;overscroll-behavior:contain}
+#skill::backdrop{background:rgba(10,30,42,.7)}
+#skill form{position:sticky;top:0;background:white;text-align:right;padding:12px 0;z-index:1}
+#skill h2{font-size:clamp(1.5rem,4vw,2.2rem);overflow-wrap:anywhere}
+#skill h3{margin-top:1.5rem}
+#skill .ladder{display:flex;gap:6px;flex-wrap:wrap}
+#skill .ladder button{padding:10px 12px;background:#eff6f5;color:#173d40;border:1px solid #b4cfca;border-radius:9px;cursor:pointer;font-weight:700}
+#skill .ladder [aria-pressed=true]{background:#07584f;color:white}
+#skill .exercise{background:#f1f6f4;padding:16px;margin:16px 0;border-radius:12px}
+#skill .exercise label{display:block;padding:6px 0}
+#skill input{width:17px;height:17px;vertical-align:middle}
+#skill summary{white-space:normal}
+#skill .split-time{display:flex;height:10px;gap:3px;margin:14px 0}
+#skill .split-time i{background:#b76f14;flex:1}
+#skill .split-time i+i{background:#2677ab;flex:2}
+#skill .split-time i+i+i{background:#097265;flex:7}
+@media(max-width:480px){.gl .country li{flex-wrap:wrap;gap:4px;padding-block:12px}}
