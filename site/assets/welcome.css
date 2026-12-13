@@ -63,3 +63,17 @@ footer{background:var(--navy);color:#fff;text-align:center;padding:20px}footer a
 .hero .kicker{color:#9a5b00}
 .hero .ql-mount>*{box-shadow:none;padding-left:0;padding-right:0}
 @media (max-width:1000px){.hero>div{position:static;width:auto;border-radius:0}.hero img.city{min-height:300px;object-fit:cover;object-position:70% 50%}}
+
+/* campus tour and time slider */
+.hero{background:#0b1f3a}
+.hero svg.city{display:block;width:100%;height:auto}
+.spot{cursor:pointer}.spot:hover rect,.spot:focus rect{fill:#ffb81c}
+#tour{position:fixed;right:16px;top:16px;bottom:16px;width:min(360px,90vw);overflow:auto;background:#fff;border-radius:var(--r);box-shadow:0 20px 60px #0008;padding:20px;z-index:2147483647}
+#tour[hidden]{display:none}
+#tour button{float:right}
+#tour h3{font-size:24px;color:var(--navy);margin-top:0}
+.time{max-width:1100px;margin:24px auto;padding:24px 16px;background:var(--navy);color:#fff;border-radius:var(--r);text-align:center}
+.time input{width:100%;accent-color:var(--sun)}
+.ticks{display:flex;justify-content:space-between;font-size:13px;opacity:.75}
+.era b{font-size:40px;color:var(--sun)}.era h3{margin:4px 0}.era a{color:var(--sun)}
+@media (max-width:1000px){.hero svg.city{min-height:260px}}
