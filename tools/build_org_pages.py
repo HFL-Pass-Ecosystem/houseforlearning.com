@@ -179,10 +179,10 @@ def academies():
         lead='Seventy parts practice, twenty parts mentoring, ten parts formal learning, with one coach for every ten to twenty learners.')
     m += split('how programmes are sized', 'From one hour to a doctorate',
                '<ul class="o-rows plain">' + ''.join(f'<li><div><h3>{a}</h3><p>{b}</p></div></li>' for a, b in [
-                   ('Short module', '1 hour to 1 month'), ('Long module', '1 to 3 months'), ('Learning course', '3 to 6 months'),
-                   ('Diploma', '12 months'), ('Advanced diploma', '24 months'), ('Undergraduate', '36 to 48 months'),
-                   ('Postgraduate', '12 or 24 months'), ('Doctorate', '36 to 60 months')]) + '</ul>'
-               '<p class="o-note">Lifelong learning has no end and stacks into all of these. Small credentials add up to larger ones.</p>', alt=True)
+                   ('Short module', '1 to 100 learning hours'), ('Long module', '100 to 300 learning hours'), ('Learning course', '300 to 600 learning hours'),
+                   ('Diploma', 'about 1,200 learning hours'), ('Advanced diploma', 'about 2,400 learning hours'), ('Undergraduate', '3,600 to 4,800 learning hours'),
+                   ('Postgraduate', '1,500 to 2,725 learning hours'), ('Doctorate', '3,600 to 6,000 learning hours')]) + '</ul>'
+               '<p class="o-note">Sized on about 1,200 hours of learning for a full year of study, practice included. Finish at your own pace. These are our planning sizes and no accreditation claim. Lifelong learning has no end and stacks into all of these. Small credentials add up to larger ones.</p>', alt=True)
     m += band('train the trainer', 'Diagnose, develop, certify, sustain',
               '<p>A standard teaching method for measurable efficiency, safety and performance. A facilitator starts with a baseline of technical and teaching skill, builds pedagogy and scenario facilitation, is assessed against objective marking guides, and is re-checked through feedback and requalification.</p>'
               + rows([('101 Instructional excellence', 'Adult learning, how much people can take in at once, simulator and scenario instruction, and debriefs that look for causes, not blame.'),

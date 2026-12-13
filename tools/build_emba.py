@@ -151,7 +151,7 @@ def hub():
     tot = sum(s['ects'] for s in SUBJ); nch = sum(len(s['ch']) for s in SUBJ)
     body += sec('', 'h2b', 'the whole programme', 'Programme at a glance',
                 table('Executive MBA subjects', ['Subject', 'Term', 'ECTS', 'Parts'], [(f'{s["no"]} {s["title"]}', TN[s['term']], str(s['ects']), str(len(s['ch']))) for s in SUBJ])
-                + f'<p>{len(SUBJ)} subjects, {nch} parts, {tot:g} ECTS in the subjects. Take it in 24 months, or at your own pace over 1 to 10 years.</p>'
+                + f'<p>{len(SUBJ)} subjects, {nch} parts, {tot:g} ECTS in the subjects. About 2,725 learning hours, at your own pace.</p>'
                 '<p><a class="btn btn-ghost" href="executive-programme.html">Executive programme</a> <a class="btn btn-ghost" href="mba/index.html">Online MBA (test)</a></p>'
                 f'<p class="ws-note">{e(DRAFT)}</p>')
     page(HUB, 'Executive MBA subjects', 'Nineteen Executive MBA subjects with free entry, voice and typing, and learning-style routes.',

@@ -213,7 +213,7 @@ def main():
           '<li><strong>Read and write.</strong> Short plain steps and five-line write-ups.</li><li><strong>Kinesthetic.</strong> Every lesson has a task you do with your hands, then tick off.</li>'
           '<li><strong>Authoring, training and learning and earning.</strong> You build, teach one step to a peer, and earn from real work.</li></ul>')
     hub = ('<section class="hero" aria-labelledby="h1"><div class="wrap hero-grid"><div><p class="kicker">learn and earn</p><h1 id="h1">AI side-income path</h1>'
-           '<p>Twelve weeks to build and sell AI solutions as a side income. Learn it, practise it, and earn from it, in the way you learn best.</p>' + NOTE +
+           '<p>Twelve weeks to build and sell AI solutions as a side income. Learn it, practise it, and earn from it, in the way you learn best. About 180 learning hours, practice included.</p>' + NOTE +
            f'<div class="ctas"><a class="btn" href="ai-income-1.html">Try lesson 1 free</a><a class="btn btn-ghost" href="start-a-course.html">How to join</a></div></div></div></section>\n')
     hub += sec('', 'pl', 'the plan', 'Twelve weeks in three parts', plan)
     road = ('<p>Each lesson follows the same flow: pre-read, live session, post-read. Steps open one by one as you join and as the dates arrive.</p>'
