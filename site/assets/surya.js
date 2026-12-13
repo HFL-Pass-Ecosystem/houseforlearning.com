@@ -7,8 +7,7 @@
 
   var SAY = { "in": "Breathe in", out: "Breathe out", hold: "Hold gently", normal: "Breathe normally" };
   var i = 0, rounds = 1, timer = null, ac = null, nodes = null;
-  var src = function (k) { return "assets/yoga/surya/" + (k < 10 ? "0" : "") + k + ".webp"; };
-  var label = function (p) { return /^\d/.test(p.n) ? "Count " + p.n : p.n; };
+    var label = function (p) { return /^\d/.test(p.n) ? "Count " + p.n : p.n; };
   var mode = function () { return $("snMode").value; };
   var seconds = function () { return +$(mode() === "breath" ? "snTempo" : "snHold").value; };
 
@@ -18,11 +17,9 @@
   poses.forEach(function (p, k) {
     var b = document.createElement("button");
     b.type = "button";
-    var img = document.createElement("img");
-    img.src = src(k); img.alt = ""; img.loading = "lazy"; img.width = 1020; img.height = 900;
     var t = document.createElement("span");
     t.textContent = label(p) + ": " + p.sa;
-    b.appendChild(img); b.appendChild(t);
+    b.appendChild(t);
     b.addEventListener("click", function () { show(k); if (timer) run(); });
     $("snGrid").appendChild(b);
   });
@@ -30,8 +27,6 @@
   function show(k) {
     i = (k + poses.length) % poses.length;
     var p = poses[i];
-    $("snImg").src = src(i);
-    $("snImg").alt = p.en + " (" + p.sa + ")";
     $("snCount").textContent = label(p) + " · Round " + rounds;
     $("snName").textContent = p.sa + " (" + p.en + ")";
     $("snBreath").textContent = SAY[p.br];
