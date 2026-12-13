@@ -1,0 +1,238 @@
+{
+ "_note": "Suggested course-to-career-pathway match by title keywords (case-insensitive regex, first match wins). A match is a suggestion for the pathway steward to confirm, not an approved link (register EMS-01). Pathway codes come from pathways_snapshot.json. Add an exact course id to 'overrides' to fix one course.",
+ "overrides": {},
+ "rules": [
+  [
+   "earthing|ground potential",
+   "PT-EAPS"
+  ],
+  [
+   "lead generation",
+   "PT-CH"
+  ],
+  [
+   "boat and helicopter|boat & helicopter",
+   "PT-HTAL"
+  ],
+  [
+   "coworking",
+   "PT-IGANV"
+  ],
+  [
+   "renting out",
+   "PT-REAP"
+  ],
+  [
+   "investment management|investment firm",
+   "PT-IAC"
+  ],
+  [
+   "enterprise database|customer relationship|workforce management|document suite",
+   "PT-SAIS"
+  ],
+  [
+   "social media|library",
+   "PT-MNAC"
+  ],
+  [
+   "ddos|cyber|privacy|biometric|home security|security and monitoring",
+   "PT-CADP"
+  ],
+  [
+   "cloud (migration|infrastructure)|cloud office|small-business cloud|data cent",
+   "PT-DCAC"
+  ],
+  [
+   "artificial intelligence|machine learning|\\bai\\b|data (analysis|science)|chatbot|quantum|digital twin",
+   "PT-DAAA"
+  ],
+  [
+   "nanosatellite|space tourism|space data",
+   "PT-SAS"
+  ],
+  [
+   "drone|helicopter",
+   "PT-AAD"
+  ],
+  [
+   "ship repair|ships|boat",
+   "PT-SRAAH"
+  ],
+  [
+   "electric car|\\bev\\b|charging|automobile|car sharing|car dealership|micro-mobility|vehicle",
+   "PT-AAEV"
+  ],
+  [
+   "oil|petro|\\bgas\\b(?! auditing| auditor| conversion)",
+   "PT-EOGAP"
+  ],
+  [
+   "solar|wind|renewable|hydrogen|biofuel|^energy$",
+   "PT-CEAR"
+  ],
+  [
+   "control the water|water management|water and sanitation",
+   "PT-WAS"
+  ],
+  [
+   "waste|plastic alternative|recycl|circular|remediation|thrift",
+   "PT-WRACE"
+  ],
+  [
+   "greenhouse gas|\\besg\\b|sustainab|climate",
+   "PT-CAS"
+  ],
+  [
+   "pharma",
+   "PT-PAM"
+  ],
+  [
+   "dna|stem cell|biotech|life sciences|nanotechnology in medicine|cryobank",
+   "PT-BALS"
+  ],
+  [
+   "lab-grown|grow meat|alternative protein|food processing|food industry|^food$|winery",
+   "PT-FABP"
+  ],
+  [
+   "restaurant|kitchen|bakery|bakeries|food truck|catering|accommodation and food",
+   "PT-RCAC"
+  ],
+  [
+   "farm|agri|microgreen|fishing|fisher|garden|landscap|flower|fertili",
+   "PT-AFAF"
+  ],
+  [
+   "veterinar|pet ?care|\\bpet\\b",
+   "PT-NWAA"
+  ],
+  [
+   "medical supply|medical equipment",
+   "PT-MDAS"
+  ],
+  [
+   "health|medical|medicare|therapy|dental|patient|disabled|elderly|senior|spa|skincare",
+   "PT-HS"
+  ],
+  [
+   "esports|gaming|holographic|\\bvr\\b|immersive|entertainment|animation|360",
+   "PT-GAAIM"
+  ],
+  [
+   "fitness|\\bsports?\\b|wellness|wellbeing",
+   "PT-SFAW"
+  ],
+  [
+   "touris|travel|hotel|hostel|bed and breakfast|vacation|home sharing|short-stay",
+   "PT-HTAL"
+  ],
+  [
+   "insurance",
+   "PT-I"
+  ],
+  [
+   "venture capital|private equity|portfolio|securities|investment",
+   "PT-IAC"
+  ],
+  [
+   "bookkeeping|accounting",
+   "PT-AAAT"
+  ],
+  [
+   "public-private|\\bppp\\b",
+   "PT-GAPS"
+  ],
+  [
+   "bank|lending|p2p|crowdfund|currency|wallet|payment|fintech|financ|online trading",
+   "PT-BAFS"
+  ],
+  [
+   "real estate|property|condo|interior design|smart home|home improvement|3d home|renting out",
+   "PT-REAP"
+  ],
+  [
+   "construction|road|bridge|carpentry|cement|handym",
+   "PT-CAB"
+  ],
+  [
+   "freight|cargo|courier|delivery|warehous|logistic|transportation and storage|package",
+   "PT-LASC"
+  ],
+  [
+   "transport|mobility|ride and",
+   "PT-TAM"
+  ],
+  [
+   "telecom|tele and video|tele & video|mobile services|internet infrastructure|internet companies|internet development",
+   "PT-TAN"
+  ],
+  [
+   "aluminum|aluminium|mineral|chemical",
+   "PT-CAM"
+  ],
+  [
+   "3d print|robot|smart apparel|manufactur|industrial|textile",
+   "PT-MAF"
+  ],
+  [
+   "iot|internet of things|sensor|electronic|gadget|dynamic screen|phone|computer manufactur|^mobile in",
+   "PT-CHAE"
+  ],
+  [
+   "blockchain|software|app development|application|mobile apps|^apps|it service|it business|information technology|computer services|web development|web design|\\berp\\b|\\bcrm\\b|platform developer|database|solution consultant|business analyst|open-source|^it$|webpreneur|internet",
+   "PT-SAIS"
+  ],
+  [
+   "wholesale|distribution|import|export|international trade|trading and",
+   "PT-WAD"
+  ],
+  [
+   "e-commerce|e- commerce|online sales|sell products|marketplace|fulfilment|inventory|shopping|retail|franchise|box subscription|selling",
+   "PT-RAS"
+  ],
+  [
+   "apparel|attire|fashion|luxury|beauty|gift|childcare products",
+   "PT-CPAB"
+  ],
+  [
+   "podcast|blog|writ|photograph|graphic design|media|library|theatre",
+   "PT-MNAC"
+  ],
+  [
+   "handicraft|handmade|craft|hobby|hobbies",
+   "PT-ACAH"
+  ],
+  [
+   "minority|inclusive|community|care for",
+   "PT-SIAC"
+  ],
+  [
+   "tutor|teach|school|universit|education|learning|language|course|training|english|academic|career launch|resume|childcare|daycare|children|babysit|edition$",
+   "PT-EAT"
+  ],
+  [
+   "recruit|human resources",
+   "PT-CABS"
+  ],
+  [
+   "freelance|virtual assistant|start-up|startup|entrepreneur|\\bsme\\b|msme|small business|small and medium|coworking",
+   "PT-IGANV"
+  ],
+  [
+   "research|scientific|test beds|technical services",
+   "PT-ASP"
+  ],
+  [
+   "marketing|influencer|affiliate|social media|brand|copywrit|lead generation",
+   "PT-CH"
+  ],
+  [
+   "consult|coach|advisory|outsourc|business process|professional|cleaning|housekeeping|laundry|facility|event|broker",
+   "PT-CABS"
+  ],
+  [
+   "governance",
+   "PT-GAL"
+  ]
+ ]
+}

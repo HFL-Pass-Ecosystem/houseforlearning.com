@@ -31,6 +31,7 @@ STEPS = [
     'build_topic_procurement', # procurement analytics learning topic guide
     'build_session_kit',       # live session kit: guides, priming, assessments with consent rules, clickable agenda
     'build_ecosystem_catalog',  # linked catalogue: products, free knowledge, courses, ladders, earning + sections on marketplace/workplace/pathways
+    'build_levels',            # course levels L1-L7: status page, browse page, catalogue and content-slot feeds from data/levels/ (derived status only)
     'externalise_inline_scripts',   # inline scripts never run under the site's CSP: move them to site/assets/pages/
     'build_nav',               # site-wide navigation layer
     'add_hearyou',             # We Hear You: reaction, read ticks, typing and warm reply after a message goes through

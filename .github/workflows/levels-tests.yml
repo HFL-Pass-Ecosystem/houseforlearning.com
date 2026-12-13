@@ -1,0 +1,32 @@
+# Course levels L1-L7: data-layer rules (derived status, no self-approval, rights quarantine, price on quote,
+# separate level/stack ids, evidence before advancement). Read-only. No deploy, no secrets, no network.
+name: Course levels tests
+
+on:
+  pull_request:
+    paths:
+      - 'data/levels/**'
+      - 'tools/levels_*.py'
+      - 'tools/build_levels.py'
+      - 'tests/test_levels.py'
+      - 'site/assets/levels/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  levels:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Rebuild the levels feeds and check nothing changed
+        run: |
+          python3 tools/build_levels.py
+          git diff --exit-code -- data/levels site/assets/levels || (echo "::error::Run python3 tools/build_levels.py (or tools/rebuild_all.py) and commit the result." && exit 1)
+      - name: Unit tests
+        run: python3 -m unittest tests/test_levels.py -v
