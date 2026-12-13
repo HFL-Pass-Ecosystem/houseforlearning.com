@@ -761,13 +761,13 @@ const routes = {
  "learn-ent-solution-consultant-track.html": 15
 };
 const stages = [
- ['Avabodha','Recognise','Identify the user, purpose and one example of good work.','a labelled example'],
- ['Bodha','Explain','Explain the choices and what could change the result.','a short explanation in your own words'],
- ['Prayoga','Apply','Make a first version with sample information.','a dated work sample'],
- ['Viśleṣaṇa','Analyse','Compare two versions and trace the reason for one difference.','an annotated comparison'],
- ['Mūlyāṅkana','Evaluate','Review the result against a standard agreed with a supervisor.','a review showing what passed and what needs revision'],
- ['Sṛjana','Create','Redesign the work for a different user and test it with feedback.','a revised sample and the feedback that changed it'],
- ['Netṛtva','Lead','Brief a colleague, review their attempt and improve the handover.','a team brief and review record']
+ ['Avabodha','Recognise','Choose a sample. Identify its user, its purpose and two features that make it useful.','a labelled example'],
+ ['Bodha','Explain','Explain two decisions to a peer. Ask them to repeat the main point and clear up any misunderstanding.','a short explanation in your own words'],
+ ['Prayoga','Apply','Make a first version with fictional data. Test one ordinary case and one exception.','a dated work sample'],
+ ['Viśleṣaṇa','Analyse','Change one condition between two attempts. Explain what changed in the result and show the evidence.','an annotated comparison'],
+ ['Mūlyāṅkana','Evaluate','Agree on a standard with a supervisor. Review two anonymised examples and justify which one needs revision.','a review showing what passed and what needs revision'],
+ ['Sṛjana','Create','Adapt your work for a different audience. Ask for feedback, revise the design and record what changed.','a revised sample and the feedback that changed it'],
+ ['Netṛtva','Lead','Agree on responsibilities with a colleague. Observe a handover and lead a discussion on what to improve.','a team brief and review record']
 ];
 const modal = document.getElementById('skill');
 if (!modal || !modal.showModal) return;
@@ -798,7 +798,9 @@ function show(link) {
     body.querySelector('.next').append(anchor);
   } else body.querySelector('.next').textContent = 'Review your evidence with a supervisor.';
   const ladder = body.querySelector('.ladder'), exercise = body.querySelector('.exercise');
+  let current = 0;
   function choose(i) {
+    current = i;
     const [name,action,task,evidence] = stages[i];
     const key = file(link)+'/'+i;
     const done = progress.get(key) || new Set();
@@ -814,17 +816,19 @@ function show(link) {
   }
   stages.forEach(([name],i)=>{
     const b=document.createElement('button');b.type='button';b.textContent='L'+(i+1);
-    b.title=name;b.onclick=()=>choose(i);ladder.append(b);
+    b.title=name;b.onclick=()=>{choose(i);length.onchange();};ladder.append(b);
   });
-  choose(0);
+
   const length=body.querySelector('select');
   length.onchange=()=>{
     const unit=Number(length.value)/10;
-    body.querySelector('.times').innerHTML='<p><strong>10% · '+unit+' min · AI facilitator</strong><br>State the goal and ask what a successful result looks like.</p>'+
-    '<p><strong>20% · '+unit*2+' min · AI-guided digital study</strong><br>Read the course example and explain one decision in your own words.</p>'+
-    '<p><strong>70% · '+unit*7+' min · AI-supported practice</strong><br>Complete the checklist, invite feedback and improve your sample.</p>';
+    const [,action,task,evidence] = stages[current];
+    body.querySelector('.times').innerHTML='<p><strong>10% · '+unit+' min · AI facilitator</strong><br>Imagine you are working in the role of '+entry+'. Who will use your work, and what would help them trust it? Agree on one test for success.</p>'+
+    '<p><strong>20% · '+unit*2+' min · AI-guided digital study</strong><br>Pick an example from the course. Explain how you would '+check+'. Name one person affected by that decision.</p>'+
+    '<p><strong>70% · '+unit*7+' min · AI-supported practice</strong><br>L'+(current+1)+' · '+action+'. Use '+work+' for this simulation. '+task+' Keep '+evidence+' for review.</p>'+
+    '<details><summary>Review this session with a supervisor</summary><p>Ask a supervisor to check accuracy, evidence, judgement and handover. Record what they observed, under what conditions, the standard used and one improvement to make.</p><p>For a workplace trial, agree on the scope with your supervisor. For a marketplace offer, describe what you will deliver, what is excluded, the acceptance test and your quote. Use only samples you have permission to share.</p></details>';
   };
-  length.onchange();modal.showModal();modal.scrollTop=0;
+  choose(0);length.onchange();modal.showModal();modal.scrollTop=0;
 }
 for (const link of links) {
   if (!families[group(link)]) continue;
