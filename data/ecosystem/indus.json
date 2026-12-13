@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "tenant": "ahfl-learning",
+  "checked_on": "2026-12-13",
+  "mode": "staff_review_draft",
+  "baseline_version": "b17e897a10457cd4503d450af90b89f0ae400064",
+  "cards": [
+    {
+      "id": "INDUS-20261213-01",
+      "topic": "STEAM · Electricity",
+      "title": "Read a circuit before you change it",
+      "base": [
+        "Electrical academy",
+        "electrical-academy.html"
+      ],
+      "role": "Trainee technician · evidence log",
+      "kind": "Practice companion",
+      "source": [
+        "OpenStax · Circuits and DC",
+        "https://openstax.org/books/college-physics-2e/pages/21-introduction-to-circuits-and-dc-instruments",
+        "External reading only; not copied or embedded."
+      ],
+      "summary": "A model can show how current changes without asking learners to touch a live circuit. Keep the theory and simulation result separate in your log.",
+      "practice": "On paper or in your own simulator, compare two identical 100 Ω resistors in series and in parallel with an ideal 5 V supply. Sketch each layout; explain which draws more total current; keep a record of assumptions.",
+      "check": "Series: 200 Ω and 25 mA. Parallel: 50 Ω and 100 mA total; 50 mA per branch. This is an idealized exercise, not a live-wiring instruction.",
+      "teach": "Draw it, say what changed in 30 seconds, and hand in a one-page comparison.",
+      "market": "Draft an illustrated learning aid for review.",
+      "work": "Create a simulated measurement and exception log; no production wiring.",
+      "added_on": "2026-12-13",
+      "rights": "link_only",
+      "review": "editorial_review_pending",
+      "supersedes": null
+    },
+    {
+      "id": "INDUS-20261213-02",
+      "topic": "STEAM · Digital twins",
+      "title": "Decide when a digital twin is too stale to trust",
+      "base": [
+        "BIM L3 Foundation — model a campus module",
+        "bim-l3.html"
+      ],
+      "role": "Junior digital asset coordinator · data-quality note",
+      "kind": "Research companion",
+      "source": [
+        "NISTIR 8620 · Digital twins workshops summary",
+        "https://www.nist.gov/publications/digital-twins-workshops-summary-report",
+        "Published 21 July 2026; link-only reference."
+      ],
+      "summary": "Before choosing an operational action from a model, document data time, units, source and acceptance tolerance. A model is not more current than its evidence.",
+      "practice": "The fictional model view is 10:14. Sensor A last reported at 10:13; sensor B at 09:46. The exercise allows data no older than 5 minutes. Mark usable, stale or unknown and say what evidence would clear the hold.",
+      "check": "A is one minute old and meets the age criterion. B is 28 minutes old and must be held for a fresh reading. Calibration and identity remain separate checks.",
+      "teach": "Draw a model status card and explain the limit out loud.",
+      "market": "Draft a data freshness report, not a live control integration.",
+      "work": "Run a timed stale-data handover with an independent reviewer.",
+      "added_on": "2026-12-13",
+      "rights": "link_only",
+      "review": "editorial_review_pending",
+      "supersedes": null
+    },
+    {
+      "id": "INDUS-20261213-03",
+      "topic": "Library · Source rights",
+      "title": "Build a shelf you can lawfully keep",
+      "base": [
+        "Online Library Building",
+        "course-gl-35.html"
+      ],
+      "role": "Digital collections assistant · rights ledger",
+      "kind": "Practice companion",
+      "source": [
+        "Library of Congress · Understanding copyright",
+        "https://www.loc.gov/legal/security-copyright-and-privacy/understanding-copyright/",
+        "External rights guide; item-level and jurisdiction checks still required."
+      ],
+      "summary": "Finding an item, borrowing it, linking to it and reproducing it are different decisions. Keep the publisher’s rights statement and record what your site intends to do.",
+      "practice": "Three fictional candidates: a bibliographic record, a book available only to borrow, and an illustration with unclear rights. Make a row for title, creator, source, rights, permitted use and evidence. Decide which files may enter a searchable library today.",
+      "check": "Catalogue and link only after source terms are verified. Do not import the lending-only book. Put the unclear illustration on hold. A rights decision needs a record, not a guessed copyright label.",
+      "teach": "Explain the difference between a shelf record and a copy of the work.",
+      "market": "Draft a rights-checked bibliography, not a repackaged book bundle.",
+      "work": "Review another person's rights ledger without needing the underlying private source.",
+      "added_on": "2026-12-13",
+      "rights": "link_only",
+      "review": "editorial_review_pending",
+      "supersedes": null
+    },
+    {
+      "id": "INDUS-20261213-04",
+      "topic": "Quality · Evidence",
+      "title": "Keep revisions without rewriting history",
+      "base": [
+        "Document control and records",
+        "eco-c-qms-202.html"
+      ],
+      "role": "Document control assistant · change register",
+      "kind": "Practice companion",
+      "source": [
+        "Library source rights and provenance guide",
+        "rights-and-licensing.html",
+        "Internal baseline policy and original worked example; no external extracts."
+      ],
+      "summary": "A dated correction keeps earlier context visible, but makes the current approved instruction obvious. Do not quietly change the original or confuse revision dates with publication dates.",
+      "practice": "A fictional workshop has Revision A, its signed note, and unapproved Revision B. Write the change reason, evidence, effective date and reviewer. Keep the earlier reference without treating it as current.",
+      "check": "A stays authoritative until B is approved. Preserve both references, mark B draft, and publish only the authorized effective version or correction notice.",
+      "teach": "Build a two-row revision card and explain which date controls the work.",
+      "market": "Draft a revision checklist for an owner to review.",
+      "work": "Rehearse a shift handover where the next person must find the current revision.",
+      "added_on": "2026-12-13",
+      "rights": "internal_original",
+      "review": "editorial_review_pending",
+      "supersedes": null
+    },
+    {
+      "id": "INDUS-20261213-05",
+      "topic": "Authoring · Training",
+      "title": "Turn a reference into an original seven-line capsule",
+      "base": [
+        "Teach and author",
+        "eco-c-lvp-403.html"
+      ],
+      "role": "Workshop content assistant · lesson prototype",
+      "kind": "Practice companion",
+      "source": [
+        "Existing LEAP capsule workspace",
+        "leap.html",
+        "Internal tool route; the exercise below is original."
+      ],
+      "summary": "A useful lesson checks transfer, not just recognition. Start with a learner outcome and create an original example they can reproduce with a different input.",
+      "practice": "Write audience, outcome, source, see, hear, do and evidence lines for a lesson on inspection records. Give a learner two fictional records with different defects and ask them to explain the distinction.",
+      "check": "An acceptable capsule has a measurable outcome, one permitted source, an original scenario, a safe practice step, a rubric and a different transfer exercise.",
+      "teach": "Author in LEAP, then give the capsule to a reviewer in LAB. Keep drafts out of public publishing.",
+      "market": "Prepare a sample workshop capsule; no new listing or fees in this draft.",
+      "work": "Deliver a five-minute teach-back and record one change suggested by the reviewer.",
+      "added_on": "2026-12-13",
+      "rights": "internal_original",
+      "review": "editorial_review_pending",
+      "supersedes": null
+    },
+    {
+      "id": "INDUS-20261213-06",
+      "topic": "Career · Work-based learning",
+      "title": "Check whether an apprenticeship measures the right skills",
+      "base": [
+        "Course and career pathways",
+        "career-pathways.html"
+      ],
+      "role": "Training coordinator · apprenticeship evidence map",
+      "kind": "Dated source briefing",
+      "source": [
+        "European Commission · Basic skills through apprenticeships",
+        "https://employment-social-affairs.ec.europa.eu/news/new-eafa-toolkit-strengthen-basic-skills-through-apprenticeships-2026-12-04_en",
+        "Published 4 December 2026; external reading, not an offer or a placement."
+      ],
+      "summary": "The toolkit addresses basic skills within work-based learning. Use it as a learning-design comparison, not as an apprenticeship listing or proof of eligibility.",
+      "practice": "For a fictional training placement, choose two recurring tasks. Assign one observable literacy, numeracy or digital behaviour to each. Write down who will review the evidence and how feedback reaches the learner.",
+      "check": "A usable map has a real task, observable behaviour, evidence, a named reviewer role and a feedback point. A list of skills without a work task does not demonstrate transfer.",
+      "teach": "Make a task-to-skill matrix; practise a brief supervisor handover.",
+      "market": "Draft a mentor guide from your own example.",
+      "work": "Rehearse a work sample; external eligibility and placement are not part of this exercise.",
+      "added_on": "2026-12-13",
+      "rights": "link_only",
+      "review": "editorial_review_pending",
+      "supersedes": null
+    }
+  ]
+}
