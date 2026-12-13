@@ -114,3 +114,83 @@ a{text-underline-offset:3px}
 
 /* Homepage lead visual (owner, 9 Dec 2026). No caption or label (owner, 10 Dec 2026). */
 .hero-lux .hero-photo img.hp-campus{object-position:60% 50%}
+
+/* ==== phygital-look: House for Learning in the same visual language as Phygital Markets ====
+   Palette: deep navy, brand blue, leaf green, sunrise saffron. Rounded cards, bold sans headings,
+   gradient heroes, picture cards that zoom gently, snap-scroll rails on the home page.
+   One block, so it can be lifted out in a single edit. Family-story pages have their own style sheet and are not affected. */
+:root,html body,html body.learn{--bg:#eef2f6;--surface:#ffffff;--panel:#e6eef8;--line:#d8dee6;--ink:#14202b;--muted:#4f5d6b;--acc:#0f62b8;--acc-strong:#0a2540;--on-acc:#fff;--hl:#ffb81c;--kick:#157a36;--head-bg:rgba(255,255,255,.96);
+  --dark-bg:#0a2540;--dark-ink:#fff;--dark-muted:#c4d3e3;--dark-kicker:#ffb81c;--foot-bg:#0a2540;--foot-ink:#eef4fa;--foot-muted:#a9bdd1;--foot-acc:#ffb81c;
+  --lx-display:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--r:12px;--r-lg:12px;--rb:10px;
+  --pl-navy:#0a2540;--pl-blue:#0f62b8;--pl-leaf:#1d9a45;--pl-leaf2:#157a36;--pl-sun:#ffb81c;--pl-sun2:#ff8a00}
+body,body.learn{background:#eef2f6!important}
+h1,h2,h3,.hero h1,.sec h2,.cta h2,.card h3,.learn h1,.learn h2,.learn h3{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif!important;font-weight:800;letter-spacing:-.01em}
+h1{font-size:clamp(30px,5vw,52px);line-height:1.1}
+.sec h2,.cta h2{font-size:clamp(24px,3vw,36px);line-height:1.15}
+.card h3{font-size:19px;line-height:1.25}
+.kicker,.learn .kicker,.learn .hero p.kicker{letter-spacing:.14em;color:var(--pl-leaf2)}
+.btn{border-radius:10px;letter-spacing:0;text-transform:none;font:700 15px/1.2 var(--f-ui);padding:12px 20px;background:var(--pl-sun);color:#1b1300;border-color:var(--pl-sun)}
+.btn:hover{background:var(--pl-sun2);border-color:var(--pl-sun2);color:#1b1300}
+.btn.btn-ghost,.btn-ghost{background:transparent;color:var(--pl-blue);border-color:var(--pl-blue)}
+.btn.btn-ghost:hover{background:var(--pl-blue);border-color:var(--pl-blue);color:#fff}
+.btn-sm{padding:8px 14px;font-size:14px}
+input,select,textarea{border-radius:8px}
+/* header: clean white bar, navy ink, saffron underline on the current item */
+.site-head{background:#fff;border-bottom:1px solid var(--line);box-shadow:0 1px 6px rgba(10,37,64,.06)}
+.site-nav a,.site-nav .sub-btn{color:var(--pl-navy)}
+.site-nav a:hover,.site-nav .sub-btn:hover{border-bottom-color:var(--pl-sun)}
+.site-nav .head-actions a.btn{background:var(--pl-blue);color:#fff;border-color:var(--pl-blue);padding:9px 16px}
+.site-nav .head-actions a.btn:hover{background:var(--pl-navy);border-color:var(--pl-navy)}
+/* heroes: the same navy to blue to leaf sweep as Phygital Markets */
+.hero,.hero:not(.hero-lux){background:linear-gradient(115deg,#0a2540 0%,#0f4f96 55%,#157a36 100%);color:#fff;padding:clamp(40px,6vw,84px) 0 clamp(34px,5vw,64px)}
+.hero h1,.hero:not(.hero-lux) h1{color:#fff;max-width:20ch;font-size:clamp(30px,5vw,52px)}
+.hero p,.hero:not(.hero-lux) p{color:#e9f0f7;font-size:clamp(17px,1.5vw,20px);max-width:60ch}
+.hero .kicker,.learn .hero p.kicker,.hero:not(.hero-lux) .kicker,.learn .hero:not(.hero-lux) p.kicker{color:var(--pl-sun)}
+.hero .btn,.hero:not(.hero-lux) .btn{background:var(--pl-sun);color:#1b1300;border-color:var(--pl-sun)}
+.hero .btn.btn-ghost,.hero:not(.hero-lux) .btn.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.hero a:not(.btn),.hero:not(.hero-lux) a:not(.btn){color:var(--pl-sun)}
+.hero:not(.hero-lux) .buddy{border-left:3px solid var(--pl-sun);color:#fff}
+.hero-lux .hero-photo,.hero-lux .hero-photo img{border-radius:12px}
+.hero-lux .hero-photo{overflow:hidden;box-shadow:0 14px 34px rgba(0,0,0,.28)}
+/* sections and cards */
+.sec{padding:clamp(34px,5vw,64px) 0}
+.sec.alt{background:#e6eef8}
+.card,.panel-card,.op-card,.lux-panel{background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 1px 2px rgba(10,37,64,.06)}
+.card .tag,.tag{letter-spacing:.06em;color:var(--pl-leaf2);background:#e5f3e9;border-radius:10px;padding:2px 8px}
+.card:hover{border-color:var(--pl-blue)}
+.cards .card,.card[data-hue]{border-top:3px solid var(--pl-blue)}
+.cards .card:nth-child(3n+2){border-top-color:var(--pl-leaf)}
+.cards .card:nth-child(3n){border-top-color:var(--pl-sun)}
+.learn .card[data-hue],.learn .flip[data-hue] .flip-face{border-top:3px solid var(--pl-blue)}
+.learn .card[data-hue]:hover{border-color:var(--pl-blue)}
+.card img,.cards img{border-radius:8px}
+.cta{background:linear-gradient(115deg,#0a2540 0%,#123a63 100%);color:#fff}
+.cta .btn{background:var(--pl-sun);color:#1b1300;border-color:var(--pl-sun)}
+.cta .btn.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.site-foot{background:#0a2540}
+.stats-strip,.statbar{background:#fff}
+.lux-steps li{border-top:3px solid var(--pl-leaf);padding-top:14px}
+.lux-steps li::before{color:var(--pl-leaf2)}
+.lux-steps b{font:800 clamp(18px,2vw,22px)/1.2 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.enh-toc a[aria-current="true"]{background:var(--pl-blue);border-color:var(--pl-blue);color:#fff}
+.enh-toc a,.pager-link{border-radius:10px}
+.sec .kicker::before{background:var(--pl-sun)}
+.photo-band{background:#e6eef8}
+.tbl-wrap thead th{background:#e6eef8}
+/* home page rails: card rows that scroll sideways and snap, like the Phygital shelves (home only) */
+body:has(.hero-lux) .sec .cards:has(>:nth-child(5)){display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 2px 12px;scrollbar-width:thin}
+body:has(.hero-lux) .sec .cards:has(>:nth-child(5))>*{flex:0 0 min(300px,82%);scroll-snap-align:start}
+/* motion: gentle lift, picture zoom and fade-up; all off when the visitor asks for less motion */
+@media (prefers-reduced-motion:no-preference){
+  .card{transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+  .card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(10,37,64,.14)}
+  .card img,.hero-lux .hero-photo img{transition:transform .35s ease}
+  .card:hover img{transform:scale(1.05)}
+  .card{overflow:hidden}
+  .hero .wrap>*{animation:plUp .6s ease both}
+  .hero .wrap>*:nth-child(2){animation-delay:.12s}
+  @keyframes plUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  html{scroll-behavior:smooth}
+}
+body,body.learn,.card p,.sec p,.lead,.hero p{font-family:var(--f-ui),system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+/* ==== end phygital-look ==== */
