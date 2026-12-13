@@ -773,7 +773,7 @@ const modal = document.getElementById('skill');
 if (!modal || !modal.showModal) return;
 const body = document.getElementById('skill-content');
 const links = [...document.querySelectorAll('.country li a')];
-const file = a => a.getAttribute('href').split('/').pop();
+const file = a => a.getAttribute('href').split(/[?#]/)[0].replace(/\/+$/, '').split('/').pop().replace(/(?:\.html)?$/, '.html');
 const group = a => routes[file(a)];
 const progress = new Map();
 function show(link) {
