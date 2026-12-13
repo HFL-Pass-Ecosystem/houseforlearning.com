@@ -17,21 +17,8 @@
   });
 })();
 
-/* building tour and time slider */
+/* time slider */
 (function () {
-  var tour = document.getElementById("tour");
-  function open(name) {
-    var found = false;
-    tour.querySelectorAll("article").forEach(function (a) { a.hidden = a.getAttribute("data-name") !== name; found = found || !a.hidden; });
-    tour.hidden = !found;
-    if (found) document.getElementById("tour-close").focus();
-  }
-  document.querySelectorAll(".spot").forEach(function (g) {
-    g.addEventListener("click", function () { open(g.getAttribute("data-spot")); });
-    g.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(g.getAttribute("data-spot")); } });
-  });
-  document.getElementById("tour-close").addEventListener("click", function () { tour.hidden = true; });
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape") tour.hidden = true; });
   var slider = document.getElementById("era");
   slider.addEventListener("input", function () {
     document.querySelectorAll(".era").forEach(function (d) { d.hidden = d.getAttribute("data-era") !== slider.value; });

@@ -13,6 +13,7 @@
   function meta(n) { var m = document.querySelector('meta[name="' + n + '"]'); return m ? (m.getAttribute('content') || '') : ''; }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
+  if (meta('assist-bottom')) CFG.bottom = +meta('assist-bottom'); /* keeps clear of the voice button */
   var NAME = CFG.name, APP = meta('app-url').replace(/\/$/, ''), live = (CFG.apiPath && (APP || CFG.sameOrigin)) ? null : false;
   var path = location.pathname;
   var TAG = typeof CFG.tag === 'function' ? CFG.tag(path) : (CFG.tag || '');

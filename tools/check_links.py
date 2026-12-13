@@ -10,7 +10,8 @@ import re, sys, pathlib, collections
 from urllib.parse import urlsplit, unquote
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = ROOT / 'site'
-ALLOWED_HOSTS = {'houseforlearning.com', 'www.houseforlearning.com', 'hfl-pass.com', 'www.hfl-pass.com',
+ALLOWED_HOSTS = {'en.wikipedia.org', 'research-and-innovation.ec.europa.eu',  # sources on welcome.html
+                 'houseforlearning.com', 'www.houseforlearning.com', 'hfl-pass.com', 'www.hfl-pass.com',
                  'w3.org', 'www.w3.org', 'schema.org', 'fonts.googleapis.com', 'fonts.gstatic.com',
                  'canada.ca', 'www.canada.ca', 'archive.org', 'openlibrary.org', 'creativecommons.org'}  # public catalogs and rights records
 RUSSIA = re.compile(r'russia|[-/]ru[-.]', re.I)

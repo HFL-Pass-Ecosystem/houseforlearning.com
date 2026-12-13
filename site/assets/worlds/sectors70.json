@@ -1,0 +1,646 @@
+{
+"families": [
+"Agriculture, food and nature",
+"Energy and environment",
+"Manufacturing",
+"Construction and property",
+"Digital technology",
+"Health and wellbeing",
+"Business and finance",
+"Trade, transport and travel",
+"Education, media and arts",
+"Society and new frontiers"
+],
+"sectors": [
+{
+"n": 1,
+"name": "Agriculture and Precision Farming",
+"scene": "A panoramic agricultural landscape with cultivated fields, soil sensors, irrigation equipment and a digital farm-control room.",
+"say": "Welcome to modern agriculture. Farming combines practical experience with connected equipment, soil monitoring and data-informed decisions. Explore how growers assess crop conditions, manage resources and respond to changing conditions. Technology provides useful information, while farmers remain responsible for decisions affecting crops, land and communities.",
+"i4": "Connected sensors and automated irrigation.",
+"i5": "Farmer-led decisions supporting environmental stewardship.",
+"click": "Soil monitoring station to examine moisture readings."
+},
+{
+"n": 2,
+"name": "Horticulture and Protected Cultivation",
+"scene": "A virtual greenhouse containing vegetables, flowers, climate-control equipment and cultivation benches.",
+"say": "Step inside a controlled growing environment. Horticulture professionals manage temperature, humidity, light and plant nutrition to support healthy cultivation. Digital monitoring helps them understand changing conditions. Successful cultivation also depends on observation, practical skills and responsible management of water, energy and growing materials.",
+"i4": "Automated greenhouse climate control.",
+"i5": "Grower oversight and resource-conscious cultivation.",
+"click": "Greenhouse control panel to adjust simulated temperature."
+},
+{
+"n": 3,
+"name": "Animal Husbandry and Veterinary Services",
+"scene": "A livestock facility with animal-care areas, veterinary examination rooms and monitoring equipment.",
+"say": "Explore the responsibilities involved in animal care and livestock management. Professionals monitor animal health, nutrition, housing and welfare. Digital records and monitoring systems support timely observations. Veterinary judgment, humane treatment and responsible husbandry remain essential throughout the animal-care process.",
+"i4": "Connected animal-health monitoring.",
+"i5": "Animal welfare and veterinary professional judgment.",
+"click": "Animal health dashboard to inspect a sample care record."
+},
+{
+"n": 4,
+"name": "Fisheries and Aquaculture",
+"scene": "A coastal aquaculture facility with fish tanks, water-treatment systems and underwater viewing windows.",
+"say": "Aquaculture involves managing aquatic environments for responsible food production. Visitors can explore water quality, feeding practices and aquatic animal health. Sensors help operators monitor conditions, but skilled professionals must interpret the information and consider environmental impacts, animal welfare and safe working practices.",
+"i4": "Automated water-quality monitoring.",
+"i5": "Ecological responsibility and humane aquatic care.",
+"click": "Underwater monitoring window to inspect water conditions."
+},
+{
+"n": 5,
+"name": "Food Processing and Preservation",
+"scene": "A hygienic food-processing facility with preparation stations, temperature-controlled storage and inspection areas.",
+"say": "Follow food as it moves through preparation, processing, preservation and inspection. Modern facilities use monitoring equipment to support consistent conditions and traceability. Food professionals remain responsible for hygiene, quality checks and safe handling. Explore how technical systems and human expertise work together.",
+"i4": "Digital process monitoring and traceability.",
+"i5": "Worker safety and food-quality accountability.",
+"click": "Food inspection station to review a sample quality checklist."
+},
+{
+"n": 6,
+"name": "Forestry and Biodiversity Management",
+"scene": "A virtual forest with different habitats, conservation areas, monitoring stations and ecological survey routes.",
+"say": "Forestry and biodiversity management involve understanding ecosystems and protecting natural resources. Explore how professionals observe habitats, assess forest conditions and plan conservation activities. Digital mapping and environmental monitoring support their work. Local knowledge, ecological responsibility and careful human judgment remain central to conservation decisions.",
+"i4": "Remote sensing and digital habitat mapping.",
+"i5": "Community participation and ecosystem protection.",
+"click": "Forest biodiversity map to examine habitat information."
+},
+{
+"n": 7,
+"name": "Agricultural Supply Chains and Food Security",
+"scene": "A digital agricultural logistics centre connecting farms, warehouses, transport routes and food distribution points.",
+"say": "Food supply chains connect agricultural production with storage, transportation and distribution. Explore how professionals coordinate the movement of agricultural products while managing quality and handling requirements. Digital tracking supports visibility across the process. Human decisions remain important for food safety, responsible sourcing and responding to disruptions.",
+"i4": "Connected logistics and product traceability.",
+"i5": "Fair sourcing and community food access.",
+"click": "Supply-chain map to follow a simulated shipment."
+},
+{
+"n": 8,
+"name": "Renewable Energy",
+"scene": "A landscape containing solar installations, wind turbines, energy-control rooms and maintenance facilities.",
+"say": "Renewable energy systems convert natural resources into usable energy. Explore how solar and wind installations are monitored, operated and maintained. Digital tools help professionals observe equipment conditions and energy output. Safe working practices, environmental considerations and responsible technical decisions remain essential.",
+"i4": "Remote equipment monitoring and predictive maintenance.",
+"i5": "Technician safety and environmental responsibility.",
+"click": "Renewable energy dashboard to compare simulated operating conditions."
+},
+{
+"n": 9,
+"name": "Conventional Energy and Power Generation",
+"scene": "A virtual power-generation facility showing turbines, generators, control systems and safety zones.",
+"say": "Power-generation facilities depend on coordinated engineering, operations and maintenance. Explore how equipment converts energy into electricity and how operators monitor operating conditions. Automated systems support observation and control, while trained professionals manage safety, reliability and environmental responsibilities.",
+"i4": "Digital equipment monitoring and fault detection.",
+"i5": "Operator authority and occupational safety.",
+"click": "Turbine inspection point to examine operating components."
+},
+{
+"n": 10,
+"name": "Electrical Grids and Energy Storage",
+"scene": "A virtual electricity network with substations, transmission lines, battery storage and a grid-control centre.",
+"say": "Electricity networks connect generation, storage and consumption. Explore how engineers manage power flows, monitor equipment and respond to changing demand. Digital systems support grid visibility and operational planning. Human oversight remains essential for safety, maintenance decisions and responsible management of critical infrastructure.",
+"i4": "Smart-grid monitoring and digital twins.",
+"i5": "Public safety and accountable infrastructure management.",
+"click": "Grid simulation panel to observe changing electricity flows."
+},
+{
+"n": 11,
+"name": "Water Supply and Wastewater Management",
+"scene": "A water-treatment facility with filtration equipment, reservoirs, testing laboratories and wastewater-treatment systems.",
+"say": "Water professionals manage treatment, distribution, wastewater processing and environmental protection. Explore the stages involved in monitoring water conditions and maintaining treatment equipment. Connected instruments provide operational information. Skilled workers interpret results, follow safety procedures and support responsible water-resource management.",
+"i4": "Connected water-quality sensors.",
+"i5": "Public health protection and responsible water stewardship.",
+"click": "Water-testing station to examine a simulated sample."
+},
+{
+"n": 12,
+"name": "Waste Management and Circular Economy",
+"scene": "A material-recovery facility containing sorting equipment, recycling stations and product-reuse demonstrations.",
+"say": "Waste management involves collecting, separating, processing and recovering materials. Explore how different waste streams move through a recovery facility. Automated sorting supports material identification, while professionals manage safety, contamination and appropriate treatment. Circular practices also encourage repair, reuse and thoughtful resource management.",
+"i4": "Sensor-based material sorting.",
+"i5": "Safe working conditions and resource conservation.",
+"click": "Material sorting station to classify a sample waste item."
+},
+{
+"n": 13,
+"name": "Environmental Monitoring and Pollution Control",
+"scene": "An environmental monitoring centre connected to air-quality stations, water-testing points and industrial monitoring equipment.",
+"say": "Environmental monitoring helps professionals understand conditions affecting air, water and land. Explore how samples are collected, measurements are reviewed and potential pollution sources are investigated. Digital monitoring provides information for assessment. Environmental specialists remain responsible for interpreting evidence and recommending appropriate action.",
+"i4": "Connected environmental monitoring networks.",
+"i5": "Community health and transparent environmental decisions.",
+"click": "Environmental monitoring map to inspect sample readings."
+},
+{
+"n": 14,
+"name": "Climate Adaptation and Sustainability Management",
+"scene": "A virtual coastal city with flood-management infrastructure, green buildings, shaded public spaces and environmental planning displays.",
+"say": "Climate adaptation involves preparing communities, infrastructure and organisations for changing environmental conditions. Explore how planners assess risks, examine possible responses and consider long-term resource needs. Digital models support scenario analysis. Effective decisions also require community engagement, fairness and attention to vulnerable populations.",
+"i4": "Digital climate-risk modelling.",
+"i5": "Inclusive planning and community resilience.",
+"click": "Climate scenario panel to compare adaptation options."
+},
+{
+"n": 15,
+"name": "Mechanical Engineering and Machinery",
+"scene": "A modern workshop with machines, assembly stations and digital design screens.",
+"say": "Explore how mechanical engineers design, manufacture and maintain equipment. Digital tools support accurate modelling, production planning and equipment monitoring. Engineers combine technical knowledge with practical judgment to improve reliability, safety and resource efficiency.",
+"i4": "Digital twins and predictive maintenance.",
+"i5": "Human-led engineering decisions and workplace safety.",
+"click": "Machine model to examine its moving components."
+},
+{
+"n": 16,
+"name": "Electrical Equipment Manufacturing",
+"scene": "An electrical assembly facility with motors, transformers and testing benches.",
+"say": "Electrical equipment supports industrial operations and everyday infrastructure. Explore how components are assembled, inspected and tested. Automated systems assist production, while qualified professionals manage electrical safety, product quality and responsible manufacturing practices.",
+"i4": "Automated electrical testing and connected production systems.",
+"i5": "Technician safety and human quality oversight.",
+"click": "Electrical testing station to inspect a simulated test result."
+},
+{
+"n": 17,
+"name": "Electronics and Semiconductor Manufacturing",
+"scene": "A controlled manufacturing environment with semiconductor processing equipment and inspection stations.",
+"say": "Discover how electronic components and semiconductor devices are manufactured. Precision equipment, controlled environments and inspection systems support complex production processes. Engineers and technicians monitor quality, investigate irregularities and maintain safe operating conditions.",
+"i4": "Automated inspection and intelligent process monitoring.",
+"i5": "Skilled human supervision and responsible materials management.",
+"click": "Semiconductor inspection station to examine a magnified wafer."
+},
+{
+"n": 18,
+"name": "Automotive and Electric Mobility Manufacturing",
+"scene": "A vehicle assembly line with electric drivetrains, battery systems and inspection areas.",
+"say": "Explore how modern vehicles are designed, assembled and tested. Connected manufacturing systems coordinate production and quality checks. Engineers and technicians oversee vehicle safety, equipment reliability and responsible handling of materials throughout the manufacturing process.",
+"i4": "Connected assembly systems and robotic manufacturing.",
+"i5": "Human-robot collaboration and worker ergonomics.",
+"click": "Electric drivetrain model to inspect its components."
+},
+{
+"n": 19,
+"name": "Aerospace and Defence Manufacturing",
+"scene": "A precision engineering facility with aircraft components, inspection equipment and simulation displays.",
+"say": "Aerospace manufacturing requires precise engineering, controlled processes and careful verification. Explore how components are designed, produced and inspected. Digital models support technical analysis, while qualified professionals remain responsible for safety, quality and compliance.",
+"i4": "Digital engineering and automated dimensional inspection.",
+"i5": "Safety-critical human judgment and accountable engineering.",
+"click": "Aircraft component model to examine its structure."
+},
+{
+"n": 20,
+"name": "Chemicals and Advanced Materials",
+"scene": "A chemical-processing laboratory connected to a controlled industrial production area.",
+"say": "Chemical and materials professionals study substances, develop processes and examine material properties. Digital monitoring supports controlled operations and testing. Human expertise remains essential for safe handling, environmental protection and responsible decisions about material use.",
+"i4": "Connected process monitoring and digital laboratory systems.",
+"i5": "Chemical safety and environmental stewardship.",
+"click": "Materials testing station to compare sample properties."
+},
+{
+"n": 21,
+"name": "Industrial Automation and Robotics",
+"scene": "A robotic production cell with sensors, control panels and a supervised assembly station.",
+"say": "Industrial automation combines machines, sensors and control systems to support production activities. Explore how robots perform programmed tasks and respond to operating conditions. Engineers design safeguards, supervise performance and decide when human intervention is required.",
+"i4": "Industrial robotics and connected automation.",
+"i5": "Human-robot cooperation and operator control.",
+"click": "Robot control panel to run a safe virtual demonstration."
+},
+{
+"n": 22,
+"name": "Architecture and Urban Planning",
+"scene": "A virtual design studio overlooking an interactive city model.",
+"say": "Architecture and urban planning shape buildings, public spaces and communities. Explore how professionals develop designs, examine site conditions and consider accessibility. Digital models support planning, while human judgment balances functionality, environmental responsibility and community needs.",
+"i4": "Building information modelling and digital urban simulations.",
+"i5": "Inclusive design and community participation.",
+"click": "City model to explore alternative building layouts."
+},
+{
+"n": 23,
+"name": "Civil Engineering and Infrastructure",
+"scene": "A virtual bridge construction site with surveying equipment and structural models.",
+"say": "Civil engineers plan, construct and maintain infrastructure such as bridges, roads and water systems. Digital tools support design, inspection and construction coordination. Engineering judgment remains essential for structural safety, environmental protection and public wellbeing.",
+"i4": "Digital infrastructure models and connected structural sensors.",
+"i5": "Public safety and responsible infrastructure development.",
+"click": "Bridge model to inspect structural elements."
+},
+{
+"n": 24,
+"name": "Construction and Building Technology",
+"scene": "An active construction site with prefabricated components and digital progress displays.",
+"say": "Construction combines planning, materials, equipment and skilled trades. Explore how buildings progress from foundations to completion. Digital coordination supports scheduling and inspection. Site professionals remain responsible for safe working practices, workmanship and resource management.",
+"i4": "Digital construction monitoring and prefabrication.",
+"i5": "Worker safety and collaborative site management.",
+"click": "Construction sequence panel to view building stages."
+},
+{
+"n": 25,
+"name": "Real Estate Development and Management",
+"scene": "A virtual property development with residential, commercial and shared facilities.",
+"say": "Real estate professionals assess property needs, coordinate development and manage buildings throughout their lifecycle. Digital tools support planning and maintenance. Responsible decisions consider occupants, accessibility, operating costs and the surrounding community.",
+"i4": "Digital property models and connected asset management.",
+"i5": "Occupant wellbeing and inclusive property design.",
+"click": "Property information panel to explore building facilities."
+},
+{
+"n": 26,
+"name": "Building Services and Facility Management",
+"scene": "A building operations centre showing ventilation, lighting, lifts and maintenance systems.",
+"say": "Facility management keeps buildings functional, safe and comfortable. Explore how professionals monitor equipment, organise maintenance and respond to occupant needs. Connected systems provide operating information, while facility teams make practical decisions about safety, comfort and resource use.",
+"i4": "Smart building management and predictive maintenance.",
+"i5": "Occupant comfort, accessibility and technician safety.",
+"click": "Building control panel to inspect ventilation conditions."
+},
+{
+"n": 27,
+"name": "Smart Cities and Urban Infrastructure",
+"scene": "A connected city district with transport networks, utilities and public spaces.",
+"say": "Smart city systems connect information from infrastructure and public services. Explore how planners use digital tools to understand transport, energy and environmental conditions. Technology supports decision-making, but community needs, privacy and accessibility must remain central.",
+"i4": "Connected urban sensors and city digital twins.",
+"i5": "Citizen participation, privacy and inclusive services.",
+"click": "Urban mobility map to explore transport connections."
+},
+{
+"n": 28,
+"name": "Surveying, Geospatial Technology and Metrology",
+"scene": "A survey site with measurement instruments, terrain models and a calibration laboratory.",
+"say": "Surveying and metrology involve measuring locations, dimensions and physical properties. Explore how professionals collect data, verify accuracy and document results. Digital instruments support measurement, while trained specialists manage uncertainty, calibration and reliable reporting.",
+"i4": "Digital surveying and automated measurement systems.",
+"i5": "Professional accountability and trustworthy measurement.",
+"click": "Measurement instrument to perform a virtual calibration check."
+},
+{
+"n": 29,
+"name": "Software Engineering and Application Development",
+"scene": "A software development studio with application prototypes and testing screens.",
+"say": "Software engineers design, build, test and maintain digital applications. Explore how requirements become working software through structured development. Automated tools support testing and deployment. Developers remain responsible for usability, security, accessibility and reliable system behaviour.",
+"i4": "Automated software testing and continuous integration.",
+"i5": "Human-centred design and developer accountability.",
+"click": "Application prototype to test a sample user interaction."
+},
+{
+"n": 30,
+"name": "Artificial Intelligence and Machine Learning",
+"scene": "An interactive AI laboratory with datasets, model diagrams and evaluation screens.",
+"say": "Artificial intelligence systems identify patterns and support selected tasks using data and computational models. Explore how professionals prepare information, train models and evaluate results. Human oversight is essential for understanding limitations, identifying bias and making accountable decisions.",
+"i4": "Machine learning and intelligent automation.",
+"i5": "Explainability, fairness and human oversight.",
+"click": "Model evaluation screen to examine a sample prediction."
+},
+{
+"n": 31,
+"name": "Data Science and Analytics",
+"scene": "A data analysis centre with interactive dashboards and visual models.",
+"say": "Data science helps professionals examine information, identify patterns and communicate findings. Explore how datasets are prepared, analysed and visualised. Automated tools support calculations, while analysts assess data quality, uncertainty and the meaning of results.",
+"i4": "Advanced analytics and automated data processing.",
+"i5": "Ethical data use and responsible interpretation.",
+"click": "Interactive dashboard to filter a sample dataset."
+},
+{
+"n": 32,
+"name": "Cybersecurity and Digital Trust",
+"scene": "A cybersecurity operations centre with network maps and security alerts.",
+"say": "Cybersecurity protects digital systems, information and services. Explore how professionals monitor threats, assess vulnerabilities and respond to incidents. Automated detection supports timely investigation. Human judgment remains essential for privacy, proportionate responses and responsible security decisions.",
+"i4": "Automated threat detection and security monitoring.",
+"i5": "Privacy protection and accountable incident response.",
+"click": "Security alert to investigate a simulated incident."
+},
+{
+"n": 33,
+"name": "Cloud Computing and Digital Infrastructure",
+"scene": "A virtual data centre with servers, network connections and resource dashboards.",
+"say": "Cloud infrastructure provides computing, storage and networking resources for digital services. Explore how systems are configured, monitored and maintained. Automated tools support resource management, while professionals oversee security, resilience and responsible technology use.",
+"i4": "Automated infrastructure provisioning and monitoring.",
+"i5": "Human governance and sustainable computing practices.",
+"click": "Infrastructure dashboard to examine resource allocation."
+},
+{
+"n": 34,
+"name": "Telecommunications and Connected Systems",
+"scene": "A communications control centre linked to towers, fibre networks and connected devices.",
+"say": "Telecommunications systems connect people, organisations and equipment. Explore how information travels through networks and how technicians monitor service conditions. Digital tools support fault detection, while professionals manage reliability, privacy and safe network operations.",
+"i4": "Intelligent network monitoring and connected devices.",
+"i5": "Digital inclusion and responsible connectivity.",
+"click": "Network map to trace a simulated data connection."
+},
+{
+"n": 35,
+"name": "Digital Product Design and Immersive Technology",
+"scene": "An immersive design studio with interactive prototypes and virtual environments.",
+"say": "Digital product designers create interfaces and interactive experiences for practical use. Explore how ideas become prototypes and how users evaluate them. Immersive tools support visualisation and testing. Human-centred design considers accessibility, comfort and meaningful interaction.",
+"i4": "Immersive simulation and digital prototyping.",
+"i5": "Inclusive design and user wellbeing.",
+"click": "Virtual prototype to test an interaction."
+},
+{
+"n": 36,
+"name": "Medicine and Clinical Healthcare",
+"scene": "A virtual clinical environment with consultation rooms, diagnostic equipment and patient-care stations.",
+"say": "Clinical healthcare involves assessing health concerns, making informed decisions and coordinating patient care. Explore how professionals use medical information and diagnostic tools. Digital systems support clinical workflows, while qualified practitioners remain responsible for patient safety, consent and appropriate care.",
+"i4": "Digital health records and clinical decision-support systems.",
+"i5": "Patient dignity, informed consent and clinician judgment.",
+"click": "Clinical workstation to examine a fictional patient-care workflow."
+},
+{
+"n": 37,
+"name": "Nursing and Allied Healthcare",
+"scene": "A patient-care environment with monitoring equipment and rehabilitation stations.",
+"say": "Nursing and allied healthcare professionals support assessment, treatment, rehabilitation and daily patient needs. Explore how care teams monitor conditions and coordinate services. Digital systems assist documentation, while compassionate communication and professional judgment remain essential.",
+"i4": "Connected patient monitoring and digital care coordination.",
+"i5": "Compassionate care and patient participation.",
+"click": "Patient-care station to review a simulated care plan."
+},
+{
+"n": 38,
+"name": "Pharmaceuticals and Biotechnology",
+"scene": "A biotechnology laboratory connected to a controlled pharmaceutical production area.",
+"say": "Pharmaceutical and biotechnology professionals research biological processes, develop products and examine quality. Explore laboratory workflows, controlled production and testing activities. Digital instruments support analysis, while specialists manage scientific integrity, safety and regulatory responsibilities.",
+"i4": "Automated laboratory systems and digital process monitoring.",
+"i5": "Research ethics, patient safety and responsible innovation.",
+"click": "Laboratory analysis station to inspect a simulated sample."
+},
+{
+"n": 39,
+"name": "Medical Devices and Diagnostics",
+"scene": "A medical technology laboratory with diagnostic instruments and device-testing stations.",
+"say": "Medical devices support diagnosis, monitoring and treatment. Explore how equipment is designed, tested and maintained. Digital systems assist measurement and performance monitoring. Engineers and healthcare professionals remain responsible for usability, safety and appropriate clinical application.",
+"i4": "Connected diagnostic equipment and automated testing.",
+"i5": "Patient-centred design and medical-device safety.",
+"click": "Diagnostic device model to examine its operating principles."
+},
+{
+"n": 40,
+"name": "Public Health and Preventive Care",
+"scene": "A community health centre connected to an environmental and population-health information display.",
+"say": "Public health focuses on protecting and improving health across communities. Explore how professionals study health patterns, communicate preventive measures and plan services. Digital information supports analysis, while ethical decisions require attention to privacy, accessibility and community needs.",
+"i4": "Digital public-health surveillance and data analytics.",
+"i5": "Health equity, community engagement and privacy.",
+"click": "Community health dashboard to explore fictional health indicators."
+},
+{
+"n": 41,
+"name": "Rehabilitation and Assistive Technology",
+"scene": "A rehabilitation centre with mobility aids, therapy equipment and accessible digital interfaces.",
+"say": "Rehabilitation supports people in developing or maintaining functional abilities. Explore how professionals assess individual needs and use assistive technologies. Digital tools support therapy planning and progress monitoring. Personal goals, accessibility and individual choice remain central to care.",
+"i4": "Sensor-assisted rehabilitation and adaptive devices.",
+"i5": "Personal autonomy, dignity and inclusive care.",
+"click": "Assistive device model to explore accessibility features."
+},
+{
+"n": 42,
+"name": "Wellness, Naturopathy and Integrative Health",
+"scene": "A wellness education centre with movement spaces, nutrition displays and consultation rooms.",
+"say": "Wellness education explores lifestyle practices, nutrition, movement, rest and personal wellbeing. Examine how professionals discuss individual needs and evaluate health information. Digital tools may support personal monitoring, but informed choices, scientific evidence and appropriate medical guidance remain essential.",
+"i4": "Digital wellness tracking and personalised information systems.",
+"i5": "Individual choice, holistic wellbeing and evidence-informed guidance.",
+"click": "Wellness learning panel to explore a sample lifestyle assessment."
+},
+{
+"n": 43,
+"name": "Accounting and Financial Reporting",
+"scene": "A digital accounting office with financial dashboards, transaction records and reporting screens.",
+"say": "Accounting professionals record, analyse and communicate financial information. Explore how transactions become financial reports and how digital tools support reconciliation and review. Professional judgment remains essential for accuracy, ethical reporting and compliance with applicable accounting standards.",
+"i4": "Automated bookkeeping, reconciliation and financial analytics.",
+"i5": "Ethical reporting, professional accountability and human oversight.",
+"click": "Financial reporting dashboard to examine a sample income statement."
+},
+{
+"n": 44,
+"name": "Banking and Financial Services",
+"scene": "A virtual banking operations centre with payment systems, customer-service stations and risk dashboards.",
+"say": "Banking connects individuals and organisations with payment, savings and financing services. Explore how financial transactions are processed and monitored. Digital systems support service delivery and risk detection, while professionals remain responsible for customer protection, regulatory compliance and fair treatment.",
+"i4": "Digital payments, intelligent transaction monitoring and automated processing.",
+"i5": "Financial inclusion, customer protection and responsible decisions.",
+"click": "Payment-processing screen to follow a simulated transaction."
+},
+{
+"n": 45,
+"name": "Insurance and Risk Management",
+"scene": "An insurance operations centre with risk maps, policy records and claims-assessment screens.",
+"say": "Insurance helps individuals and organisations manage financial consequences of uncertain events. Explore how professionals assess risks, review coverage and examine claims. Digital tools support analysis, while human judgment remains important for fairness, transparency and appropriate customer support.",
+"i4": "Automated risk modelling and digital claims processing.",
+"i5": "Fair assessment, transparency and customer wellbeing.",
+"click": "Claims assessment panel to review a fictional insurance case."
+},
+{
+"n": 46,
+"name": "Investment and Enterprise Development",
+"scene": "An enterprise development studio with business models, project plans and investment evaluation displays.",
+"say": "Investment and enterprise development involve evaluating opportunities, resources, risks and long-term objectives. Explore how professionals assess business proposals and prepare development plans. Digital analysis supports informed decisions, while responsible investment requires governance, ethical consideration and realistic assumptions.",
+"i4": "Digital financial modelling and investment analytics.",
+"i5": "Responsible investment, stakeholder participation and ethical governance.",
+"click": "Investment evaluation panel to examine a fictional project proposal."
+},
+{
+"n": 47,
+"name": "Business Management and Entrepreneurship",
+"scene": "A business innovation workspace with planning boards, team areas and operational dashboards.",
+"say": "Business management coordinates people, resources and activities to achieve organisational objectives. Entrepreneurship involves developing and testing ideas for useful products or services. Digital systems support planning and monitoring, while effective leadership depends on collaboration, sound judgment and responsible decision-making.",
+"i4": "Digital business operations and intelligent workflow automation.",
+"i5": "Collaborative leadership, employee wellbeing and responsible enterprise.",
+"click": "Business model canvas to explore a sample enterprise concept."
+},
+{
+"n": 48,
+"name": "Legal, Regulatory and Compliance Services",
+"scene": "A professional compliance office with regulatory documents, case records and review workstations.",
+"say": "Legal and compliance professionals interpret requirements, manage obligations and support responsible organisational conduct. Explore how documents are reviewed, risks are identified and compliance activities are recorded. Digital tools assist research and monitoring, while qualified professionals remain accountable for interpretation and decisions.",
+"i4": "Automated document review and digital compliance monitoring.",
+"i5": "Due process, fairness, confidentiality and professional ethics.",
+"click": "Compliance checklist to examine a fictional regulatory scenario."
+},
+{
+"n": 49,
+"name": "Human Resources and Organisational Development",
+"scene": "A workplace development centre with training areas, workforce planning screens and collaboration spaces.",
+"say": "Human resources professionals support recruitment, learning, workplace policies and organisational development. Explore how workforce information informs planning and employee support. Digital tools assist administration, while human judgment remains essential for fairness, privacy, inclusion and professional development.",
+"i4": "Digital workforce management and learning analytics.",
+"i5": "Employee dignity, inclusion and human-centred workplaces.",
+"click": "Workforce development panel to explore a sample learning plan."
+},
+{
+"n": 50,
+"name": "Retail and Electronic Commerce",
+"scene": "A connected retail store with digital shelves, order screens and an online fulfilment area.",
+"say": "Retail connects products and services with customers through physical and digital channels. Explore how inventory, orders and customer enquiries are managed. Connected systems support stock visibility and fulfilment, while professionals focus on service quality, accessibility and responsible consumer practices.",
+"i4": "Intelligent inventory management and connected retail systems.",
+"i5": "Customer accessibility, privacy and responsible service.",
+"click": "Virtual product shelf to follow an order through fulfilment."
+},
+{
+"n": 51,
+"name": "Wholesale Trade and Distribution",
+"scene": "A wholesale distribution warehouse with storage racks, loading bays and inventory screens.",
+"say": "Wholesale distribution connects producers, suppliers and business customers. Explore how products are received, stored, selected and dispatched. Digital inventory systems support coordination, while professionals oversee quality, safe handling and reliable relationships across the supply chain.",
+"i4": "Warehouse automation and connected inventory tracking.",
+"i5": "Worker safety and responsible supplier relationships.",
+"click": "Inventory tracking screen to locate a simulated shipment."
+},
+{
+"n": 52,
+"name": "Logistics and Supply Chain Management",
+"scene": "A logistics coordination centre with warehouse operations, transport routes and delivery dashboards.",
+"say": "Supply chain professionals coordinate materials, information and services across organisations. Explore how goods move from suppliers to customers. Digital tools support route planning, inventory visibility and disruption management. Human decisions remain important for safety, reliability and responsible resource use.",
+"i4": "Connected logistics platforms and predictive supply-chain analytics.",
+"i5": "Fair working practices, resilience and environmental responsibility.",
+"click": "Logistics route map to compare simulated delivery options."
+},
+{
+"n": 53,
+"name": "Road and Rail Transportation",
+"scene": "A multimodal transport terminal with trains, road vehicles and traffic-control displays.",
+"say": "Road and rail transport systems move people and goods between locations. Explore how routes, vehicles and infrastructure are coordinated. Digital monitoring supports operational awareness, while trained professionals remain responsible for passenger safety, accessibility and reliable transport services.",
+"i4": "Intelligent transport systems and connected fleet monitoring.",
+"i5": "Passenger safety, accessibility and operator wellbeing.",
+"click": "Transport control panel to examine a simulated route."
+},
+{
+"n": 54,
+"name": "Aviation and Airport Services",
+"scene": "An airport operations environment with aircraft stands, passenger terminals and ground-support equipment.",
+"say": "Aviation services coordinate aircraft operations, passengers, cargo and airport facilities. Explore how different teams manage movement, inspections and ground activities. Digital systems support coordination, while qualified professionals maintain safety procedures, security and accessible passenger services.",
+"i4": "Digital airport operations and automated baggage handling.",
+"i5": "Passenger wellbeing, accessibility and safety-focused teamwork.",
+"click": "Airport operations map to examine a simulated aircraft turnaround."
+},
+{
+"n": 55,
+"name": "Maritime and Port Services",
+"scene": "A commercial port with vessels, cargo terminals, cranes and marine operations displays.",
+"say": "Maritime and port services support the movement of goods and passengers across waterways. Explore how vessels, cargo and port facilities are coordinated. Connected systems improve operational visibility, while maritime professionals manage navigation safety, environmental protection and responsible cargo handling.",
+"i4": "Connected port operations and automated cargo tracking.",
+"i5": "Seafarer safety, environmental stewardship and human supervision.",
+"click": "Cargo terminal dashboard to follow a simulated container movement."
+},
+{
+"n": 56,
+"name": "Hospitality, Tourism and Travel",
+"scene": "A virtual hospitality property with reception, guest facilities and travel-planning displays.",
+"say": "Hospitality and tourism involve welcoming visitors, coordinating services and creating accessible experiences. Explore how accommodation, travel arrangements and guest requests are managed. Digital tools support reservations and operations, while professionals provide personal service and respect cultural and individual needs.",
+"i4": "Digital reservations and connected hospitality operations.",
+"i5": "Guest wellbeing, cultural sensitivity and inclusive service.",
+"click": "Guest-service panel to respond to a fictional visitor request."
+},
+{
+"n": 57,
+"name": "Education and Professional Training",
+"scene": "A professional learning centre with classrooms, practical workstations and assessment areas.",
+"say": "Professional education helps adults develop knowledge, practical competence and confidence. Explore how learning activities, practice and assessments are organised. Digital platforms support flexible participation, while educators guide understanding, provide feedback and maintain fair assessment practices.",
+"i4": "Digital learning platforms and competency tracking.",
+"i5": "Personalised guidance, accessibility and learner autonomy.",
+"click": "Learning pathway panel to explore a sample professional development route."
+},
+{
+"n": 58,
+"name": "Educational Technology and Learning Design",
+"scene": "A digital learning-design studio with interactive lessons, simulations and curriculum planning screens.",
+"say": "Learning designers create educational experiences that connect objectives, activities and assessment. Explore how digital content and simulations support different learning needs. Technology provides flexible delivery options, while educators remain responsible for accessibility, instructional quality and meaningful learning.",
+"i4": "Adaptive learning systems and immersive educational simulations.",
+"i5": "Inclusive learning design and educator-led support.",
+"click": "Lesson prototype to test an interactive learning activity."
+},
+{
+"n": 59,
+"name": "Media, Broadcasting and Journalism",
+"scene": "A multimedia newsroom with recording studios, editing stations and information-verification screens.",
+"say": "Media professionals research, produce and communicate information through different channels. Explore how stories are developed, verified, edited and published. Digital systems support production and distribution, while editorial responsibility requires accuracy, fairness, privacy and clear communication.",
+"i4": "Digital production workflows and automated media processing.",
+"i5": "Editorial independence, ethical reporting and public trust.",
+"click": "Editorial verification panel to examine a fictional news item."
+},
+{
+"n": 60,
+"name": "Film, Animation and Visual Effects",
+"scene": "A virtual production studio with animation workstations, motion-capture equipment and editing screens.",
+"say": "Film, animation and visual effects combine storytelling, design and technical production. Explore how ideas develop into scenes, characters and moving images. Digital tools support modelling and rendering, while creative professionals direct artistic choices, collaboration and responsible representation.",
+"i4": "Virtual production, procedural animation and digital rendering.",
+"i5": "Creative ownership, inclusive storytelling and collaborative production.",
+"click": "Animation workstation to inspect a character movement sequence."
+},
+{
+"n": 61,
+"name": "Arts, Design and Creative Production",
+"scene": "A multidisciplinary design studio with artwork, prototypes and digital creation tools.",
+"say": "Creative professionals develop visual, physical and interactive work that communicates ideas and meets practical needs. Explore how concepts become designs through experimentation and refinement. Digital tools expand production methods, while human creativity, cultural awareness and ethical choices shape the final work.",
+"i4": "Digital fabrication and computer-assisted design.",
+"i5": "Human creativity, cultural respect and sustainable design.",
+"click": "Design prototype to compare alternative materials and finishes."
+},
+{
+"n": 62,
+"name": "Publishing and Digital Content Development",
+"scene": "A publishing studio with editorial desks, digital manuscripts and multimedia production screens.",
+"say": "Publishing professionals develop, review and distribute written and digital content. Explore how manuscripts move through editing, design, accessibility checks and publication. Digital workflows support collaboration, while authors and editors remain responsible for originality, accuracy and intellectual property.",
+"i4": "Automated publishing workflows and digital content management.",
+"i5": "Author rights, editorial judgment and accessible communication.",
+"click": "Digital manuscript to examine the editorial review process."
+},
+{
+"n": 63,
+"name": "Sports, Recreation and Event Management",
+"scene": "A sports and events complex with training areas, venue layouts and operations displays.",
+"say": "Sports, recreation and event professionals organise activities, facilities and participant experiences. Explore how programmes and events are planned, delivered and reviewed. Digital tools support scheduling and coordination, while professionals manage safety, inclusion and participant wellbeing.",
+"i4": "Connected venue management and digital event coordination.",
+"i5": "Participant safety, accessibility and inclusive recreation.",
+"click": "Event planning board to explore a sample venue layout."
+},
+{
+"n": 64,
+"name": "Public Administration and Governance",
+"scene": "A public-service operations centre with service counters, policy documents and administrative dashboards.",
+"say": "Public administration supports the planning, delivery and oversight of government services. Explore how requests are processed, policies are implemented and records are maintained. Digital systems assist service delivery, while public officials remain responsible for fairness, transparency and lawful decisions.",
+"i4": "Digital public-service workflows and administrative automation.",
+"i5": "Citizen participation, accessibility and accountable governance.",
+"click": "Public-service workflow to follow a fictional application."
+},
+{
+"n": 65,
+"name": "Social Development and Community Services",
+"scene": "A community development centre with consultation rooms, learning spaces and service information displays.",
+"say": "Community services support people and groups through education, assistance and local development activities. Explore how needs are identified and services are coordinated. Digital tools help organise information, while professionals prioritise dignity, confidentiality, inclusion and community participation.",
+"i4": "Digital case management and community-service coordination.",
+"i5": "Social inclusion, dignity and community-led development.",
+"click": "Community programme map to explore a fictional support initiative."
+},
+{
+"n": 66,
+"name": "Safety, Emergency and Disaster Management",
+"scene": "An emergency coordination centre with hazard maps, response equipment and training simulations.",
+"say": "Emergency management involves preparing for hazards, coordinating responses and supporting recovery. Explore how professionals assess risks, communicate warnings and organise resources. Digital systems improve situational awareness, while trained responders make safety-critical decisions and protect affected communities.",
+"i4": "Connected hazard monitoring and emergency simulations.",
+"i5": "Responder safety, community protection and inclusive emergency planning.",
+"click": "Emergency scenario panel to examine a simulated response decision."
+},
+{
+"n": 67,
+"name": "Research, Innovation and Technology Transfer",
+"scene": "An innovation laboratory with research equipment, prototypes and collaborative project displays.",
+"say": "Research and innovation involve investigating questions, testing ideas and developing useful knowledge. Explore how evidence is collected, prototypes are evaluated and findings are documented. Digital tools support experimentation, while researchers maintain scientific integrity, ethical standards and responsible knowledge sharing.",
+"i4": "Automated experimentation and digital research environments.",
+"i5": "Research ethics, interdisciplinary collaboration and societal benefit.",
+"click": "Research prototype to examine a sample experiment workflow."
+},
+{
+"n": 68,
+"name": "Space Technology and Satellite Applications",
+"scene": "A satellite operations centre with spacecraft models, ground stations and Earth observation displays.",
+"say": "Space technology supports communication, observation, navigation and scientific research. Explore how satellites are designed, monitored and operated. Digital simulations assist mission planning and system analysis, while engineers manage reliability, safety and responsible use of space infrastructure.",
+"i4": "Digital spacecraft simulation and automated satellite monitoring.",
+"i5": "Responsible space operations, environmental awareness and human oversight.",
+"click": "Satellite model to examine its main subsystems."
+},
+{
+"n": 69,
+"name": "Mining and Mineral Resources",
+"scene": "A virtual mineral extraction site with geological models, processing equipment and environmental monitoring stations.",
+"say": "Mining professionals investigate mineral resources, plan extraction and manage processing activities. Explore how geological information supports operational decisions. Digital monitoring assists equipment management, while human responsibility includes worker safety, environmental protection and community considerations.",
+"i4": "Digital geological modelling and connected mining equipment.",
+"i5": "Worker protection, environmental restoration and community engagement.",
+"click": "Geological model to inspect a simulated mineral deposit."
+},
+{
+"n": 70,
+"name": "Advanced Computing and Emerging Technologies",
+"scene": "An advanced computing laboratory with high-performance systems, experimental processors and research displays.",
+"say": "Advanced computing explores new methods for processing information and solving complex problems. Examine how researchers test computing architectures, algorithms and experimental technologies. Digital simulations support investigation, while human expertise remains essential for validation, security, ethics and responsible application.",
+"i4": "High-performance computing, advanced algorithms and intelligent systems.",
+"i5": "Human-governed innovation, trustworthy computing and ethical technology development.",
+"click": "Computing architecture model to explore a simulated processing workflow."
+}
+]
+}
