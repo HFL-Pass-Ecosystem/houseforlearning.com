@@ -1,0 +1,44 @@
+/* Market look: the colours, type and shapes of HFL Phygital Markets, applied to this site.
+   Loaded from wayfind.css. To undo, remove the @import line there. */
+:root, html body, html body.learn{
+  --bg:#eef2f6; --surface:#fff; --panel:#e6eef8; --line:#d8dee6; --ink:#14202b; --muted:#4f5d6b;
+  --acc:#0f62b8; --acc-strong:#0a2540; --on-acc:#fff; --hl:#ffb81c; --kick:#157a36; --head-bg:#0a2540;
+  --dark-bg:#0a2540; --dark-ink:#fff; --dark-muted:#c5d3e4; --dark-kicker:#ffb81c;
+  --foot-bg:#0a2540; --foot-ink:#fff; --foot-muted:#b7c6da; --foot-acc:#ffb81c;
+  --r:12px; --r-lg:12px; --rb:8px;
+  --mk-sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --f-body:var(--mk-sans); --f-display:var(--mk-sans); --f-hand:var(--mk-sans); --f-ui:var(--mk-sans); --lx-display:var(--mk-sans);
+}
+html body, html body.learn{font-family:var(--mk-sans);background:var(--bg);color:var(--ink)}
+html body :is(h1,h2,h3,.hero h1,.sec h2,.cta h2,.card h3,.learn h1,.learn h2,.learn h3){font-family:var(--mk-sans)!important;font-weight:800;letter-spacing:-.01em}
+
+/* navy header, green navigation bar */
+html body .site-head{background:#0a2540;border-bottom:0}
+html body .site-head .enh-sbtn, html body .site-head .menu-btn{background:#fff;color:#14202b;border-color:#fff;border-radius:8px}
+html body .site-head .brand-logo{background:#fff;border-radius:8px;padding:3px}
+html body .wayfind{background:#157a36;border-bottom:0;color:#fff;font-family:var(--mk-sans)}
+html body .wayfind .wf-trail a, html body .wayfind .wf-trail [aria-current], html body .wayfind .wf-trail li+li::before{color:#fff}
+html body .wayfind .wf-b{border-color:#fff}
+html body .wayfind .wf-home{background:#0a2540;border-color:#0a2540;color:#fff}
+
+/* rounded buttons, sentence case */
+html body .btn{border-radius:8px;text-transform:none;letter-spacing:normal;font:700 15px/1.2 var(--mk-sans)}
+html body .hero .btn:not(.btn-ghost), html body .cta .btn:not(.btn-ghost){background:#ffb81c;border-color:#ffb81c;color:#1b1300}
+html body .hero .btn:not(.btn-ghost):hover, html body .cta .btn:not(.btn-ghost):hover{background:#ff8a00;border-color:#ff8a00;color:#1b1300}
+html body .kicker{font-family:var(--mk-sans);font-weight:700;letter-spacing:.08em}
+
+/* banner */
+html body .hero.hero-lux, html body .hero:not(.hero-lux){background:linear-gradient(115deg,#0a2540 0%,#123a63 62%,#0f62b8 100%);color:#fff}
+html body .hero .kicker, html body .hero-lux .ajan-tag{color:#ffb81c}
+
+/* white cards on a light page */
+html body .card{background:#fff;border:1px solid #d8dee6;border-radius:12px;box-shadow:0 1px 3px rgba(10,37,64,.08)}
+html body .o-rows.plain>li{background:#fff;border:1px solid #d8dee6;border-radius:12px;padding:14px 18px;margin-bottom:10px}
+html body .lux-panel, html body .lux-note{border-radius:12px}
+html body table{background:#fff}
+
+/* replace the remaining cream bands */
+html body, html body.learn{background:#eef2f6!important}
+html body .sec.alt, html body .photo-band{background:#fff}
+html body .atle-rib, html body .atle-hero, html body .atle-suite, html body .atle-tiers li,
+html body .stats-strip, html body .statbar, html body .tbl-wrap thead th{background:#e6eef8}
