@@ -11,7 +11,8 @@ import levels_core as L  # noqa: E402
 
 UNITS = json.loads((ROOT / 'data/levels/units-L1.json').read_text(encoding='utf-8'))['units']
 PRICES = json.loads((ROOT / 'data/levels/sector_prices_snapshot.json').read_text(encoding='utf-8'))
-APPROVERS = {'reviewers': [{'id': 'reviewer-a', 'kind': 'human'}], 'approvers': [{'id': 'approver-b', 'kind': 'human'}]}
+APPROVERS = {'reviewers': [{'id': 'reviewer-a', 'kind': 'human'}], 'validators': [{'id': 'validator-c', 'kind': 'human'}],
+             'approvers': [{'id': 'approver-b', 'kind': 'human'}]}
 
 
 def unit(**kw):
@@ -25,6 +26,17 @@ def check(u, who='reviewer-a', kind='human', **kw):
     r = dict(target=u['unit_id'], tenant='hfl', content_version=u['content_version'], checker={'id': who, 'kind': kind})
     r.update(kw)
     return r
+
+
+def validation(u, who='validator-c', kind='human', **kw):
+    r = dict(target=u['unit_id'], tenant='hfl', content_version=u['content_version'], validator={'id': who, 'kind': kind})
+    r.update(kw)
+    return r
+
+
+def full(u):
+    """check, approval, approvers, validation records for a fully passed item"""
+    return [check(u)], [approval(u)], APPROVERS, [validation(u)]
 
 
 def approval(u, who='approver-b', kind='human', **kw):
@@ -45,7 +57,7 @@ class ImportedData(unittest.TestCase):
         for u in UNITS:
             self.assertEqual(L.derive_status(u, [], [], APPROVERS), 'draft')
         status = json.loads((ROOT / 'data/levels/status.json').read_text())
-        self.assertEqual(status['counts']['L1'], {'not_drafted': 0, 'draft': 637, 'checked': 0, 'approved': 0})
+        self.assertEqual(status['counts']['L1'], {'not_drafted': 0, 'draft': 637, 'checked': 0, 'validated': 0, 'approved': 0})
         for lvl in L.LEARNER_LEVELS[1:]:
             self.assertEqual(status['counts'][lvl]['not_drafted'], 637)
 
@@ -70,6 +82,8 @@ class LevelNames(unittest.TestCase):
             names = L.level_names(dict(cfg, active=name))
             self.assertEqual(list(names), L.LEARNER_LEVELS)
         self.assertEqual(L.level_names(dict(cfg, active='mandate_2026_12_14'))['L3'][0], 'Earner')
+        self.assertEqual(L.level_names(dict(cfg, active='gemini_2026_12_14'))['L2'][0], 'Viveka')
+        self.assertEqual(len(cfg['sets']), 3)
         for u in UNITS[:5]:
             self.assertEqual(u['learner_level'], 'L1')
 
@@ -79,6 +93,42 @@ class LevelNames(unittest.TestCase):
             t = (ROOT / 'site' / fn).read_text(encoding='utf-8').lower()
             for bad in ('guaranteed job', 'guaranteed income', 'job guarantee', 'accredited', 'world-class', 'best in'):
                 self.assertNotIn(bad, t, fn)
+
+
+class WavesAndSlots(unittest.TestCase):
+    def test_proposed_waves_split_91_242_304(self):
+        import collections
+        waves = json.loads((ROOT / 'data/levels/waves.json').read_text())
+        courses = json.loads((ROOT / 'data/levels/courses.json').read_text())['courses']
+        n = collections.Counter(L.wave_of(c['collection'], waves) for c in courses)
+        self.assertEqual(dict(n), {'A': 91, 'B': 242, 'C': 304})
+        self.assertEqual(waves['status'], 'proposed')
+
+    def test_status_csv_has_mcva_wave_and_eleven_slot_columns(self):
+        import csv
+        rows = list(csv.DictReader((ROOT / 'data/levels/status.csv').open(encoding='utf-8')))
+        self.assertEqual(len(rows), 637 * 7)
+        self.assertEqual(len([k for k in rows[0] if k.startswith('slot_')]), 11)
+        self.assertEqual({r['mcva'] for r in rows if r['learner_level'] == 'L1'}, {'M'})
+        self.assertTrue(all(r['slot_nblm_quiz'] == 'empty' for r in rows))
+
+    def test_media_needs_transcript_and_infographic_needs_table(self):
+        """LMS-06: text alternatives travel with media."""
+        cs = {UNITS[0]['course_id']}
+        a = drop(slot='nblm_audio_overview', producer={'id': 'n', 'kind': 'ai', 'lane': 'gemini_notebooklm'})
+        with self.assertRaises(L.LevelError):
+            L.validate_drop(a, cs)
+        L.validate_drop(dict(a, transcript='full text'), cs)
+        with self.assertRaises(L.LevelError):
+            L.validate_drop(drop(slot='nblm_infographic'), cs)
+
+    def test_flashcards_need_front_back_and_source(self):
+        cs = {UNITS[0]['course_id']}
+        bad = drop(slot='nblm_flashcards', asset={'kind': 'text', 'value': json.dumps([{'front': 'a', 'back': 'b'}])})
+        with self.assertRaises(L.LevelError):
+            L.validate_drop(bad, cs)
+        ok = drop(slot='nblm_flashcards', asset={'kind': 'text', 'value': json.dumps([{'front': 'a', 'back': 'b', 'source_ref': 'L1#idea'}])})
+        L.validate_drop(ok, cs)
 
 
 class PublicFeedsLMS01(unittest.TestCase):
@@ -121,13 +171,13 @@ class RightsINT01(unittest.TestCase):
 
     def test_approved_but_unknown_rights_never_published(self):
         u = unit(rights_status='unknown')
-        st = L.derive_status(u, [check(u)], [approval(u)], APPROVERS)
+        st = L.derive_status(u, *full(u))
         self.assertEqual(st, 'approved')
         self.assertFalse(L.can_publish(u, st))
 
     def test_fully_cleared_unit_can_publish(self):
         u = unit(rights_status='owned')
-        st = L.derive_status(u, [check(u)], [approval(u)], APPROVERS)
+        st = L.derive_status(u, *full(u))
         self.assertTrue(L.can_publish(u, st))
 
 
@@ -136,9 +186,9 @@ class NoSelfApprovalINT04(unittest.TestCase):
         """INT-04: an author attempts to approve their own change: deny; no public record appears."""
         u = unit(author={'id': 'approver-b', 'kind': 'human'}, rights_status='owned')
         with self.assertRaises(L.LevelError):
-            L.validate_approval(approval(u), u, APPROVERS, [check(u)])
-        st = L.derive_status(u, [check(u)], [approval(u)], APPROVERS)
-        self.assertEqual(st, 'checked')
+            L.validate_approval(approval(u), u, APPROVERS, [check(u)], [validation(u)])
+        st = L.derive_status(u, [check(u)], [approval(u)], APPROVERS, [validation(u)])
+        self.assertEqual(st, 'validated')
         self.assertFalse(L.can_publish(u, st))
 
     def test_author_cannot_check_own_work(self):
@@ -157,11 +207,11 @@ class AuthorisedActionsOPS11(unittest.TestCase):
         """OPS-11: a stale approval (made for an older version) never reaches an action stage."""
         u = unit()
         stale = approval(u, content_version='0' * 16)
-        self.assertNotEqual(L.derive_status(u, [check(u)], [stale], APPROVERS), 'approved')
+        self.assertNotEqual(L.derive_status(u, [check(u)], [stale], APPROVERS, [validation(u)]), 'approved')
 
     def test_wrong_tenant_approval_never_reaches_approved(self):
         u = unit()
-        self.assertNotEqual(L.derive_status(u, [check(u)], [approval(u, tenant='other')], APPROVERS), 'approved')
+        self.assertNotEqual(L.derive_status(u, [check(u)], [approval(u, tenant='other')], APPROVERS, [validation(u)]), 'approved')
 
     def test_ai_cannot_check_or_approve(self):
         u = unit()
@@ -170,16 +220,30 @@ class AuthorisedActionsOPS11(unittest.TestCase):
 
     def test_unlisted_approver_rejected(self):
         u = unit()
-        self.assertEqual(L.derive_status(u, [check(u)], [approval(u, 'someone-else')], APPROVERS), 'checked')
+        self.assertEqual(L.derive_status(u, [check(u)], [approval(u, 'someone-else')], APPROVERS, [validation(u)]), 'validated')
 
     def test_editing_content_drops_old_approval(self):
         u = unit()
-        recs = ([check(u)], [approval(u)])
-        self.assertEqual(L.derive_status(u, *recs, APPROVERS), 'approved')
+        recs = full(u)
+        self.assertEqual(L.derive_status(u, *recs), 'approved')
         edited = copy.deepcopy(u)
         edited['body']['hook'] = 'changed'
         edited['content_version'] = L.content_version(edited)
-        self.assertEqual(L.derive_status(edited, *recs, APPROVERS), 'draft')
+        self.assertEqual(L.derive_status(edited, *recs), 'draft')
+
+    def test_approval_without_validation_stops_at_checked(self):
+        """MCVA: Approve needs Validate, which needs Check."""
+        u = unit()
+        self.assertEqual(L.derive_status(u, [check(u)], [approval(u)], APPROVERS, []), 'checked')
+
+    def test_validator_must_differ_from_checker(self):
+        u = unit()
+        same = {'reviewers': [], 'validators': [{'id': 'p', 'kind': 'human'}], 'approvers': [{'id': 'approver-b', 'kind': 'human'}]}
+        self.assertEqual(L.derive_status(u, [check(u, 'p')], [approval(u)], same, [validation(u, 'p')]), 'checked')
+
+    def test_ai_validator_rejected(self):
+        u = unit()
+        self.assertEqual(L.derive_status(u, [check(u)], [], APPROVERS, [validation(u, 'validator-c', 'ai')]), 'checked')
 
     def test_unit_cannot_carry_its_own_status(self):
         with self.assertRaises(L.LevelError):

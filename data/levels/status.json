@@ -4,50 +4,65 @@
  "source_sha": "1db0dbbe276eb07e",
  "imported_at": "2026-12-13",
  "level_names_set": "sopana",
- "note": "Status is derived from recorded checks and approvals. Draft means not checked, not approved, not a credential. Prices: on quote unless an approved list price is mapped.",
+ "note": "Status is derived from recorded checks, validations and approvals (MCVA: Made, Checked, Validated, Approved). Draft = Made: not checked, not approved, not a credential. Prices: on quote unless an approved list price is mapped.",
  "counts": {
   "L1": {
    "not_drafted": 0,
    "draft": 637,
    "checked": 0,
+   "validated": 0,
    "approved": 0
   },
   "L2": {
    "not_drafted": 637,
    "draft": 0,
    "checked": 0,
+   "validated": 0,
    "approved": 0
   },
   "L3": {
    "not_drafted": 637,
    "draft": 0,
    "checked": 0,
+   "validated": 0,
    "approved": 0
   },
   "L4": {
    "not_drafted": 637,
    "draft": 0,
    "checked": 0,
+   "validated": 0,
    "approved": 0
   },
   "L5": {
    "not_drafted": 637,
    "draft": 0,
    "checked": 0,
+   "validated": 0,
    "approved": 0
   },
   "L6": {
    "not_drafted": 637,
    "draft": 0,
    "checked": 0,
+   "validated": 0,
    "approved": 0
   },
   "L7": {
    "not_drafted": 637,
    "draft": 0,
    "checked": 0,
+   "validated": 0,
    "approved": 0
   }
  },
+ "mcva_labels": {
+  "not_drafted": "Not drafted",
+  "draft": "Made (draft)",
+  "checked": "Checked",
+  "validated": "Validated",
+  "approved": "Approved"
+ },
+ "waves_status": "proposed",
  "rows_file": "status.csv"
 }

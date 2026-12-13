@@ -5,8 +5,9 @@ Used by tools/levels_ingest.py (import), tools/build_levels.py (pages and feeds)
 Standard library only. No network. Nothing here sends, publishes, charges or approves anything by itself.
 
 What this module guarantees (each rule maps to the historical automation register, see docs/levels/README.md):
-  * Status is DERIVED, never copied: a (course, level) is "not_drafted" with no unit, "draft" with a unit,
-    "checked" only with a valid independent check record, "approved" only with a valid human approval record.
+  * Status is DERIVED, never copied (MCVA gates): "not_drafted" with no unit, "draft" (Made) with a unit,
+    "checked" with a valid independent check, "validated" with a valid validation by a third person after the check,
+    "approved" only with a valid human approval after validation.
     A source file that says "approved" does not make anything approved.                       (INT-04, OPS-11)
   * Separate ID namespaces: learner level L1-L7, old learner level OLD-L1..OLD-L4, engineering stack STK-*,
     audience, surface, phase, delivery permission. Mixing them is a validation error.               (OPS-10, LMS-03)
@@ -54,8 +55,9 @@ NAMESPACE = {  # field -> (pattern, allowed values)
     'legacy_level': (re.compile(r'^OLD-L[1-4]$'), LEGACY_LEVELS),
     'stack_layer': (re.compile(r'^STK-[A-Z]+$'), STACK_LAYERS),
 }
-STATUSES = ['not_drafted', 'draft', 'checked', 'approved']
-STATUS_LABEL = {'not_drafted': 'Not drafted', 'draft': 'Draft', 'checked': 'Checked', 'approved': 'Approved'}
+STATUSES = ['not_drafted', 'draft', 'checked', 'validated', 'approved']  # draft = Made: the MCVA gates are Made, Checked, Validated, Approved
+STATUS_LABEL = {'not_drafted': 'Not drafted', 'draft': 'Made (draft)', 'checked': 'Checked', 'validated': 'Validated', 'approved': 'Approved'}
+MCVA = {'not_drafted': '', 'draft': 'M', 'checked': 'C', 'validated': 'V', 'approved': 'A'}
 RIGHTS = ['owned', 'licensed', 'pending', 'unknown']
 SERVABLE_RIGHTS = {'owned', 'licensed'}
 ACTOR_KINDS = ['human', 'ai', 'system']
@@ -65,7 +67,19 @@ NOTEBOOKLM_TYPES = ['audio_overview', 'video_overview', 'mind_map', 'report', 'f
 SLOTS = {'lesson_text': ['openai']}
 SLOTS.update({'nblm_' + t: ['gemini_notebooklm'] for t in NOTEBOOKLM_TYPES})
 SLOTS.update({'image': ['openai'], 'short_video': ['openai']})
+# Accessibility companions a drop must carry (LMS-06): text alternative for media, an HTML-ready table for the infographic.
+SLOT_NEEDS = {'nblm_audio_overview': 'transcript', 'nblm_video_overview': 'transcript', 'short_video': 'transcript',
+              'nblm_infographic': 'data_table', 'image': 'alt_text'}
+STRUCTURED = {'nblm_flashcards': ('front', 'back', 'source_ref'), 'nblm_quiz': ('question', 'options', 'answer', 'source_ref')}
 LANES = ['openai', 'gemini_notebooklm', 'claude', 'copilot']
+
+def wave_of(collection, waves):
+    """Production wave for a course from data/levels/waves.json (a proposal until the owner confirms it)."""
+    for w, cols in waves.get('by_collection', {}).items():
+        if collection in cols:
+            return w
+    return None
+
 
 PRACTICAL_EVIDENCE = {'artefact', 'observed_task', 'portfolio_item', 'workplace_record'}
 QUIZ_EVIDENCE = {'quiz', 'attendance', 'self_report'}
@@ -175,14 +189,33 @@ def validate_check(rec, item, approvers):
         raise LevelError('INT-04: only a named human can check; an AI or system check is a structural test, not a Check')
     if c['id'] == item['author']['id']:
         raise LevelError('INT-04: the author cannot check their own work')
-    if c['id'] not in {a['id'] for a in approvers.get('reviewers', []) + approvers.get('approvers', [])}:
+    if c['id'] not in {a['id'] for a in approvers.get('reviewers', []) + approvers.get('validators', []) + approvers.get('approvers', [])}:
         raise LevelError(f'checker {c["id"]} is not on the reviewer list (data/levels/approvers.json)')
     _same_target(rec, item)
     return True
 
 
-def validate_approval(rec, item, approvers, checks):
-    """checked -> approved. Named human approver from approvers.json, not the author, same tenant, same version, after a check."""
+def validate_validation(rec, item, approvers, checks):
+    """checked -> validated. Named human validator, not the author and not the person whose check it follows, same version."""
+    v = _actor(rec, 'validator')
+    if v['kind'] != 'human':
+        raise LevelError('OPS-11: only a named human can validate')
+    if v['id'] == item['author']['id']:
+        raise LevelError('INT-04: the author cannot validate their own work')
+    allowed = {a['id'] for a in approvers.get('validators', []) + approvers.get('approvers', [])}
+    if v['id'] not in allowed:
+        raise LevelError(f'validator {v["id"]} is not on the validator or approver list (data/levels/approvers.json)')
+    _same_target(rec, item)
+    good = [c for c in checks if c.get('target') == rec.get('target') and valid(lambda c=c: validate_check(c, item, approvers))]
+    if not good:
+        raise LevelError('INT-04: validation needs an independent Check on the same version first')
+    if all(c['checker']['id'] == v['id'] for c in good):
+        raise LevelError('INT-04: the validator must be a different person from the checker')
+    return True
+
+
+def validate_approval(rec, item, approvers, checks, validations=()):
+    """validated -> approved. Named human approver from approvers.json, not the author, same tenant, same version, after validation."""
     a = _actor(rec, 'approver')
     if a['kind'] != 'human':
         raise LevelError('OPS-11: privileged actions are never delegated to an AI model')
@@ -191,8 +224,8 @@ def validate_approval(rec, item, approvers, checks):
     if a['id'] not in {x['id'] for x in approvers.get('approvers', [])}:
         raise LevelError(f'OPS-11: {a["id"]} is not a named approver (data/levels/approvers.json)')
     _same_target(rec, item)
-    if not any(valid(lambda: validate_check(c, item, approvers)) for c in checks if c.get('target') == rec.get('target')):
-        raise LevelError('INT-04: approval needs an independent Check on the same version first')
+    if not any(valid(lambda v=v: validate_validation(v, item, approvers, checks)) for v in validations if v.get('target') == rec.get('target')):
+        raise LevelError('INT-04: approval needs a Check and a Validation on the same version first')
     return True
 
 
@@ -213,15 +246,17 @@ def valid(fn):
         return False
 
 
-def derive_status(item, checks, approvals, approvers):
-    """Status of a unit or content drop. No record, or only bad records -> draft."""
+def derive_status(item, checks, approvals, approvers, validations=()):
+    """MCVA status of a unit or content drop. No record, or only bad records -> draft (Made)."""
     if item is None:
         return 'not_drafted'
-    mine_c = [c for c in checks if c.get('target') == item['unit_id']]
-    mine_a = [a for a in approvals if a.get('target') == item['unit_id']]
-    if any(valid(lambda a=a: validate_approval(a, item, approvers, mine_c)) for a in mine_a):
+    mine = lambda recs: [r for r in recs if r.get('target') == item['unit_id']]
+    mc, mv, ma = mine(checks), mine(validations), mine(approvals)
+    if any(valid(lambda a=a: validate_approval(a, item, approvers, mc, mv)) for a in ma):
         return 'approved'
-    if any(valid(lambda c=c: validate_check(c, item, approvers)) for c in mine_c):
+    if any(valid(lambda v=v: validate_validation(v, item, approvers, mc)) for v in mv):
+        return 'validated'
+    if any(valid(lambda c=c: validate_check(c, item, approvers)) for c in mc):
         return 'checked'
     return 'draft'
 
@@ -320,6 +355,17 @@ def validate_drop(d, courses):
         raise LevelError('asset needs kind text|file|url and a value')
     if a['kind'] == 'url' and not str(a['value']).startswith('https://'):
         raise LevelError('asset url must be https')
+    need = SLOT_NEEDS.get(d['slot'])
+    if need and not d.get(need):
+        raise LevelError(f'LMS-06: slot {d["slot"]} needs a {need} with it')
+    if d['slot'] in STRUCTURED and a['kind'] == 'text':
+        try:
+            items = json.loads(a['value'])
+        except ValueError:
+            raise LevelError(f'{d["slot"]}: text asset must be a JSON list')
+        keys = STRUCTURED[d['slot']]
+        if not isinstance(items, list) or not items or any(not isinstance(i, dict) or any(k not in i for k in keys) for i in items):
+            raise LevelError(f'{d["slot"]}: every item needs {keys}')
     return d
 
 

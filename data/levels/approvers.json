@@ -1,5 +1,6 @@
 {
- "_note": "Named humans only. Reviewers may Check; approvers may Check and Approve. Empty until the owner names them.",
+ "_note": "Named humans only, never an AI. Reviewers may Check; validators may Check or Validate; approvers may do all three and Approve. A person never passes two gates on the same item they wrote, and the validator differs from the checker. Empty until the owner names them.",
  "reviewers": [],
+ "validators": [],
  "approvers": []
 }
