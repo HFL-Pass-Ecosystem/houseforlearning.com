@@ -42,3 +42,9 @@ html body, html body.learn{background:#eef2f6!important}
 html body .sec.alt, html body .photo-band{background:#fff}
 html body .atle-rib, html body .atle-hero, html body .atle-suite, html body .atle-tiers li,
 html body .stats-strip, html body .statbar, html body .tbl-wrap thead th{background:#e6eef8}
+
+/* top menu words must be light on the navy bar (the opened menu panel keeps its own dark text) */
+html body .site-head .site-nav:not(.open) > ul > li > :is(a,.sub-btn){color:#fff}
+html body .site-head .site-nav:not(.open) .head-actions .btn-ghost{color:#fff;border-color:rgba(255,255,255,.55)}
+html body .site-head .site-nav:not(.open) .head-actions .btn-ghost:hover{background:#fff;color:#0a2540}
+html body .site-head .site-nav .head-actions a.btn:not(.btn-ghost){background:#ffb81c;border-color:#ffb81c;color:#1b1300}
