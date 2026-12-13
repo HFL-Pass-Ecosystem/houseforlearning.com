@@ -191,6 +191,7 @@ def knowledge():
     body = hero('always free', 'Free knowledge',
                 'Definitions, product notes, application notes, templates and forms. Free to read, and each one points to the product lines and courses it supports.',
                 SAFE)
+    body += "<section class=\"sec\" aria-labelledby=\"indus-link\"><div class=\"wrap\"><div class=\"sec-head\"><p class=\"kicker\">Living library</p><h2 id=\"indus-link\">INDUS: what’s new to learn and practise</h2></div><div class=\"sec-body\"><p>Keep using the foundation material below. INDUS adds dated, sourced practice and career links without replacing it.</p><p><a class=\"btn\" href=\"indus.html\">Browse INDUS updates</a></p></div></div></section>\n"
     kinds = []
     for k in C['knowledge']:
         if k['kind'] not in kinds: kinds.append(k['kind'])
