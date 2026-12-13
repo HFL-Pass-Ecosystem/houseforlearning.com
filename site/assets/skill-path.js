@@ -833,4 +833,19 @@ for (const link of links) {
   button.setAttribute('aria-label','Skill path for '+link.textContent);
   button.onclick=()=>show(link);link.after(button);
 }
+const selected = new URLSearchParams(location.search).get('course');
+if (selected) {
+  const match = links.find(a=>file(a)===selected+'.html' && families[group(a)]);
+  if (match) {
+    const card = match.closest('details');
+    card.open = true;
+    const trigger = match.nextElementSibling;
+    trigger.focus({preventScroll:true});
+    modal.addEventListener('close',()=>trigger.focus(),{once:true});
+    show(match);
+  }
+  const url=new URL(location.href);
+  url.searchParams.delete('course');
+  history.replaceState(null,'',url);
+}
 })();
