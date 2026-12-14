@@ -63,7 +63,7 @@ def build(c, region):
       ("L6 Advanced", "Lead a team and review evidence", f"Learner leads a small team or designs a service in this field and marks other people's evidence against the rubric. Roles this points to: {'; '.join(c['jobs'][:3])}. Note for the guide: sample three records from the team and compare marks."),
       ("L7 Super expert", "Set and audit the standard", f"Learner writes the method for {c['title']} as a short guide, audits other learners' evidence, and publishes worked examples back to learners. Note for the guide: worked examples keep currency and units on every number and are checked by a second expert.")]
     ladder = ('<ol class="slides">' + ''.join(f'<li><strong>Slide {j}: {e(lv)}, {e(t)}.</strong> <em>Speaker note:</em> {e(n)}</li>' for j, (lv, t, n) in enumerate(sl, 1)) + '</ol>'
-              f'<p>Notes: credits stack and you can step in and out. This course is L4. Aligned with, not accredited by, national credit frameworks.</p>')
+              f'<p>Notes: credits stack and you can step in and out. This course is L4. Aligned with national credit frameworks.</p>')
     body = (about + B.sec('alt', 'md', 'lesson by lesson', f'8 modules with worked examples ({total} h guided)', mh)
             + B.sec('', 'as', 'assessment', 'How you are checked', f'<p>Evidence: your records, numbers and reflections. Two peers and one mentor mark it with this rubric. Pass: no criterion at "Not yet" and at least 70% on the check.</p>{rub}<h3 class="ws-h3">Ten-question check, with model answers</h3>{qh}')
             + B.sec('alt', 'ld', 'where next', 'Ladder L1 to L7, slide by slide with notes', ladder)

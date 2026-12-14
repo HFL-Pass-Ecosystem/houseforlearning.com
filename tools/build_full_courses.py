@@ -127,7 +127,7 @@ def loc_box(c, L):
             f'<dt>Language of delivery</dt><dd>{e(L["lang"])}; machine translation to any language.</dd>'
             f'<dt>Set up legally</dt><dd>{e(L["reg"])}. Tax: {e(L["tax"])}.</dd>'
             f'<dt>Personal data</dt><dd>{e(L["data"])}. Keep no buyer or learner personal data in shared files.</dd>'
-            f'<dt>Levels and credit</dt><dd>{e(L["frame"])}. This course sits at {LNAME[c["level"]]}; it is aligned with, not accredited by, these frameworks.</dd>'
+            f'<dt>Levels and credit</dt><dd>{e(L["frame"])}. This course sits at {LNAME[c["level"]]}; it is aligned with these frameworks.</dd>'
             f'<dt>Where to practise</dt><dd>Agree your practice task for <em>{e(t)}</em> with {e(L["partner"])}.</dd>'
             f'<dt>Consumer and product rules</dt><dd>{e(L["cons"])}. For food, health or safety topics, check with {e(L["food"])} and a local adviser before you sell or act.</dd>'
             f'<dt>Local note</dt><dd>{e(L["note"])}</dd></dl></details>')

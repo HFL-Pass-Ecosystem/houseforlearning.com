@@ -16,7 +16,7 @@ Length: Learning Course, 3-6 months, about 150 hours: DO 105 h, SHARE 30 h, STUD
 | 6 | Value | SHARE | 15 | Weekly peer tasting-and-costing circle; a mentor from the trade reviews your cost sheet. |
 | 7 | Value | DO | 35 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 8 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 5 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 5 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -37,7 +37,7 @@ Length: Learning Course, 3-6 months, about 150 hours: DO 105 h, SHARE 30 h, STUD
 | 6 | Value | SHARE | 15 | Maker circle: swap product photos and pricing; one repeat-buyer interview. |
 | 7 | Value | DO | 35 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 8 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 5 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 5 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -58,7 +58,7 @@ Length: Learning Course, 3-6 months, about 150 hours: DO 105 h, SHARE 30 h, STUD
 | 6 | Value | SHARE | 15 | Join a seller review room; give and get three shop critiques. |
 | 7 | Value | DO | 35 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 8 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 5 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 5 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -79,7 +79,7 @@ Length: Learning Course, 3-6 months, about 150 hours: DO 105 h, SHARE 30 h, STUD
 | 6 | Value | SHARE | 15 | Code-review pairs; demo day to a learner panel. |
 | 7 | Value | DO | 35 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 8 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 5 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 5 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -100,7 +100,7 @@ Length: Learning Course, 3-6 months, about 150 hours: DO 105 h, SHARE 30 h, STUD
 | 6 | Value | SHARE | 15 | Peer incident-review circle; mentor-led pricing session. |
 | 7 | Value | DO | 35 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 8 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 5 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 5 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -121,7 +121,7 @@ Length: Learning Course, 3-6 months, about 150 hours: DO 105 h, SHARE 30 h, STUD
 | 6 | Value | SHARE | 15 | Parent-and-carer circle; mentor from an experienced childcare professional. |
 | 7 | Value | DO | 35 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 8 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 5 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 5 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -142,7 +142,7 @@ Length: Learning Course, 3-6 months, about 150 hours: DO 105 h, SHARE 30 h, STUD
 | 6 | Value | SHARE | 15 | Trader panel Q&A; pair-review of each other's trade files. |
 | 7 | Value | DO | 35 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 8 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 5 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 5 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -163,7 +163,7 @@ Length: Learning Course, 3-6 months, about 150 hours: DO 105 h, SHARE 30 h, STUD
 | 6 | Value | SHARE | 15 | Plant-visit debrief circle; mentor from an operations engineer. |
 | 7 | Value | DO | 35 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 8 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 5 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 5 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -184,7 +184,7 @@ Length: Learning Course, 3-6 months, about 150 hours: DO 105 h, SHARE 30 h, STUD
 | 6 | Value | SHARE | 15 | Site-diary circle; mentor review of your plan. |
 | 7 | Value | DO | 35 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 8 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 5 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 5 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -205,7 +205,7 @@ Length: Learning Course, 3-6 months, about 150 hours: DO 105 h, SHARE 30 h, STUD
 | 6 | Value | SHARE | 15 | Farmer-and-fisher exchange circle; mentor from an advisor. |
 | 7 | Value | DO | 35 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 8 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 5 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 5 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -226,7 +226,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Weekly funnel-review circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -247,7 +247,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Team challenge: improve a classmate's design. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -268,7 +268,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Prompt-and-review circle; mentor on responsible use. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -289,7 +289,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Peer troubleshooting circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -310,7 +310,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Show-and-tell build review. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -331,7 +331,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Test each other's bots with real questions. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -352,7 +352,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Peer critique of tours. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -373,7 +373,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Safety-briefing circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -394,7 +394,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Data-story circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -415,7 +415,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Architecture-review circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -436,7 +436,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Debate-and-review circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -457,7 +457,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Incident-drill debrief. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -478,7 +478,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Peer review of findings. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -499,7 +499,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Shadow-and-swap support shifts. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -520,7 +520,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Feedback circle on hosting. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -541,7 +541,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Bug-triage circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -562,7 +562,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Design-critique circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -583,7 +583,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Rate-watch circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -604,7 +604,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Peer review of flows. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -625,7 +625,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Community-managers circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -646,7 +646,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Seller review room. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -667,7 +667,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Seller review room. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -688,7 +688,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Stock-take circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -709,7 +709,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Buyer-seller role play. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -730,7 +730,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Mentor-pair planning. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -751,7 +751,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Customer-interview circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -772,7 +772,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Kitchen-economics circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -793,7 +793,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Reflective practice circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -814,7 +814,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Process-review circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -835,7 +835,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Operator panel Q&A. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -856,7 +856,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Results-sharing circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -877,7 +877,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Campaign critique circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -898,7 +898,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Weekly metrics review. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -919,7 +919,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Tutor peer-observation circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -940,7 +940,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Curators' circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -961,7 +961,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Event debrief circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -982,7 +982,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Backer-feedback circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1003,7 +1003,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Risk-review circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1024,7 +1024,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Portfolio critique. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1045,7 +1045,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Customer-journey circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1066,7 +1066,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Host exchange circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1087,7 +1087,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Site-review circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1108,7 +1108,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Installer Q&A circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1129,7 +1129,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Case-debate circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1150,7 +1150,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Workshop circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1171,7 +1171,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Site-plan critique. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1192,7 +1192,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Test-results circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1213,7 +1213,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Operator panel. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1234,7 +1234,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Pricing circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1255,7 +1255,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Materials circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1276,7 +1276,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Audit-sharing circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1297,7 +1297,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Peer review of footprints. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1318,7 +1318,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Grower circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1339,7 +1339,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Case review circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1360,7 +1360,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Coach-and-client role play. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1381,7 +1381,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Supplier panel. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1402,7 +1402,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Reflective ethics circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1423,7 +1423,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Patient-journey circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1444,7 +1444,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Ethics circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1465,7 +1465,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Journal-club circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1486,7 +1486,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Journal-club circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1507,7 +1507,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Ethics circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1528,7 +1528,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Peer audit circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1549,7 +1549,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Carers' circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1570,7 +1570,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Practice-manager panel. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1591,7 +1591,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Tasting-and-debate circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1612,7 +1612,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Journal-club circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1633,7 +1633,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Debate circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1654,7 +1654,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Operator panel. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1675,7 +1675,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Listener-feedback circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1696,7 +1696,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Show critique. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1717,7 +1717,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Attendee-feedback circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1738,7 +1738,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Print-clinic circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1759,7 +1759,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Organisers' circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
@@ -1780,7 +1780,7 @@ Length: Long Module, 1-3 months, about 60 hours: DO 42 h, SHARE 12 h, STUDY 6 h.
 | 6 | Value | SHARE | 6 | Design-critique circle. |
 | 7 | Value | DO | 14 | Finish the task, measure the result against your goal, write three lessons learned. |
 | 8 | Empowerment | SHARE | 3 | Present your evidence to a review room; give two peers written feedback. |
-| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards, not a certificate) and next-step plan. |
+| 9 | Regeneration | STUDY | 2 | Check (10 questions, aligned with recognised standards) and next-step plan. |
 
 Evidence kept in My page: the task record, cost or result sheet, peer feedback, check result.
 Pass rule (draft): evidence reviewed by a mentor, 70% on the check, two peer reviews given.
