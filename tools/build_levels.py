@@ -172,7 +172,7 @@ def pages(cat, counts, used, D):
              '<p>Nothing on this page is a certificate or an accreditation. Work and earnings are opportunities you can pursue, never a guarantee.</p>')
     body = (B.sec('', 'lv-gates-h', 'how a level is made', 'Four gates for every lesson: made, checked, validated, approved', gates)
             + B.sec('alt', 'lv-count-h', f'{len(cat)} courses, seven levels', 'Where each level stands today', table
-                    + '<p><a class="btn" href="course-levels-browse.html">Browse every course by level</a> <a class="btn btn-ghost" href="career-pathways.html">Career pathways</a></p>'))
+                    + '<p><a class="btn" href="course-levels-browse.html">Browse every course by level</a> <a class="btn btn-ghost" href="my-courses.html">My courses</a> <a class="btn btn-ghost" href="career-pathways.html">Career pathways</a></p>'))
     B.page('course-levels.html', 'Course levels L1 to L7', 'How each course grows from L1 to L7, and where every level stands: not drafted, draft, checked or approved.',
            'Course levels L1 to L7', f'Every course climbs seven levels, from {L.LADDER["L1"][0]} to {L.LADDER["L7"][0]}. Each level passes four gates before it opens in full.', body,
            B.crumb(('Courses', 'courses-hub.html'), ('Course levels', None)))

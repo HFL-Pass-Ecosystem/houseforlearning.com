@@ -1,0 +1,6 @@
+{
+ "_note": "Learning terms used for the Term column. Calendar quarters until the owner sets terms. A course enrolment belongs to the term that contains its enrolment date; it moves to Past enrolments when its term has ended or every unit is done.",
+ "status": "provisional",
+ "scheme": "calendar_quarter",
+ "label": "{year} Term {q}"
+}

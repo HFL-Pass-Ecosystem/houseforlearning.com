@@ -10,6 +10,12 @@ on:
       - 'tools/build_levels.py'
       - 'tests/test_levels.py'
       - 'site/assets/levels/**'
+      - 'data/portal/**'
+      - 'tools/portal_core.py'
+      - 'tools/build_portal.py'
+      - 'tests/test_portal.py'
+      - 'site/assets/my-courses.*'
+      - 'site/assets/portal/**'
   workflow_dispatch:
 
 permissions:
@@ -27,6 +33,7 @@ jobs:
       - name: Rebuild the levels feeds and check nothing changed
         run: |
           python3 tools/build_levels.py
-          git diff --exit-code -- data/levels site/assets/levels || (echo "::error::Run python3 tools/build_levels.py (or tools/rebuild_all.py) and commit the result." && exit 1)
+          python3 tools/build_portal.py
+          git diff --exit-code -- data/levels site/assets/levels data/portal site/assets/portal || (echo "::error::Run python3 tools/build_levels.py (or tools/rebuild_all.py) and commit the result." && exit 1)
       - name: Unit tests
-        run: python3 -m unittest tests/test_levels.py -v
+        run: python3 -m unittest tests/test_levels.py tests/test_portal.py -v

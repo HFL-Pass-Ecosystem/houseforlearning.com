@@ -71,3 +71,11 @@ enquiry desk, OPS-03 failed-run retention, OPS-04 health probes, OPS-07 rollback
 3. Which of the three level-name sets is active (`level_names.json`).
 5. Confirm the waves and pilot courses in `waves.json`.
 4. Any list price mapping in `price_map.json`, only from formats already approved in `sector_prices_snapshot.json`.
+
+## Learner portal and LX drafts (added 14 Dec 2026)
+- Files to load into the SharePoint Learning Exchange, as drafts: `data/portal/lx-export/*.csv`. Column names match `data/portal/lx_lists.json`.
+  Upsert on `IdempotencyKey`. Load nothing whose action is in `approval_actions` until its LX Approvals row is Approved by a person.
+- Pathway 1 list ids 1-85 are not our course ids: join on `course_id` using `lx-pathway1-map.csv`. Ids 86-88 are duplicates of 78, 27 and 12.
+- Rows carry member codes only (L-/A-/T-/U- plus four digits). Do not add names, emails or phone numbers.
+- Decided Approvals rows come back into `data/portal/approvals_lx.json`; grants into `data/portal/grants.json`. The build refuses any grant
+  that is not backed by an Approved row decided by someone else.
