@@ -1,0 +1,3 @@
+Title,EnvelopeId,EnvStage,Status,FromAgent,ToAgent,CourseCode,Level,PayloadHash,IdempotencyKey,CreatedAtUtc
+1_CREATED learn-flagship-gl-01 L1,ENV-ac4ed4c14f11,1_CREATED,QUEUED_FOR_REVIEW,AGT-CLD-WORKFORCE,AGT-COP-AUDIT,learn-flagship-gl-01,L1,fd2e8cb722041bfb,IK-ac4ed4c14f118c2495c8,2026-12-13T00:00:00Z
+1_CREATED learn-flagship-in-16-bookkeeping-and-accounting L1,ENV-bbe0ebd5a4af,1_CREATED,QUEUED_FOR_REVIEW,AGT-CLD-WORKFORCE,AGT-COP-AUDIT,learn-flagship-in-16-bookkeeping-and-accounting,L1,f6a1637b2dfdd909,IK-bbe0ebd5a4afe2a25ea3,2026-12-13T00:00:00Z

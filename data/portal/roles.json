@@ -1,0 +1,104 @@
+{
+ "_note": "Who may do what in the learner portal. A person holds a role only through a grant in grants.json that points to an Approved row in LX Approvals. Only an admin or superuser grants; nobody grants to themselves; an AI never grants or holds an approving role.",
+ "roles": {
+  "learner": {
+   "label": "Learner",
+   "can": [
+    "browse",
+    "enrol",
+    "favourite",
+    "request_access"
+   ],
+   "grantable_by": [
+    "admin",
+    "superuser"
+   ],
+   "default": true
+  },
+  "trainer": {
+   "label": "Trainer",
+   "can": [
+    "browse",
+    "view_cohort_progress",
+    "run_session"
+   ],
+   "grantable_by": [
+    "admin",
+    "superuser"
+   ]
+  },
+  "author": {
+   "label": "Author",
+   "can": [
+    "browse",
+    "draft_content"
+   ],
+   "grantable_by": [
+    "admin",
+    "superuser"
+   ]
+  },
+  "reviewer": {
+   "label": "Reviewer",
+   "can": [
+    "browse",
+    "check"
+   ],
+   "grantable_by": [
+    "admin",
+    "superuser"
+   ],
+   "human_only": true
+  },
+  "validator": {
+   "label": "Validator",
+   "can": [
+    "browse",
+    "check",
+    "validate"
+   ],
+   "grantable_by": [
+    "admin",
+    "superuser"
+   ],
+   "human_only": true
+  },
+  "approver": {
+   "label": "Approver",
+   "can": [
+    "browse",
+    "check",
+    "validate",
+    "approve"
+   ],
+   "grantable_by": [
+    "superuser"
+   ],
+   "human_only": true
+  },
+  "admin": {
+   "label": "Admin",
+   "can": [
+    "browse",
+    "grant",
+    "view_registers"
+   ],
+   "grantable_by": [
+    "superuser"
+   ],
+   "human_only": true
+  },
+  "superuser": {
+   "label": "Superuser",
+   "can": [
+    "browse",
+    "grant",
+    "view_registers",
+    "grant_admin"
+   ],
+   "grantable_by": [],
+   "human_only": true,
+   "seeded_by": "owner only, in grants.json with an Approved LX Approvals row"
+  }
+ }
+}

@@ -81,7 +81,7 @@
   function paint() { Array.prototype.forEach.call(document.querySelectorAll('[data-w]'), function (e) { var w = e.getAttribute('data-w') + '%'; if (e.style.width !== w) e.style.width = w; }); }
   window.HFLAccess.paint = paint;
   if (window.MutationObserver) new MutationObserver(paint).observe(document.documentElement, { childList: true, subtree: true });
-  if (/^(pay|members-courses)\.html$/.test(file)) return;
+  if (/^(pay|members-courses|my-courses)\.html$/.test(file)) return;
   ready.then(init);
   function init() {
   // Lesson series (one lesson per page, e.g. Electrical academy, Career Launch). The builder sets data-series (the series hub file), data-lesson, data-lessons, data-title on <main>.
