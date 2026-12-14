@@ -549,6 +549,16 @@
   });
 })();
 
+/* How we work in the main menu: IMS and ISO stand on their own, the rest sits in the Help group (owner, 14 Dec 2026). Added before the groups are wired. */
+(function () {
+  var list = document.querySelector('.site-nav .nav-groups');
+  if (!list || list.querySelector('a[href*="how-we-work"]')) return;
+  function add(to, href, text) { var li = document.createElement('li'), a = document.createElement('a'); a.href = '/how-we-work.html' + href; a.textContent = text; li.appendChild(a); to.appendChild(li); }
+  var subs = list.querySelectorAll('.sub'), help = subs[subs.length - 1];
+  if (help) { add(help, '', 'See our process'); add(help, '#cap', 'Our capability'); add(help, '#ethic', 'Ethics and ability'); }
+  add(list, '#ims', 'IMS'); add(list, '#iso', 'ISO');
+})();
+
 /* Dropdown menu groups: open on tap or click, close on Escape, outside click or when another group opens. */
 (function () {
   var groups = [].slice.call(document.querySelectorAll('.nav-groups .has-sub'));
