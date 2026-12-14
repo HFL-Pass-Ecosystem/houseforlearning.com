@@ -1,0 +1,15 @@
+.browsing .hero{padding:22px 0;min-height:0}.browsing .hero h1{font-size:2.2rem;margin:0}.browsing .hero p{margin:4px 0}
+.br{display:grid;grid-template-columns:240px 1fr;gap:32px;max-width:1500px;margin:24px auto;padding:0 24px}
+.br-nav{display:flex;flex-direction:column;gap:2px;position:sticky;top:90px;align-self:start}
+.br-nav button{background:none;border:0;text-align:left;padding:9px 12px;border-radius:8px;cursor:pointer;font:inherit;color:#14222e}
+.br-nav button[aria-current="true"]{background:#e3ecf7;font-weight:700}
+.br-find{width:100%;padding:11px 14px;border:1px solid #c8d2dd;border-radius:10px;font:inherit}
+.br-group h2{font-size:1.5rem;margin:26px 0 12px}
+.br-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.br-card{background:#fff;border:1px solid #dde4ec;border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.br-card[hidden],.br-group[hidden]{display:none}
+.br-card a{text-decoration:none;color:#14222e;flex:1}.br-card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.br-card h3{font-size:1.02rem;margin:12px 14px 6px}.br-tag{display:inline-block;margin:0 14px 8px;font-size:.78rem;background:#eef2f6;border-radius:20px;padding:3px 10px}
+.br-mark{align-self:flex-end;margin:0 10px 10px;background:none;border:1px solid #c8d2dd;border-radius:8px;padding:4px 12px;cursor:pointer;font:inherit;font-size:.85rem}
+@media(max-width:760px){.br{grid-template-columns:1fr;padding:0 14px}.br-nav{position:static;flex-direction:row;overflow-x:auto}.br-nav button{white-space:nowrap}}
+.browsing .enh-toc{display:none}
