@@ -35,3 +35,7 @@ for i, (name, pre) in enumerate(G):
 B.page('courses-all.html', 'All full-depth courses', f'{n} full-depth courses by area', 'All full-depth courses', e(f'{n} courses with modules, worked examples, rubrics and checks. Draft; nothing is live.'),
        body, B.crumb(('Courses', 'courses-hub.html'), ('All full-depth courses', None)), kicker='Courses')
 print('indexed', n)
+
+# Search, area filter and the saved list (assets/course-find.js).
+page = S / 'courses-all.html'
+page.write_text(page.read_text().replace('</body>', '<script src="assets/course-find.js" defer></script></body>', 1))
