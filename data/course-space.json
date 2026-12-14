@@ -1,0 +1,532 @@
+{
+ "short": {
+  "P1-A": "Commerce",
+  "P1-B": "AI and software",
+  "P1-C": "Business",
+  "P1-D": "Events and travel",
+  "P1-E": "Energy and building",
+  "P1-F": "Making and food",
+  "P1-G": "Health and care"
+ },
+ "clusters": {
+  "P1-A": "Digital commerce, marketplaces and growth marketing",
+  "P1-B": "AI, software, cloud, cybersecurity and IT services",
+  "P1-C": "FinTech concepts, enterprise consulting and service operations",
+  "P1-D": "Immersive media, virtual events, hospitality and tourism",
+  "P1-E": "Clean energy, EV mobility, built environment and sustainability",
+  "P1-F": "Advanced manufacturing, robotics, space and agri-food",
+  "P1-G": "Health, care, wellness, veterinary and bio-medical awareness"
+ },
+ "courses": [
+  {
+   "id": 1,
+   "title": "E-Commerce Inventory Management",
+   "cluster": "P1-A",
+   "limit": false
+  },
+  {
+   "id": 2,
+   "title": "Mobile Application Building",
+   "cluster": "P1-B",
+   "limit": false
+  },
+  {
+   "id": 3,
+   "title": "Ghost Kitchens",
+   "cluster": "P1-F",
+   "limit": false
+  },
+  {
+   "id": 4,
+   "title": "E-Commerce Growth Marketing",
+   "cluster": "P1-A",
+   "limit": false
+  },
+  {
+   "id": 5,
+   "title": "Virtual Interior Design Consulting",
+   "cluster": "P1-C",
+   "limit": false
+  },
+  {
+   "id": 6,
+   "title": "Business Process Outsourcing Services",
+   "cluster": "P1-C",
+   "limit": false
+  },
+  {
+   "id": 7,
+   "title": "Online Tutoring Platform",
+   "cluster": "P1-C",
+   "limit": false
+  },
+  {
+   "id": 8,
+   "title": "Construction and Built Environment",
+   "cluster": "P1-E",
+   "limit": false
+  },
+  {
+   "id": 9,
+   "title": "Virtual Event Planning",
+   "cluster": "P1-D",
+   "limit": false
+  },
+  {
+   "id": 10,
+   "title": "Inclusive and Minority-Owned Business Growth",
+   "cluster": "P1-C",
+   "limit": false
+  },
+  {
+   "id": 11,
+   "title": "Crowdfunding Platform Practice",
+   "cluster": "P1-A",
+   "limit": false
+  },
+  {
+   "id": 12,
+   "title": "Online Sales and E-Commerce Operations",
+   "cluster": "P1-A",
+   "limit": false
+  },
+  {
+   "id": 13,
+   "title": "Trading and Distribution",
+   "cluster": "P1-A",
+   "limit": false
+  },
+  {
+   "id": 14,
+   "title": "Boat and Helicopter Tourism",
+   "cluster": "P1-D",
+   "limit": false
+  },
+  {
+   "id": 15,
+   "title": "Digital Marketing",
+   "cluster": "P1-A",
+   "limit": false
+  },
+  {
+   "id": 16,
+   "title": "Affiliate Marketing",
+   "cluster": "P1-A",
+   "limit": false
+  },
+  {
+   "id": 17,
+   "title": "VR Live Events",
+   "cluster": "P1-D",
+   "limit": false
+  },
+  {
+   "id": 18,
+   "title": "Online Library Building",
+   "cluster": "P1-B",
+   "limit": false
+  },
+  {
+   "id": 19,
+   "title": "Industrial Activity: Machinery, High-Tech and Process",
+   "cluster": "P1-F",
+   "limit": false
+  },
+  {
+   "id": 20,
+   "title": "Space Tourism Awareness",
+   "cluster": "P1-F",
+   "limit": true
+  },
+  {
+   "id": 21,
+   "title": "Nanosatellites and Space Data",
+   "cluster": "P1-F",
+   "limit": false
+  },
+  {
+   "id": 22,
+   "title": "Smart Apparel",
+   "cluster": "P1-F",
+   "limit": false
+  },
+  {
+   "id": 23,
+   "title": "Home Sharing and Short-Stay Hosting",
+   "cluster": "P1-D",
+   "limit": false
+  },
+  {
+   "id": 24,
+   "title": "Business Coaching Practice",
+   "cluster": "P1-C",
+   "limit": false
+  },
+  {
+   "id": 25,
+   "title": "Influencer Marketing",
+   "cluster": "P1-A",
+   "limit": false
+  },
+  {
+   "id": 26,
+   "title": "Holographic and Immersive Theatre",
+   "cluster": "P1-D",
+   "limit": false
+  },
+  {
+   "id": 27,
+   "title": "Handmade Goods and Craft Enterprise",
+   "cluster": "P1-A",
+   "limit": false
+  },
+  {
+   "id": 28,
+   "title": "Agriculture and Fisheries",
+   "cluster": "P1-F",
+   "limit": false
+  },
+  {
+   "id": 29,
+   "title": "Childcare Products and Services",
+   "cluster": "P1-G",
+   "limit": false
+  },
+  {
+   "id": 30,
+   "title": "Podcasting",
+   "cluster": "P1-D",
+   "limit": false
+  },
+  {
+   "id": 31,
+   "title": "Coworking Space Operations",
+   "cluster": "P1-C",
+   "limit": false
+  },
+  {
+   "id": 32,
+   "title": "Selling Personal Protective Equipment",
+   "cluster": "P1-A",
+   "limit": false
+  },
+  {
+   "id": 33,
+   "title": "Artificial Intelligence in Practice",
+   "cluster": "P1-B",
+   "limit": false
+  },
+  {
+   "id": 34,
+   "title": "Online Car Dealership Operations",
+   "cluster": "P1-A",
+   "limit": false
+  },
+  {
+   "id": 35,
+   "title": "P2P Lending Platform Concepts",
+   "cluster": "P1-C",
+   "limit": true
+  },
+  {
+   "id": 36,
+   "title": "IT Business and Managed Services",
+   "cluster": "P1-B",
+   "limit": false
+  },
+  {
+   "id": 37,
+   "title": "Internet Infrastructure Basics",
+   "cluster": "P1-B",
+   "limit": false
+  },
+  {
+   "id": 38,
+   "title": "eSports Management",
+   "cluster": "P1-D",
+   "limit": false
+  },
+  {
+   "id": 39,
+   "title": "360-Degree Photography and Virtual Tours",
+   "cluster": "P1-D",
+   "limit": false
+  },
+  {
+   "id": 40,
+   "title": "Lead Generation for Small Businesses",
+   "cluster": "P1-A",
+   "limit": false
+  },
+  {
+   "id": 41,
+   "title": "Box Subscription Services",
+   "cluster": "P1-A",
+   "limit": false
+  },
+  {
+   "id": 42,
+   "title": "Chatbots for Business",
+   "cluster": "P1-B",
+   "limit": false
+  },
+  {
+   "id": 43,
+   "title": "IT Service and Support",
+   "cluster": "P1-B",
+   "limit": false
+  },
+  {
+   "id": 44,
+   "title": "Alternative Protein Food Products",
+   "cluster": "P1-F",
+   "limit": false
+  },
+  {
+   "id": 45,
+   "title": "Internet of Things (IoT)",
+   "cluster": "P1-B",
+   "limit": false
+  },
+  {
+   "id": 46,
+   "title": "DDoS and Cyber-Attack Prevention",
+   "cluster": "P1-B",
+   "limit": false
+  },
+  {
+   "id": 47,
+   "title": "3D Printing",
+   "cluster": "P1-F",
+   "limit": false
+  },
+  {
+   "id": 48,
+   "title": "Privacy Protection Practice",
+   "cluster": "P1-B",
+   "limit": false
+  },
+  {
+   "id": 49,
+   "title": "Cloud Migration as a Service",
+   "cluster": "P1-B",
+   "limit": false
+  },
+  {
+   "id": 50,
+   "title": "Online Currency Exchange Concepts",
+   "cluster": "P1-C",
+   "limit": true
+  },
+  {
+   "id": 51,
+   "title": "Mobile Application Testing Services",
+   "cluster": "P1-B",
+   "limit": false
+  },
+  {
+   "id": 52,
+   "title": "Solar Power Design and Installation Basics",
+   "cluster": "P1-E",
+   "limit": false
+  },
+  {
+   "id": 53,
+   "title": "Robotics Fundamentals",
+   "cluster": "P1-F",
+   "limit": false
+  },
+  {
+   "id": 54,
+   "title": "Wallet Payment Solutions",
+   "cluster": "P1-C",
+   "limit": false
+  },
+  {
+   "id": 55,
+   "title": "Biofuel Production Overview",
+   "cluster": "P1-E",
+   "limit": false
+  },
+  {
+   "id": 56,
+   "title": "Wind Energy Fundamentals",
+   "cluster": "P1-E",
+   "limit": false
+  },
+  {
+   "id": 57,
+   "title": "Tele and Video Conferencing Operations",
+   "cluster": "P1-B",
+   "limit": false
+  },
+  {
+   "id": 58,
+   "title": "Blockchain Health-Record Concepts",
+   "cluster": "P1-C",
+   "limit": true
+  },
+  {
+   "id": 59,
+   "title": "Vertical Farming",
+   "cluster": "P1-F",
+   "limit": false
+  },
+  {
+   "id": 60,
+   "title": "Car Charging Stations",
+   "cluster": "P1-E",
+   "limit": false
+  },
+  {
+   "id": 61,
+   "title": "Portable and Wireless Charging Solutions",
+   "cluster": "P1-E",
+   "limit": false
+  },
+  {
+   "id": 62,
+   "title": "Water Management and Conservation",
+   "cluster": "P1-E",
+   "limit": false
+  },
+  {
+   "id": 63,
+   "title": "Online Medical Supply and Equipment",
+   "cluster": "P1-G",
+   "limit": false
+  },
+  {
+   "id": 64,
+   "title": "3D Home Building",
+   "cluster": "P1-E",
+   "limit": false
+  },
+  {
+   "id": 65,
+   "title": "Plastic Alternatives",
+   "cluster": "P1-E",
+   "limit": false
+  },
+  {
+   "id": 66,
+   "title": "Fitness Technology",
+   "cluster": "P1-G",
+   "limit": false
+  },
+  {
+   "id": 67,
+   "title": "Cryobank Operations (Awareness Level)",
+   "cluster": "P1-G",
+   "limit": true
+  },
+  {
+   "id": 68,
+   "title": "Stem Cell Therapy (Awareness Level)",
+   "cluster": "P1-G",
+   "limit": true
+  },
+  {
+   "id": 69,
+   "title": "Virtual Medical Appointment Systems",
+   "cluster": "P1-G",
+   "limit": false
+  },
+  {
+   "id": 70,
+   "title": "Nanotechnology in Medicine (Awareness Level)",
+   "cluster": "P1-G",
+   "limit": true
+  },
+  {
+   "id": 71,
+   "title": "DNA Analysis (Awareness Level)",
+   "cluster": "P1-G",
+   "limit": true
+  },
+  {
+   "id": 72,
+   "title": "Senior At-Home Care",
+   "cluster": "P1-G",
+   "limit": false
+  },
+  {
+   "id": 73,
+   "title": "Skincare Spa and Clinic Management",
+   "cluster": "P1-G",
+   "limit": false
+  },
+  {
+   "id": 74,
+   "title": "Biometric Sensor and Security Solutions",
+   "cluster": "P1-B",
+   "limit": false
+  },
+  {
+   "id": 75,
+   "title": "Social Media Network Building",
+   "cluster": "P1-B",
+   "limit": false
+  },
+  {
+   "id": 76,
+   "title": "Electric Car and EV Basics",
+   "cluster": "P1-E",
+   "limit": false
+  },
+  {
+   "id": 77,
+   "title": "Lab-Grown Meat (Awareness Level)",
+   "cluster": "P1-F",
+   "limit": true
+  },
+  {
+   "id": 78,
+   "title": "Food Industry and Food Technology",
+   "cluster": "P1-F",
+   "limit": false
+  },
+  {
+   "id": 79,
+   "title": "Car Sharing Business",
+   "cluster": "P1-E",
+   "limit": false
+  },
+  {
+   "id": 80,
+   "title": "Greenhouse Gas Auditing",
+   "cluster": "P1-E",
+   "limit": false
+  },
+  {
+   "id": 81,
+   "title": "Veterinary and Pet Care Business",
+   "cluster": "P1-G",
+   "limit": false
+  },
+  {
+   "id": 82,
+   "title": "Drones: Operations and Applications",
+   "cluster": "P1-F",
+   "limit": false
+  },
+  {
+   "id": 83,
+   "title": "Marketplace Fulfilment Selling",
+   "cluster": "P1-A",
+   "limit": false
+  },
+  {
+   "id": 84,
+   "title": "Micro-Mobility Services",
+   "cluster": "P1-E",
+   "limit": false
+  },
+  {
+   "id": 85,
+   "title": "Online Therapy Support (Awareness Level)",
+   "cluster": "P1-G",
+   "limit": true
+  }
+ ]
+}

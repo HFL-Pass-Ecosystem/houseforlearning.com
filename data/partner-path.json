@@ -1,0 +1,29 @@
+{
+ "areas": {
+  "Hardware": "Devices, sensors, machines and parts.",
+  "Software": "Applications, tools and support.",
+  "Cloud": "Hosting, storage and migration.",
+  "Data": "Collection, cleaning and safe keeping.",
+  "Analytics": "Reports, forecasts and insight."
+ },
+ "groups": [
+  {"id": "join", "title": "Joining", "lead": "Six steps before you can receive work.", "steps": [
+   {"title": "Found", "says": "We note who you are and where we found you.", "give": "Nothing yet.", "wrong": "If the source is not clear, we do not contact you."},
+   {"title": "Invited", "says": "You choose whether to hear from us. You can stop at any time.", "give": "Your yes or no.", "wrong": "If you say no, we do not write again."},
+   {"title": "Applied", "says": "You tell us once. We use it at every later step.", "give": "What you offer, the sectors and countries you serve, and how you work.", "wrong": "If an answer is missing, we ask only for that answer."},
+   {"title": "Checked", "says": "We check every partner the same way, and tell you the result.", "give": "Where you are registered, and how you keep data safe.", "wrong": "If there is a doubt, we wait and ask an adviser."},
+   {"title": "Agreement signed", "says": "We agree clear terms in writing before any work starts.", "give": "The name of the person who may sign for you.", "wrong": "If we cannot agree, nothing is listed."},
+   {"title": "Offer listed", "says": "Your offer can now be matched to real needs.", "give": "Your offer in one sentence, and how fast you reply.", "wrong": "If the offer is not clear, we suggest new words and you confirm them."}]},
+  {"id": "work", "title": "Doing the work", "lead": "Six steps from a need to a happy customer.", "steps": [
+   {"title": "Need received", "says": "The customer explains the need once.", "give": "Nothing yet.", "wrong": "If the need is not clear, we ask one question."},
+   {"title": "Matched", "says": "We match by sector, skill and country, and we say why.", "give": "Nothing. We use what you already told us.", "wrong": "If nobody fits, we say so and look for a new partner."},
+   {"title": "Quoted", "says": "The customer sees one clear price and one clear date.", "give": "What is included, what is not, the price and the finish date.", "wrong": "If the quote is late, the customer may be offered the next match."},
+   {"title": "Order confirmed", "says": "Work starts only after the customer says yes.", "give": "Your start date.", "wrong": "Without a yes, no work starts."},
+   {"title": "Delivered", "says": "You finish the work and show the proof.", "give": "A photo, a log or a signed note.", "wrong": "If there is a delay, we tell the customer the new date."},
+   {"title": "Customer accepted", "says": "The customer decides if it is right.", "give": "A quick answer to any question.", "wrong": "If it is not right, it goes back to be put right."}]},
+  {"id": "after", "title": "Payment and care", "lead": "Three steps that are often forgotten.", "steps": [
+   {"title": "Partner paid", "says": "Two people check each payment before it leaves.", "give": "Your invoice. We agree a safe way to share payment details.", "wrong": "If the amounts do not match, we hold the payment and find out why."},
+   {"title": "Cared for", "says": "We ask the customer later if it still works.", "give": "Help with any open problem.", "wrong": "If there is a problem, we open a new request."},
+   {"title": "Lesson kept", "says": "We write down what to do better next time.", "give": "Your own view of how it went.", "wrong": "The case stays open until the lesson is written."}]}
+ ]
+}
