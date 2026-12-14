@@ -564,7 +564,7 @@
   var list = document.querySelector('.site-nav .nav-groups');
   if (!list || list.querySelector('a[href*="course-space"]')) return;
   function item(href, text) { var li = document.createElement('li'), a = document.createElement('a'); a.href = href; a.textContent = text; li.appendChild(a); return li; }
-  var learn = list.querySelector('.sub'), partner = list.querySelector('a[href$="partner.html"]');
+  var learn = list.querySelector('.sub'), partner = list.querySelector('a[href$="partner.html"], a[href$="/partner"]');
   if (learn) learn.insertBefore(item('/course-space.html', 'Course space'), learn.firstChild);
   if (partner) partner.parentNode.parentNode.insertBefore(item('/partner-path.html', 'Partner path'), partner.parentNode.nextSibling);
 })();
