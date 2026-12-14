@@ -646,3 +646,16 @@
   row.append(link);
   heading.after(row);
 })();
+
+/* Course store and the members' course room, in every page footer. */
+(function () {
+  function add() {
+    var list = document.querySelector('.site-foot .foot-col ul');
+    if (!list || list.querySelector('[data-course-room]')) return;
+    [['Course store', '/course-store'], ["Members' course room (sign in)", 'https://growthseekers.sharepoint.com/sites/GlobalImmersionProgramsforIncubationofUniversityStudents/SitePages/Explore-courses.aspx']].forEach(function (x) {
+      var li = document.createElement('li'), a = document.createElement('a');
+      a.href = x[1]; a.textContent = x[0]; a.setAttribute('data-course-room', ''); a.rel = 'noopener'; li.appendChild(a); list.appendChild(li);
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', add); else add();
+})();
