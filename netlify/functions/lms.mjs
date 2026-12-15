@@ -220,7 +220,18 @@ export default async (req) => {
             if (a.status !== 'published') return fail(409, 'A required assignment is awaiting facilitator approval. Return after it is published.');
             const latest = (await rest(s, 'GET', 'lms_assignment_submissions', `assignment_id=eq.${eq(a.id)}&user_id=eq.${uid}&order=attempt.desc&limit=1`))[0];
             const pct = latest && Number(latest.max_points) > 0 ? Math.round(100 * Number(latest.score) / Number(latest.max_points)) : 0;
-            if (!latest || latest.status !== 'graded' || pct < Number(a.pass_percent || 70)) return fail(409, `Pass the required assignment "${text(a.title, 140)}" (${Number(a.pass_percent || 70)}% required) before claiming your certificate.`);
+            const scores = latest && Array.isArray(latest.rubric_scores) ? latest.rubric_scores : [];
+            const unmetCriteria = (Array.isArray(a.rubric) ? a.rubric : []).filter((criterion) => {
+              const minimum = Number.isFinite(Number(criterion.minimum_points)) ? Math.max(0, Number(criterion.minimum_points)) : 0;
+              if (minimum === 0) return false;
+              const scored = scores.find((item) => item && item.id === criterion.id);
+              const points = Number(scored && scored.points);
+              return !scored || !Number.isFinite(points) || points < minimum;
+            }).map((criterion) => text(criterion.label, 120));
+            const assignmentFailures = [];
+            if (!latest || latest.status !== 'graded' || pct < Number(a.pass_percent || 70)) assignmentFailures.push(`Pass the required assignment "${text(a.title, 140)}" (${Number(a.pass_percent || 70)}% total required)`);
+            if (unmetCriteria.length) assignmentFailures.push('Meet the minimum points for: ' + unmetCriteria.join(', '));
+            if (assignmentFailures.length) return fail(409, assignmentFailures.join('. ') + ' before claiming your certificate.');
           }
         }
         const holder = me.full_name || (who.email || '').split('@')[0] || 'Learner';

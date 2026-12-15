@@ -59,7 +59,18 @@
       return hay.indexOf(q) !== -1;
     });
     document.getElementById('pa-count').textContent = hits.length + (hits.length === 1 ? ' pathway' : ' pathways') + ' shown';
-    if (!hits.length){ list.appendChild(el('div', {'class':'pa-empty'}, 'No pathway matches. Try another word or choose All sectors.')); return; }
+    if (!hits.length){
+      list.appendChild(el('p', {'class':'pa-empty'}, 'No pathways match those filters.'));
+      var clear = el('button', {'class':'pa-btn', 'type':'button'}, 'Clear filters and show all pathways');
+      clear.addEventListener('click', function(){
+        document.getElementById('pa-q').value = '';
+        document.getElementById('pa-sector').value = '';
+        render();
+        document.getElementById('pa-q').focus();
+      });
+      list.appendChild(clear);
+      return;
+    }
     hits.slice(0, 60).forEach(function(p){ list.appendChild(card(p)); });
     if (hits.length > 60) list.appendChild(el('p', {'class':'pa-note'}, 'Showing the first 60. Narrow your search to see more.'));
   }

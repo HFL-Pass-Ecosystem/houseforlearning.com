@@ -87,14 +87,14 @@
     d.appendChild(el('p', 'au-status', stateLine(a.status)));
     if (a.review_note) d.appendChild(say('Facilitator note: ' + a.review_note));
     d.appendChild(el('p', '', a.directions));
-    d.appendChild(el('p', 'au-status', a.certificate_required ? 'Certificate requirement · pass this rubric at ' + a.pass_percent + '% or higher.' : 'Optional practice · does not affect certificate eligibility.'));
+    d.appendChild(el('p', 'au-status', a.certificate_required ? 'Certificate requirement · meet the ' + a.pass_percent + '% total and every criterion minimum.' : 'Optional practice · does not affect certificate eligibility.'));
     if (a.outcomes && a.outcomes.length) {
       d.appendChild(el('h4', '', 'What you will demonstrate'));
       var ol = el('ol'); a.outcomes.forEach(function (o) { ol.appendChild(el('li', '', o)); }); d.appendChild(ol);
     }
     d.appendChild(el('h4', '', 'Marking rubric'));
     var table = el('div', 'au-list');
-    (a.rubric || []).forEach(function (r) { table.appendChild(el('p', '', r.label + ' · ' + r.max_points + ' points' + (r.guidance ? ' — ' + r.guidance : ''))); });
+    (a.rubric || []).forEach(function (r) { var minimum = Number(r.minimum_points) || 0; table.appendChild(el('p', '', r.label + ' · ' + r.max_points + ' points' + (minimum > 0 ? ' · at least ' + minimum + ' required' : '') + (r.guidance ? ' — ' + r.guidance : ''))); });
     table.appendChild(el('p', '', 'Maximum: ' + (a.rubric || []).reduce(function (n, r) { return n + Number(r.max_points || 0); }, 0) + ' points.'));
     d.appendChild(table);
     if ((context.owner || context.staff) && a.status === 'review' && a.can_review) d.appendChild(reviewForm(a));
@@ -114,9 +114,9 @@
     return {
       title: '', directions: '', outcomes: '',
       rubric: [
-        { id: 'criterion-1', label: 'Accuracy and safety', guidance: 'Uses correct facts, checks and safe practice.', max_points: 4 },
-        { id: 'criterion-2', label: 'Reasoning and method', guidance: 'Shows a clear, repeatable method and explains key decisions.', max_points: 4 },
-        { id: 'criterion-3', label: 'Evidence and communication', guidance: 'Provides relevant evidence and a clear handover or conclusion.', max_points: 2 },
+        { id: 'criterion-1', label: 'Accuracy and safety', guidance: 'Uses correct facts, checks and safe practice.', max_points: 4, minimum_points: 0 },
+        { id: 'criterion-2', label: 'Reasoning and method', guidance: 'Shows a clear, repeatable method and explains key decisions.', max_points: 4, minimum_points: 0 },
+        { id: 'criterion-3', label: 'Evidence and communication', guidance: 'Provides relevant evidence and a clear handover or conclusion.', max_points: 2, minimum_points: 0 },
       ],
       certificate_required: true,
       pass_percent: 70,
@@ -125,7 +125,7 @@
 
   function authorForm() {
     var draft = blankDraft(), editing = state.assignments.filter(function (a) { return a.id === editingId; })[0];
-    if (editing) draft = { title: editing.title, directions: editing.directions, outcomes: (editing.outcomes || []).join('\n'), rubric: (editing.rubric || []).map(function (r) { return { id: r.id, label: r.label, guidance: r.guidance, max_points: r.max_points }; }), certificate_required: !!editing.certificate_required, pass_percent: Number(editing.pass_percent) || 70 };
+    if (editing) draft = { title: editing.title, directions: editing.directions, outcomes: (editing.outcomes || []).join('\n'), rubric: (editing.rubric || []).map(function (r) { return { id: r.id, label: r.label, guidance: r.guidance, max_points: r.max_points, minimum_points: Number(r.minimum_points) || 0 }; }), certificate_required: !!editing.certificate_required, pass_percent: Number(editing.pass_percent) || 70 };
     var form = el('div', 'au-q'), out = el('div');
     form.appendChild(field('Assignment title', draft.title, function (v) { draft.title = v; }, { max: 140 }));
     form.appendChild(field('Task directions: explain the workplace situation, deliverable and constraints', draft.directions, function (v) { draft.directions = v; }, { area: true, rows: 6, max: 6000 }));
@@ -142,15 +142,18 @@
         g.appendChild(field('Criterion ' + (i + 1), r.label, function (v) { r.label = v; }, { max: 120 }));
         g.appendChild(field('What good evidence looks like', r.guidance, function (v) { r.guidance = v; }, { area: true, rows: 2, max: 500 }));
         g.appendChild(field('Maximum points', r.max_points, function (v) { r.max_points = Number(v) || 0; }, { type: 'number', min: 1, maxValue: 100, step: '0.01' }));
+        g.appendChild(field('Minimum points required to pass this criterion (0 = no minimum)', r.minimum_points, function (v) { r.minimum_points = Number(v); }, { type: 'number', min: 0, maxValue: 100, step: '0.01' }));
         if (draft.rubric.length > 2) g.appendChild(btn('Remove criterion', function () { draft.rubric.splice(i, 1); drawRubric(); }, 'btn btn-ghost'));
         rubricBox.appendChild(g);
       });
-      if (draft.rubric.length < 8) rubricBox.appendChild(btn('Add criterion', function () { var n = 1; while (draft.rubric.some(function (r) { return r.id === 'criterion-' + n; })) n++; draft.rubric.push({ id: 'criterion-' + n, label: '', guidance: '', max_points: 1 }); drawRubric(); }, 'btn btn-ghost'));
+      if (draft.rubric.length < 8) rubricBox.appendChild(btn('Add criterion', function () { var n = 1; while (draft.rubric.some(function (r) { return r.id === 'criterion-' + n; })) n++; draft.rubric.push({ id: 'criterion-' + n, label: '', guidance: '', max_points: 1, minimum_points: 0 }); drawRubric(); }, 'btn btn-ghost'));
     }
     drawRubric(); form.appendChild(rubricBox);
     form.appendChild(el('p', 'au-hint', 'Keep directions specific. Avoid requesting confidential records or sensitive personal details.'));
     var save = btn(editing ? 'Save draft changes' : 'Save assignment draft', function () {
       out.textContent = '';
+      var invalidMinimum = draft.rubric.some(function (r) { var minimum = Number(r.minimum_points == null || r.minimum_points === '' ? 0 : r.minimum_points); var maximum = Number(r.max_points); return !Number.isFinite(minimum) || !Number.isFinite(maximum) || minimum < 0 || minimum > maximum; });
+      if (invalidMinimum) { out.appendChild(say('Each criterion minimum must be between 0 and that criterion’s maximum points.', true)); return; }
       var payload = { action: editing ? 'update' : 'create', course_id: courseId, assignment_id: editingId || undefined, title: draft.title, directions: draft.directions, outcomes: draft.outcomes.split('\n'), rubric: draft.rubric, certificate_required: draft.certificate_required, pass_percent: draft.pass_percent };
       api(payload).then(function (x) {
         if (x.assignment) { editingId = ''; load(say('Draft saved. Submit it for facilitator review when it is ready.')); }
@@ -183,7 +186,15 @@
       d.appendChild(el('p', 'au-status', 'Attempt ' + old.attempt + ' · ' + (old.status === 'graded' ? 'Feedback available' : 'Submitted for review')));
       if (old.status === 'graded') {
         d.appendChild(el('p', '', 'Score: ' + old.score + ' / ' + old.max_points + ' points.'));
-        if (a.certificate_required) { var learnerPass = Number(old.max_points) > 0 && Math.round(100 * Number(old.score) / Number(old.max_points)) >= Number(a.pass_percent || 70); d.appendChild(el('p', 'au-status', learnerPass ? 'Meets this assignment’s ' + a.pass_percent + '% certificate threshold.' : 'Does not yet meet the ' + a.pass_percent + '% certificate threshold.')); }
+        if (a.certificate_required) {
+          var totalPass = Number(old.max_points) > 0 && Math.round(100 * Number(old.score) / Number(old.max_points)) >= Number(a.pass_percent || 70);
+          var unmetCriteria = (a.rubric || []).filter(function (r) { var minimum = Number(r.minimum_points) || 0; var scored = (old.rubric_scores || []).filter(function (x) { return x.id === r.id; })[0]; return minimum > 0 && (!scored || Number(scored.points) < minimum); }).map(function (r) { return r.label; });
+          var learnerPass = totalPass && !unmetCriteria.length;
+          var passNote = learnerPass ? 'Meets the overall and criterion requirements for this assignment.' : 'Does not yet meet the certificate requirements.';
+          if (!totalPass) passNote += ' Overall threshold: ' + a.pass_percent + '%.';
+          if (unmetCriteria.length) passNote += ' Minimum points not met for: ' + unmetCriteria.join(', ') + '.';
+          d.appendChild(el('p', 'au-status', passNote));
+        }
         if (old.feedback) d.appendChild(say('Facilitator feedback: ' + old.feedback));
         (old.rubric_scores || []).forEach(function (r) { d.appendChild(el('p', '', r.label + ': ' + r.points + ' / ' + r.max_points)); });
       }
@@ -219,14 +230,24 @@
     (a.rubric || []).forEach(function (r) {
       var previous = (s.rubric_scores || []).filter(function (x) { return x.id === r.id; })[0];
       scores[r.id] = previous ? previous.points : 0;
-      d.appendChild(field(r.label + ' · max ' + r.max_points + ' points', scores[r.id], function (v) { scores[r.id] = Number(v); }, { type: 'number', min: 0, maxValue: Number(r.max_points), step: '0.01' }));
+      var minimum = Number(r.minimum_points) || 0;
+      d.appendChild(field(r.label + ' · max ' + r.max_points + ' points' + (minimum > 0 ? ' · minimum to pass ' + minimum : ''), scores[r.id], function (v) { scores[r.id] = Number(v); }, { type: 'number', min: 0, maxValue: Number(r.max_points), step: '0.01' }));
     });
     d.appendChild(field('Feedback for the learner', feedback, function (v) { feedback = v; }, { area: true, rows: 3, max: 4000 }));
     d.appendChild(btn(s.status === 'graded' ? 'Update marking' : 'Save marking', function () {
       out.textContent = '';
       var rubricScores = (a.rubric || []).map(function (r) { return { id: r.id, points: scores[r.id] }; });
       api({ action: 'grade', submission_id: s.id, rubric_scores: rubricScores, feedback: feedback }).then(function (x) {
-        if (x.graded) { s.status = 'graded'; s.score = x.graded.score; s.max_points = x.graded.max_points; d.insertBefore(say(a.certificate_required ? (x.graded.passed ? 'Marking saved. The learner meets this assignment’s certificate threshold.' : 'Marking saved. The learner needs ' + a.pass_percent + '% to meet the certificate threshold.') : 'Marking saved.'), out); }
+        if (x.graded) {
+          s.status = 'graded'; s.score = x.graded.score; s.max_points = x.graded.max_points;
+          var result = 'Marking saved.';
+          if (a.certificate_required) {
+            result += x.graded.passed ? ' The learner meets the overall and criterion requirements.' : ' Certificate requirements are not yet met.';
+            if (!x.graded.passed && Number(x.graded.max_points) > 0 && Math.round(100 * Number(x.graded.score) / Number(x.graded.max_points)) < Number(x.graded.pass_percent || a.pass_percent || 70)) result += ' Overall threshold not met (' + Number(x.graded.pass_percent || a.pass_percent || 70) + '% required).';
+          }
+          if (Array.isArray(x.graded.unmet_criteria) && x.graded.unmet_criteria.length) result += ' Minimum points not met for: ' + x.graded.unmet_criteria.join(', ') + '.';
+          d.insertBefore(say(result), out);
+        }
         else out.appendChild(say(x.error || 'Could not save marking.', true));
       });
     }));
