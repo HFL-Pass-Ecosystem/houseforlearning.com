@@ -3,20 +3,28 @@
   'use strict';
   var main = document.getElementById('main'), lists = main ? [].slice.call(main.querySelectorAll('section ul.ws-plist.cl')) : [];
   if (lists.length < 2) return;
-  var pics = { Business: ['marketplace', 'workplace', 'innovation-hub'], Creative: ['studios', 'makers', 'library'], Digital: ['steam-labs', 'innovation-hub', 'science-labs'],
-    Energy: ['farm-school', 'science-labs', 'workplace'], Health: ['sport-and-health', 'cpd', 'schools'] };
-  var other = ['faculties', 'learning-hours', 'schools', 'library', 'cpd', 'makers'];
+  /* course covers: by the words in the title first, then by the chapter */
+  var rules = [[/\bAI\b|artificial|data|analytics|robot|blockchain/i, 'ai'], [/software|app |application|web|cyber|cloud|digital|IT\b|comput|game/i, 'software'],
+    [/farm|food|agri|water|kitchen|fish|dairy|garden/i, 'farming'], [/energy|solar|environment|waste|green|electric|recycl|climate/i, 'energy'],
+    [/health|care|well|fitness|yoga|beauty|medic|nurs/i, 'health'], [/financ|bank|invest|insur|account|tax|money/i, 'money'],
+    [/travel|tour|hotel|hospitality|event|restaurant|breakfast/i, 'travel'], [/teach|tutor|learn|education|school|course/i, 'teaching'],
+    [/law|legal|safety|security|public|govern/i, 'law'], [/art|design|photo|media|fashion|apparel|craft|music|film|content/i, 'art'],
+    [/engineer|manufact|3d|print|construct|build|machin|auto|equipment|metal|packag/i, 'making'], [/market|sales|business|commerce|retail|brand|entrepreneur|trade|export/i, 'business']];
+  var chapter = { Business: ['business', 'money'], Creative: ['art', 'travel'], Digital: ['software', 'ai'], Energy: ['energy', 'making'], Health: ['health', 'teaching'] };
+  function cover(title, name, n) {
+    for (var k = 0; k < rules.length; k++) if (rules[k][0].test(title)) return rules[k][1];
+    var set = chapter[name.split(/[ ,]/)[0]] || ['teaching', 'business', 'law']; return set[n % set.length];
+  }
   var saved; try { saved = JSON.parse(localStorage.getItem('hfl.saved') || '[]'); } catch (e) { saved = []; }
   function el(tag, cls, text) { var x = document.createElement(tag); if (cls) x.className = cls; if (text) x.textContent = text; return x; }
   var wrap = el('div', 'br'), nav = el('nav', 'br-nav'), body = el('div', 'br-body'), find = el('input', 'br-find'), groups = [], current = null;
   nav.setAttribute('aria-label', 'Course categories'); find.type = 'search'; find.placeholder = 'Search courses'; find.setAttribute('aria-label', 'Search courses');
   lists.forEach(function (ul, i) {
     var sec = ul.closest('section'), name = sec.querySelector('h2').textContent.replace(/#$/, '').trim(), g = el('section', 'br-group'), grid = el('div', 'br-grid');
-    var set = pics[name.split(/[ ,]/)[0]] || other;
     g.appendChild(el('h2', '', name));
     [].forEach.call(ul.querySelectorAll('li a'), function (a, n) {
       var card = el('article', 'br-card'), link = el('a'), img = el('img'), mark = el('button', 'br-mark'), href = a.getAttribute('href');
-      link.href = href; img.src = 'assets/worlds/img/' + set[(n + i) % set.length] + '.jpg'; img.alt = ''; img.loading = 'lazy';
+      link.href = href; img.src = 'assets/covers/hfl-cover-' + cover(a.textContent, name, n) + '.jpg'; img.alt = ''; img.loading = 'lazy';
       link.appendChild(img); link.appendChild(el('h3', '', a.textContent)); link.appendChild(el('span', 'br-tag', name === 'Chapters to open first' ? 'Start here' : name));
       function show() { var on = saved.indexOf(href) > -1; mark.textContent = on ? 'Saved' : 'Save'; mark.setAttribute('aria-pressed', on); }
       mark.type = 'button'; mark.addEventListener('click', function () {
