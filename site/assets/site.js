@@ -659,3 +659,37 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', add); else add();
 })();
+
+/* Long lists of course links are shown as a matrix of picture cards (15 Dec 2026). */
+(function () {
+  'use strict';
+  var here = document.currentScript && document.currentScript.src;
+  function run() {
+    var lists = [].filter.call(document.querySelectorAll('main ul, main ol'), function (l) {
+      if (l.closest('nav,header,footer') || l.classList.contains('o-mini') || (l.classList.contains('cl') && /courses(\.html)?$/.test(location.pathname))) return false;
+      var li = l.children;
+      return li.length >= 12 && [].every.call(li, function (x) { var a = x.querySelectorAll('a'); return a.length === 1 && x.firstElementChild === a[0] && /\.html(#|$)|^learn-|^course-/.test(a[0].getAttribute('href') || ''); });
+    });
+    if (!lists.length || !here) return;
+    var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = here.replace(/site\.js.*$/, 'browse.css'); document.head.appendChild(css);
+    var rules = [[/\bAI\b|artificial|data|analytics|robot|blockchain|chatbot|IoT/i, 'ai'], [/software|\bapps?\b|application|web|cyber|cloud|digital|internet|online platform|comput|game|sensor|satellite|DDoS/i, 'software'],
+      [/farm|food|agri|water|kitchen|fish|dairy|garden/i, 'farming'], [/energy|solar|wind|biofuel|hydro|environment|waste|green|electric|recycl|climate|mobility|car /i, 'energy'],
+      [/health|care|well|fitness|yoga|beauty|medic|therap|nurs|DNA|PPE|cryo|stem cell|clinic|pharma|skin|senior/i, 'health'], [/financ|bank|invest|insur|account|tax|money|crypto|lend|loan|payment|wallet|fund/i, 'money'],
+      [/travel|tour|hotel|hospitality|event|restaurant|breakfast|space|rental|home sharing/i, 'travel'], [/teach|tutor|learn|education|school|coach/i, 'teaching'],
+      [/law|legal|safety|security|public|govern/i, 'law'], [/art|design|photo|media|fashion|apparel|craft|music|film|content|podcast|video|stream|writing|blog|interior/i, 'art'],
+      [/engineer|manufact|3d|print|construct|build|machin|drone|equipment|metal|packag/i, 'making']];
+    var assets = here.replace(/site\.js.*$/, 'covers/hfl-cover-');
+    lists.forEach(function (l) {
+      var grid = document.createElement('div'); grid.className = 'br-grid';
+      [].forEach.call(l.children, function (li) {
+        var a = li.querySelector('a'), card = document.createElement('article'), link = document.createElement('a'), img = document.createElement('img'), h = document.createElement('h3'), name = 'business';
+        for (var k = 0; k < rules.length; k++) if (rules[k][0].test(a.textContent)) { name = rules[k][1]; break; }
+        card.className = 'br-card'; link.href = a.getAttribute('href'); img.src = assets + name + '.jpg'; img.alt = ''; img.loading = 'lazy'; h.textContent = a.textContent;
+        link.appendChild(img); link.appendChild(h); card.appendChild(link); grid.appendChild(card);
+      });
+      var wrap = l.closest('.wrap'); if (wrap) wrap.classList.add('mx-wide');
+      l.replaceWith(grid);
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+})();

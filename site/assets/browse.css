@@ -13,3 +13,4 @@
 .br-mark{align-self:flex-end;margin:0 10px 10px;background:none;border:1px solid #c8d2dd;border-radius:8px;padding:4px 12px;cursor:pointer;font:inherit;font-size:.85rem}
 @media(max-width:760px){.br{grid-template-columns:1fr;padding:0 14px}.br-nav{position:static;flex-direction:row;overflow-x:auto}.br-nav button{white-space:nowrap}}
 .browsing .enh-toc{display:none}
+.wrap.mx-wide{max-width:1500px;display:block}.wrap.mx-wide .sec-body{max-width:none;width:100%}
