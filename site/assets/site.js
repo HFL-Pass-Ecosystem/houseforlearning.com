@@ -668,7 +668,7 @@
     var lists = [].filter.call(document.querySelectorAll('main ul, main ol'), function (l) {
       if (l.closest('nav,header,footer') || l.classList.contains('o-mini') || (l.classList.contains('cl') && /courses(\.html)?$/.test(location.pathname))) return false;
       var li = l.children;
-      return li.length >= 12 && [].every.call(li, function (x) { var a = x.querySelectorAll('a'); return a.length === 1 && x.firstElementChild === a[0] && /\.html(#|$)|^learn-|^course-/.test(a[0].getAttribute('href') || ''); });
+      return li.length >= 12 && [].every.call(li, function (x) { var a = x.querySelectorAll('a'); return a.length === 1 && x.firstElementChild === a[0] && /\.html(#|$)|^\/?[a-z0-9-]+$/.test(a[0].getAttribute('href') || ''); });
     });
     if (!lists.length || !here) return;
     var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = here.replace(/site\.js.*$/, 'browse.css'); document.head.appendChild(css);
