@@ -29,6 +29,7 @@ create table if not exists public.chain_blocks (
   count int not null, merkle text not null, codes jsonb not null, signatures jsonb not null
 );
 alter table public.chain_blocks enable row level security;
+drop policy if exists chain_blocks_public_read on public.chain_blocks;
 create policy chain_blocks_public_read on public.chain_blocks for select using (true);
 
 -- Sakshi (own exam integrity check): flags kept with each final-check attempt for facilitator review.
