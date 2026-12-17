@@ -1,0 +1,27 @@
+# End-to-end course test (TEST ONLY)
+
+Runs every course page through the learning core in `netlify/functions/lms.mjs`, against a local
+Postgres built from this repository's own `supabase/*.sql`. Each course gets a fictional TEST learner
+(`@test.invalid` address), a placeholder TEST final check in the local database only, and goes:
+
+S1 page has units, S2 enrol (test payment), S3 no certificate before finishing, S4 final check served
+without answers, S5 wrong answers fail, S6 every unit done, S7 no certificate before passing,
+S8 pass the final check, S9 certificate issued, S10 public verify, S11 learner dashboard,
+S12 accreditation digest (dry run: unsigned Open Badges 3.0 style credential and a Merkle root, nothing
+sent to any blockchain). S13 marketplace, S14 workplace and S15 HFL-Pass membership are reported as
+NOT BUILT because the site has no code for them yet.
+
+No email is sent (RESEND/NOTIFY variables are cleared), no money moves, nothing touches the live database.
+
+```bash
+# a throwaway Postgres on port 5499 with a socket in /tmp/pgt, and the Supabase auth stubs in stub.sql
+psql -h /tmp/pgt -p 5499 -U postgres -c "create database e2e"
+psql -h /tmp/pgt -p 5499 -U postgres -d e2e -f tests/e2e/stub.sql
+for f in supabase/schema.sql supabase/lms.sql supabase/migrations/*.sql; do psql -h /tmp/pgt -p 5499 -U postgres -d e2e -v ON_ERROR_STOP=1 -f $f; done
+cd tests/e2e && npm install
+node course-units.mjs ../.. /tmp/units.json /tmp/courses.txt
+node run-e2e.mjs ../.. /tmp/units.json /tmp/courses.txt /tmp/e2e-out
+```
+
+Output: `e2e-results.csv` (one row per course, PASS/FAIL per stage), `e2e-summary.json`, and
+`e2e-test-credentials.json` (first 20 unsigned TEST credentials plus the batch Merkle root).
