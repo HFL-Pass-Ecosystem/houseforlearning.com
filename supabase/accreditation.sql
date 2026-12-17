@@ -17,11 +17,8 @@ create table if not exists public.hfl_pass_grants (
 );
 alter table public.lms_accreditations enable row level security;
 alter table public.hfl_pass_grants enable row level security;
-create table if not exists public.lms_accreditation_roots (
-  day date primary key, merkle_root text not null, entries int not null,
-  ots_proof text, created_at timestamptz not null default now()   -- ots_proof = OpenTimestamps proof (Bitcoin anchor)
-);
-alter table public.lms_accreditation_roots enable row level security;
+-- (Merkle roots now live inside each Pramana Chain block; no separate roots table.)
+drop table if exists public.lms_accreditation_roots;
 
 -- Pramana Chain (own ledger): blocks linked by hash, signed by several validators.
 create table if not exists public.chain_blocks (
