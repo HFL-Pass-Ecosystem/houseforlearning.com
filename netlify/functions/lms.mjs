@@ -4,7 +4,8 @@
 import { ok, fail, text, readBody } from './_lib.mjs';
 import { whoIs, withSession } from './_session.mjs';
 import { SHARE } from './author.mjs';
-import { createHash, randomInt } from 'node:crypto';
+import { integrityFlags } from './_sakshi.mjs';
+import { createHash, createPrivateKey, createPublicKey, sign as edSign, verify as edVerify, randomInt } from 'node:crypto';
 
 const ISSUER = Object.freeze({ key: 'house-for-learning', name: 'House for Learning', domain: 'houseforlearning.com' });
 
@@ -67,6 +68,31 @@ async function note(s, user_id, kind, body) {
 }
 const pub = (e) => ({ course: e.course_key, title: e.title, total: e.total, done: e.done || [], last: e.last_unit, status: e.status, paid: e.pay_status, enrolledAt: e.enrolled_at, updatedAt: e.updated_at, completedAt: e.completed_at });
 
+// Accreditation: each certificate gets a fingerprint, chained to the previous one and signed with Ed25519.
+// Anyone can check the signature with the public key (no secret needed). Daily Merkle roots are published and timestamped (see docs/accreditation.md).
+export function accreditationRecord(c, prev, privatePem) {
+  const fingerprint = createHash('sha256').update([c.code, c.holder, c.title, c.pct, c.course_key].join('|')).digest('hex');
+  const entry_hash = createHash('sha256').update(prev + fingerprint).digest('hex');
+  const signature = edSign(null, Buffer.from(entry_hash, 'hex'), createPrivateKey(privatePem)).toString('hex');
+  return { fingerprint, prev_hash: prev, entry_hash, signature };
+}
+export function checkAccreditation(rec, publicPem) {
+  return edVerify(null, Buffer.from(rec.entry_hash, 'hex'), createPublicKey(publicPem), Buffer.from(rec.signature, 'hex'));
+}
+export function merkleRoot(hashes) {
+  if (!hashes.length) return null;
+  let l = hashes.map((h) => Buffer.from(h, 'hex'));
+  while (l.length > 1) { const n = []; for (let i = 0; i < l.length; i += 2) n.push(createHash('sha256').update(Buffer.concat([l[i], l[i + 1] || l[i]])).digest()); l = n; }
+  return l[0].toString('hex');
+}
+async function accredit(s, c, uid) {
+  const key = (process.env.ACCREDIT_PRIVATE_KEY || '').replace(/\\n/g, '\n'); if (!key) return;
+  const last = (await rest(s, 'GET', 'lms_accreditations', 'select=entry_hash&order=seq.desc&limit=1').catch(() => []))[0];
+  const rec = accreditationRecord(c, last ? last.entry_hash : '0'.repeat(64), key);
+  await rest(s, 'POST', 'lms_accreditations', '', { code: c.code, ...rec }, 'return=minimal').catch(() => {});
+  await rest(s, 'POST', 'hfl_pass_grants', '', { user_id: uid, course_key: c.course_key, code: c.code }, 'return=minimal').catch(() => {});
+}
+
 export default async (req) => {
   const { body, error, spam } = await readBody(req);
   if (error) return fail(...error);
@@ -96,7 +122,8 @@ export default async (req) => {
     if (!/^HFL-[A-Z0-9]{4}-[A-Z0-9]{4}-[A-Z0-9]{4}$/.test(c)) return fail(400, 'Please check the code');
     const rows = await rest(s, 'GET', 'lms_certificates', `code=eq.${eq(c)}&select=code,title,holder,pct,issued_at,issuer_key,issuer_name,issuer_domain`).catch(() => null);
     if (!rows) return fail(502, 'Please try again in a moment');
-    return rows[0] ? ok({ valid: true, certificate: { ...rows[0], issuerKey: rows[0].issuer_key, issuerName: rows[0].issuer_name || ISSUER.name, issuerDomain: rows[0].issuer_domain || ISSUER.domain } }) : ok({ valid: false });
+    const acc = rows[0] ? (await rest(s, 'GET', 'lms_accreditations', `code=eq.${eq(c)}&select=seq,fingerprint,prev_hash,entry_hash,signature,created_at`).catch(() => []))[0] : null;
+    return rows[0] ? ok({ valid: true, accredited: !!acc, accreditation: acc || null, publicKey: process.env.ACCREDIT_PUBLIC_KEY || null, certificate: { ...rows[0], issuerKey: rows[0].issuer_key, issuerName: rows[0].issuer_name || ISSUER.name, issuerDomain: rows[0].issuer_domain || ISSUER.domain } }) : ok({ valid: false });
   }
 
   const who = await whoIs(req);
@@ -194,7 +221,7 @@ export default async (req) => {
       const given = Array.isArray(body.answers) ? body.answers.slice(0, key.length) : [];
       const right = key.split('').map((k, i) => Number(given[i]) === Number(k));
       const score = right.filter(Boolean).length, max = key.length, pct = Math.round(100 * score / max), passed = pct >= PASS;
-      await rest(s, 'POST', 'lms_attempts', '', { user_id: who.id, course_key: course, assessment_version: bank.version, score, max, pct, passed, answers: given.map((n) => Number(n) || 0) }, 'return=minimal');
+      await rest(s, 'POST', 'lms_attempts', '', { user_id: who.id, course_key: course, assessment_version: bank.version, score, max, pct, passed, answers: given.map((n) => Number(n) || 0), integrity: integrityFlags(body.integrity, key.length) }, 'return=minimal').catch(async () => rest(s, 'POST', 'lms_attempts', '', { user_id: who.id, course_key: course, assessment_version: bank.version, score, max, pct, passed, answers: given.map((n) => Number(n) || 0) }, 'return=minimal'));
       await note(s, who.id, 'grade', `${e.title}: you scored ${pct}% on the final check. ${passed ? 'Passed.' : `You need ${PASS}% to pass. You can try again.`}`);
       return res(ok({ score, max, pct, passed, pass: PASS, right }));
     }
@@ -237,7 +264,8 @@ export default async (req) => {
         }
         const holder = me.full_name || (who.email || '').split('@')[0] || 'Learner';
         c = (await rest(s, 'POST', 'lms_certificates', '', { code: code(), user_id: who.id, course_key: course, title: e.title, holder, pct: att[0].pct, issuer_key: ISSUER.key, issuer_name: ISSUER.name, issuer_domain: ISSUER.domain }, 'return=representation'))[0];
-        await note(s, who.id, 'certificate', `Your certificate for ${e.title} is ready. Code ${c.code}.`);
+        await accredit(s, c, who.id);
+        await note(s, who.id, 'certificate', `Your certificate for ${e.title} is ready and accredited. Code ${c.code}. HFL Pass added.`);
       }
       return res(ok({ certificate: { code: c.code, title: c.title, holder: c.holder, pct: c.pct, issuedAt: c.issued_at, issuerKey: c.issuer_key, issuerName: c.issuer_name || ISSUER.name, issuerDomain: c.issuer_domain || ISSUER.domain } }));
     }

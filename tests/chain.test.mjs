@@ -1,0 +1,14 @@
+import test from 'node:test'; import assert from 'node:assert';
+import { newValidator, sealBlock, verifyChain, merkleRoot, merklePath, checkPath, sha } from '../netlify/functions/_chain.mjs';
+const vs = [newValidator(), newValidator(), newValidator()];
+const priv = vs.map((v) => v.privatePem), pub = vs.map((v) => v.publicPem);
+const ent = (n) => Array.from({ length: n }, (_, i) => ({ code: `HFL-${i}`, entry_hash: sha('e' + i + n) }));
+const build = () => { const b0 = sealBlock(null, ent(5), priv); const b1 = sealBlock(b0, ent(3), priv.slice(0, 2)); return [b0, b1]; };
+test('valid chain passes with 2 of 3 signatures', () => assert.ok(verifyChain(build(), pub, 2).ok));
+test('changing a block is detected', () => { const c = build(); c[0].count = 9; assert.ok(!verifyChain(c, pub, 2).ok); });
+test('broken link is detected', () => { const c = build(); c[1].prev = '1'.repeat(64); assert.ok(!verifyChain(c, pub, 2).ok); });
+test('too few signatures is detected', () => { const c = build(); c[1].signatures = c[1].signatures.slice(0, 1); assert.ok(!verifyChain(c, pub, 2).ok); });
+test('unknown validator does not count', () => { const c = [sealBlock(null, ent(2), [newValidator().privatePem, newValidator().privatePem])]; assert.ok(!verifyChain(c, pub, 2).ok); });
+test('merkle proof of one certificate', () => { const e = ent(7), hs = e.map((x) => x.entry_hash), root = merkleRoot(hs);
+  for (let i = 0; i < 7; i++) assert.ok(checkPath(hs[i], merklePath(hs, i), root));
+  assert.ok(!checkPath(sha('fake'), merklePath(hs, 2), root)); });

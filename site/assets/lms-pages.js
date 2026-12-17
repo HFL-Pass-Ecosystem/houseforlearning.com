@@ -76,6 +76,11 @@
       box.appendChild(el('p', '', 'Answer every question. You need ' + z.pass + '% to pass. You may try again as often as you like. Units done: ' + done + ' of ' + en.total + '.'));
       if (en.quiz) box.appendChild(el('p', 'note', 'Your best so far: ' + en.quiz.pct + '%' + (en.quiz.passed ? ' (passed)' : '') + '.'));
       var form = el('form'); form.noValidate = true;
+      var T0 = Date.now(), W = { hidden: 0, paste: 0, copy: 0, fullscreenExit: 0, blur: 0 };
+      document.addEventListener('visibilitychange', function () { if (document.hidden) W.hidden++; });
+      window.addEventListener('blur', function () { W.blur++; });
+      form.addEventListener('paste', function () { W.paste++; }); form.addEventListener('copy', function () { W.copy++; });
+      document.addEventListener('fullscreenchange', function () { if (!document.fullscreenElement) W.fullscreenExit++; });
       z.questions.forEach(function (qq, i) {
         var fs = el('fieldset', 'acc-fs'); fs.setAttribute('data-q', String(i)); fs.appendChild(el('legend', '', (i + 1) + '. ' + qq.q));
         qq.o.forEach(function (o, k) { var l = el('label', 'acc-opt'), r = el('input'); r.type = 'radio'; r.name = 'q' + i; r.value = String(k); l.appendChild(r); l.appendChild(document.createTextNode(' ' + o)); fs.appendChild(l); });
@@ -89,7 +94,7 @@
         z.questions.forEach(function (_, i) { var r = form.querySelector('input[name=q' + i + ']:checked'); if (!r) miss++; ans.push(r ? +r.value : -1); });
         if (miss) { res.appendChild(say('Please answer all ' + z.questions.length + ' questions. ' + miss + ' left.', true)); return; }
         go.disabled = true;
-        A.call({ action: 'quiz', course: c, assessment_version: z.version, answers: ans }).then(function (x) {
+        A.call({ action: 'quiz', course: c, assessment_version: z.version, answers: ans, integrity: { seconds: Math.round((Date.now() - T0) / 1000), hidden: W.hidden, paste: W.paste, copy: W.copy, fullscreenExit: W.fullscreenExit, blur: W.blur } }).then(function (x) {
           go.disabled = false;
           if (x.status !== 200) { res.appendChild(say(x.error || 'Something went wrong. Please try again.', true)); return; }
           Array.prototype.forEach.call(form.querySelectorAll('fieldset'), function (fs, i) { fs.classList.toggle('acc-right', !!x.right[i]); fs.classList.toggle('acc-wrong', !x.right[i]); });
