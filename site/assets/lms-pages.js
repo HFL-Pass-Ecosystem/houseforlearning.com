@@ -244,6 +244,9 @@
   }
   function linkQueue() {
     var wrap = el('section'); wrap.appendChild(el('h3', '', 'Certificate links waiting for a check')); box.appendChild(wrap);
+    var sp = el('button', 'btn btn-ghost', 'Send approved credits to HFL-Pass'); sp.type = 'button';
+    sp.addEventListener('click', function () { L({ action: 'send_pass' }).then(function (y) { wrap.appendChild(say(y.status === 200 ? 'Sent ' + y.sent + ', withdrawn ' + y.withdrawn + (y.failed.length ? ', failed ' + y.failed.length : '') + '.' : (y.error || 'Please try again.'), y.status !== 200 || (y.failed || []).length > 0)); }); });
+    wrap.appendChild(sp);
     L({ action: 'queue' }).then(function (x) {
       if (x.status !== 200) { wrap.appendChild(say(x.error || 'Could not load the queue.', true)); return; }
       if (!x.queue.length) { wrap.appendChild(el('p', 'note', 'Nothing waiting.')); return; }

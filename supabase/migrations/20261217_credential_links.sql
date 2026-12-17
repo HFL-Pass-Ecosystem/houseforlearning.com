@@ -17,10 +17,12 @@ create table if not exists public.lms_credential_links (
   review_note text not null default '',
   reviewer_id uuid references auth.users(id) on delete set null,
   reviewed_at timestamptz,
+  pass_sent_at timestamptz,                                 -- when HFL-Pass accepted the credit (hfl_pass links only)
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now(),
   unique (certificate_code, target)
 );
+alter table public.lms_credential_links add column if not exists pass_sent_at timestamptz;
 create index if not exists lms_credential_links_user on public.lms_credential_links (user_id);
 create index if not exists lms_credential_links_target on public.lms_credential_links (target, status);
 

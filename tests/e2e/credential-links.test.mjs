@@ -5,7 +5,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import path from 'node:path';
-import { randomUUID, createHash } from 'node:crypto';
+import { randomUUID, createHash, createHmac } from 'node:crypto';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { start } from './mock-supabase.mjs';
 
@@ -23,7 +23,14 @@ const links = mod.default;
 // Any outbound call other than the local mock database fails the test: the link must never send anything anywhere.
 const realFetch = globalThis.fetch;
 const outbound = [];
-globalThis.fetch = (url, init) => {
+// The one exception is a fake HFL-Pass receiver at PASS_URL, which checks the signature like the real one does.
+const PASS_URL = 'https://hfl-pass.test.invalid', PASS_SECRET = 's'.repeat(40), passInbox = [];
+globalThis.fetch = async (url, init) => {
+  if (String(url) === PASS_URL + '/api/public/credential-link') {
+    const h = init.headers, want = createHmac('sha256', PASS_SECRET).update(`${h['X-HFL-Timestamp']}.${init.body}`).digest('hex');
+    if (want !== h['X-HFL-Signature']) return new Response('{}', { status: 401 });
+    passInbox.push(JSON.parse(init.body)); return new Response('{}', { status: 202 });
+  }
   if (!String(url).startsWith(process.env.SUPABASE_URL)) { outbound.push(String(url)); return Promise.reject(new Error('outbound blocked in test')); }
   return realFetch(url, init);
 };
@@ -121,20 +128,46 @@ test('a facilitator cannot approve their own certificate', async () => {
   assert.equal((await C({ action: 'review', id: q.id, decision: 'approve' }, fac)).status, 403);
 });
 
-test('HFL-Pass hand-off is a dry run: digest matches the accreditation record, nothing sent', async () => {
+test('HFL-Pass preview sends nothing; digest matches the accreditation record', async () => {
   await C({ action: 'link', code: certA.code, target: 'hfl_pass', consent: true }, ana);
   const q = (await C({ action: 'queue' }, fac)).body.queue.find((x) => x.code === certA.code && x.target === 'hfl_pass');
   await C({ action: 'review', id: q.id, decision: 'approve' }, fac);
   const h = await C({ action: 'handoff' }, fac);
-  assert.equal(h.status, 200); assert.equal(h.body.dryRun, true); assert.equal(h.body.sent, false);
+  assert.equal(h.status, 200); assert.equal(h.body.preview, true); assert.equal(h.body.sent, false);
   const env = h.body.envelopes.find((e) => e.certificate.code === certA.code);
-  assert.ok(env); assert.equal(env.dryRun, true);
+  assert.ok(env);
+  assert.equal(env.holderEmailHash, createHash('sha256').update(`cl-${tag}-test-ana-holder@test.invalid`).digest('hex'));
+  assert.equal(JSON.stringify(env).includes('@test.invalid'), false, 'the email itself never travels');
   // Same canonical record and hash as tests/e2e/run-e2e.mjs S12.
   const record = { code: certA.code, course: `cl-${tag}-a.html`, title: certA.title, holder: certA.holder, pct: certA.pct, issuedAt: new Date(certA.issuedAt).toISOString(), issuer: certA.issuerDomain };
   const digest = createHash('sha256').update(JSON.stringify(record, Object.keys(record).sort())).digest('hex');
   assert.equal(env.digest, digest);
   assert.match(h.body.merkleRoot, /^[0-9a-f]{64}$/);
   assert.equal(outbound.length, 0, 'no call left this machine: ' + outbound.join(', '));
+});
+
+test('send_pass is off until HFL_PASS_URL and the secret are set', async () => {
+  assert.equal((await C({ action: 'send_pass' }, fac)).status, 503);
+  assert.equal((await C({ action: 'send_pass' }, ana)).status, 403);
+  assert.equal(passInbox.length, 0);
+});
+
+test('send_pass signs each credit, sends it once, and sends a withdrawal after take-back', async () => {
+  process.env.HFL_PASS_URL = PASS_URL; process.env.HFL_PASS_LINK_SECRET = PASS_SECRET;
+  try {
+    const r = await C({ action: 'send_pass' }, fac);
+    assert.equal(r.status, 200); assert.equal(r.body.sent >= 1, true); assert.deepEqual(r.body.failed, []);
+    const got = passInbox.find((e) => e.type === 'hfl.credential-link.v1' && e.certificate.code === certA.code);
+    assert.ok(got);
+    assert.equal((await C({ action: 'send_pass' }, fac)).body.sent, 0, 'not sent twice');
+    await C({ action: 'withdraw', code: certA.code, target: 'hfl_pass' }, ana);
+    const w = await C({ action: 'send_pass' }, fac);
+    assert.equal(w.body.withdrawn, 1);
+    assert.ok(passInbox.some((e) => e.type === 'hfl.credential-unlink.v1' && e.code === certA.code));
+    await C({ action: 'link', code: certA.code, target: 'hfl_pass', consent: true }, ana); // back for the later tests
+    const q = (await C({ action: 'queue' }, fac)).body.queue.find((x) => x.code === certA.code && x.target === 'hfl_pass');
+    await C({ action: 'review', id: q.id, decision: 'approve' }, fac);
+  } finally { delete process.env.HFL_PASS_URL; delete process.env.HFL_PASS_LINK_SECRET; }
 });
 
 test('mine shows every target; withdraw removes the public listing at once', async () => {

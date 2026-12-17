@@ -7,16 +7,17 @@
 //  - Every offer waits for a facilitator or admin to approve it ("every provider checked first"). Nothing is public before that.
 //  - The holder can withdraw at any time; a withdrawn link disappears from every public answer at once.
 //  - Each link carries a SHA-256 digest of the certificate record (the same canonical record the accreditation dry run uses).
-//    No blockchain transaction is made here and no signing key is used or stored. The HFL-Pass hand-off is a DRY RUN export:
-//    nothing is sent to any other site from this function.
+//    No blockchain transaction is made here and no blockchain signing key is used or stored.
+//  - HFL-Pass credits are sent only by a facilitator's 'send_pass', only when HFL_PASS_URL and HFL_PASS_LINK_SECRET are set,
+//    as HMAC-signed envelopes that carry a hash of the holder's email, not the email.
 import { ok, fail, text, readBody } from './_lib.mjs';
 import { whoIs, withSession } from './_session.mjs';
-import { createHash } from 'node:crypto';
+import { createHash, createHmac } from 'node:crypto';
 
 export const TARGETS = Object.freeze({
   marketplace: { label: 'Marketplace', public: true, about: 'Listed under Skills for hire on the HFL Marketplace' },
   workplace: { label: 'Workplace', public: true, about: 'In the Workplace talent pool that partners\u2019 requests are matched against' },
-  hfl_pass: { label: 'HFL-Pass', public: true, about: 'Counts as a credit on the holder\u2019s HFL-Pass membership record' },
+  hfl_pass: { label: 'HFL-Pass', public: true, about: 'Counts as a credit on the holder\u2019s HFL-Pass membership (the HFL-Pass account with the same email)' },
 });
 const CODE = /^HFL-[A-Z0-9]{4}-[A-Z0-9]{4}-[A-Z0-9]{4}$/;
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -58,13 +59,31 @@ const verifyUrl = (code) => `${SITE}/certificate.html?code=${encodeURIComponent(
 const pubLink = (l) => ({ target: l.target, label: TARGETS[l.target].label, status: l.status, headline: l.headline || '', note: l.review_note || '', linkedAt: l.created_at, reviewedAt: l.reviewed_at || null });
 
 // What a hand-off to the HFL-Pass platform would carry for one approved link. Built, never sent from here.
-export function passEnvelope(l, c) {
+// holderEmailHash: SHA-256 of the holder's lower-case email, so HFL-Pass can attach the credit to the member with that
+// email without the email itself travelling.
+export const emailHash = (email) => sha(String(email || '').trim().toLowerCase());
+export function passEnvelope(l, c, email) {
+  const r = certRecord(c);
   return {
-    type: 'hfl.credential-link.v1', site: 'hfl', target: 'hfl_pass', dryRun: true,
-    certificate: { code: c.code, course: c.course_key, title: c.title, holder: c.holder, pct: Number(c.pct), issuedAt: iso(c.issued_at), issuer: c.issuer_domain || 'houseforlearning.com', verify: verifyUrl(c.code) },
-    digest: l.digest, consentAt: l.consent_at, approvedAt: l.reviewed_at,
+    type: 'hfl.credential-link.v1', site: 'hfl', target: 'hfl_pass',
+    certificate: { ...r, verify: verifyUrl(c.code) },
+    digest: l.digest, holderEmailHash: emailHash(email), consentAt: l.consent_at, approvedAt: l.reviewed_at,
   };
 }
+// Signed POST to the HFL-Pass app (promoters-ism/ahfl-pass-app, POST /api/public/credential-link).
+// HMAC-SHA256 over "<unix seconds>.<body>" with HFL_PASS_LINK_SECRET, a shared secret the owner sets on both sides.
+export function signEnvelope(secret, body, ts = Math.floor(Date.now() / 1000)) {
+  return { ts: String(ts), sig: createHmac('sha256', secret).update(`${ts}.${body}`).digest('hex') };
+}
+async function sendToPass(base, secret, envelope) {
+  const body = JSON.stringify(envelope), { ts, sig } = signEnvelope(secret, body);
+  const r = await fetch(`${base}/api/public/credential-link`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-HFL-Timestamp': ts, 'X-HFL-Signature': sig }, body, signal: AbortSignal.timeout(10000) });
+  return r.status;
+}
+const passCfg = () => {
+  const base = String(process.env.HFL_PASS_URL || '').replace(/\/+$/, ''), secret = String(process.env.HFL_PASS_LINK_SECRET || '');
+  return base.startsWith('https://') && secret.length >= 32 ? { base, secret } : null;
+};
 
 export default async (req) => {
   const { body, error, spam } = await readBody(req);
@@ -147,7 +166,7 @@ export default async (req) => {
       return res(ok({ link: pubLink(l) }));
     }
 
-    if (!['queue', 'review', 'talent', 'handoff'].includes(action)) return res(fail(400, 'Bad request'));
+    if (!['queue', 'review', 'talent', 'handoff', 'send_pass'].includes(action)) return res(fail(400, 'Bad request'));
     if (!staff) return res(fail(403, 'For facilitators and admins only'));
 
     // Staff: links waiting for a check.
@@ -184,15 +203,35 @@ export default async (req) => {
       return res(ok({ talent: rows.map((l) => ({ code: l.certificate_code, holder: l.holder, title: l.title, pct: l.pct, headline: l.headline || '', since: l.reviewed_at, verify: verifyUrl(l.certificate_code) })) }));
     }
 
-    // Staff: DRY RUN of the HFL-Pass hand-off. Builds the envelopes and their Merkle root; sends nothing anywhere.
-    if (action === 'handoff') {
-      const rows = await rest(s, 'GET', 'lms_credential_links', 'target=eq.hfl_pass&status=eq.approved&order=reviewed_at.asc&limit=1000');
-      const envelopes = [];
+    // Staff: the HFL-Pass hand-off. 'handoff' is a preview (sends nothing). 'send_pass' sends approved credits not sent yet,
+    // and a withdrawal for links taken back after sending, only when HFL_PASS_URL and HFL_PASS_LINK_SECRET are set.
+    // Nothing is anchored to any blockchain and no signing key is used here.
+    if (action === 'handoff' || action === 'send_pass') {
+      const rows = await rest(s, 'GET', 'lms_credential_links', 'target=eq.hfl_pass&order=reviewed_at.asc&limit=1000');
+      const envelopes = [], unlinks = [];
       for (const l of rows) {
+        if (l.status === 'withdrawn' && l.pass_sent_at) { unlinks.push(l); continue; }
+        if (l.status !== 'approved' || (action === 'send_pass' && l.pass_sent_at)) continue;
         const c = (await rest(s, 'GET', 'lms_certificates', `code=eq.${eq(l.certificate_code)}`))[0];
-        if (c && certDigest(c) === l.digest) envelopes.push(passEnvelope(l, c));
+        const m = c && (await rest(s, 'GET', 'members', `id=eq.${eq(l.user_id)}&select=email`))[0];
+        if (c && m && m.email && certDigest(c) === l.digest) envelopes.push({ l, e: passEnvelope(l, c, m.email) });
       }
-      return res(ok({ dryRun: true, sent: false, note: 'Dry run. Nothing was sent to HFL-Pass and nothing was anchored to any blockchain.', count: envelopes.length, merkleRoot: merkleRoot(envelopes.map((e) => e.digest)), envelopes }));
+      const preview = { count: envelopes.length, withdrawals: unlinks.length, merkleRoot: merkleRoot(envelopes.map((x) => x.e.digest)), envelopes: envelopes.map((x) => x.e) };
+      if (action === 'handoff') return res(ok({ preview: true, sent: false, note: 'Preview. Nothing was sent to HFL-Pass and nothing was anchored to any blockchain.', ...preview }));
+      const cfg = passCfg();
+      if (!cfg) return res(fail(503, 'Sending to HFL-Pass is not switched on: HFL_PASS_URL and HFL_PASS_LINK_SECRET are not set'));
+      const result = { sent: 0, withdrawn: 0, failed: [] };
+      for (const { l, e } of envelopes) {
+        const st = await sendToPass(cfg.base, cfg.secret, e).catch(() => 0);
+        if (st === 202) { result.sent++; await rest(s, 'PATCH', 'lms_credential_links', `id=eq.${eq(l.id)}`, { pass_sent_at: new Date().toISOString() }, 'return=minimal'); }
+        else result.failed.push({ code: l.certificate_code, status: st });
+      }
+      for (const l of unlinks) {
+        const st = await sendToPass(cfg.base, cfg.secret, { type: 'hfl.credential-unlink.v1', site: 'hfl', code: l.certificate_code }).catch(() => 0);
+        if (st === 202) { result.withdrawn++; await rest(s, 'PATCH', 'lms_credential_links', `id=eq.${eq(l.id)}`, { pass_sent_at: null }, 'return=minimal'); }
+        else result.failed.push({ code: l.certificate_code, status: st });
+      }
+      return res(ok(result));
     }
     return res(fail(400, 'Bad request'));
   } catch {
