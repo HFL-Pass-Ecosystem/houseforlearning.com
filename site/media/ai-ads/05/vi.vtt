@@ -1,0 +1,150 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:09.300
+Chọn một câu hỏi chính trước khi xem trang tổng quan: phần mở nào mang lại nhiều yêu cầu demo hoàn chỉnh hơn với mức chi tiêu tương đương?
+
+2
+00:00:09.470 --> 00:00:11.940
+Phục vụ cả hai vết cắt trong điều kiện phù hợp.
+
+3
+00:00:12.110 --> 00:00:16.800
+Sử dụng cách phân chia ngẫu nhiên thích hợp nếu có và ghi lại mọi ràng buộc về nền tảng.
+
+4
+00:00:16.970 --> 00:00:21.880
+Chạy chúng cùng lúc với nhắm mục tiêu, vị trí và trang đích nhất quán.
+
+5
+00:00:22.050 --> 00:00:26.485
+Ghi lại thiết lập theo dõi và kiểm tra xem sự kiện yêu cầu demo có thực sự kích hoạt hay không.
+
+6
+00:00:26.655 --> 00:00:31.125
+Đặt trước khoảng thời gian quyết định thay vì tạm dừng thời điểm mục yêu thích di chuyển về phía trước.
+
+7
+00:00:31.295 --> 00:00:37.445
+Đây là những nguyên tắc cho một cuộc sàng lọc công bằng chứ không phải lời hứa hẹn rằng một mẫu nhỏ sẽ mang lại kết quả thuyết phục.
+
+8
+00:00:40.284 --> 00:00:43.379
+Sử dụng cùng một định nghĩa mẫu số ở mọi nơi.
+
+9
+00:00:43.549 --> 00:00:48.289
+Số lượt phát dài ba giây giúp chẩn đoán xem người xem có ở lại chứ không phải họ có mua hay không.
+
+10
+00:00:48.459 --> 00:00:53.914
+Nhấp qua liên kết đo lường mức độ quan tâm giữa các lần hiển thị, chứ không phải liệu ưu đãi có hoạt động sau khi nhấp chuột hay không.
+
+11
+00:00:54.084 --> 00:01:00.854
+Chi phí mỗi yêu cầu liên kết thử nghiệm với một hành động hữu ích, miễn là những yêu cầu đó là chính xác và được theo dõi nhất quán.
+
+12
+00:01:01.024 --> 00:01:06.119
+Nếu không có yêu cầu nào được ghi lại thì chi phí cho mỗi yêu cầu sẽ không được xác định, không phải bằng 0.
+
+13
+00:01:06.289 --> 00:01:10.049
+Kiểm tra trang đích và theo dõi trước khi bạn đổ lỗi cho lời đề nghị.
+
+14
+00:01:10.219 --> 00:01:20.444
+Nếu số lần hiển thị không đồng đều hoặc nền tảng sử dụng các định nghĩa phát khác nhau, hãy báo cáo giới hạn đó thay vì so sánh tỷ lệ phần trăm như thể tất cả số lần hiển thị đều giống hệt nhau.
+
+15
+00:01:23.265 --> 00:01:25.195
+Đây là tập dữ liệu tạo thành của chúng tôi.
+
+16
+00:01:25.365 --> 00:01:28.915
+Từ lượt xem trên thẻ này có nghĩa là số lần hiển thị có thể so sánh được.
+
+17
+00:01:29.085 --> 00:01:33.370
+Cả hai cánh tay đều nhận được một nghìn lần hiển thị và sử dụng 80 đơn vị chi phí.
+
+18
+00:01:33.540 --> 00:01:38.555
+Đã tạo ra 440 lượt giữ, 40 lần nhấp vào liên kết và 4 yêu cầu đã được xác minh.
+
+19
+00:01:38.725 --> 00:01:43.975
+B đã tạo ra 520 lượt giữ, 35 lần nhấp vào liên kết và 2 yêu cầu đã được xác minh.
+
+20
+00:01:44.145 --> 00:01:45.980
+Viết ba số liệu cho cả hai.
+
+21
+00:01:46.150 --> 00:01:48.705
+Phần mở đầu nào thu hút sự chú ý lâu hơn?
+
+22
+00:01:48.875 --> 00:01:52.315
+Cái nào hoạt động tốt hơn so với hành động của người mua đã chọn trước?
+
+23
+00:01:52.485 --> 00:01:55.260
+Sự khác biệt có đủ để tuyên bố người chiến thắng?
+
+24
+00:01:55.430 --> 00:01:59.230
+Sử dụng thời gian còn lại để viết câu trả lời cho cả ba câu hỏi.
+
+25
+00:02:02.100 --> 00:02:06.460
+Tỷ lệ giữ của A là 44 phần trăm và tỷ lệ nhấp qua của nó là 4 phần trăm.
+
+26
+00:02:06.630 --> 00:02:09.675
+Bốn yêu cầu của nó có giá 20 đơn vị mỗi yêu cầu.
+
+27
+00:02:09.845 --> 00:02:17.515
+Tỷ lệ giữ nguyên của B là 52 phần trăm, tỷ lệ nhấp qua của nó là 3,5% và hai yêu cầu của nó có giá 40 đơn vị mỗi yêu cầu.
+
+28
+00:02:17.685 --> 00:02:24.990
+Mô hình này rất thú vị: B xuất hiện tốt hơn trong việc giữ chân mọi người trong thời gian ngắn, trong khi A xuất hiện tốt hơn với hành động đã chọn trong mẫu này.
+
+29
+00:02:25.160 --> 00:02:29.445
+Nhưng chỉ với tổng cộng sáu yêu cầu, hãy coi kết quả đó là định hướng.
+
+30
+00:02:29.615 --> 00:02:36.805
+Kiểm tra chất lượng phân phối và chuyển đổi, đảm bảo các quy tắc kiểm tra nhất quán và thu thập thêm bằng chứng trong giới hạn được phê duyệt.
+
+31
+00:02:36.975 --> 00:02:41.025
+Nếu bạn không thể thu thập đủ bằng chứng, hãy báo cáo không có người chiến thắng chắc chắn.
+
+32
+00:02:43.863 --> 00:02:47.043
+Đừng sử dụng một con số duy nhất để giải thích mọi thứ.
+
+33
+00:02:47.213 --> 00:02:51.963
+Tỷ lệ giữ thấp cho thấy phần mở đầu yếu, khung hình đầu tiên chậm hoặc phân phối không khớp.
+
+34
+00:02:52.133 --> 00:02:56.603
+Nếu mọi người xem nhưng không bấm vào thì lời đề nghị hoặc bước tiếp theo có thể không rõ ràng.
+
+35
+00:02:56.773 --> 00:03:04.878
+Nếu mọi người nhấp vào nhưng không hoàn thành hành động hữu ích, hãy kiểm tra xem trang có tải hay không, ưu đãi có khớp với quảng cáo hay không và sự kiện có được đo lường đúng cách hay không.
+
+36
+00:03:05.048 --> 00:03:06.583
+Chẩn đoán đầu tiên.
+
+37
+00:03:06.753 --> 00:03:11.383
+Sau đó thay đổi một điều, viết ra lý do và lặp lại trong những điều kiện được kiểm soát.
+
