@@ -1,12 +1,14 @@
 // POST /api/vidyapeetha: HFL Vidyapeetha. Verified tutors (ID + police clearance + safety exam), random audits,
-// the fixed complaints protocol, credit transcript and verifiable badges. Database: supabase/vidyapeetha.sql.
+// the fixed complaints protocol, credit transcript and verifiable badges. Database: our own (_db.mjs); private files in the vault (_files.mjs).
 // Files (ID, police clearance, evidence) go straight from the browser to the private vault through short-lived signed links.
-// Needs SUPABASE_URL, SUPABASE_ANON_KEY, SUPABASE_SERVICE_KEY.
+// Sign-in needs SESSION_SECRET.
 import { createHash } from 'node:crypto';
 import { ok, fail, text, readBody } from './_lib.mjs';
+import { svc, rest } from './_db.mjs';
+import { uploadUrl, viewUrl, SAFE_PATH } from './_files.mjs';
 import { whoIs, withSession } from './_session.mjs';
 
-export const BUCKET = 'vp-vault';
+export { BUCKET } from './_files.mjs';
 export const TUTOR_SHARE = 0.7; // tutors keep 70%, AHFL keeps 30%
 export const months = { home: 3, other: 12 }; // police clearance renewal: quarterly for home visits, yearly for everyone else
 const PASS = 80;
@@ -28,32 +30,7 @@ export const EXAM = [
   { q: 'You see signs that a child may be in danger. What do you do?', o: ['Ignore it', 'Press the safety report on the app at once; the desk acts and informs police where the law requires', 'Post about it online'], a: 1 },
 ];
 
-const svc = () => {
-  const url = process.env.SUPABASE_URL, key = process.env.SUPABASE_SERVICE_KEY;
-  return url && key ? { url: url.replace(/\/$/, ''), key } : null;
-};
-export async function rest(s, method, table, query, body, prefer) {
-  const r = await fetch(`${s.url}/rest/v1/${table}${query ? '?' + query : ''}`, {
-    method,
-    headers: { apikey: s.key, Authorization: `Bearer ${s.key}`, 'Content-Type': 'application/json', ...(prefer ? { Prefer: prefer } : {}) },
-    body: body ? JSON.stringify(body) : undefined,
-  });
-  let data = null;
-  try { data = await r.json(); } catch { /* empty */ }
-  if (!r.ok) throw new Error(`db ${r.status}`);
-  return data;
-}
-async function storage(s, path, body) {
-  const r = await fetch(`${s.url}/storage/v1/${path}`, {
-    method: 'POST',
-    headers: { apikey: s.key, Authorization: `Bearer ${s.key}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify(body || {}),
-  });
-  let data = null;
-  try { data = await r.json(); } catch { /* empty */ }
-  if (!r.ok) throw new Error(`storage ${r.status}`);
-  return data;
-}
+export { rest };
 const eq = (v) => encodeURIComponent(v);
 const today = () => new Date().toISOString().slice(0, 10);
 const addMonths = (d, n) => { const x = new Date(d + 'T00:00:00Z'); x.setUTCMonth(x.getUTCMonth() + n); return x.toISOString().slice(0, 10); };
@@ -167,13 +144,12 @@ export default async (req) => {
       if (!kind || !ext) return res(fail(400, 'Please choose a PDF, JPG or PNG file'));
       if (kind !== 'evidence' && !(await mineT())) return res(fail(409, 'Save your details first'));
       const path = `${who.id}/${kind}-${Date.now()}.${ext}`;
-      const r = await storage(s, `object/upload/sign/${BUCKET}/${path}`, {});
-      return res(ok({ upload: `${s.url}/storage/v1${r.url}`, path }));
+      return res(ok({ upload: uploadUrl(path), path }));
     }
     if (action === 'file_done') { // the browser uploaded: record the file on the profile
       const kind = body.kind === 'id' ? 'id_path' : body.kind === 'pcc' ? 'pcc_path' : null;
       const path = text(body.path, 200);
-      if (!kind || !path.startsWith(who.id + '/')) return res(fail(400, 'Bad file'));
+      if (!kind || !path.startsWith(who.id + '/') || !SAFE_PATH.test(path)) return res(fail(400, 'Bad file'));
       const t = await mineT(); if (!t) return res(fail(409, 'Save your details first'));
       const patch = { [kind]: path, updated_at: new Date().toISOString() };
       if (t.status === 'verified' && kind === 'pcc_path') { patch.status = 'applied'; patch.status_note = 'New police clearance: the desk checks it.'; }
@@ -285,8 +261,7 @@ export default async (req) => {
       const id = text(body.tutor, 40), kind = body.kind === 'id' ? 'id_path' : 'pcc_path';
       const t = (await rest(s, 'GET', 'vp_tutors', `user_id=eq.${eq(id)}`))[0];
       if (!t || !t[kind]) return res(fail(404, 'No file'));
-      const r = await storage(s, `object/sign/${BUCKET}/${t[kind]}`, { expiresIn: 300 });
-      return res(ok({ url: `${s.url}/storage/v1${r.signedURL}` }));
+      return res(ok({ url: viewUrl(t[kind]) }));
     }
     if (action === 'desk_verify') {
       const id = text(body.tutor, 40);

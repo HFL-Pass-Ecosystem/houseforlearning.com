@@ -1,23 +1,9 @@
 // POST /api/assignments: authenticated assignment authoring, rubric review, learner submission and grading.
 // Uses the LMS service key server-side only. Learners can see only published assignments in courses they joined.
 import { ok, fail, text, readBody } from './_lib.mjs';
+import { svc, rest } from './_db.mjs';
 import { whoIs, withSession } from './_session.mjs';
 
-const svc = () => {
-  const url = process.env.SUPABASE_URL, key = process.env.SUPABASE_SERVICE_KEY;
-  return url && key ? { url: url.replace(/\/$/, ''), key } : null;
-};
-async function rest(s, method, table, query, body, prefer) {
-  const r = await fetch(s.url + '/rest/v1/' + table + (query ? '?' + query : ''), {
-    method,
-    headers: { apikey: s.key, Authorization: 'Bearer ' + s.key, 'Content-Type': 'application/json', ...(prefer ? { Prefer: prefer } : {}) },
-    body: body ? JSON.stringify(body) : undefined,
-  });
-  let data = null;
-  try { data = await r.json(); } catch { /* empty response */ }
-  if (!r.ok) throw new Error('db ' + r.status);
-  return data;
-}
 const eq = (v) => encodeURIComponent(v);
 const uuid = (v) => /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(String(v || ''));
 const httpsUrl = (v) => {

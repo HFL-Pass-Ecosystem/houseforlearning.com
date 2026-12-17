@@ -58,12 +58,7 @@ $("go").onclick=()=>{const sel={sector:st.s,subsector:st.sub,specialism:st.sp,ti
  const home="../member-home/index.html";
  const next=new URLSearchParams(location.search).get("next")||home;
  const done=()=>{location.href=next+(next.includes("?")?"&":"?")+"path="+encodeURIComponent(sel.id)};
- // Signed in on the HFL project: keep the choice with the account (no new table needed).
- const cfg=window.HFL_CONFIG||{};
- if(cfg.supabaseUrl&&cfg.supabaseAnonKey&&window.supabase){
-  const c=window.supabase.createClient(cfg.supabaseUrl,cfg.supabaseAnonKey,{auth:{persistSession:true}});
-  c.auth.getSession().then(r=>r.data&&r.data.session?c.auth.updateUser({data:{career_path:sel.id}}):null).catch(()=>null).then(done)}
- else done()};
+ done()};
 $("q").oninput=e=>{const q=e.target.value.trim().toLowerCase();if(q.length<2){render();return}
  const hits=[];sectors.forEach(s=>{if((s.name+" "+s.covers).toLowerCase().includes(q))hits.push(card(s.name,s.group.name,()=>pick(s.code)));
   s.subs.forEach(b=>b.specs.forEach(p=>{if((p.name+" "+b.name).toLowerCase().includes(q))hits.push(card(p.name,s.name+" › "+b.name,()=>{st={g:s.group.code,s:s.code,sub:b.code,sp:p.code,t:null};$("q").value="";render()}))}))});

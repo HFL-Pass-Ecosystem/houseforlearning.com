@@ -1,7 +1,6 @@
-# Netlify: the House for Learning (houseforlearning.com) site.
-# Frontend = the site/ folder (static pages). Middleware = netlify/functions (small server code at /api/...).
-# Backend = a Supabase Postgres database (see supabase/schema.sql). Secrets live in Netlify environment
-# variables, never in this repository. Free tiers of Netlify and Supabase cover this site.
+# House for Learning (houseforlearning.com). Pages = the site/ folder; small server code = netlify/functions at /api/...
+# Headers and redirects below are read by server.mjs on Render. Data lives in our own database file on the Render disk
+# (DATA_DIR); secrets are Render environment values, never in this repository.
 
 [build]
   publish = "site"

@@ -3,21 +3,13 @@
 //   POST {save:{...}}   -> saves one service; an optional key is encrypted before it is stored
 //   POST {remove:name}  -> removes a service
 //   POST {ask:"brief"}  -> sends the brief to every saved service that has a key and returns the replies
-// Needs Netlify settings: SUPABASE_URL, SUPABASE_ANON_KEY, SUPABASE_SERVICE_KEY, AI_KEYS_SECRET (any long random text).
-// Table: supabase/ai_services.sql. Keys never reach the browser and are never logged.
+// Needs the Render setting AI_KEYS_SECRET (any long random text). Table: ai_services_saved (own database, _db.mjs). Keys never reach the browser and are never logged.
 import { createCipheriv, createDecipheriv, createHash, randomBytes } from 'node:crypto';
 import { ok, fail, text, readBody } from './_lib.mjs';
 import { whoIs, withSession } from './_session.mjs';
+import { svc, restRaw as rest } from './_db.mjs';
 
-const db = () => {
-  const url = process.env.SUPABASE_URL, key = process.env.SUPABASE_SERVICE_KEY;
-  return url && key && process.env.AI_KEYS_SECRET ? { url: url.replace(/\/$/, ''), key } : null;
-};
-async function rest(c, path, opt = {}) {
-  const r = await fetch(`${c.url}/rest/v1/${path}`, { ...opt, headers: { apikey: c.key, Authorization: `Bearer ${c.key}`, 'Content-Type': 'application/json', ...(opt.headers || {}) } });
-  let data = null; try { data = await r.json(); } catch { /* empty */ }
-  return { ok: r.ok, data };
-}
+const db = () => (svc() && process.env.AI_KEYS_SECRET ? svc() : null);
 const k32 = () => createHash('sha256').update(process.env.AI_KEYS_SECRET).digest();
 const seal = (v) => { const iv = randomBytes(12), c = createCipheriv('aes-256-gcm', k32(), iv); const e = Buffer.concat([c.update(v, 'utf8'), c.final()]);
   return [iv, c.getAuthTag(), e].map((b) => b.toString('base64url')).join('.'); };

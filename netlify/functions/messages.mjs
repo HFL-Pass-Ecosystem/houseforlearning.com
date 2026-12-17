@@ -24,7 +24,7 @@ export default async (req) => {
   return ok({ ref: row.ref });
 };
 
-// When AHFL_PLATFORM_URL is set (Netlify environment), a consented message is also sent to the HFL-Pass platform,
+// When AHFL_PLATFORM_URL is set (Render environment), a consented message is also sent to the HFL-Pass platform,
 // where it opens a lead in the House for Learning CRM. Off by default; a failure never blocks the visitor.
 export function crmPayload(row, consent) {
   if (!consent || !row.name || !row.email) return null;

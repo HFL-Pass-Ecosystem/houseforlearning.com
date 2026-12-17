@@ -2,22 +2,12 @@
 // The first save is made when the person presses Continue on the consent step; the second (interests) updates nothing
 // old: it adds a new row, so every choice stays as a dated record. Signed-in members also get their email stored.
 import { ok, fail, ref, text, readBody, save } from './_lib.mjs';
+import { whoIs } from './_session.mjs';
 
 const VERSION = '2026-11-15-d1';
 const INTERESTS = ['workers', 'api', 'build', 'chat'];
 
-async function memberEmail(req) {
-  const url = process.env.SUPABASE_URL, key = process.env.SUPABASE_SERVICE_KEY || process.env.SUPABASE_ANON_KEY;
-  const m = (req.headers.get('cookie') || '').match(/(?:^|; )hfl_session=([^;]+)/);
-  if (!url || !key || !m) return null;
-  try {
-    const s = JSON.parse(Buffer.from(m[1], 'base64url').toString());
-    const r = await fetch(`${url.replace(/\/$/, '')}/auth/v1/user`, { headers: { apikey: key, Authorization: `Bearer ${s.a}` } });
-    if (r.status !== 200) return null;
-    const u = await r.json();
-    return u && u.email ? u.email : null;
-  } catch { return null; }
-}
+const memberEmail = async (req) => { const w = await whoIs(req); return w && w.email ? w.email : null; };
 
 export default async (req) => {
   const { body, error, spam } = await readBody(req);

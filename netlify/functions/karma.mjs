@@ -1,20 +1,12 @@
 // /api/karma: karma points for signed-in members (in the spirit of Karma Yoga: right action and effort, not results alone).
 //   GET  -> { member, points, level, recent[] }   (guests get { member: false })
 //   POST { action, ref } -> { awarded, points, label, levelUp }   The server decides the points from karma-rules.json,
-//   applies the daily limits, and gives each (member, action, ref) only once. Table: supabase/karma.sql.
+//   applies the daily limits, and gives each (member, action, ref) only once. Table: karma_events (own database, _db.mjs).
 import { ok, fail, text, readBody } from './_lib.mjs';
+import { svc as db, restRaw as rest } from './_db.mjs';
 import { whoIs, withSession } from './_session.mjs';
 import R from './karma-rules.json' with { type: 'json' };
 
-const db = () => {
-  const url = process.env.SUPABASE_URL, key = process.env.SUPABASE_SERVICE_KEY;
-  return url && key ? { url: url.replace(/\/$/, ''), key } : null;
-};
-async function rest(c, path, opt = {}) {
-  const r = await fetch(`${c.url}/rest/v1/${path}`, { ...opt, headers: { apikey: c.key, Authorization: `Bearer ${c.key}`, 'Content-Type': 'application/json', ...(opt.headers || {}) } });
-  let data = null; try { data = await r.json(); } catch { /* empty */ }
-  return { status: r.status, ok: r.ok, data };
-}
 const levelOf = (p) => { let l = R.levels[0]; for (const x of R.levels) if (p >= x[0]) l = x; return l[1]; };
 async function total(c, email) {
   const r = await rest(c, `karma_events?email=eq.${encodeURIComponent(email)}&select=points,action,label,created_at&order=created_at.desc&limit=1000`);

@@ -1,8 +1,9 @@
-// Runs every day by itself (Netlify scheduled function). HFL Vidyapeetha safety sweep:
+// Runs every day by itself (server.mjs runs it once a day). HFL Vidyapeetha safety sweep:
 // 1. A tutor whose police clearance has run out is set to 'renewal': hidden, no new bookings, payouts held.
 // 2. Reminders 60, 30 and 7 days before the clearance runs out.
 // 3. Random checks by our own assessors: home-visit tutors about once a month, others about once a quarter.
 import { rest, note, months } from './vidyapeetha.mjs';
+import { svc } from './_db.mjs';
 
 export const config = { schedule: '@daily' };
 
@@ -10,9 +11,8 @@ const today = () => new Date().toISOString().slice(0, 10);
 const plusDays = (n) => { const d = new Date(); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 
 export default async () => {
-  const url = process.env.SUPABASE_URL, key = process.env.SUPABASE_SERVICE_KEY;
-  if (!url || !key) return new Response('off');
-  const s = { url: url.replace(/\/$/, ''), key };
+  const s = svc();
+  if (!s) return new Response('off');
   const out = { expired: 0, reminded: 0, audits: 0 };
   try {
     const expired = await rest(s, 'PATCH', 'vp_tutors', `status=eq.verified&pcc_valid_until=lt.${today()}`, { status: 'renewal', status_note: 'Police clearance out of date. Upload a new one to teach again.', updated_at: new Date().toISOString() }, 'return=representation');

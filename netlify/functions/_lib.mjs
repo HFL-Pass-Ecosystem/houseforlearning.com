@@ -1,9 +1,10 @@
 // Shared helpers for the House for Learning functions (the "middleware").
-// They check what a visitor sent, save it in Supabase, and optionally email the team.
-// Settings come from Netlify environment variables:
-//   SUPABASE_URL, SUPABASE_SERVICE_KEY  (required to save anything)
-//   RESEND_API_KEY, NOTIFY_TO, NOTIFY_FROM  (optional: email the team about each new message)
-// If the database is not set up yet, the functions answer 503 and the pages fall back to email.
+// They check what a visitor sent, save it in our own database (_db.mjs, on the Render disk), and optionally email the team.
+// Settings come from the Render environment (names only):
+//   DATA_DIR  (folder on the persistent disk), HFL_DB (off switches the database off)
+//   RESEND_API_KEY, NOTIFY_TO, NOTIFY_FROM  (optional: email the team about each new message, and send sign-in emails)
+// If the database is switched off, the functions answer 503 and the pages fall back to email.
+import { insertRow, dbEnabled } from './_db.mjs';
 
 const json = (status, body) => new Response(JSON.stringify(body), {
   status,
@@ -46,14 +47,8 @@ export async function readBody(req) {
 }
 
 export async function save(table, row) {
-  const url = process.env.SUPABASE_URL, key = process.env.SUPABASE_SERVICE_KEY;
-  if (!url || !key) return { status: 503 };
-  const r = await fetch(`${url.replace(/\/$/, '')}/rest/v1/${table}`, {
-    method: 'POST',
-    headers: { apikey: key, Authorization: `Bearer ${key}`, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
-    body: JSON.stringify(row),
-  });
-  return { status: r.ok ? 200 : 502 };
+  if (!dbEnabled()) return { status: 503 };
+  return insertRow(table, row);
 }
 
 export async function notify(subject, lines) {
@@ -67,4 +62,20 @@ export async function notify(subject, lines) {
       body: JSON.stringify({ from, to: to.split(',').map((s) => s.trim()), subject, text: lines.join('\n') }),
     });
   } catch { /* the message is already saved; a failed email must not lose it */ }
+}
+
+// One email to one person (sign-in codes and links). Returns true when the mail service accepted it.
+export async function sendMail(to, subject, body) {
+  const key = process.env.RESEND_API_KEY;
+  if (!key || !to) return false;
+  const from = process.env.NOTIFY_FROM || 'House for Learning <onboarding@resend.dev>';
+  try {
+    const r = await fetch('https://api.resend.com/emails', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ from, to: [to], subject, text: body }),
+      signal: AbortSignal.timeout(10000),
+    });
+    return r.ok;
+  } catch { return false; }
 }

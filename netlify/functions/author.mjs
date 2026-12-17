@@ -1,25 +1,11 @@
 // POST /api/author: Author Studio. Authors build courses (modules, lessons, blocks, final check), send them for trainer review,
 // publish them, set a price and see their earnings. Learners open published courses through "play".
-// Course answers never leave the server. Payments are test-only. Needs SUPABASE_URL, SUPABASE_ANON_KEY, SUPABASE_SERVICE_KEY and supabase/lms.sql.
+// Course answers never leave the server. Payments are test-only. Kept in our own database (_db.mjs); sign-in needs SESSION_SECRET.
 import { ok, fail, text, readBody } from './_lib.mjs';
+import { svc, rest } from './_db.mjs';
 import { whoIs, withSession } from './_session.mjs';
 import { live } from './vidyapeetha.mjs';
 
-const svc = () => {
-  const url = process.env.SUPABASE_URL, key = process.env.SUPABASE_SERVICE_KEY;
-  return url && key ? { url: url.replace(/\/$/, ''), key } : null;
-};
-async function rest(s, method, table, query, body, prefer) {
-  const r = await fetch(`${s.url}/rest/v1/${table}${query ? '?' + query : ''}`, {
-    method,
-    headers: { apikey: s.key, Authorization: `Bearer ${s.key}`, 'Content-Type': 'application/json', ...(prefer ? { Prefer: prefer } : {}) },
-    body: body ? JSON.stringify(body) : undefined,
-  });
-  let data = null;
-  try { data = await r.json(); } catch { /* empty */ }
-  if (!r.ok) throw new Error(`db ${r.status}`);
-  return data;
-}
 const eq = (v) => encodeURIComponent(v);
 export const SHARE = 0.7; // HFL Vidyapeetha rule (approved 17 Nov 2026): tutors and authors keep 70%, the platform keeps 30%
 export const courseKey = (id) => 'author-' + String(id).replace(/-/g, '').slice(0, 20) + '.html';

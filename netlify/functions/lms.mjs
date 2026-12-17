@@ -1,7 +1,8 @@
 // POST /api/lms: the learning management core. Enrol, resume, progress, quizzes, grades, certificates,
-// notifications and the facilitator report. Everything is kept in Supabase (supabase/lms.sql), per signed-in member.
-// Test payments only: nothing here takes money. Needs SUPABASE_URL, SUPABASE_ANON_KEY, SUPABASE_SERVICE_KEY.
+// notifications and the facilitator report. Everything is kept in our own database (_db.mjs), per signed-in member.
+// Test payments only: nothing here takes money. Sign-in needs SESSION_SECRET.
 import { ok, fail, text, readBody } from './_lib.mjs';
+import { svc, rest } from './_db.mjs';
 import { whoIs, withSession } from './_session.mjs';
 import { SHARE } from './author.mjs';
 import { createHash, randomInt } from 'node:crypto';
@@ -11,21 +12,6 @@ const ISSUER = Object.freeze({ key: 'house-for-learning', name: 'House for Learn
 const PASS = 70;
 const COURSE = /^[a-z0-9][a-z0-9._-]{0,120}\.html$/i;
 
-const svc = () => {
-  const url = process.env.SUPABASE_URL, key = process.env.SUPABASE_SERVICE_KEY;
-  return url && key ? { url: url.replace(/\/$/, ''), key } : null;
-};
-async function rest(s, method, table, query, body, prefer) {
-  const r = await fetch(`${s.url}/rest/v1/${table}${query ? '?' + query : ''}`, {
-    method,
-    headers: { apikey: s.key, Authorization: `Bearer ${s.key}`, 'Content-Type': 'application/json', ...(prefer ? { Prefer: prefer } : {}) },
-    body: body ? JSON.stringify(body) : undefined,
-  });
-  let data = null;
-  try { data = await r.json(); } catch { /* empty */ }
-  if (!r.ok) throw new Error(`db ${r.status}`);
-  return data;
-}
 const eq = (v) => encodeURIComponent(v);
 const AUTHORED = /^author-[0-9a-f]{20}\.html$/;
 const unitCount = (course) => Array.isArray(course && course.modules) ? course.modules.reduce((n, module) => n + (Array.isArray(module && module.lessons) ? module.lessons.length : 0), 0) : 0;

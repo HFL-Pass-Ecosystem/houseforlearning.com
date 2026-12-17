@@ -101,6 +101,15 @@ const server = http.createServer(async (req, res) => {
     res.end('Something went wrong');
   }
 });
+// Our own database (a file on the persistent disk, DATA_DIR). Opened once at start so a wrong path shows in the log at once.
+try {
+  const db = await import(pathToFileURL(path.join(FUNCS, '_db.mjs')).href);
+  if (db.dbEnabled()) { await db.getDb(); console.log('database ready in', db.dataDir()); } else console.log('database switched off (HFL_DB=off)');
+  const closeDb = () => { try { db.closeDb(); } catch {} };
+  process.on('SIGTERM', () => { closeDb(); process.exit(0); });
+  process.on('SIGINT', () => { closeDb(); process.exit(0); });
+} catch (e) { console.error('database could not start:', e && e.message); }
+
 server.listen(PORT, () => console.log('House for Learning server on port', PORT));
 
 // the daily safety sweep (was a Netlify scheduled function): once a day, soon after 02:00 UTC

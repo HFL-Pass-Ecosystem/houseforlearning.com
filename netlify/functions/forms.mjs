@@ -1,6 +1,7 @@
 // POST /api/forms: the four working forms on the inside pages (talent intake, course feedback, workshop sheet, finance exercise).
 // Signed-in members only. Entries are kept in the messages table with a "Form:" topic, so no new table is needed.
 import { ok, fail, ref, text, readBody, save, notify } from './_lib.mjs';
+import { whoIs } from './_session.mjs';
 
 const KINDS = {
   talent: { label: 'Talent intake', fields: ['role', 'place_kind', 'batch', 'start', 'end', 'replacement', 'budget', 'cost_centre', 'places', 'skills', 'approver'], need: ['role', 'place_kind'] },
@@ -9,18 +10,7 @@ const KINDS = {
   finance: { label: 'Finance exercise', fields: ['exercise', 'answer', 'working'], need: ['exercise', 'answer'] },
 };
 
-async function member(req) {
-  const url = process.env.SUPABASE_URL, key = process.env.SUPABASE_SERVICE_KEY || process.env.SUPABASE_ANON_KEY;
-  const m = (req.headers.get('cookie') || '').match(/(?:^|; )hfl_session=([^;]+)/);
-  if (!url || !key || !m) return null;
-  try {
-    const s = JSON.parse(Buffer.from(m[1], 'base64url').toString());
-    const r = await fetch(`${url.replace(/\/$/, '')}/auth/v1/user`, { headers: { apikey: key, Authorization: `Bearer ${s.a}` } });
-    if (r.status !== 200) return null;
-    const u = await r.json();
-    return u && u.email ? u.email : null;
-  } catch { return null; }
-}
+const member = async (req) => { const w = await whoIs(req); return w && w.email ? w.email : null; };
 
 export default async (req) => {
   const { body, error, spam } = await readBody(req);

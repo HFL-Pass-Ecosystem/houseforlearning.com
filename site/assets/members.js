@@ -94,16 +94,17 @@
   var cb = document.getElementById('auth-callback');
   if (cb) {
     var h = new URLSearchParams(location.hash.replace(/^#/, ''));
-    var tok = h.get('access_token');
+    var link = h.get('link'), em = h.get('email');
     var wq = new URLSearchParams(location.search).get('w');
     history.replaceState(null, '', location.pathname);
-    if (!tok) { cb.textContent = 'This link did not work. Please go back and try again.'; }
-    else call({ action: 'session', access_token: tok, refresh_token: h.get('refresh_token') || '' }).then(function (d) {
-      if (!d.ok) { cb.textContent = d.error || 'Please try again.'; return; }
-      var w = wq;
+    if (!link || !em) { cb.textContent = 'This link did not work. Please go back and try again.'; }
+    else {
       var go = function () { location.replace(takeNext()); };
-      if (w) call({ action: 'handoff', wait: w, access_token: tok, refresh_token: h.get('refresh_token') || '' }).then(go, go); else go();
-    });
+      call(wq ? { action: 'handoff', wait: wq, email: em, link: link } : { action: 'verify', email: em, link: link }).then(function (d) {
+        if (!d.ok) { cb.textContent = d.error || 'Please try again.'; return; }
+        go();
+      });
+    }
   }
   var box = document.getElementById('my-page');
   if (box) {
