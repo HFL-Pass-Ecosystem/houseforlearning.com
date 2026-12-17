@@ -1,0 +1,7 @@
+{
+  "name": "hfl-e2e",
+  "private": true,
+  "type": "module",
+  "description": "TEST ONLY end-to-end run of every course through the learning core, on a local database",
+  "dependencies": { "pg": "^8.13.0" }
+}

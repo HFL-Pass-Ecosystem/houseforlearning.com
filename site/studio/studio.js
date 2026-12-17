@@ -1,5 +1,5 @@
 (function(){
-var items=[["index.html","Studio"],["image.html","Image"],["pdf.html","PDF"],["documents.html","Documents"],["diagrams.html","Diagrams"],["media.html","Media"],["engines.html","Engines"]];
+var items=[["index.html","Studio"],["image.html",'<span translate="no">Chitra</span> (Pictures)'],["pdf.html",'<span translate="no">Patra</span> (PDF pages)'],["documents.html",'<span translate="no">Lekha</span> (Slides and documents)'],["diagrams.html",'<span translate="no">Aalekha</span> (Diagrams)'],["media.html",'<span translate="no">Sampadana</span> (Video and audio editing)'],["design.html",'<span translate="no">Shilpa</span> (Draw, design and building plans)'],["recorder.html",'<span translate="no">Drishya</span> (Screen recorder)'],["engines.html","Engines"]];
 var cur=location.pathname.split("/").pop()||"index.html";
 var h=document.createElement("header");h.className="top";
 h.innerHTML='<a class="brand" href="index.html">House for Learning Studio</a>'+items.slice(1).map(function(i){return '<a class="m'+(i[0]==cur?' on':'')+'" href="'+i[0]+'">'+i[1]+'</a>'}).join("");

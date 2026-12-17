@@ -30,11 +30,14 @@ function clean(input) {
   const rubric = (Array.isArray(input.rubric) ? input.rubric : []).slice(0, 8).map((r, i) => {
     const id = text(r && r.id, 40);
     const max = Number(r && r.max_points);
+    const rawMinimum = r && r.minimum_points;
+    const minimum = rawMinimum == null || rawMinimum === '' ? 0 : Number(rawMinimum);
     return {
       id: /^[a-z0-9_-]{1,40}$/i.test(id) ? id : 'criterion-' + (i + 1),
       label: text(r && r.label, 120),
       guidance: text(r && r.guidance, 500),
       max_points: Number.isFinite(max) ? Math.round(Math.min(Math.max(max, 1), 100) * 100) / 100 : 0,
+      minimum_points: Number.isFinite(minimum) ? Math.round(minimum * 100) / 100 : -1,
     };
   }).filter((r) => r.label && r.max_points > 0);
   return {
@@ -113,6 +116,7 @@ export default async (req) => {
       if (!a.outcomes.length) return fail(400, 'Add at least one observable learning outcome');
       if (a.rubric.length < 2) return fail(400, 'Add at least two marking criteria');
       if (new Set(a.rubric.map((r) => r.id)).size !== a.rubric.length) return fail(400, 'Each rubric criterion needs a unique ID');
+      if (a.rubric.some((r) => !Number.isFinite(r.minimum_points) || r.minimum_points < 0 || r.minimum_points > r.max_points)) return fail(400, 'Set each criterion minimum from 0 to its maximum points');
       if (action === 'create') {
         const created = (await rest(s, 'POST', 'lms_assignments', '', { course_id: course.id, created_by: who.id, ...a }, 'return=representation'))[0];
         return res(ok({ assignment: brief(created) }));
@@ -189,17 +193,23 @@ export default async (req) => {
         if (matches.length !== 1) return fail(400, 'Each criterion must be scored once');
         const points = Number(matches[0].points);
         if (!Number.isFinite(points) || points < 0 || points > Number(criterion.max_points)) return fail(400, 'A score is outside its allowed range');
-        values.push({ id: criterion.id, label: criterion.label, points: Math.round(points * 100) / 100, max_points: Number(criterion.max_points) });
+        const minimum = Number.isFinite(Number(criterion.minimum_points)) ? Math.max(0, Number(criterion.minimum_points)) : 0;
+        values.push({ id: criterion.id, label: criterion.label, points: Math.round(points * 100) / 100, max_points: Number(criterion.max_points), minimum_points: minimum });
       }
       const score = Math.round(values.reduce((n, x) => n + x.points, 0) * 100) / 100;
       const max = Math.round(values.reduce((n, x) => n + x.max_points, 0) * 100) / 100;
-      const passed = max > 0 && Math.round(100 * score / max) >= Number(old.pass_percent || 70);
+      const totalPassed = max > 0 && Math.round(100 * score / max) >= Number(old.pass_percent || 70);
+      const unmetCriteria = values.filter((x) => x.points < x.minimum_points).map((x) => x.label);
+      const criteriaPassed = unmetCriteria.length === 0;
+      const passed = totalPassed && criteriaPassed;
       const changed = (await rest(s, 'PATCH', 'lms_assignment_submissions', 'id=eq.' + eq(submission.id), {
         rubric_scores: values, feedback: text(body.feedback, 4000), score, max_points: max, status: 'graded', grader_id: who.id, graded_at: new Date().toISOString(),
       }, 'return=representation'))[0];
-      const thresholdNote = old.certificate_required ? (passed ? ' This meets the assignment threshold for the course certificate.' : ' The course certificate requires ' + Number(old.pass_percent || 70) + '% on this assignment.') : '';
+      const totalNote = totalPassed ? '' : ' The course certificate requires ' + Number(old.pass_percent || 70) + '% overall on this assignment.';
+      const criteriaNote = unmetCriteria.length ? ' Minimum rubric points not met for: ' + unmetCriteria.join(', ') + '.' : '';
+      const thresholdNote = old.certificate_required ? (passed ? ' This meets the total-score and criterion requirements for the course certificate.' : totalNote + criteriaNote) : criteriaNote;
       await rest(s, 'POST', 'lms_notifications', '', { user_id: submission.user_id, kind: 'assignment-grade', body: old.title + ' was marked: ' + score + ' / ' + max + ' points.' + thresholdNote }, 'return=minimal').catch(() => {});
-      return res(ok({ graded: { id: changed.id, score: changed.score, max_points: changed.max_points, pass_percent: Number(old.pass_percent || 70), passed, certificate_required: !!old.certificate_required, status: changed.status, graded_at: changed.graded_at } }));
+      return res(ok({ graded: { id: changed.id, score: changed.score, max_points: changed.max_points, pass_percent: Number(old.pass_percent || 70), passed, criteria_passed: criteriaPassed, unmet_criteria: unmetCriteria, certificate_required: !!old.certificate_required, status: changed.status, graded_at: changed.graded_at } }));
     }
 
     return res(fail(400, 'Bad request'));

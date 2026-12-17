@@ -549,6 +549,26 @@
   });
 })();
 
+/* How we work in the main menu: IMS and ISO stand on their own, the rest sits in the Help group (owner, 14 Dec 2026). Added before the groups are wired. */
+(function () {
+  var list = document.querySelector('.site-nav .nav-groups');
+  if (!list || list.querySelector('a[href*="how-we-work"]')) return;
+  function add(to, href, text) { var li = document.createElement('li'), a = document.createElement('a'); a.href = '/how-we-work.html' + href; a.textContent = text; li.appendChild(a); to.appendChild(li); }
+  var subs = list.querySelectorAll('.sub'), help = subs[subs.length - 1];
+  if (help) { add(help, '', 'See our process'); add(help, '#cap', 'Our capability'); add(help, '#ethic', 'Ethics and ability'); }
+  add(list, '#ims', 'IMS'); add(list, '#iso', 'ISO');
+})();
+
+/* Course space sits first in Learn. The partner path sits next to Partner with us (owner, 14 Dec 2026). Added before the groups are wired. */
+(function () {
+  var list = document.querySelector('.site-nav .nav-groups');
+  if (!list || list.querySelector('a[href*="course-space"]')) return;
+  function item(href, text) { var li = document.createElement('li'), a = document.createElement('a'); a.href = href; a.textContent = text; li.appendChild(a); return li; }
+  var learn = list.querySelector('.sub'), partner = list.querySelector('a[href$="partner.html"], a[href$="/partner"]');
+  if (learn) learn.insertBefore(item('/course-space.html', 'Course space'), learn.firstChild);
+  if (partner) partner.parentNode.parentNode.insertBefore(item('/partner-path.html', 'Partner path'), partner.parentNode.nextSibling);
+})();
+
 /* Dropdown menu groups: open on tap or click, close on Escape, outside click or when another group opens. */
 (function () {
   var groups = [].slice.call(document.querySelectorAll('.nav-groups .has-sub'));
@@ -625,4 +645,51 @@
   const row = document.createElement('p');
   row.append(link);
   heading.after(row);
+})();
+
+/* Course store and the members' course room, in every page footer. */
+(function () {
+  function add() {
+    var list = document.querySelector('.site-foot .foot-col ul');
+    if (!list || list.querySelector('[data-course-room]')) return;
+    [['Course store', '/course-store'], ["Members' course room (sign in)", 'https://growthseekers.sharepoint.com/sites/GlobalImmersionProgramsforIncubationofUniversityStudents/SitePages/Explore-courses.aspx']].forEach(function (x) {
+      var li = document.createElement('li'), a = document.createElement('a');
+      a.href = x[1]; a.textContent = x[0]; a.setAttribute('data-course-room', ''); a.rel = 'noopener'; li.appendChild(a); list.appendChild(li);
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', add); else add();
+})();
+
+/* Long lists of course links are shown as a matrix of picture cards (15 Dec 2026). */
+(function () {
+  'use strict';
+  var here = document.currentScript && document.currentScript.src;
+  function run() {
+    var lists = [].filter.call(document.querySelectorAll('main ul, main ol'), function (l) {
+      if (l.closest('nav,header,footer') || l.classList.contains('o-mini') || (l.classList.contains('cl') && /courses(\.html)?$/.test(location.pathname))) return false;
+      var li = l.children;
+      return li.length >= 12 && [].every.call(li, function (x) { var a = x.querySelectorAll('a'); return a.length === 1 && x.firstElementChild === a[0] && /\.html(#|$)|^\/?[a-z0-9-]+$/.test(a[0].getAttribute('href') || ''); });
+    });
+    if (!lists.length || !here) return;
+    var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = here.replace(/site\.js.*$/, 'browse.css'); document.head.appendChild(css);
+    var rules = [[/\bAI\b|artificial|data|analytics|robot|blockchain|chatbot|IoT/i, 'ai'], [/software|\bapps?\b|application|web|cyber|cloud|digital|internet|online platform|comput|game|sensor|satellite|DDoS/i, 'software'],
+      [/farm|food|agri|water|kitchen|fish|dairy|garden/i, 'farming'], [/energy|solar|wind|biofuel|hydro|environment|waste|green|electric|recycl|climate|mobility|car /i, 'energy'],
+      [/health|care|well|fitness|yoga|beauty|medic|therap|nurs|DNA|PPE|cryo|stem cell|clinic|pharma|skin|senior/i, 'health'], [/financ|bank|invest|insur|account|tax|money|crypto|lend|loan|payment|wallet|fund/i, 'money'],
+      [/travel|tour|hotel|hospitality|event|restaurant|breakfast|space|rental|home sharing/i, 'travel'], [/teach|tutor|learn|education|school|coach/i, 'teaching'],
+      [/law|legal|safety|security|public|govern/i, 'law'], [/art|design|photo|media|fashion|apparel|craft|music|film|content|podcast|video|stream|writing|blog|interior/i, 'art'],
+      [/engineer|manufact|3d|print|construct|build|machin|drone|equipment|metal|packag/i, 'making']];
+    var assets = here.replace(/site\.js.*$/, 'covers/hfl-cover-');
+    lists.forEach(function (l) {
+      var grid = document.createElement('div'); grid.className = 'br-grid';
+      [].forEach.call(l.children, function (li) {
+        var a = li.querySelector('a'), card = document.createElement('article'), link = document.createElement('a'), img = document.createElement('img'), h = document.createElement('h3'), name = 'business';
+        for (var k = 0; k < rules.length; k++) if (rules[k][0].test(a.textContent)) { name = rules[k][1]; break; }
+        card.className = 'br-card'; link.href = a.getAttribute('href'); img.src = assets + name + '.jpg'; img.alt = ''; img.loading = 'lazy'; h.textContent = a.textContent;
+        link.appendChild(img); link.appendChild(h); card.appendChild(link); grid.appendChild(card);
+      });
+      var wrap = l.closest('.wrap'); if (wrap) wrap.classList.add('mx-wide');
+      l.replaceWith(grid);
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })();
