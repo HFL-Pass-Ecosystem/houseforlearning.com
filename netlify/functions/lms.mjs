@@ -86,7 +86,7 @@ export function merkleRoot(hashes) {
   return l[0].toString('hex');
 }
 async function accredit(s, c, uid) {
-  const key = process.env.ACCREDIT_PRIVATE_KEY; if (!key) return;
+  const key = (process.env.ACCREDIT_PRIVATE_KEY || '').replace(/\\n/g, '\n'); if (!key) return;
   const last = (await rest(s, 'GET', 'lms_accreditations', 'select=entry_hash&order=seq.desc&limit=1').catch(() => []))[0];
   const rec = accreditationRecord(c, last ? last.entry_hash : '0'.repeat(64), key);
   await rest(s, 'POST', 'lms_accreditations', '', { code: c.code, ...rec }, 'return=minimal').catch(() => {});
