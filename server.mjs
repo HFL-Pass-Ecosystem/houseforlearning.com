@@ -115,3 +115,16 @@ setInterval(async () => {
     console.log('daily sweep done', day);
   } catch (e) { console.error('daily sweep failed:', e && e.message); }
 }, 10 * 60 * 1000);
+
+// Pramana Chain: seal new certificates into a block once a day, soon after 03:00 UTC (needs CHAIN_SEAL_TOKEN and the validator keys).
+let lastSeal = '';
+setInterval(async () => {
+  const now = new Date(), day = now.toISOString().slice(0, 10);
+  if (now.getUTCHours() !== 3 || lastSeal === day || !process.env.CHAIN_SEAL_TOKEN) return;
+  lastSeal = day;
+  try {
+    const mod = await import(pathToFileURL(path.join(FUNCS, 'chain.mjs')).href);
+    const r = await mod.default(new Request('http://localhost/', { method: 'POST', body: JSON.stringify({ action: 'seal', token: process.env.CHAIN_SEAL_TOKEN }) }));
+    console.log('chain seal', day, await r.text());
+  } catch (e) { console.error('chain seal failed:', e && e.message); }
+}, 10 * 60 * 1000);

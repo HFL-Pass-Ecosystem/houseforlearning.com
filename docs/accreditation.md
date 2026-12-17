@@ -9,4 +9,4 @@ No Bitcoin, no Ethereum, no borrowed platform. Everything is ours and open to ch
 Tested: tests/chain.test.mjs (tamper, broken link, too few signatures, unknown validator, Merkle proof) and a mock end-to-end seal and verify run.
 Owner setup: create 3 validator key pairs, set CHAIN_VALIDATOR_PRIVATE, CHAIN_VALIDATOR_PUBLIC, CHAIN_THRESHOLD, CHAIN_SEAL_TOKEN, ACCREDIT_PRIVATE_KEY and ACCREDIT_PUBLIC_KEY; run supabase/accreditation.sql.
 Open item for owner approval: while all validators run on our one host, the chain is tamper-evident but not yet independent. Real independence needs validator nodes run by other trusted parties (for example partner universities). Not stated as final.
-Still to build: public verify page on the site, scheduled sealing, validator node packaging.
+Built: public page site/pramana.html (checks in the browser), daily sealing at 03:00 UTC in server.mjs. Still to build: validator node packaging, link from the certificate page.
