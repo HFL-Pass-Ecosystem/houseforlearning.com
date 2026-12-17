@@ -99,6 +99,21 @@
    "grantable_by": [],
    "human_only": true,
    "seeded_by": "owner only, in grants.json with an Approved LX Approvals row"
+  },
+  "hfl_pass_member": {
+   "label": "HFL-Pass member",
+   "can": [
+    "browse",
+    "enrol",
+    "member_area",
+    "marketplace_profile",
+    "workplace_desk"
+   ],
+   "grantable_by": [
+    "admin",
+    "superuser"
+   ],
+   "human_only": true
   }
  }
 }
