@@ -1,0 +1,102 @@
+{
+ "_note": "Level names are a swappable label only. Every record, feed and rule keys on the level number L1..L7, never on a name. Change 'active' to switch the names shown on the pages; nothing else changes. The owner has not yet picked between these three sets (decision open since 14 Dec 2026).",
+ "active": "sopana",
+ "sets": {
+  "sopana": {
+   "about": "Career pathways ladder already used on the sites (Sopana names, Marga role steps)",
+   "L1": [
+    "Learner",
+    "Trainee"
+   ],
+   "L2": [
+    "Explorer",
+    "Associate"
+   ],
+   "L3": [
+    "Practitioner",
+    "Specialist"
+   ],
+   "L4": [
+    "Professional",
+    "Lead"
+   ],
+   "L5": [
+    "Specialist",
+    "Manager"
+   ],
+   "L6": [
+    "Leader",
+    "Head"
+   ],
+   "L7": [
+    "Guru",
+    "Director"
+   ]
+  },
+  "mandate_2026_12_14": {
+   "about": "Learning-to-career progression in the 14 Dec 2026 programme mandate",
+   "L1": [
+    "Learner",
+    ""
+   ],
+   "L2": [
+    "Practitioner",
+    ""
+   ],
+   "L3": [
+    "Earner",
+    ""
+   ],
+   "L4": [
+    "Trainer",
+    ""
+   ],
+   "L5": [
+    "Author",
+    ""
+   ],
+   "L6": [
+    "Mentor",
+    ""
+   ],
+   "L7": [
+    "Team Leader",
+    ""
+   ]
+  },
+  "gemini_2026_12_14": {
+   "about": "Sanskrit names proposed in the Gemini reply (14 Dec 2026); L1 Avabodha also used by the 13 Dec groundwork",
+   "L1": [
+    "Avabodha",
+    ""
+   ],
+   "L2": [
+    "Viveka",
+    ""
+   ],
+   "L3": [
+    "Abhyasa",
+    ""
+   ],
+   "L4": [
+    "Prayoga",
+    ""
+   ],
+   "L5": [
+    "Kausala",
+    ""
+   ],
+   "L6": [
+    "Nayakatva",
+    ""
+   ],
+   "L7": [
+    "Paramya",
+    ""
+   ]
+  }
+ },
+ "source_labels": {
+  "L1": "Avabodha (name used in the 13 Dec 2026 groundwork drafts)"
+ }
+}
