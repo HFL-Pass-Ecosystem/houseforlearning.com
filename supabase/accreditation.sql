@@ -30,3 +30,6 @@ create table if not exists public.chain_blocks (
 );
 alter table public.chain_blocks enable row level security;
 create policy chain_blocks_public_read on public.chain_blocks for select using (true);
+
+-- Sakshi (own exam integrity check): flags kept with each final-check attempt for facilitator review.
+alter table public.lms_attempts add column if not exists integrity jsonb;

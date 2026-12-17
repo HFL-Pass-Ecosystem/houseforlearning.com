@@ -4,6 +4,7 @@
 import { ok, fail, text, readBody } from './_lib.mjs';
 import { whoIs, withSession } from './_session.mjs';
 import { SHARE } from './author.mjs';
+import { integrityFlags } from './_sakshi.mjs';
 import { createHash, createPrivateKey, createPublicKey, sign as edSign, verify as edVerify, randomInt } from 'node:crypto';
 
 const ISSUER = Object.freeze({ key: 'house-for-learning', name: 'House for Learning', domain: 'houseforlearning.com' });
@@ -219,7 +220,7 @@ export default async (req) => {
       const given = Array.isArray(body.answers) ? body.answers.slice(0, key.length) : [];
       const right = key.split('').map((k, i) => Number(given[i]) === Number(k));
       const score = right.filter(Boolean).length, max = key.length, pct = Math.round(100 * score / max), passed = pct >= PASS;
-      await rest(s, 'POST', 'lms_attempts', '', { user_id: who.id, course_key: course, assessment_version: bank.version, score, max, pct, passed, answers: given.map((n) => Number(n) || 0) }, 'return=minimal');
+      await rest(s, 'POST', 'lms_attempts', '', { user_id: who.id, course_key: course, assessment_version: bank.version, score, max, pct, passed, answers: given.map((n) => Number(n) || 0), integrity: integrityFlags(body.integrity, key.length) }, 'return=minimal').catch(async () => rest(s, 'POST', 'lms_attempts', '', { user_id: who.id, course_key: course, assessment_version: bank.version, score, max, pct, passed, answers: given.map((n) => Number(n) || 0) }, 'return=minimal'));
       await note(s, who.id, 'grade', `${e.title}: you scored ${pct}% on the final check. ${passed ? 'Passed.' : `You need ${PASS}% to pass. You can try again.`}`);
       return res(ok({ score, max, pct, passed, pass: PASS, right }));
     }
