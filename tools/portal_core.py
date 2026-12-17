@@ -42,7 +42,8 @@ def check_code(code):
     return code
 
 
-MACHINE = {'IdempotencyKey', 'ContentVersion', 'PayloadHash', 'EnvelopeId', 'ApprovalId', 'RequestedAtUtc', 'DecidedAtUtc', 'CreatedAtUtc'}
+MACHINE = {'IdempotencyKey', 'ContentVersion', 'PayloadHash', 'EnvelopeId', 'ApprovalId', 'RequestedAtUtc', 'DecidedAtUtc', 'CreatedAtUtc',
+           'EnrolmentId', 'CertificateId'}  # hex ids can look like phone numbers
 
 
 def check_no_pii(row):
