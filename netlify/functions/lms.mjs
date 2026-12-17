@@ -78,7 +78,8 @@ export default async (req) => {
   if (action === 'practice') {
     if (!s) return fail(503, 'Practice checks are not switched on yet');
     const course = text(body.course, 130);
-    const bank = COURSE.test(course) ? await keyOf(s, course) : null;
+    let bank = null;
+    try { bank = COURSE.test(course) ? await keyOf(s, course) : null; } catch { return fail(503, 'Practice checks are not available right now'); }
     const key = bank && bank.answerKey;
     if (!key) return fail(404, 'This course has no configured final check yet');
     const given = Array.isArray(body.answers) ? body.answers.slice(0, key.length) : [];
