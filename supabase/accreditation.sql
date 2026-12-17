@@ -22,3 +22,11 @@ create table if not exists public.lms_accreditation_roots (
   ots_proof text, created_at timestamptz not null default now()   -- ots_proof = OpenTimestamps proof (Bitcoin anchor)
 );
 alter table public.lms_accreditation_roots enable row level security;
+
+-- Pramana Chain (own ledger): blocks linked by hash, signed by several validators.
+create table if not exists public.chain_blocks (
+  height bigint primary key, prev text not null, hash text not null unique, time timestamptz not null,
+  count int not null, merkle text not null, codes jsonb not null, signatures jsonb not null
+);
+alter table public.chain_blocks enable row level security;
+create policy chain_blocks_public_read on public.chain_blocks for select using (true);
