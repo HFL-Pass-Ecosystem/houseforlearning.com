@@ -193,7 +193,73 @@
       box.appendChild(card);
       box.appendChild(say('This code is genuine: it is on our record.'));
       var pr = el('button', 'btn', 'Print or save this page'); pr.type = 'button'; pr.addEventListener('click', function () { window.print(); }); box.appendChild(pr);
+      certLinks(c.code);
     }).catch(function () { box.appendChild(say('Could not check this code right now.', true)); });
+  }
+
+  /* ---------- certificate links: Marketplace, Workplace, HFL-Pass (our own; every link is checked by a facilitator first) ---------- */
+  function L(body) {
+    return fetch('/api/credential-links', { method: 'POST', headers: { 'Content-Type': 'application/json' }, credentials: 'same-origin', body: JSON.stringify(body) })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { d.status = r.status; return d; }); });
+  }
+  var STATUS = { pending_review: 'waiting for a facilitator to check', approved: 'shown', declined: 'not approved', withdrawn: 'withdrawn' };
+  function certLinks(code) {
+    var wrap = el('section', 'cert-links'); wrap.setAttribute('aria-labelledby', 'cl-h'); var h = el('h3', '', 'Where this certificate is used'); h.id = 'cl-h'; wrap.appendChild(h); box.appendChild(wrap);
+    var pubBox = el('div'); wrap.appendChild(pubBox);
+    L({ action: 'links', code: code }).then(function (x) {
+      if (x.status !== 200) return;
+      if (!x.links.length) { pubBox.appendChild(el('p', 'note', 'Not linked to the Marketplace, the Workplace or HFL-Pass yet.')); return; }
+      var ul = el('ul'); x.links.forEach(function (l) { ul.appendChild(el('li', '', l.label + ': ' + l.about + (l.headline ? ' (' + l.headline + ')' : '') + '.')); }); pubBox.appendChild(ul);
+    }).catch(function () {});
+    if (!A.signedIn() || A.mode !== 'server') return;
+    L({ action: 'mine' }).then(function (x) {
+      if (x.status !== 200) return;
+      var mine = (x.certificates || []).filter(function (c) { return c.code === code; })[0]; if (!mine) return;
+      var f = el('div', 'acc-card'); wrap.appendChild(f);
+      f.appendChild(el('p', '', 'This is your certificate. You can offer it to any of these. A facilitator checks each one before it shows, and you can take it back at any time.'));
+      var hl = el('input'); hl.maxLength = 160; hl.placeholder = 'One line about you (optional), for example: available for weekend jobs'; hl.setAttribute('aria-label', 'One line about you'); f.appendChild(hl);
+      var cl = el('label'), cb = el('input'); cb.type = 'checkbox'; cl.appendChild(cb); cl.appendChild(document.createTextNode(' I agree that my name, this course, my score and the line above may be shown there.')); f.appendChild(cl);
+      var msg = el('div'); var rows = el('div'); f.appendChild(rows); f.appendChild(msg);
+      function draw(list) {
+        rows.textContent = '';
+        x.targets.forEach(function (t) {
+          var cur = list.filter(function (l) { return l.target === t.target; })[0], r = el('p');
+          r.appendChild(el('strong', '', t.label + ': ')); r.appendChild(document.createTextNode(t.about + '. ' + (cur ? 'Now: ' + STATUS[cur.status] + (cur.note ? ' (' + cur.note + ')' : '') + '. ' : '')));
+          var live = cur && (cur.status === 'pending_review' || cur.status === 'approved');
+          var b = el('button', live ? 'btn btn-ghost' : 'btn', live ? 'Take it back' : 'Offer it here'); b.type = 'button';
+          b.addEventListener('click', function () {
+            msg.textContent = '';
+            if (!live && !cb.checked) { msg.appendChild(say('Please tick the box to agree first.', true)); return; }
+            L(live ? { action: 'withdraw', code: code, target: t.target } : { action: 'link', code: code, target: t.target, consent: true, headline: hl.value }).then(function (y) {
+              if (y.status !== 200) { msg.appendChild(say(y.error || 'Please try again in a moment.', true)); return; }
+              list = list.filter(function (l) { return l.target !== t.target; }).concat([y.link]); draw(list);
+              msg.appendChild(say(live ? 'Taken back. It no longer shows there.' : 'Sent for a check. It shows there once a facilitator approves it.'));
+            });
+          });
+          r.appendChild(b); rows.appendChild(r);
+        });
+      }
+      draw(mine.links || []);
+    }).catch(function () {});
+  }
+  function linkQueue() {
+    var wrap = el('section'); wrap.appendChild(el('h3', '', 'Certificate links waiting for a check')); box.appendChild(wrap);
+    L({ action: 'queue' }).then(function (x) {
+      if (x.status !== 200) { wrap.appendChild(say(x.error || 'Could not load the queue.', true)); return; }
+      if (!x.queue.length) { wrap.appendChild(el('p', 'note', 'Nothing waiting.')); return; }
+      x.queue.forEach(function (q) {
+        var r = el('div', 'acc-card');
+        r.appendChild(el('p', '', q.holder + ', ' + q.title + ' (' + q.pct + '%) for ' + q.label + (q.headline ? ': "' + q.headline + '"' : '')));
+        r.appendChild(link(q.verify, 'Check the certificate', 'btn btn-ghost'));
+        var why = el('input'); why.maxLength = 300; why.placeholder = 'Reason (needed to decline)'; why.setAttribute('aria-label', 'Reason'); r.appendChild(why);
+        ['approve', 'decline'].forEach(function (d) {
+          var b = el('button', d === 'approve' ? 'btn' : 'btn btn-ghost', d === 'approve' ? 'Approve' : 'Decline'); b.type = 'button';
+          b.addEventListener('click', function () { L({ action: 'review', id: q.id, decision: d, note: why.value }).then(function (y) { r.appendChild(say(y.status === 200 ? (d === 'approve' ? 'Approved.' : 'Declined.') : (y.error || 'Please try again.'), y.status !== 200)); }); });
+          r.appendChild(b);
+        });
+        wrap.appendChild(r);
+      });
+    }).catch(function () {});
   }
 
   /* ---------- My courses ---------- */
@@ -270,6 +336,7 @@
       });
       box.appendChild(ex);
       if (x.rows.some(function (r) { return r.demo; })) box.appendChild(el('p', 'note', 'Rows named Demo are sample data (switched on for testing).'));
+      linkQueue();
     });
   }
   function table(head, rows) {

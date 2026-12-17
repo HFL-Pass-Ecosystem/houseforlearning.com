@@ -17,14 +17,21 @@ process.env.SUPABASE_SERVICE_KEY = 'test-service-key';
 process.env.SUPABASE_ANON_KEY = 'test-anon-key';
 delete process.env.RESEND_API_KEY; delete process.env.NOTIFY_TO; // never email
 const lms = (await import(pathToFileURL(path.join(repo, 'netlify/functions/lms.mjs')).href)).default;
+const linksFn = (await import(pathToFileURL(path.join(repo, 'netlify/functions/credential-links.mjs')).href)).default;
 
-const call = async (body, uid) => {
+const caller = (fn, api) => async (body, uid) => {
   const headers = { 'Content-Type': 'application/json' };
   if (uid) headers.cookie = 'hfl_session=' + Buffer.from(JSON.stringify({ a: 'test-' + uid })).toString('base64url');
-  const r = await lms(new Request('http://localhost/api/lms', { method: 'POST', headers, body: JSON.stringify(body) }));
+  const r = await fn(new Request('http://localhost' + api, { method: 'POST', headers, body: JSON.stringify(body) }));
   let j = null; try { j = await r.json(); } catch { /* empty */ }
   return { status: r.status, body: j };
 };
+const call = caller(lms, '/api/lms'), linkCall = caller(linksFn, '/api/credential-links');
+// One fictional TEST facilitator approves the certificate links (S13-S15).
+const facilitator = randomUUID();
+await pool.query("insert into auth.users (id, email, raw_user_meta_data) values ($1, 'e2e-facilitator@test.invalid', $2)", [facilitator, { full_name: 'TEST Facilitator' }]);
+await pool.query("insert into public.members (id, full_name, email, role) values ($1,'TEST Facilitator','e2e-facilitator@test.invalid','facilitator') on conflict (id) do update set role = 'facilitator'", [facilitator]);
+const LINK_STAGE = { marketplace: 'S13_marketplace_listing', workplace: 'S14_workplace_profile', hfl_pass: 'S15_hfl_pass_membership' };
 const sha = (s) => createHash('sha256').update(s).digest('hex');
 const canon = (o) => JSON.stringify(o, Object.keys(o).sort());
 
@@ -82,15 +89,20 @@ for (const c of courses) {
         evidence: [{ id: `https://houseforlearning.com/certificate.html?code=${cert.code}`, type: ['Evidence'] }],
         _test: 'UNSIGNED TEST CREDENTIAL. Not anchored. Not valid for real use.' } });
       r.S12_accreditation_digest = digest ? 'PASS (dry run)' : 'FAIL';
+      // S13-S15: the holder offers the certificate (consent ticked), a facilitator approves, and it shows publicly.
+      for (const [target, stage] of Object.entries(LINK_STAGE)) {
+        const lk = await linkCall({ action: 'link', code: cert.code, target, consent: true }, uid);
+        const hiddenFirst = !(await linkCall({ action: 'links', code: cert.code })).body.links.some((l) => l.target === target);
+        const q = lk.status === 200 && (await linkCall({ action: 'queue' }, facilitator)).body.queue.find((x) => x.code === cert.code && x.target === target);
+        const rv = q ? await linkCall({ action: 'review', id: q.id, decision: 'approve' }, facilitator) : { status: 0 };
+        const shown = (await linkCall({ action: 'links', code: cert.code })).body.links.some((l) => l.target === target);
+        check(stage, lk.status === 200 && hiddenFirst && rv.status === 200 && shown, `${lk.status}/${rv.status}`);
+      }
     }
   } catch (e) {
     fails.push('exception: ' + e.message);
   }
-  // Stages the website does not have yet: recorded as not built, not as passed.
-  r.S13_marketplace_listing = 'NOT BUILT';
-  r.S14_workplace_profile = 'NOT BUILT';
-  r.S15_hfl_pass_membership = 'NOT BUILT (link to hfl-pass.com only)';
-  r.result = fails.length ? 'FAIL' : 'PASS (S1-S12)';
+  r.result = fails.length ? 'FAIL' : 'PASS (S1-S15)';
   r.fails = fails.join(' | ');
   rows.push(r);
 }

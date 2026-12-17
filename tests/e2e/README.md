@@ -8,8 +8,9 @@ S1 page has units, S2 enrol (test payment), S3 no certificate before finishing, 
 without answers, S5 wrong answers fail, S6 every unit done, S7 no certificate before passing,
 S8 pass the final check, S9 certificate issued, S10 public verify, S11 learner dashboard,
 S12 accreditation digest (dry run: unsigned Open Badges 3.0 style credential and a Merkle root, nothing
-sent to any blockchain). S13 marketplace, S14 workplace and S15 HFL-Pass membership are reported as
-NOT BUILT because the site has no code for them yet.
+sent to any blockchain). S13 Marketplace listing, S14 Workplace talent pool and S15 HFL-Pass membership:
+the holder offers the certificate with the consent tick, it stays hidden, a TEST facilitator approves it,
+and it then shows on the public certificate links (`netlify/functions/credential-links.mjs`).
 
 No email is sent (RESEND/NOTIFY variables are cleared), no money moves, nothing touches the live database.
 
@@ -21,6 +22,13 @@ for f in supabase/schema.sql supabase/lms.sql supabase/migrations/*.sql; do psql
 cd tests/e2e && npm install
 node course-units.mjs ../.. /tmp/units.json /tmp/courses.txt
 node run-e2e.mjs ../.. /tmp/units.json /tmp/courses.txt /tmp/e2e-out
+```
+
+Certificate links on their own (11 checks: consent, ownership, staff-only review, no self-approval,
+withdraw, tampered records refused, HFL-Pass hand-off is a dry run and nothing leaves the machine):
+
+```bash
+cd tests/e2e && node --test credential-links.test.mjs
 ```
 
 Output: `e2e-results.csv` (one row per course, PASS/FAIL per stage), `e2e-summary.json`, and
