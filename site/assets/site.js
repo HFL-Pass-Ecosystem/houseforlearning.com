@@ -693,3 +693,13 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })();
+
+/* One bar: the same five places as the app and the platform pages, on every page. The bar itself is
+   ../one-bar.js, written by tools/add_one_bar.py. */
+(function () {
+  var me = document.querySelector('script[src*="assets/site.js"]');
+  if (!me || document.querySelector('script[src*="one-bar.js"]')) return;
+  var s = document.createElement('script');
+  s.src = me.src.replace(/assets\/site\.js.*$/, 'one-bar.js');
+  document.head.appendChild(s);
+})();
