@@ -1277,6 +1277,326 @@
    "group": "Sustainability"
   },
   {
+   "code": "architecture-and-urban-planning",
+   "careers": [
+    {
+     "role": "Architectural assistant",
+     "does": "Draws, measures and prepares information",
+     "proof": "A measured room with plan, section and photographs"
+    },
+    {
+     "role": "Urban planning assistant",
+     "does": "Collects and maps facts about places",
+     "proof": "A street study with a count and three findings"
+    },
+    {
+     "role": "Architect",
+     "does": "Designs buildings and carries responsibility under licence",
+     "proof": "A project from brief to detail with reasons"
+    },
+    {
+     "role": "Community engagement planner",
+     "does": "Brings residents into decisions",
+     "proof": "A workshop with results that changed the plan"
+    }
+   ],
+   "market": [
+    {
+     "name": "Brief writing workshop",
+     "kind": "service",
+     "gets": "Needs, areas, budget and priorities on two agreed pages"
+    },
+    {
+     "name": "Site reading report",
+     "kind": "service",
+     "gets": "Sun, wind, noise, water, access and rules, with chances and limits"
+    },
+    {
+     "name": "Street improvement pilot",
+     "kind": "project",
+     "gets": "Count, cheap trial, second count and recommendation"
+    },
+    {
+     "name": "Accessible home checklist",
+     "kind": "product",
+     "gets": "Room by room, with drawings and measuring points"
+    }
+   ],
+   "work": [
+    {
+     "job": "Monthly place observation",
+     "result": "How people really use a space, with one small change"
+    },
+    {
+     "job": "Drawing check before issue",
+     "result": "Dimensions, clashes, areas and access checked by a second person"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does this make me an architect?",
+     "a": "No. In most countries the title and the work need a recognised degree, practice and registration."
+    },
+    {
+     "q": "I want to build a house. Will this help?",
+     "a": "Yes, to write a good brief, ask better questions and read drawings. Design, structure and permits belong with licensed professionals."
+    },
+    {
+     "q": "Do I have to draw well?",
+     "a": "No. Simple lines with dimensions are enough. Observation matters more."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Read the site first",
+     "ideas": [
+      [
+       "Visit at different times",
+       "Morning, evening, weekend and rain. A quiet plot on Tuesday may be a car park on Friday."
+      ],
+      [
+       "The sun has a timetable",
+       "Know where it rises, stands at noon and sets, in summer and in winter. Low west sun is hard to shade."
+      ],
+      [
+       "Water goes downhill",
+       "Look for marks on walls, damp corners and where drains lead."
+      ],
+      [
+       "Rules shape the volume",
+       "Distance from boundaries, height, coverage, parking, heritage. Ask for them before you fall in love with a sketch."
+      ],
+      [
+       "What is already good?",
+       "A tree, a view, a well, a wall. The best design move may be to leave it."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Why visit a site several times?",
+       "options": [
+        "For exercise",
+        "Light, noise and use change",
+        "To be seen"
+       ],
+       "answer": 1,
+       "why": "One visit shows only one moment."
+      },
+      {
+       "q": "Coverage is limited to 40% of 500 square metres. How large may the footprint be?",
+       "options": [
+        "200",
+        "40",
+        "300"
+       ],
+       "answer": 0,
+       "why": "500 times 0.4."
+      },
+      {
+       "q": "Which sun is hardest to shade?",
+       "options": [
+        "High noon sun",
+        "Low west sun",
+        "Moonlight"
+       ],
+       "answer": 1,
+       "why": "It comes in almost level."
+      }
+     ],
+     "outcome": "Describe a site by sun, wind, water, noise, access and rules, and draw conclusions.",
+     "example": "A plot measures 20 by 30 m, or 600 square metres. In this example the rules allow 40% to be covered and a total floor area of 1.2 times the plot. So the footprint may be 240 and the total floor area 720 square metres, three floors at full footprint. The client wants 900. It is better to say this on the first day. The old tree stands at the west side, and its shade in the afternoon is worth more than the four metres it takes.",
+     "task": "Choose a small site near you. Visit three times. Draw one plan showing sun path, wind, water, noise, entrances and what is worth keeping. Write three chances and three limits."
+    },
+    {
+     "title": "Write a brief that leads to a good building",
+     "ideas": [
+      [
+       "Ask about days, not rooms",
+       "\"Tell me about your morning\" reveals more than \"How many rooms?\""
+      ],
+      [
+       "Must, should, could",
+       "When the budget falls short, and it will, the order is already agreed."
+      ],
+      [
+       "Area costs money",
+       "Each square metre must be built, heated or cooled, cleaned and maintained for decades."
+      ],
+      [
+       "Allow for walls and paths",
+       "The rooms alone are not the building. Corridors, walls and technical rooms often add a quarter or more."
+      ],
+      [
+       "Keep a reserve",
+       "Ground, prices and people bring surprises. A budget with no reserve is a hope."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which question tells you most about needs?",
+       "options": [
+        "How many rooms do you want?",
+        "Which colour?",
+        "What does an ordinary day look like?"
+       ],
+       "answer": 2,
+       "why": "Life comes before the plan."
+      },
+      {
+       "q": "The rooms add up to 200 square metres. How large is the building about?",
+       "options": [
+        "200",
+        "250 or more",
+        "100"
+       ],
+       "answer": 1,
+       "why": "Walls and corridors are added."
+      },
+      {
+       "q": "The budget is too small. What is a good first step?",
+       "options": [
+        "Leave out the insulation",
+        "Look for rooms that can be shared",
+        "Hide it"
+       ],
+       "answer": 1,
+       "why": "Use can save area."
+      }
+     ],
+     "outcome": "Turn wishes into needs, areas, priorities and a budget that fit together.",
+     "example": "A clinic needs rooms of 320 square metres in total. With 30% for corridors, walls and technical rooms, it is 416. At an assumed 900 per square metre that is 374,400, plus a 10% reserve: 411,840. The budget is 350,000. Instead of making everything smaller, the team looks at the timetable. Two consulting rooms are empty every afternoon. By sharing, 50 square metres of rooms are saved, and the cost falls to about 347,000 including the reserve.",
+     "task": "Write a brief for a small project, such as a kitchen or a reading room. Describe one ordinary day of three users. List must, should and could. Calculate areas with an addition of 30%, a cost from local figures and a reserve of 10%."
+    },
+    {
+     "title": "Plan for light, heat and every body",
+     "ideas": [
+      [
+       "Light from two sides",
+       "A room with windows on two sides is brighter, calmer and easier to air."
+      ],
+      [
+       "Keep the heat out before you cool",
+       "Shade outside the glass works far better than a curtain inside."
+      ],
+      [
+       "Let air cross",
+       "An opening on each side, and one of them high, moves air through."
+      ],
+      [
+       "Access is for all",
+       "Step-free entrance, wide doors, room to turn, handles at reach, strong contrast. It helps parents, porters and your own old age as well."
+      ],
+      [
+       "Draw furniture and people",
+       "A room without a table on the plan always seems large enough."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What keeps heat out best?",
+       "options": [
+        "Dark curtains inside",
+        "Shade outside the glass",
+        "A larger window"
+       ],
+       "answer": 1,
+       "why": "The heat is stopped before it enters."
+      },
+      {
+       "q": "A step is 0.3 m high. How long is a ramp of 1 in 12?",
+       "options": [
+        "2.5 m",
+        "12 m",
+        "3.6 m"
+       ],
+       "answer": 2,
+       "why": "0.3 times 12."
+      },
+      {
+       "q": "Why draw furniture on the plan?",
+       "options": [
+        "It shows whether the room really works",
+        "It looks pretty",
+        "It is required"
+       ],
+       "answer": 0,
+       "why": "An empty plan deceives."
+      }
+     ],
+     "outcome": "Improve a plan with daylight, air, shade and access for everyone.",
+     "example": "An entrance lies 0.45 m above the street. A ramp of 1 in 12, a common maximum, needs 5.4 m, plus level places to rest. The front garden has only 4 m. The first idea is a steep ramp. The better one is to raise the path gently along the side of the house over 9 m, a slope of 1 in 20. Everyone now uses the same path, and nobody has to ring at the back door.",
+     "task": "Draw a room or flat to scale. Mark the sun in the morning and afternoon, the path of air and the furniture. Move through it in your mind with a wheelchair, a pushchair and a tired person carrying shopping. Change two things."
+    },
+    {
+     "title": "Shape streets and decide together",
+     "ideas": [
+      [
+       "Count before you argue",
+       "People on foot, on bicycles, in buses and in cars, by hour. Opinions change when there are numbers on the wall."
+      ],
+      [
+       "Nearness is comfort",
+       "School, shop, doctor and park within a short walk make a good neighbourhood. Look at the real path, not the straight line."
+      ],
+      [
+       "Slower saves lives",
+       "The force of an impact grows with the square of speed. At 50 km/h it is nearly three times that at 30."
+      ],
+      [
+       "Try it with paint and pots",
+       "A trial for three months teaches more than three years of debate."
+      ],
+      [
+       "Invite those who are missing",
+       "Children, night workers, disabled people, tenants, traders. Go to them. Evening meetings reach those who always come."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "At 60 km/h, how does the energy of an impact compare with 30?",
+       "options": [
+        "The same",
+        "Four times",
+        "Twice"
+       ],
+       "answer": 1,
+       "why": "It grows with the square of speed."
+      },
+      {
+       "q": "Why begin with a trial?",
+       "options": [
+        "It is prettier",
+        "To avoid the law",
+        "You learn cheaply and can change it"
+       ],
+       "answer": 2,
+       "why": "It gives facts before concrete."
+      },
+      {
+       "q": "Who is missing from an evening meeting?",
+       "options": [
+        "Night workers and parents of young children",
+        "The usual speakers",
+        "The mayor"
+       ],
+       "answer": 0,
+       "why": "Go to where they are."
+      }
+     ],
+     "outcome": "Study a street, test a change cheaply and hear those who are seldom heard.",
+     "example": "A shopping street counts 4,200 people on foot, 600 on bicycles and 1,800 in cars in a day. Those on foot are 64% but have 25% of the width: 4 of 16 m. A trial with planters gives them 7 m, or 44%. After three months 5,000 people walk there. Four of the 30 traders report less business, 17 report more and 9 no change. The council talks first with the four, because their deliveries no longer work, and adds a loading time in the morning.",
+     "task": "Count for one hour on a street: people walking, cycling and driving. Measure the width that each group gets. Talk with one child, one older person and one trader. Propose a trial that could be removed within a day."
+    }
+   ],
+   "sums": 15,
+   "title": "Architecture and town planning in practice",
+   "summary": "Four working lessons for students, clients, neighbours and new practitioners. You will read a site, write a brief, plan rooms and streets for people and lead a fair discussion about change.",
+   "seo_title": "Architecture and urban planning course: site, brief, rooms, streets",
+   "seo_description": "Learn the basics of architecture and town planning. Read a site, write a clear brief, plan for light, access and heat and involve people, with examples.",
+   "sector": "Architecture and Urban Planning",
+   "group": "Building and running places"
+  },
+  {
    "code": "arts",
    "careers": [
     {
@@ -1915,6 +2235,326 @@
    "seo_description": "Learn how vehicles are built and electrified. Compare energy use, work safely around batteries, balance an assembly line and plan charging, with worked sums.",
    "sector": "Automotive and Electric Mobility Manufacturing",
    "group": "Making things"
+  },
+  {
+   "code": "building-services-and-facility-managemen",
+   "careers": [
+    {
+     "role": "Building caretaker",
+     "does": "Keeps a building working, clean and safe",
+     "proof": "A month of checks with repairs closed"
+    },
+    {
+     "role": "Building services technician",
+     "does": "Maintains cooling, heating, water and electrical systems within their licence",
+     "proof": "A maintenance record with readings"
+    },
+    {
+     "role": "Facility coordinator",
+     "does": "Organises requests, contractors and space",
+     "proof": "A request system with response times"
+    },
+    {
+     "role": "Facility manager",
+     "does": "Plans cost, risk, energy and service",
+     "proof": "A yearly plan with budget and results"
+    }
+   ],
+   "market": [
+    {
+     "name": "Building asset list",
+     "kind": "service",
+     "gets": "Every important item found, tagged, photographed and rated"
+    },
+    {
+     "name": "Energy walk",
+     "kind": "service",
+     "gets": "A night and a day visit with a ranked list of savings"
+    },
+    {
+     "name": "Yearly maintenance calendar",
+     "kind": "product",
+     "gets": "Editable plan with tasks, intervals and records"
+    },
+    {
+     "name": "Contractor change-over",
+     "kind": "project",
+     "gets": "Scope, handover, keys, records and first 90 days"
+    }
+   ],
+   "work": [
+    {
+     "job": "Daily building round",
+     "result": "Plant, exits, water, cleanliness and action"
+    },
+    {
+     "job": "Monthly energy comparison",
+     "result": "Use, weather, hours and unusual points"
+    }
+   ],
+   "faq": [
+    {
+     "q": "May I repair electrical or gas systems after this?",
+     "a": "Only if you hold the qualification required by law. The course teaches you to plan, notice and organise."
+    },
+    {
+     "q": "We are a small school. Is this too much?",
+     "a": "No. A list, a calendar and a weekly walk already make a great difference."
+    },
+    {
+     "q": "Where are the greatest savings?",
+     "a": "Often in what runs when nobody is there. Begin with a visit at night."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Know what you look after",
+     "ideas": [
+      [
+       "You cannot maintain what you do not know",
+       "Item, place, age, maker, serial number, condition, last service."
+      ],
+      [
+       "What if it stops tonight?",
+       "A water pump and a lamp do not deserve the same care. Rank by danger, disturbance and cost."
+      ],
+      [
+       "Know the points to close",
+       "Where do you turn off water, gas and power? Everyone on duty must be able to find these in the dark."
+      ],
+      [
+       "Photographs and tags",
+       "A number on the item and in the list saves a hundred phone calls."
+      ],
+      [
+       "Ask the old hands",
+       "Before they retire. Some knowledge exists only in one head."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which item deserves most care?",
+       "options": [
+        "The newest",
+        "The one whose failure would do most harm",
+        "The nearest"
+       ],
+       "answer": 1,
+       "why": "Effect times likelihood."
+      },
+      {
+       "q": "What must everyone on duty know?",
+       "options": [
+        "The price of the pump",
+        "The name of the maker",
+        "Where to shut off water, gas and power"
+       ],
+       "answer": 2,
+       "why": "In an emergency, seconds count."
+      },
+      {
+       "q": "Why speak with experienced staff early?",
+       "options": [
+        "To be polite",
+        "To test them",
+        "Some knowledge is written nowhere"
+       ],
+       "answer": 2,
+       "why": "It leaves with them."
+      }
+     ],
+     "outcome": "Build an asset list, and rank items by what their failure would cost.",
+     "example": "A school lists 85 items. It scores each from 1 to 5 for the effect of a failure and for its likelihood, and multiplies them. The fire pump gets 5 times 3, or 15, the lift 4 times 4, or 16, and the office printer 1 times 4, or 4. 12 items score 12 or more. These 14% of the list now get most of the attention, and the printer gets a telephone number on its lid.",
+     "task": "Walk through a building with permission. List 20 items with place, age and condition. Score effect and likelihood. Draw a simple plan with the shut-off points for water, gas and electricity. Test whether a colleague can find them."
+    },
+    {
+     "title": "Plan maintenance, do not chase it",
+     "ideas": [
+      [
+       "Three ways",
+       "By calendar, by condition, or let it fail. For a lamp, failing is fine. For a fire pump it is not."
+      ],
+      [
+       "Listen, feel, compare",
+       "New noise, heat, vibration, higher current. Machines complain before they stop."
+      ],
+      [
+       "Do it, then write it",
+       "A filter changed but not recorded will be changed again next week, or never."
+      ],
+      [
+       "Planned share",
+       "Count hours for planned and for urgent work. If nearly everything is urgent, begin with the ten most important items."
+      ],
+      [
+       "Spare parts for the critical few",
+       "Which part takes six weeks to arrive and would close the building?"
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "When is run-to-failure acceptable?",
+       "options": [
+        "For a fire pump",
+        "Always",
+        "When failure is harmless and cheap to repair"
+       ],
+       "answer": 2,
+       "why": "The consequence decides."
+      },
+      {
+       "q": "The current of a motor rises month by month. What do you do?",
+       "options": [
+        "Wait until it stops",
+        "Reset the meter",
+        "Look for the cause and plan a repair"
+       ],
+       "answer": 2,
+       "why": "It is an early sign."
+      },
+      {
+       "q": "75% of the hours are urgent repairs. Where do you begin?",
+       "options": [
+        "With everything at once",
+        "With painting",
+        "With the few critical items"
+       ],
+       "answer": 2,
+       "why": "Small and important comes first."
+      }
+     ],
+     "outcome": "Choose between planned, condition-based and run-to-failure care, and follow the figures.",
+     "example": "A team works 320 hours in a month, 240 of them on urgent repairs, 75%. It chooses the 12 critical items and plans 40 hours a month for them. After six months, urgent work takes 144 of the 320 hours, or 45%. A cooling machine is found with a rising current in March. The bearing is changed on a Sunday, for 300. A breakdown in July would have cost about 4,000, and an examination week without cooling.",
+     "task": "Take five items from your list. Choose the way of maintenance for each and give the reason. Write the task, interval, who, and which value will be recorded. Put the first dates in a calendar."
+    },
+    {
+     "title": "Stop paying for nothing",
+     "ideas": [
+      [
+       "Look at the empty building",
+       "What runs at 2 am on Sunday? This base load runs for 8,760 hours a year."
+      ],
+      [
+       "Match hours to people",
+       "Cooling two hours before anyone comes, lights in empty corridors, fans at weekends."
+      ],
+      [
+       "One degree matters",
+       "Each degree of extra cooling or heating costs energy. How much depends on the building, so measure in yours."
+      ],
+      [
+       "Clean and adjust before you replace",
+       "Dirty filters, blocked vents, wrong settings and doors that do not close."
+      ],
+      [
+       "Compare fairly",
+       "Hotter months and longer hours change the bill. Allow for them before you celebrate."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which visit finds the most waste?",
+       "options": [
+        "At night, when it is empty",
+        "Monday at 10 am",
+        "On the open day"
+       ],
+       "answer": 0,
+       "why": "Everything that runs then needs a reason."
+      },
+      {
+       "q": "The bill fell by 10% in a cooler month. What do you say?",
+       "options": [
+        "Great success",
+        "Nothing",
+        "First allow for the weather"
+       ],
+       "answer": 2,
+       "why": "The month may have saved, not you."
+      },
+      {
+       "q": "What comes before replacing a machine?",
+       "options": [
+        "Cleaning, settings and hours",
+        "A loan",
+        "A photograph"
+       ],
+       "answer": 0,
+       "why": "Often that is enough."
+      }
+     ],
+     "outcome": "Find energy waste with meters and a walk, and prove the saving.",
+     "example": "On a Sunday at 2 am, an office uses 30 kW. The walk finds: servers 6, safety and lifts 4, and 20 with no reason, namely fans, screens, heaters under desks and a cooling machine. The office is empty for 118 of 168 hours a week. 20 kW over 118 hours is 2,360 kWh a week. At 0.15 that is 354 a week, about 18,400 a year. The first measure is a timer. It costs 200.",
+     "task": "Read a meter at closing and at opening time. Divide by the hours: this is your base load. Walk through the empty building with permission, and list what runs. For each item: necessary, for how long, who decides?"
+    },
+    {
+     "title": "Keep people safe and served",
+     "ideas": [
+      [
+       "Escape routes are holy",
+       "Free, lit, unlocked from the inside. Walk them every day. A chair in front of the door is an emergency."
+      ],
+      [
+       "Test what you hope never to use",
+       "Alarm, emergency lights, extinguishers, pumps, at the intervals your law requires. And practise leaving."
+      ],
+      [
+       "Look after contractors",
+       "Who are they, what will they do, which dangers do they bring, which do they meet? Welding needs a permit and a watch afterwards."
+      ],
+      [
+       "Water needs movement",
+       "Little used taps should be flushed, and hot water kept hot, to prevent harmful bacteria. Follow local rules."
+      ],
+      [
+       "Tell people what happens",
+       "\"Received, coming on Thursday, done.\" Silence annoys more than a broken lamp."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A box stands in an escape route \"just for today\". What do you do?",
+       "options": [
+        "Come back tomorrow",
+        "Put a sign on it",
+        "Have it removed at once"
+       ],
+       "answer": 2,
+       "why": "Fire does not wait until tomorrow."
+      },
+      {
+       "q": "What should follow a welding job?",
+       "options": [
+        "A fire watch",
+        "Immediate locking up",
+        "Painting"
+       ],
+       "answer": 0,
+       "why": "Hidden sparks can glow for hours."
+      },
+      {
+       "q": "What do users want most after a request?",
+       "options": [
+        "An apology",
+        "A form",
+        "To know that it was received and when it will be done"
+       ],
+       "answer": 2,
+       "why": "Information creates trust."
+      }
+     ],
+     "outcome": "Run fire checks, contractors and requests so that people trust the building.",
+     "example": "In a fire drill with 240 people, all are outside after 7 minutes, though the plan says 4. The team looks at the video: 130 people used one staircase and 40 the other, while 70 came out by the ground floor doors. The second staircase had been locked last year, and people no longer trust it. The sign is renewed and each floor practises with its own stairs. Next drill: 3 minutes 40 seconds.",
+     "task": "Walk along all the escape routes of a building. Note obstacles, dark places, locked doors and missing signs. Repair one on the same day. Then write the three standard messages with which you will answer every request."
+    }
+   ],
+   "sums": 11,
+   "title": "Building services and facility management in practice",
+   "summary": "Four working lessons for caretakers, technicians and office or site managers. You will know your building, plan maintenance, cut energy waste and keep people safe and satisfied.",
+   "seo_title": "Facility management course: maintenance plans, energy, safety, service",
+   "seo_description": "Learn practical facility management. Build an asset list, plan maintenance, cut energy waste, run fire and contractor checks and serve users well, with sums.",
+   "sector": "Building Services and Facility Management",
+   "group": "Building and running places"
   },
   {
    "code": "chemicals-and-advanced-materials",
@@ -3187,6 +3827,326 @@
    "seo_description": "Learn to run business services well. Write a clear scope, price desks and hours, plan events and set service levels that clients trust, with worked examples.",
    "sector": "Commercial enterprise",
    "group": "Investment, enterprise, development and management"
+  },
+  {
+   "code": "construction-and-building-technology",
+   "careers": [
+    {
+     "role": "Skilled trades worker",
+     "does": "Builds to drawing in one trade, such as masonry or carpentry",
+     "proof": "Photographs of work with dimensions checked"
+    },
+    {
+     "role": "Site supervisor",
+     "does": "Plans the day, people, materials and safety",
+     "proof": "A two-week plan with what really happened"
+    },
+    {
+     "role": "Quantity surveyor's assistant",
+     "does": "Measures work and controls quantities and costs",
+     "proof": "A quantity list with the sums shown"
+    },
+    {
+     "role": "Construction project manager",
+     "does": "Leads time, cost, quality and people to handover",
+     "proof": "A project review with lessons"
+    }
+   ],
+   "market": [
+    {
+     "name": "Quantity check",
+     "kind": "service",
+     "gets": "Your material list worked out again from the drawings"
+    },
+    {
+     "name": "Site safety start-up",
+     "kind": "service",
+     "gets": "Plan of the site, routes, edges, storage, first aid and briefing"
+    },
+    {
+     "name": "Small works supervision",
+     "kind": "project",
+     "gets": "Programme, inspections, photographs and handover list with licensed partners"
+    },
+    {
+     "name": "Site diary and check sheets",
+     "kind": "product",
+     "gets": "Editable forms for weather, people, deliveries, inspections and faults"
+    }
+   ],
+   "work": [
+    {
+     "job": "Daily site briefing",
+     "result": "Work, dangers and who needs what, in ten minutes"
+    },
+    {
+     "job": "Weekly look-ahead plan",
+     "result": "Next two weeks, obstacles and who will remove them"
+    }
+   ],
+   "faq": [
+    {
+     "q": "May I design a load-bearing structure after this?",
+     "a": "No. Structures must be designed and checked by qualified engineers. The course helps you to build and check what they specify."
+    },
+    {
+     "q": "Are the mixes and values standards?",
+     "a": "No. They are simple examples. Use the drawings, local standards and the maker's instructions."
+    },
+    {
+     "q": "I am a home owner. Is it useful?",
+     "a": "Yes. You will understand quotes, the order of work and what must be inspected before it is covered up."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Work out the quantities",
+     "ideas": [
+      [
+       "Length, width, height, in one unit",
+       "100 mm is 0.1 m. Most large mistakes are a decimal point."
+      ],
+      [
+       "Take out the openings",
+       "Doors and windows are not masonry. Then add something for breakage and cutting."
+      ],
+      [
+       "Round up to what is sold",
+       "You cannot buy half a bag. But do not round at every step, only at the end."
+      ],
+      [
+       "Check with a rule of thumb",
+       "Know a typical figure for your area. If your answer is twice as high, look again."
+      ],
+      [
+       "Order in time and in parts",
+       "Stock on site gets wet, broken and stolen, and is always in the way."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "How many cubic metres is a slab of 5 by 4 m and 0.1 m thick?",
+       "options": [
+        "20",
+        "0.2",
+        "2"
+       ],
+       "answer": 2,
+       "why": "5 times 4 times 0.1."
+      },
+      {
+       "q": "When should you round up?",
+       "options": [
+        "At each step",
+        "Never",
+        "At the end"
+       ],
+       "answer": 2,
+       "why": "Repeated rounding makes the order too large."
+      },
+      {
+       "q": "Why take out doors and windows?",
+       "options": [
+        "No blocks are needed there",
+        "It is polite",
+        "They are heavy"
+       ],
+       "answer": 0,
+       "why": "Otherwise you buy too much."
+      }
+     ],
+     "outcome": "Calculate concrete, blocks and waste from a drawing, and check your order.",
+     "example": "A slab measures 6 by 4 m and 0.12 m thick: 2.88 cubic metres. With 5% for waste it is about 3.02, so 3.1 is ordered. A wall 10 m long and 2.5 m high has 25 square metres, minus a door of 2 and a window of 1.5: 21.5. At 12.5 blocks for each square metre that is about 269, plus 5%: 283. The first list said 340, because nobody had taken out the openings and the waste had been added twice.",
+     "task": "Measure a room. Calculate the area of the walls without openings, the number of blocks or litres of paint, and the volume of a floor 5 cm thick. Add waste. Compare your result with what a supplier recommends."
+    },
+    {
+     "title": "Plan the order of work",
+     "ideas": [
+      [
+       "What must be finished first?",
+       "Pipes before plaster, waterproofing before tiles, drying before painting."
+      ],
+      [
+       "The longest chain decides",
+       "The tasks that depend on each other, and take longest together, set the end date. A day lost there is lost for all."
+      ],
+      [
+       "Waiting is work too",
+       "Concrete needs time to harden and permits need weeks. Put both into the plan."
+      ],
+      [
+       "Ask those who will do it",
+       "A date agreed with the tiler is worth more than one drawn in the office."
+      ],
+      [
+       "Two weeks ahead",
+       "Is the drawing there, the material, the access, the team? What is missing is today's work."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A task on the longest chain takes two days more. What happens?",
+       "options": [
+        "Nothing",
+        "The end moves by two days",
+        "Others go faster"
+       ],
+       "answer": 1,
+       "why": "The chain sets the end date."
+      },
+      {
+       "q": "What belongs in the plan as well as work?",
+       "options": [
+        "Hardening, drying and permits",
+        "Only holidays",
+        "The weather in the past"
+       ],
+       "answer": 0,
+       "why": "Waiting time is real time."
+      },
+      {
+       "q": "Why look two weeks ahead?",
+       "options": [
+        "To worry",
+        "To remove obstacles before they stop the work",
+        "To blame suppliers"
+       ],
+       "answer": 1,
+       "why": "There is still time to act."
+      }
+     ],
+     "outcome": "Make a simple programme with dependencies and remove obstacles two weeks ahead.",
+     "example": "Foundations take 5 days, hardening 7, walls 8 and the roof 6: 26 days in a chain. The windows need 30 days for delivery and 2 to fit after the roof. If they are ordered on day 1, they arrive on day 30. The roof is ready on day 26, so the house waits 4 days for the windows. If they had been ordered a week before the start, nothing would wait. The most important action of the first week takes place on the telephone.",
+     "task": "Plan a small job, such as renewing a bathroom, with ten steps. Give each a time and what must be ready before. Find the longest chain. Then list what must be ordered or approved, with the latest date."
+    },
+    {
+     "title": "Go home healthy",
+     "ideas": [
+      [
+       "Falls kill most often",
+       "Edges, openings, ladders, weak roofs. Close, rail or cover first. A harness comes last and needs a strong anchor and a rescue plan."
+      ],
+      [
+       "Trenches bury quickly",
+       "A cubic metre of soil weighs as much as a car. Do not enter an unsupported trench where the walls could fall in. Slope or support it, and have it checked by a competent person."
+      ],
+      [
+       "Lifting and moving loads",
+       "Nobody stands under a load. A signaller and a driver who can see each other."
+      ],
+      [
+       "Electricity and services",
+       "Ask where the cables and pipes are before digging. Keep a distance from overhead lines."
+      ],
+      [
+       "Slow harm",
+       "Dust, noise, cement on skin, heavy lifting. The damage appears years later, and stays."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What is the best protection at an opening in a floor?",
+       "options": [
+        "A warning",
+        "A helmet",
+        "A fixed cover or guard rail"
+       ],
+       "answer": 2,
+       "why": "It prevents the fall itself."
+      },
+      {
+       "q": "A trench is deep and has straight, unsupported walls. What do you do?",
+       "options": [
+        "Work quickly",
+        "Go in with a helmet",
+        "Do not enter until it is made safe"
+       ],
+       "answer": 2,
+       "why": "It can collapse with no warning."
+      },
+      {
+       "q": "Why does cement need gloves?",
+       "options": [
+        "It is cold",
+        "It can burn and harm the skin",
+        "It stains"
+       ],
+       "answer": 1,
+       "why": "Wet cement is strongly alkaline."
+      }
+     ],
+     "outcome": "Recognise the deadly dangers on a site, and choose strong protection.",
+     "example": "A supervisor counts openings and edges on Monday: 18 in all, 7 with no protection, 39%. For 5 of the 7 there is a reason: the cover was taken off to lift material and not put back. She does not shout. She gives each cover hinges and a sign saying who opens it closes it. On Friday 1 of 16 is open. She closes it herself, and asks why.",
+     "task": "Look at a site or renovation from outside, from a safe place. List five dangers. For each, write the strongest protection: remove, close off, support, and last personal equipment. Do not enter without permission."
+    },
+    {
+     "title": "Check before it is covered",
+     "ideas": [
+      [
+       "Some moments never return",
+       "Steel before concrete, pipes before the wall is closed, waterproofing before tiles. Stop there, look and photograph."
+      ],
+      [
+       "Check against the drawing",
+       "Not against memory or \"as always\". Number, size, spacing, cover, position."
+      ],
+      [
+       "Water is the great enemy",
+       "Joints, edges, roof connections, slopes. Test wet rooms with water before tiling, as your rules say."
+      ],
+      [
+       "Keep concrete damp",
+       "It hardens with water and does not simply dry. In heat and wind, cover and wet it for days, as specified."
+      ],
+      [
+       "Note faults without anger",
+       "What, where, photograph, who, by when. Then look again, and only then close it."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "When do you check reinforcing steel?",
+       "options": [
+        "After concreting",
+        "Before the concrete is poured",
+        "At handover"
+       ],
+       "answer": 1,
+       "why": "Afterwards it cannot be seen."
+      },
+      {
+       "q": "Bars every 200 mm over 4 m. How many, with one at each end?",
+       "options": [
+        "20",
+        "21",
+        "40"
+       ],
+       "answer": 1,
+       "why": "4,000 divided by 200, plus one."
+      },
+      {
+       "q": "What does fresh concrete need in hot wind?",
+       "options": [
+        "Sun",
+        "Protection and moisture for several days",
+        "Paint at once"
+       ],
+       "answer": 1,
+       "why": "Drying out too early makes it weak and cracked."
+      }
+     ],
+     "outcome": "Set inspection points and record quality so that it can be proven later.",
+     "example": "Before concreting, a supervisor checks the steel. The drawing requires bars every 150 mm over 3 m: 21 bars. He counts 16, which means every 200 mm. A quarter of the steel is missing, but everything looks tidy. The delivery of concrete is moved by four hours. The missing 5 bars cost less than the lunch. Without the stop, nobody would have known until the crack appeared, or never.",
+     "task": "Write a check sheet for a bathroom: five stops where work will be covered. For each: what is measured, limit, photograph, signature. Use it on a real job, or on photographs of one."
+    }
+   ],
+   "sums": 12,
+   "title": "Construction in practice",
+   "summary": "Four working lessons for site workers, supervisors and people who are having something built. You will read quantities, plan the order of work, build safely and check quality before it is covered.",
+   "seo_title": "Construction course: quantities, site planning, safety and quality",
+   "seo_description": "Learn practical construction skills. Work out concrete and block quantities, plan the order of work, prevent falls and check quality, with worked examples.",
+   "sector": "Construction and Building Technology",
+   "group": "Building and running places"
   },
   {
    "code": "cpd-engineering",
@@ -5735,6 +6695,326 @@
    "seo_description": "Learn how electrical equipment is built well. Read a panel drawing, make sound joints, control heat, test safely and use defect data, with checked sums.",
    "sector": "Electrical Equipment Manufacturing",
    "group": "Making things"
+  },
+  {
+   "code": "electrical-grids-and-energy-storage",
+   "careers": [
+    {
+     "role": "Grid or line technician",
+     "does": "Builds, inspects and repairs networks under strict rules",
+     "proof": "An inspection report with defects by urgency"
+    },
+    {
+     "role": "Control room operator",
+     "does": "Keeps supply and demand in balance",
+     "proof": "A shift log with a well handled event"
+    },
+    {
+     "role": "Energy storage technician",
+     "does": "Installs and maintains battery systems with the right licence",
+     "proof": "A commissioning record with tests"
+    },
+    {
+     "role": "Energy planner",
+     "does": "Matches generation, storage, network and demand",
+     "proof": "A plan for one site with three scenarios"
+    }
+   ],
+   "market": [
+    {
+     "name": "Load profile study",
+     "kind": "service",
+     "gets": "A week of measurements, the causes of peaks and ways to lower them"
+    },
+    {
+     "name": "Battery size study",
+     "kind": "project",
+     "gets": "Need, size, place, safety and payback, before any purchase"
+    },
+    {
+     "name": "Village or campus microgrid plan",
+     "kind": "project",
+     "gets": "Demand, sources, storage, rules and running costs with licensed partners"
+    },
+    {
+     "name": "Energy dashboard for staff",
+     "kind": "product",
+     "gets": "Simple screen with today, target and one action"
+    }
+   ],
+   "work": [
+    {
+     "job": "Daily load check",
+     "result": "Peak, time, cause and forecast for tomorrow"
+    },
+    {
+     "job": "Monthly network walk",
+     "result": "Hot spots, trees, damage and priorities"
+    }
+   ],
+   "faq": [
+    {
+     "q": "May I work on power lines after this?",
+     "a": "No. That needs training, authorisation and equipment. Always keep away from fallen lines and call the emergency number."
+    },
+    {
+     "q": "Is a battery worthwhile for my home?",
+     "a": "It depends on tariffs, solar production, power cuts and price. The third lesson shows how to calculate it."
+    },
+    {
+     "q": "Can a grid run on renewable energy?",
+     "a": "High shares are possible with networks, storage, flexible demand and reserves. The best mix differs from place to place."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Keep the balance, second by second",
+     "ideas": [
+      [
+       "Hardly any storage in the wires",
+       "At each moment, what is used must be produced or released from storage."
+      ],
+      [
+       "Frequency is the pulse",
+       "Usually 50 or 60 hertz. It falls if too little is produced and rises if there is too much."
+      ],
+      [
+       "Reserves in layers",
+       "Some react within seconds, some within minutes, some within hours. Heavy turning machines slow the first fall."
+      ],
+      [
+       "The day has a shape",
+       "Night valley, morning rise, evening peak. Each country has its own."
+      ],
+      [
+       "Last resort",
+       "If balance fails, parts of the network are switched off in a planned way to save the rest."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Demand suddenly exceeds supply. What does the frequency do?",
+       "options": [
+        "It falls",
+        "It rises",
+        "It stays the same"
+       ],
+       "answer": 0,
+       "why": "The machines slow down."
+      },
+      {
+       "q": "Why does a grid keep reserves?",
+       "options": [
+        "For sale",
+        "Because generators or lines can fail at any time",
+        "For the summer only"
+       ],
+       "answer": 1,
+       "why": "The balance must be saved within seconds."
+      },
+      {
+       "q": "A battery holds 6 MWh and gives 3 MW. How long does it last?",
+       "options": [
+        "2 hours",
+        "3 hours",
+        "18 hours"
+       ],
+       "answer": 0,
+       "why": "6 divided by 3."
+      }
+     ],
+     "outcome": "Explain why supply must equal demand, and what frequency tells us.",
+     "example": "At 7 pm a small island needs 40 MW. Three generators produce 15, 15 and 10. The third fails, so 10 MW, a quarter, is missing. A battery with 8 MW reacts in under a second, and two factories have agreed to pause, 3 MW. That is 11 MW, just enough. The battery holds 8 MWh, so it lasts for one hour. In this time a diesel generator must start. The lights flickered and stayed on.",
+     "task": "Look up the current load curve of your country or region on the operator's official website. Draw the day. Mark peak and valley, and write why each arises. What could you yourself move out of the peak?"
+    },
+    {
+     "title": "Move power without wasting it",
+     "ideas": [
+      [
+       "Power = voltage times current",
+       "The same power at a higher voltage needs less current."
+      ],
+      [
+       "Losses follow the square",
+       "Half the current means a quarter of the loss."
+      ],
+      [
+       "Transformers change the level",
+       "Up for the long journey and down for the home."
+      ],
+      [
+       "Voltage falls along the way",
+       "At the end of a long thin line, lamps get dim and motors hot."
+      ],
+      [
+       "Loss has two faces",
+       "Heat in wires, and electricity that is used but not measured or paid for. Each needs its own answer."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "The current is halved. What happens to the loss in the wire?",
+       "options": [
+        "It falls to a quarter",
+        "It is halved",
+        "It stays equal"
+       ],
+       "answer": 0,
+       "why": "Square of one half."
+      },
+      {
+       "q": "Why is power carried at high voltage?",
+       "options": [
+        "Less current means less loss",
+        "It is more visible",
+        "It is safer to touch"
+       ],
+       "answer": 0,
+       "why": "The same power flows with less heat."
+      },
+      {
+       "q": "At the end of a long line the lamps are dim. What is the cause?",
+       "options": [
+        "Voltage drop along the line",
+        "Bad lamps",
+        "Too much light outside"
+       ],
+       "answer": 0,
+       "why": "The wire uses up part of the voltage."
+      }
+     ],
+     "outcome": "Calculate losses in a line, and explain why high voltage is used.",
+     "example": "100 kW are sent over a line with a resistance of 0.5 ohm, treated here as a simple two-wire circuit. At 1,000 V, 100 A flow, and the loss is 100 times 100 times 0.5, or 5,000 W: 5%. At 10,000 V only 10 A flow, and the loss is 50 W, or 0.05%. Ten times the voltage, a hundredth of the loss. This is the reason for the tall towers.",
+     "task": "Take the example, and calculate the loss at 2,000 V. Then draw the path from a power station to your socket, with voltage levels if you can find them. Do not go near installations."
+    },
+    {
+     "title": "Size a battery for a real job",
+     "ideas": [
+      [
+       "Two numbers, not one",
+       "kWh says how much is in it. kW says how fast it can come out. A bucket and its tap."
+      ],
+      [
+       "Not all of it can be used",
+       "Leave a reserve for a long life. Some energy is lost on the way in and out."
+      ],
+      [
+       "What is it for?",
+       "Power cut, peak, storing the sun, or helping the grid. One battery can do several of these, but not all at once."
+      ],
+      [
+       "Age counts",
+       "Capacity falls with cycles, years and heat. Plan for the last year and not the first."
+      ],
+      [
+       "Fire safety from the beginning",
+       "Place, distance, ventilation, detection, access for firefighters, certified equipment. Ask the fire authority early."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What does kW describe?",
+       "options": [
+        "How much is stored",
+        "The weight",
+        "How fast energy can be delivered"
+       ],
+       "answer": 2,
+       "why": "kWh is the amount."
+      },
+      {
+       "q": "You need 10 kWh, and 80% of the battery can be used. How large must it be, without losses?",
+       "options": [
+        "8 kWh",
+        "12.5 kWh",
+        "10 kWh"
+       ],
+       "answer": 1,
+       "why": "10 divided by 0.8."
+      },
+      {
+       "q": "Why buy more capacity than you need today?",
+       "options": [
+        "Capacity falls with age",
+        "It looks good",
+        "It is always free"
+       ],
+       "answer": 0,
+       "why": "It must still be enough in the last year."
+      }
+     ],
+     "outcome": "Work out energy, power and payback for a storage system, and name the safety points.",
+     "example": "A clinic needs 6 kW for vaccines, lights and computers, during cuts of up to 4 hours: 24 kWh. 80% of the battery may be used, and 90% comes out after losses. So 24 divided by 0.8 and by 0.9 is about 33 kWh. At the end of its life it should still have 80%, so it is bought with about 42 kWh. The inverter gives 8 kW, because a refrigerator motor needs more when it starts. An offer of \"24 kWh, perfect for you\" would have been too small on the first day.",
+     "task": "List what must keep running at home or at work during a power cut, with watts and hours. Calculate the kWh and the highest kW. Allow for usable share, losses and ageing. Compare with an offer, and write three questions for the seller."
+    },
+    {
+     "title": "Bring in sun, wind and flexible demand",
+     "ideas": [
+      [
+       "Installed is not produced",
+       "A solar plant of 100 kW gives 100 kW only at the best moments. Count the energy over the year."
+      ],
+      [
+       "Move demand first",
+       "Pumping, cooling, washing and charging at noon cost less than storing noon for the night."
+      ],
+      [
+       "Wind and sun complement each other",
+       "Often, but not always. Look at real data for your place, hour by hour."
+      ],
+      [
+       "The network has limits",
+       "Many roofs on one thin line can raise the voltage. Ask before connecting. Connection needs approval and protection."
+      ],
+      [
+       "Plan for the dull week",
+       "What if there is little sun for five days? Network, reserve, less demand or a generator?"
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A solar plant has 10 kW, 5 sun hours and 80% overall. How much a day?",
+       "options": [
+        "50 kWh",
+        "40 kWh",
+        "400 kWh"
+       ],
+       "answer": 1,
+       "why": "10 times 5 times 0.8."
+      },
+      {
+       "q": "What is usually cheaper than a battery?",
+       "options": [
+        "A second battery",
+        "Doing nothing",
+        "Moving use to sunny hours"
+       ],
+       "answer": 2,
+       "why": "What is used at once need not be stored."
+      },
+      {
+       "q": "What must you do before connecting solar to the grid?",
+       "options": [
+        "Get approval and correct protection",
+        "Nothing",
+        "Paint the roof"
+       ],
+       "answer": 0,
+       "why": "Workers and neighbours depend on it."
+      }
+     ],
+     "outcome": "Estimate solar production, and match it with demand in a sensible order.",
+     "example": "A farm installs 50 kW of solar. At 4.5 full-sun hours a day it makes about 225 kWh, before losses, and at 80% overall about 180. The pumps need 120 kWh, but the farmer runs them at night out of habit. If they run from 9 to 3, the sun does it directly. Without the change, a battery of about 150 kWh would be needed. The new timer costs 40. The remaining 60 kWh cools the milk.",
+     "task": "Estimate the daily solar production for a roof you know: area, power for each square metre from a data sheet, sun hours for your place, 80%. List demands that could be moved to noon. What is left for storage?"
+    }
+   ],
+   "sums": 15,
+   "title": "Power grids and energy storage in practice",
+   "summary": "Four working lessons for technicians, planners, energy managers and curious citizens. You will understand balance, losses and peaks, size a battery and see how sun and wind fit in.",
+   "seo_title": "Power grid and energy storage course: balance, losses, battery size",
+   "seo_description": "Understand electricity grids and storage. Learn balance and losses, lower a peak, size a battery and fit solar and wind, with simple, checked calculations.",
+   "sector": "Electrical Grids and Energy Storage",
+   "group": "Building and running places"
   },
   {
    "code": "electronics-and-semiconductor-manufactur",
@@ -10825,6 +12105,326 @@
    "group": "Sustainability"
   },
   {
+   "code": "real-estate-development-and-management",
+   "careers": [
+    {
+     "role": "Property assistant",
+     "does": "Handles viewings, papers and questions correctly",
+     "proof": "A complete property file with nothing missing"
+    },
+    {
+     "role": "Property manager",
+     "does": "Looks after buildings, tenants, money and repairs",
+     "proof": "A yearly plan with budget and results"
+    },
+    {
+     "role": "Valuation assistant",
+     "does": "Collects comparable sales and explains differences",
+     "proof": "A comparison table with reasoned adjustments"
+    },
+    {
+     "role": "Development manager",
+     "does": "Leads an idea from land to handover",
+     "proof": "A feasibility study with risks and exit points"
+    }
+   ],
+   "market": [
+    {
+     "name": "Property document check",
+     "kind": "service",
+     "gets": "Papers listed, gaps found and questions for your lawyer prepared"
+    },
+    {
+     "name": "Feasibility study",
+     "kind": "project",
+     "gets": "Demand, permitted size, cost, income and three scenarios"
+    },
+    {
+     "name": "Building care plan",
+     "kind": "service",
+     "gets": "Condition, ten-year repair calendar and reserve fund"
+    },
+    {
+     "name": "Tenant welcome pack",
+     "kind": "product",
+     "gets": "Editable guide on contacts, repairs, rules and safety"
+    }
+   ],
+   "work": [
+    {
+     "job": "Monthly rent and repair report",
+     "result": "Income, arrears, open repairs and decisions"
+    },
+    {
+     "job": "Quarterly building walk",
+     "result": "Roof, drains, safety and common areas with photographs"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is this investment advice?",
+     "a": "No. It teaches you how to calculate and ask. Prices can fall. Speak with licensed advisers before you invest."
+    },
+    {
+     "q": "Do I need a licence as an agent?",
+     "a": "In many places, yes. Check with your local authority before you act for others."
+    },
+    {
+     "q": "Are the figures market prices?",
+     "a": "No. They are invented to teach the method."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Judge a place and its demand",
+     "ideas": [
+      [
+       "Who will live or work here?",
+       "Name real groups: nurses at the hospital, families near the school. \"Everyone\" is nobody."
+      ],
+      [
+       "Walk it by day and night",
+       "Noise, smell, light, bus, shops, flooding. Ask the neighbours what they would change."
+      ],
+      [
+       "Compare like with like",
+       "Similar size, age, condition and date. Then explain each difference instead of taking an average of everything."
+      ],
+      [
+       "Asking price is not selling price",
+       "An advert shows a wish. Look for completed deals where these are public."
+      ],
+      [
+       "What will change?",
+       "New road, factory closing, building opposite. The planning office knows more than the brochure."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which comparison is best?",
+       "options": [
+        "A villa and a studio",
+        "Any two adverts",
+        "Flats of similar size, age and condition"
+       ],
+       "answer": 2,
+       "why": "Like must be compared with like."
+      },
+      {
+       "q": "What does an advert show?",
+       "options": [
+        "The market value",
+        "What the seller hopes for",
+        "The tax value"
+       ],
+       "answer": 1,
+       "why": "The deal may be lower."
+      },
+      {
+       "q": "Where do you learn about future building?",
+       "options": [
+        "From the agent only",
+        "At the planning office",
+        "In old photographs"
+       ],
+       "answer": 1,
+       "why": "Applications are often public."
+      }
+     ],
+     "outcome": "Assess a location with facts, and find comparable properties.",
+     "example": "Three flats were sold nearby: 70 square metres for 105,000, 80 for 116,000 and 65 for 100,750. That is 1,500, 1,450 and 1,550 per square metre, on average 1,500. The flat in question has 75 square metres, so about 112,500. But it is on the fourth floor with no lift, and the sold ones have one. The seller asks for 135,000, which is 20% above this first estimate. Now there is something to talk about.",
+     "task": "Choose a street. Visit it twice, by day and in the evening. Find three comparable properties, and calculate the price or rent per square metre. Write down five differences that could explain why they are not the same."
+    },
+    {
+     "title": "Test the numbers honestly",
+     "ideas": [
+      [
+       "Gross is for adverts, net is for decisions",
+       "Subtract empty months, repairs, management, insurance and taxes."
+      ],
+      [
+       "Count empty time",
+       "One month without a tenant each year is more than 8% of the income."
+      ],
+      [
+       "Borrowing makes both bigger",
+       "Gains and losses. Ask what happens if interest rises by two points and rent falls by 10%."
+      ],
+      [
+       "Development needs a margin",
+       "Because time, cost and price can all go wrong at once."
+      ],
+      [
+       "Know when to stop",
+       "Decide in advance at which result you will not buy. A plot you do not buy costs little."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Why is net yield lower than gross?",
+       "options": [
+        "Costs and empty time are taken off",
+        "A mistake",
+        "Tax makes it higher"
+       ],
+       "answer": 0,
+       "why": "Only net can be used."
+      },
+      {
+       "q": "Rent is 1,000 a month and it stands empty for one month. How much income in a year?",
+       "options": [
+        "12,000",
+        "10,000",
+        "11,000"
+       ],
+       "answer": 2,
+       "why": "Eleven months of rent."
+      },
+      {
+       "q": "When should you decide your limit?",
+       "options": [
+        "Before you negotiate",
+        "During the auction",
+        "After signing"
+       ],
+       "answer": 0,
+       "why": "A clear head comes first."
+      }
+     ],
+     "outcome": "Calculate net yield, cash flow and a development margin, with a bad case.",
+     "example": "A flat costs 150,000 with fees and brings a rent of 900 a month, 10,800 a year. That is a gross yield of 7.2%. One empty month costs 900, and repairs, management and insurance 2,400. Net income is 7,500, or 5%. If the loan costs 6,300 a year, 1,200 remain. If interest adds 1,500, the owner pays 300 a year out of pocket. He can bear this. He could not have borne a surprise.",
+     "task": "Take a property from an advert. Calculate the gross and net yield with one empty month and realistic costs. Then a bad case: rent down 10%, two empty months, a repair of 5,000. Write the result at which you would say no."
+    },
+    {
+     "title": "Look after tenants and buildings",
+     "ideas": [
+      [
+       "Beginnings prevent quarrels",
+       "A written contract, a joint walk with photographs, meter readings and a clear contact."
+      ],
+      [
+       "Choose fairly",
+       "The same criteria for everyone. Refusing people for their origin, religion, disability or family is wrong, and in many places illegal."
+      ],
+      [
+       "Sort repairs by danger",
+       "Gas, fire, electricity and water at once. Then what gets worse. Then what looks bad."
+      ],
+      [
+       "Small repairs are cheap",
+       "A gutter costs little, the wall behind it does not."
+      ],
+      [
+       "Privacy has a door",
+       "Give notice before you enter, except in an emergency, as the law requires."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which repair comes first?",
+       "options": [
+        "Scratched door",
+        "Old paint",
+        "Smell of gas"
+       ],
+       "answer": 2,
+       "why": "It is a danger to life."
+      },
+      {
+       "q": "What prevents quarrels at the end of a tenancy?",
+       "options": [
+        "A good memory",
+        "A high deposit",
+        "Photographs and a signed record from the beginning"
+       ],
+       "answer": 2,
+       "why": "Both can see how it was."
+      },
+      {
+       "q": "May a landlord walk in at any time?",
+       "options": [
+        "Yes, it is their property",
+        "Only on Sundays",
+        "No, usually only with notice or in an emergency"
+       ],
+       "answer": 2,
+       "why": "The home is private."
+      }
+     ],
+     "outcome": "Set up fair, orderly management with records and planned repairs.",
+     "example": "A manager looks after 40 flats. In a year there were 120 requests, with an average of 9 days until closed. 18 waited longer than three weeks, 15% of all. She sorts them: 12 of the 18 were waiting for the same small part for the taps. Ten such parts are now kept in a drawer, for 90. In the next half year the average is 4 days. Six tenants stay who had already given notice.",
+     "task": "Write a one-page welcome for a tenant: who to call, what is urgent, how to report, what you promise and by when. Then make a ten-year list for a building: roof, paint, pumps, lift, with rough year and cost."
+    },
+    {
+     "title": "Check papers and avoid traps",
+     "ideas": [
+      [
+       "Does the seller own it?",
+       "Get the official register, not a photocopy. Check names, plot number, debts, rights of others."
+      ],
+      [
+       "Is what stands there allowed?",
+       "Building permit, use, size, extensions. An illegal floor can cost you everything."
+      ],
+      [
+       "Pay by safe ways",
+       "Through the bank, an official protected account or a notary, as is usual where you are. Confirm account details by calling a number you know."
+      ],
+      [
+       "Hurry is a tool",
+       "\"Another buyer is coming in an hour.\" A true offer survives a night and a lawyer."
+      ],
+      [
+       "Guaranteed returns",
+       "Nobody can guarantee what a market will do. Ask who guarantees it, with what, and why they need your money."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "The seller sends a photocopy of the title. What do you do?",
+       "options": [
+        "Get an extract from the official register",
+        "Trust it",
+        "Pay a deposit"
+       ],
+       "answer": 0,
+       "why": "Copies can be forged."
+      },
+      {
+       "q": "\"Pay today or it is gone.\" What is this?",
+       "options": [
+        "Good service",
+        "Pressure, and a warning sign",
+        "A discount"
+       ],
+       "answer": 1,
+       "why": "Real offers allow checking."
+      },
+      {
+       "q": "Someone promises a guaranteed 15% a year. What do you do?",
+       "options": [
+        "Invest quickly",
+        "Tell your friends to join",
+        "Ask how it is secured and be very careful"
+       ],
+       "answer": 2,
+       "why": "Certain high returns do not exist."
+      }
+     ],
+     "outcome": "List the documents and warning signs to examine before money moves.",
+     "example": "A couple is offered a flat for 80,000, while similar ones cost 110,000. The seller lives abroad and wants 10% today, 8,000, \"to hold it\". They ask for the register extract. The name is different. The seller says, \"My uncle.\" They say politely that their lawyer will call on Monday. Nobody ever answers. The extract had cost 12. The price, 27% under the market, had been the first sign.",
+     "task": "Make your own check list of ten documents for a purchase or rental in your country, using the official website. Beside each write who issues it and how to verify that it is genuine. Add five warning signs."
+    }
+   ],
+   "sums": 14,
+   "title": "Property development and management in practice",
+   "summary": "Four working lessons for owners, agents, managers and first-time developers. You will judge a location, test the numbers, look after tenants and buildings and avoid common traps.",
+   "seo_title": "Real estate course: location, yield, development sums, management",
+   "seo_description": "Learn practical property skills. Judge a location, calculate yield, test a development budget, treat tenants fairly and plan repairs, with worked examples.",
+   "sector": "Real Estate Development and Management",
+   "group": "Building and running places"
+  },
+  {
    "code": "retail",
    "careers": [
     {
@@ -12063,6 +13663,326 @@
    "seo_description": "Learn practical social research. Form a good question, interview with respect, sample fairly and report findings that help a community, with clear examples.",
    "sector": "Social sciences",
    "group": "Sciences, arts and service"
+  },
+  {
+   "code": "surveying-geospatial-technology-and-metr",
+   "careers": [
+    {
+     "role": "Survey assistant",
+     "does": "Sets up, holds, measures and records",
+     "proof": "A closed level run with its error shown"
+    },
+    {
+     "role": "Map and GIS technician",
+     "does": "Collects, cleans and displays location data",
+     "proof": "A map with sources, date and limits"
+    },
+    {
+     "role": "Land or engineering surveyor",
+     "does": "Measures land and structures and takes responsibility under licence",
+     "proof": "A survey report with accuracy statement"
+    },
+    {
+     "role": "Calibration technician",
+     "does": "Compares instruments with better references",
+     "proof": "A calibration record that led to a correction"
+    }
+   ],
+   "market": [
+    {
+     "name": "Site level check",
+     "kind": "service",
+     "gets": "Heights and slopes measured, with a sketch and a closing check"
+    },
+    {
+     "name": "Community resource map",
+     "kind": "project",
+     "gets": "Wells, paths, risks and services mapped with residents"
+    },
+    {
+     "name": "Instrument check day",
+     "kind": "service",
+     "gets": "Tapes, levels and gauges compared with a reference and labelled"
+    },
+    {
+     "name": "Map template set",
+     "kind": "product",
+     "gets": "Layouts with title, scale, north, source and accuracy box"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly map data check",
+     "result": "Doubles, wrong places and missing dates corrected"
+    },
+    {
+     "job": "Monthly instrument register",
+     "result": "Due dates, results and items withdrawn"
+    }
+   ],
+   "faq": [
+    {
+     "q": "May I mark out a property boundary?",
+     "a": "No. Boundaries usually require a licensed surveyor. An error can lead to a lawsuit with your neighbour."
+    },
+    {
+     "q": "Is the phone's position exact enough?",
+     "a": "For a walk, yes. It is often several metres wrong, and more between tall buildings. For construction you need other equipment."
+    },
+    {
+     "q": "Do I need costly software?",
+     "a": "No. Free map programs are good enough for all of these tasks."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Measure so that mistakes show themselves",
+     "ideas": [
+      [
+       "Always return",
+       "End where you began, or at another known point. The difference shows your error."
+      ],
+      [
+       "Backsight minus foresight",
+       "The first reading on the known point minus the reading on the new one gives the rise or fall."
+      ],
+      [
+       "Equal distances",
+       "Stand halfway between the points. Then many faults in the instrument cancel out."
+      ],
+      [
+       "Write at once and clearly",
+       "Reading, place, time, who. Do not rub anything out. Strike it through."
+      ],
+      [
+       "Measure twice, differently",
+       "Forwards and backwards, or by another person."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Why return to the starting point?",
+       "options": [
+        "For lunch",
+        "To see the error of the whole run",
+        "To save time"
+       ],
+       "answer": 1,
+       "why": "The start is known, so any difference is error."
+      },
+      {
+       "q": "Backsight 1.80, foresight 1.30. How does the new point lie?",
+       "options": [
+        "0.50 lower",
+        "0.50 higher",
+        "Equal"
+       ],
+       "answer": 1,
+       "why": "A smaller reading means higher ground."
+      },
+      {
+       "q": "Why stand halfway between points?",
+       "options": [
+        "Many instrument errors cancel out",
+        "For the view",
+        "To be seen"
+       ],
+       "answer": 0,
+       "why": "Equal sight lengths balance each other."
+      }
+     ],
+     "outcome": "Carry out a level run with a closing check, and share out the error.",
+     "example": "Point A is at 100.000 m. The first reading on A is 1.520 and on B 0.870: B lies 0.650 higher, at 100.650. Back from B to A: reading on B 1.105, on A 1.761. The change is minus 0.656, so A comes out at 99.994. The run misses by 6 mm. If the limit for this job is 10 mm, it is good enough. Had it been 60 mm, you would repeat it today and not after the concrete.",
+     "task": "With a clear hose filled with water, a spirit level or a simple level, find the height difference between two doors. Then measure back by another path. Write down the closing error. What could have caused it?"
+    },
+    {
+     "title": "Understand satellites and coordinates",
+     "ideas": [
+      [
+       "Distance by time",
+       "Receivers measure how long signals take from several satellites. Four are needed for place and time."
+      ],
+      [
+       "Why it is wrong",
+       "Air, reflections from walls, few satellites, cheap antennas. Corrections from a fixed station bring it from metres to centimetres."
+      ],
+      [
+       "Degrees are not metres",
+       "One degree of latitude is about 111 km everywhere. A degree of longitude shrinks towards the poles."
+      ],
+      [
+       "Name the system",
+       "Coordinates without a system are like a price with no currency. Two systems can lie many metres apart."
+      ],
+      [
+       "Height is special",
+       "Satellite height refers to a smooth ellipsoid and not to the sea level on your map. The difference can be tens of metres."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Two data sets of the same roads lie 80 m apart. What do you check first?",
+       "options": [
+        "Whether they use the same coordinate system",
+        "The colour",
+        "The road names"
+       ],
+       "answer": 0,
+       "why": "That is a common cause."
+      },
+      {
+       "q": "How much is 0.0001 degrees of latitude?",
+       "options": [
+        "1 m",
+        "About 11 m",
+        "111 m"
+       ],
+       "answer": 1,
+       "why": "111,000 times 0.0001."
+      },
+      {
+       "q": "A phone position jumps between tall buildings. Why?",
+       "options": [
+        "Signals are reflected and blocked",
+        "The phone is tired",
+        "The map is old"
+       ],
+       "answer": 0,
+       "why": "Reflections make the path longer."
+      }
+     ],
+     "outcome": "Explain why positions differ, and choose a coordinate system on purpose.",
+     "example": "A phone notes a well at 12.97160, and a colleague notes the same well at 12.97163. The difference is 0.00003 degrees. At about 111,000 m for each degree, that is about 3.3 m. Is it one well or two? With phones, both are possible. They put a painted number on the well and a photograph in the record. Another point lies exactly at 0.0000 and 0.0000, in the sea off Africa: somebody forgot to wait for the signal.",
+     "task": "Record the same point with a phone ten times, over two days. Enter the values in a table. Find the greatest difference in latitude, and convert it into metres. Compare an open field with a narrow street."
+    },
+    {
+     "title": "Make a map that answers a question",
+     "ideas": [
+      [
+       "Question first",
+       "\"Which homes are more than 500 m from water?\" makes a useful map. \"Everything we have\" does not."
+      ],
+      [
+       "One row, one thing",
+       "Name, type, coordinates, date, source, who. The same spelling every time."
+      ],
+      [
+       "Distance along the path",
+       "A river can turn 300 m into 3 km. Measure how people walk."
+      ],
+      [
+       "Colour carries meaning",
+       "Few classes, light to dark for little to much, and readable for colour-blind people. A large empty district shouts louder than a small crowded one."
+      ],
+      [
+       "Some points must not be public",
+       "Homes of patients, shelters, rare animals. Blur them or leave them out."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What should come first?",
+       "options": [
+        "The question the map must answer",
+        "Choosing colours",
+        "The logo"
+       ],
+       "answer": 0,
+       "why": "It decides what belongs on it."
+      },
+      {
+       "q": "Why measure along paths?",
+       "options": [
+        "It is prettier",
+        "It is shorter",
+        "People cannot walk through rivers and walls"
+       ],
+       "answer": 2,
+       "why": "Straight lines deceive."
+      },
+      {
+       "q": "Your data include homes of patients. What do you do?",
+       "options": [
+        "Publish everything",
+        "Protect or leave out exact locations",
+        "Use small dots"
+       ],
+       "answer": 1,
+       "why": "Location can identify a person."
+      }
+     ],
+     "outcome": "Collect tidy location data, and draw a map that is clear and honest.",
+     "example": "In a village, 120 of 150 homes lie within 500 m of a well in a straight line, 80%. The team walks the paths. Because of a stream there are only 84 homes, or 56%. The map with circles would have said \"good\". The map with paths shows 36 homes on the wrong side of the water. A footbridge costs less than a new well, and serves the school as well.",
+     "task": "Map 20 points of one kind near you, such as benches, taps or street lamps. Record tidy data. Draw a map with title, scale, north arrow, source and date. Give it to someone with one question, and see if they find the answer."
+    },
+    {
+     "title": "Say how sure you are",
+     "ideas": [
+      [
+       "True, precise, or neither",
+       "Precise means close together. True means close to the right value. A bent ruler can be very precise."
+      ],
+      [
+       "Traceable",
+       "Your tape was compared with a better one, that with a still better one, up to the national standard. Each step is documented."
+      ],
+      [
+       "Spread tells you something",
+       "Repeat the measurement and look at how it varies. Then add what repeating does not show, such as the instrument's own error."
+      ],
+      [
+       "Combine by squares",
+       "Independent doubts are squared, added, and the root is taken. The largest one rules."
+      ],
+      [
+       "Do not write false digits",
+       "12.34567 m measured with a tape is not careful, but untrue."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Five readings agree well, but all are 6 mm too small. What is the method?",
+       "options": [
+        "True, not precise",
+        "Precise, not true",
+        "Both"
+       ],
+       "answer": 1,
+       "why": "They lie together in the wrong place."
+      },
+      {
+       "q": "Doubts of 3 mm and 4 mm. What is the combined doubt?",
+       "options": [
+        "7 mm",
+        "5 mm",
+        "1 mm"
+       ],
+       "answer": 1,
+       "why": "Root of 9 plus 16."
+      },
+      {
+       "q": "What does traceable mean?",
+       "options": [
+        "It can be found on a map",
+        "It is new",
+        "Linked by documented comparisons to a standard"
+       ],
+       "answer": 2,
+       "why": "A chain leads to the reference."
+      }
+     ],
+     "outcome": "Give a measurement with its doubt, and trace it back to a reference.",
+     "example": "A length is measured five times: 20.012, 20.015, 20.011, 20.014 and 20.013 m. The average is 20.013. The spread is small, about 2 mm. But the tape was compared with a reference last month and is 6 mm too long over 20 m, so it reads too little. The corrected value is 20.019 m. The remaining doubts are 2 mm from repeating and 3 mm from the comparison: together the root of 4 plus 9, about 3.6. The result: 20.019 m, plus or minus 0.004.",
+     "task": "Measure the same distance ten times with a tape. Calculate the average and the spread. Compare your tape with another one. Write the result with doubt, and give the main source of it in one sentence."
+    }
+   ],
+   "sums": 13,
+   "title": "Surveying, maps and measuring in practice",
+   "summary": "Four working lessons for site staff, map makers and anyone who measures. You will measure with checks, understand satellites and coordinates, build a useful map and state how sure you are.",
+   "seo_title": "Surveying and GIS course: levels, coordinates, maps and accuracy",
+   "seo_description": "Learn surveying and mapping basics. Carry out a level check, understand satellite positions, build a clear map and state measuring doubt, with worked sums.",
+   "sector": "Surveying, Geospatial Technology and Metrology",
+   "group": "Building and running places"
   },
   {
    "code": "waste-management-and-circular-economy",
