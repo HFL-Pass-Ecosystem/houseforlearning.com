@@ -1,6 +1,326 @@
 {
  "sectors": [
   {
+   "code": "aerospace-and-defence-manufacturing",
+   "careers": [
+    {
+     "role": "Aerospace assembly technician",
+     "does": "Fits and fastens parts exactly as approved",
+     "proof": "A build record with every step signed"
+    },
+    {
+     "role": "Precision machinist",
+     "does": "Makes parts within fine limits",
+     "proof": "A part with a full measurement report"
+    },
+    {
+     "role": "Quality inspector",
+     "does": "Decides, with evidence, what conforms",
+     "proof": "An inspection report with a well described nonconformity"
+    },
+    {
+     "role": "Configuration or documentation controller",
+     "does": "Keeps drawing, part and record in step",
+     "proof": "A change followed through to the last part"
+    }
+   ],
+   "market": [
+    {
+     "name": "Traceability check",
+     "kind": "service",
+     "gets": "Ten parts traced from delivery back to material, with gaps shown"
+    },
+    {
+     "name": "Foreign object control start",
+     "kind": "service",
+     "gets": "Tool control, clean lines, training and records for a workshop"
+    },
+    {
+     "name": "First article report support",
+     "kind": "project",
+     "gets": "Drawing marked, features measured and records completed with your team"
+    },
+    {
+     "name": "Human factors cards",
+     "kind": "product",
+     "gets": "Twelve short team talks with everyday cases"
+    }
+   ],
+   "work": [
+    {
+     "job": "Daily tool count",
+     "result": "Each tool accounted for before the job is closed"
+    },
+    {
+     "job": "Monthly nonconformity review",
+     "result": "Types, causes and actions that held"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does the course cover weapons?",
+     "a": "No. It teaches quality, records and measurement for aircraft and similar high-reliability parts. It contains no weapon design or controlled technical data."
+    },
+    {
+     "q": "Am I then allowed to sign for aircraft parts?",
+     "a": "No. That requires approval under aviation rules and by your organisation."
+    },
+    {
+     "q": "Is it useful outside aerospace?",
+     "a": "Yes. Medical devices, rail and energy need the same discipline."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Trace every part, control every change",
+     "ideas": [
+      [
+       "Every part has a biography",
+       "Material batch, machine, operator, tests, approvals. If a batch is bad, you must find every part made from it."
+      ],
+      [
+       "As designed, as built",
+       "The record shows what was really made. A deviation needs approval before use and not an explanation afterwards."
+      ],
+      [
+       "Beware of doubtful parts",
+       "Unknown source, strange packing, copied papers, a price too good to be true. Set them apart and report them."
+      ],
+      [
+       "One valid drawing",
+       "The old issue in the drawer is the most dangerous paper in the workshop. Collect it."
+      ],
+      [
+       "Say when a change begins",
+       "From which serial number? What happens to parts in stock and already in use?"
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Why note the material batch on the route card?",
+       "options": [
+        "So affected parts can be found",
+        "To look neat",
+        "For the price"
+       ],
+       "answer": 0,
+       "why": "A fault can then be limited."
+      },
+      {
+       "q": "You find an old drawing issue in a drawer. What do you do?",
+       "options": [
+        "Keep it just in case",
+        "Copy it",
+        "Remove it from use and check the valid one"
+       ],
+       "answer": 2,
+       "why": "It can lead to wrong parts."
+      },
+      {
+       "q": "A part arrives with copied papers and at a very low price. What do you do?",
+       "options": [
+        "Fit it quickly",
+        "Sell it on",
+        "Set it apart and report it"
+       ],
+       "answer": 2,
+       "why": "It may be counterfeit."
+      }
+     ],
+     "outcome": "Follow a part back to its material, and carry out a change without losing control.",
+     "example": "A supplier reports that material batch K7 was wrongly heat treated. The workshop searches its records: 260 brackets were made from three batches, and 85 of them from K7. 60 are in stock, 21 in assemblies and 4 have been delivered. After two hours, all 85 are found and blocked. Without the batch number on the route card, all 260 would be suspect, including those already flying.",
+     "task": "Take a product you have at home, such as a medicine or tyre. Find its batch or serial number. Write what the maker could trace with it. Then design a route card with ten lines for a simple part."
+    },
+    {
+     "title": "Measure, and know how much to doubt",
+     "ideas": [
+      [
+       "A measurement is a value with a doubt",
+       "10.02 mm, plus or minus 0.01. Without the doubt it is only half a result."
+      ],
+      [
+       "Finer than the tolerance",
+       "A common rule of thumb asks for an instrument about ten times finer than the tolerance. At least four times is often accepted. Follow your procedure."
+      ],
+      [
+       "Temperature moves metal",
+       "Precise lengths refer to 20 degrees. Let the part and the instrument reach the same temperature."
+      ],
+      [
+       "Near the limit, be careful",
+       "If the value plus doubt crosses the limit, you cannot be sure that the part is good."
+      ],
+      [
+       "Test the measuring",
+       "Two people, ten parts, twice each. If they disagree, first improve the measuring."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "The tolerance is 0.04 mm. Which tool fits?",
+       "options": [
+        "A caliper with 0.03 doubt",
+        "A tape measure",
+        "A micrometer with 0.004 doubt"
+       ],
+       "answer": 2,
+       "why": "The doubt must be much smaller than the tolerance."
+      },
+      {
+       "q": "Why wait until a part has cooled?",
+       "options": [
+        "To protect your hands only",
+        "So the paint dries",
+        "Metal grows with heat"
+       ],
+       "answer": 2,
+       "why": "Length changes with temperature."
+      },
+      {
+       "q": "The value plus its doubt crosses the limit. What do you know?",
+       "options": [
+        "The part is good",
+        "You cannot be certain that it conforms",
+        "The part is bad for sure"
+       ],
+       "answer": 1,
+       "why": "Improve the measurement or treat as your rules say."
+      }
+     ],
+     "outcome": "Choose a suitable instrument, and decide correctly near a limit.",
+     "example": "A shaft must be between 24.98 and 25.02 mm. The tolerance is 0.04. Someone reaches for a caliper with a doubt of 0.03. That is nearly the whole tolerance. With a micrometer of 0.004, ten times finer, the result is 25.018. With the doubt it could be 25.022, above the limit. The inspector does not guess. She lets the part cool down from 26 to 20 degrees and measures again: 25.016. Now even with the doubt it is 25.020, just within.",
+     "task": "Measure one object ten times with a ruler, and then with a caliper if you have one. Write the smallest and largest value. How wide is the spread? For which tolerance would each tool be good enough?"
+    },
+    {
+     "title": "Control what you cannot see afterwards",
+     "ideas": [
+      [
+       "Special processes",
+       "Welding, heat treatment, bonding, plating. The result cannot be fully checked afterwards without destroying it. So you control people, equipment and steps."
+      ],
+      [
+       "The recipe is binding",
+       "Time, temperature, cleaning, storage, order. A \"small improvement\" by one person is a deviation."
+      ],
+      [
+       "Test pieces travel along",
+       "A sample goes through the same process, and is then destroyed in the test in place of the part."
+      ],
+      [
+       "Foreign objects kill",
+       "A forgotten screw in an engine or beside a control cable can cause an accident. Count tools in, count tools out."
+      ],
+      [
+       "Say it at once",
+       "\"I'm missing a drill bit\" must be the most welcome sentence in the hangar."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Why are test pieces needed in bonding?",
+       "options": [
+        "Strength cannot be seen on the finished part",
+        "To use up glue",
+        "For decoration"
+       ],
+       "answer": 0,
+       "why": "The sample is destroyed in its place."
+      },
+      {
+       "q": "A tool is missing at the end of the job. What do you do?",
+       "options": [
+        "Report it and search before the job is closed",
+        "Buy a new one",
+        "Wait until it turns up"
+       ],
+       "answer": 0,
+       "why": "It may be inside the aircraft."
+      },
+      {
+       "q": "Glue was used five minutes too late but looks perfect. What next?",
+       "options": [
+        "Say nothing",
+        "Add more glue",
+        "Record it, block the parts and have them assessed"
+       ],
+       "answer": 2,
+       "why": "The eye cannot judge strength."
+      }
+     ],
+     "outcome": "Explain special processes and keep foreign objects out.",
+     "example": "Glue must be used within 40 minutes of mixing. One batch was mixed at 9:10, and the last part was closed at 9:55, 45 minutes later. It looks perfect. The technician stops and writes it down. Two test pieces from the end of the batch are pulled: 17 and 18 units, where at least 22 is required. Eight parts are blocked. If she had said nothing, nobody would have seen it, until later.",
+     "task": "Make a tool control board for a drawer or box: a shape for each tool, a list, a check at start and end. Use it for a week. Note each time something was missing and how long it took to find it."
+    },
+    {
+     "title": "Work with human limits",
+     "ideas": [
+      [
+       "Good people make mistakes",
+       "Tiredness, hurry, interruption, noise, assumption, silence out of respect. Plan for them."
+      ],
+      [
+       "Interrupted? Go back three steps",
+       "Many omissions happen after the telephone rings."
+      ],
+      [
+       "Handover needs paper and voice",
+       "What is done, what is open, what is unusual. Go to the part together."
+      ],
+      [
+       "Independent means fresh eyes",
+       "The second person checks the part and not the face of the first."
+      ],
+      [
+       "A just culture",
+       "Honest mistakes lead to learning. Deliberate rule breaking has consequences. People must know the difference in advance."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "You were interrupted during a critical task. What is a good habit?",
+       "options": [
+        "Carry on from memory",
+        "Work faster",
+        "Go back a few steps and check"
+       ],
+       "answer": 2,
+       "why": "Interrupted steps are easily left out."
+      },
+      {
+       "q": "What makes a second check valuable?",
+       "options": [
+        "Independent, fresh eyes on the part itself",
+        "A friendly signature",
+        "Speed"
+       ],
+       "answer": 0,
+       "why": "Trusting the person is not checking."
+      },
+      {
+       "q": "What does a just culture mean?",
+       "options": [
+        "Nobody is ever responsible",
+        "Honest mistakes teach, and deliberate breaches have consequences",
+        "Everyone is punished"
+       ],
+       "answer": 1,
+       "why": "This makes people report."
+      }
+     ],
+     "outcome": "Recognise typical human factors, and build in barriers against mistakes.",
+     "example": "A review looks at 50 mistakes found in inspection. 19 happened in the last hour of a shift, and 12 after an interruption, with 5 counted in both groups. So 26 of 50, or 52%, are linked with one or both. The team puts critical tasks into the first half of the shift. A red cord around the work place means \"please do not speak to me\". After three months it has 31 mistakes in the same amount of work.",
+     "task": "Think of a mistake you made. Without blame, write down the hour, tiredness, interruptions, assumptions and what others knew but did not say. Suggest two barriers that would also help someone else."
+    }
+   ],
+   "sums": 11,
+   "title": "Aerospace manufacturing quality in practice",
+   "summary": "Four working lessons on the habits behind safe flight parts. You will follow configuration and records, measure with known doubt, control special processes and act on human factors.",
+   "seo_title": "Aerospace manufacturing course: traceability, measuring, human factors",
+   "seo_description": "Learn the quality habits behind safe aircraft parts: traceability, measuring, special processes, foreign objects and human factors, with worked examples.",
+   "sector": "Aerospace and Defence Manufacturing",
+   "group": "Making things"
+  },
+  {
    "code": "agricultural-supply-chains-and-food-secu",
    "careers": [
     {
@@ -1275,6 +1595,646 @@
    "seo_description": "Practical learning for artists, designers, musicians and performers. Build a steady practice, finish work, show it well and earn fairly, with real sums.",
    "sector": "Arts",
    "group": "Sciences, arts and service"
+  },
+  {
+   "code": "automotive-and-electric-mobility-manufac",
+   "careers": [
+    {
+     "role": "Vehicle assembly operator",
+     "does": "Builds to a standard, at a steady rhythm",
+     "proof": "A station record with quality checks"
+    },
+    {
+     "role": "Electric vehicle technician",
+     "does": "Diagnoses and repairs high voltage vehicles after special training",
+     "proof": "A fault diagnosis with the safe isolation record"
+    },
+    {
+     "role": "Battery line technician",
+     "does": "Assembles and tests modules and packs",
+     "proof": "A test record with one rejected module explained"
+    },
+    {
+     "role": "Fleet electrification planner",
+     "does": "Matches vehicles, routes and chargers",
+     "proof": "A plan for ten vehicles with real distances"
+    }
+   ],
+   "market": [
+    {
+     "name": "Fleet electric check",
+     "kind": "service",
+     "gets": "Routes, loads, charging and costs compared with today"
+    },
+    {
+     "name": "Workshop readiness visit",
+     "kind": "service",
+     "gets": "Tools, training, space and rules for electric vehicles"
+    },
+    {
+     "name": "Depot charging plan",
+     "kind": "project",
+     "gets": "Load, timetable, cabling and permits with licensed partners"
+    },
+    {
+     "name": "Assembly work instruction set",
+     "kind": "product",
+     "gets": "Picture-based sheets for your stations, with torque and checks"
+    }
+   ],
+   "work": [
+    {
+     "job": "Daily line balance check",
+     "result": "Station times, waiting and the bottleneck"
+    },
+    {
+     "job": "Monthly fleet energy report",
+     "result": "Use for each kilometre, by vehicle and season"
+    }
+   ],
+   "faq": [
+    {
+     "q": "May I repair an electric car after this course?",
+     "a": "No. High voltage work needs approved training, tools and authorisation. This course explains why, and prepares you for that training."
+    },
+    {
+     "q": "Are electric vehicles always cheaper?",
+     "a": "It depends on price, distance, energy cost and charging. The course shows how to calculate it for your own case."
+    },
+    {
+     "q": "Is there still work with engines?",
+     "a": "Yes, for many years, as the existing vehicles need care. Brakes, steering, bodies and electronics are needed on every kind."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Compare drives with facts",
+     "ideas": [
+      [
+       "Force moves, energy costs",
+       "Weight, speed, stops and air resistance decide the need. At higher speed the air resistance grows quickly."
+      ],
+      [
+       "Engines waste heat",
+       "An electric motor turns most of its energy into motion. A combustion engine turns most of it into heat."
+      ],
+      [
+       "Braking gives something back",
+       "An electric vehicle can recover part of its energy when it slows. This helps most in city traffic."
+      ],
+      [
+       "Look at the whole life",
+       "Making a battery costs energy too. The result depends on the electricity source, distance and years of use."
+      ],
+      [
+       "Use real figures",
+       "Your own fuel bills and routes say more than the brochure."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Why does an electric vehicle do well in city traffic?",
+       "options": [
+        "It recovers part of the energy when braking",
+        "It is quiet",
+        "Cities are flat"
+       ],
+       "answer": 0,
+       "why": "Every stop returns something."
+      },
+      {
+       "q": "Which assumption can turn the whole comparison?",
+       "options": [
+        "The paint",
+        "The radio",
+        "The price of electricity where you charge"
+       ],
+       "answer": 2,
+       "why": "It changes the yearly saving."
+      },
+      {
+       "q": "25 kWh per 100 km. How much for 300 km?",
+       "options": [
+        "25 kWh",
+        "75 kWh",
+        "300 kWh"
+       ],
+       "answer": 1,
+       "why": "Three times 25."
+      }
+     ],
+     "outcome": "Calculate and compare the energy use and running cost of two vehicles.",
+     "example": "A van drives 20,000 km a year. With diesel it uses 9 litres per 100 km, 1,800 litres, at an assumed 1.50, or 2,700. An electric one uses 25 kWh per 100 km, 5,000 kWh, at 0.20, or 1,000. That saves 1,700 a year in energy. If the electric van costs 8,500 more, the energy alone pays it back in five years. If electricity costs 0.40 at public chargers, the saving falls to 700 and it takes about 12 years. The place of charging decides.",
+     "task": "Take one real vehicle. Find its yearly distance and fuel use. Calculate the energy cost, and compare it with an electric model using local prices. Then change one assumption at a time, and note which one changes the result most."
+    },
+    {
+     "title": "Respect the high voltage battery",
+     "ideas": [
+      [
+       "It cannot be switched off",
+       "You can separate it, but the cells stay charged. The voltage is high enough to kill."
+      ],
+      [
+       "Orange means keep away",
+       "High voltage cables are usually orange. Do not touch, cut or move them."
+      ],
+      [
+       "Only trained people, never alone",
+       "Switch off, remove the service plug, secure it, wait, prove that no voltage is present, with a suitable tester and protective gear."
+      ],
+      [
+       "Heat can run away",
+       "A damaged cell can heat its neighbours. Smoke, hissing, popping or a sweet smell: get out, keep others away and call the fire service."
+      ],
+      [
+       "After an accident, assume danger",
+       "Even hours or days later a damaged battery can catch fire. Park it outside, at a distance from everything, by the maker's rules."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "The car is switched off. Is the battery safe to touch inside?",
+       "options": [
+        "Yes",
+        "After one minute",
+        "No, the cells are still charged"
+       ],
+       "answer": 2,
+       "why": "It cannot be switched off."
+      },
+      {
+       "q": "You hear hissing from a damaged battery. What do you do?",
+       "options": [
+        "Move away, keep others back and call for help",
+        "Open the cover",
+        "Pour a cup of water on it"
+       ],
+       "answer": 0,
+       "why": "It may burn suddenly."
+      },
+      {
+       "q": "What does an orange cable mean?",
+       "options": [
+        "Warm air",
+        "High voltage",
+        "Radio"
+       ],
+       "answer": 1,
+       "why": "Only trained people work on it."
+      }
+     ],
+     "outcome": "Explain the dangers of a traction battery, and the steps before trained people work on it.",
+     "example": "A pack has 96 cells in series, with 3.7 V each: about 355 V. Two such strings in parallel, each of 60 Ah, give 120 Ah. The energy is 355 times 120, or about 42.6 kWh. This could supply a home using 10 kWh a day for four days. This comparison explains both why the car drives so far and why a tool dropped across the terminals is so dangerous.",
+     "task": "Look up the rescue sheet for one electric vehicle on the maker's official site. Find the position of the battery, the cut-off point and the orange cables. Draw it. Write what you, as an untrained person, would do after a crash, in five steps."
+    },
+    {
+     "title": "Build to a steady rhythm",
+     "ideas": [
+      [
+       "The customer sets the beat",
+       "Takt time = working time divided by the number needed. Each station must be able to finish within it."
+      ],
+      [
+       "One station decides",
+       "The slowest one sets the output. Speed anywhere else only makes piles."
+      ],
+      [
+       "Standard work is today's best way",
+       "Written by those who do it, tried by a newcomer, changed when a better way is proven."
+      ],
+      [
+       "Stop at the fault",
+       "It is cheaper to stop for one minute than to build the fault into 200 vehicles."
+      ],
+      [
+       "Protect bodies",
+       "Work between hip and shoulder height, lifting aids, changing tasks. A line that hurts people is badly designed."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "480 minutes and 120 pieces are needed. What is the takt?",
+       "options": [
+        "120 minutes",
+        "4 minutes",
+        "0.25 minutes"
+       ],
+       "answer": 1,
+       "why": "Time divided by demand."
+      },
+      {
+       "q": "You speed up a station that is not the bottleneck. What happens?",
+       "options": [
+        "Output rises",
+        "Only piles or waiting grow",
+        "Costs disappear"
+       ],
+       "answer": 1,
+       "why": "The slowest step still decides."
+      },
+      {
+       "q": "A fault appears at station 2. What is right?",
+       "options": [
+        "Mark it and carry on",
+        "Hide it",
+        "Stop and correct the cause"
+       ],
+       "answer": 2,
+       "why": "Faults grow more expensive with every step."
+      }
+     ],
+     "outcome": "Calculate the takt time, find the bottleneck and balance a small line.",
+     "example": "A shift has 450 minutes and 90 e-bikes are needed: the takt is 5 minutes. Five stations need 4.0, 4.5, 6.0, 3.5 and 4.0 minutes. The third is too slow: only 75 bikes are possible. The team moves a cable job of 1.2 minutes from the third to the fourth. Now they need 4.0, 4.5, 4.8, 4.7 and 4.0. All are under 5, with no new machine and no overtime.",
+     "task": "Measure a process with three or more steps, such as preparing sandwiches with friends. Time each step five times. Work out the takt for 20 pieces in the time you have. Find the bottleneck, and move one task."
+    },
+    {
+     "title": "Plan charging that fits the day",
+     "ideas": [
+      [
+       "Begin with the timetable",
+       "When does each vehicle stand still, for how long, and how many kilometres must it be able to go tomorrow?"
+      ],
+      [
+       "Energy, power, time",
+       "Energy in kWh = power in kW times hours, minus some loss."
+      ],
+      [
+       "Not all at once",
+       "If everyone plugs in at 6 pm, the peak is expensive or the main fuse trips. Smart charging shares the power through the night."
+      ],
+      [
+       "Leave a reserve",
+       "Cold, heat, hills, detours and ageing batteries reduce the range. Do not plan to the last kilometre."
+      ],
+      [
+       "Ask the network early",
+       "A stronger connection can take many months. Charging points need licensed electricians."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A van needs 44 kWh and the charger gives 11 kW. How long, without losses?",
+       "options": [
+        "11 hours",
+        "44 hours",
+        "4 hours"
+       ],
+       "answer": 2,
+       "why": "44 divided by 11."
+      },
+      {
+       "q": "How do you avoid a high peak at 6 pm?",
+       "options": [
+        "Forbid charging",
+        "Buy longer cables",
+        "Spread the charging over the night"
+       ],
+       "answer": 2,
+       "why": "The energy is the same and the power is lower."
+      },
+      {
+       "q": "Whom should you ask early?",
+       "options": [
+        "Only the car dealer",
+        "The electricity network company",
+        "The neighbours only"
+       ],
+       "answer": 1,
+       "why": "A larger connection takes time."
+      }
+     ],
+     "outcome": "Work out how many chargers a fleet needs and how to avoid a costly peak.",
+     "example": "Ten vans each need 40 kWh a night, 400 kWh in all. They stand from 6 pm to 6 am, 12 hours. If all charge at 11 kW straight away, the peak is 110 kW, and by about 10 pm it is over. Shared over the whole night, about 33 kW would be enough. With charging losses of 10%, it is about 37 kW. The depot has 50 kW to spare. So no new connection is needed, just control software and a plan for the night when one charger fails.",
+     "task": "Plan charging for five vehicles that you know or invent: distance each day, energy, hours parked. Draw a timetable of the night. Calculate the peak if all start at once, and then the smoothed one. Write what happens if one charger breaks."
+    }
+   ],
+   "sums": 16,
+   "title": "Vehicles and electric mobility in practice",
+   "summary": "Four working lessons for workshop, factory and fleet staff. You will compare drives, respect high voltage batteries, build to a steady rhythm and plan charging that works.",
+   "seo_title": "Electric vehicle and automotive course: battery, assembly, charging",
+   "seo_description": "Learn how vehicles are built and electrified. Compare energy use, work safely around batteries, balance an assembly line and plan charging, with worked sums.",
+   "sector": "Automotive and Electric Mobility Manufacturing",
+   "group": "Making things"
+  },
+  {
+   "code": "chemicals-and-advanced-materials",
+   "careers": [
+    {
+     "role": "Chemical process operator",
+     "does": "Runs a process safely within its limits",
+     "proof": "A batch record with one deviation handled well"
+    },
+    {
+     "role": "Materials laboratory technician",
+     "does": "Tests strength, hardness and composition",
+     "proof": "A test series with spread and conclusion"
+    },
+    {
+     "role": "Chemical safety coordinator",
+     "does": "Keeps storage, labels, training and spill plans working",
+     "proof": "A store inspection with closed actions"
+    },
+    {
+     "role": "Materials engineer",
+     "does": "Selects and improves materials for a use",
+     "proof": "A selection report with reasons and tests"
+    }
+   ],
+   "market": [
+    {
+     "name": "Chemical store check",
+     "kind": "service",
+     "gets": "Labels, separation, ventilation, spill kit and lists reviewed"
+    },
+    {
+     "name": "Material choice study",
+     "kind": "project",
+     "gets": "Needs, candidates, tests, cost and a reasoned recommendation"
+    },
+    {
+     "name": "Safety sheet summaries",
+     "kind": "product",
+     "gets": "One-page cards in plain language for your own chemicals, checked by your safety person"
+    },
+    {
+     "name": "Yield and loss study",
+     "kind": "service",
+     "gets": "A mass balance showing where material goes"
+    }
+   ],
+   "work": [
+    {
+     "job": "Monthly chemical list update",
+     "result": "New, old, expired and unnecessary items"
+    },
+    {
+     "job": "Weekly batch yield note",
+     "result": "Input, output, losses and unusual points"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does the course give recipes for chemicals?",
+     "a": "No. It teaches safe handling, calculation and choice of materials. It gives no instructions for making hazardous substances."
+    },
+    {
+     "q": "I run a cleaning firm. Is it relevant?",
+     "a": "Very. Many injuries come from ordinary cleaning products that are mixed, decanted or used without protection."
+    },
+    {
+     "q": "Do I need chemistry from school?",
+     "a": "It helps but is not required. We explain each term."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Read a safety sheet in five minutes",
+     "ideas": [
+      [
+       "Sixteen sections, always in the same order",
+       "Under the international system, section 2 gives hazards, 4 first aid, 5 fire, 6 spills, 7 storage and 8 protection."
+      ],
+      [
+       "Pictures speak quickly",
+       "Flame, skull, corrosion, exclamation mark, damaged chest, and others. Learn what each one means."
+      ],
+      [
+       "Hazard is not risk",
+       "A strong acid in a locked cabinet is a hazard. In an open cup on the lunch table it is a great risk."
+      ],
+      [
+       "Replace, enclose, ventilate, protect",
+       "Gloves come last. And not every glove holds back every liquid, so look in section 8."
+      ],
+      [
+       "Never into a drinks bottle",
+       "Decanted chemicals need a suitable container with a full label. Children and colleagues have died of this."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Where do you look for the right gloves?",
+       "options": [
+        "On the price tag",
+        "On the internet forum",
+        "In section 8 of the safety sheet"
+       ],
+       "answer": 2,
+       "why": "It covers personal protection."
+      },
+      {
+       "q": "What is the difference between hazard and risk?",
+       "options": [
+        "None",
+        "Hazard is smaller",
+        "Risk also depends on how people are exposed"
+       ],
+       "answer": 2,
+       "why": "The same acid can be safe or dangerous."
+      },
+      {
+       "q": "Why never store cleaner in a drinks bottle?",
+       "options": [
+        "It loses its smell",
+        "The bottle is too small",
+        "Someone may drink it"
+       ],
+       "answer": 2,
+       "why": "It has killed people."
+      }
+     ],
+     "outcome": "Find in a safety data sheet what you need before you open the container.",
+     "example": "A store holds 48 products. A check finds 6 with no label, 11 with a safety sheet more than ten years old and 9 that nobody has used for two years. The coordinator first deals with the 6 unknown ones, through a licensed disposer. Then the 9 unused ones go. Of 48 products, 33 remain, and for these all the sheets are renewed. The safest chemical is the one you no longer have.",
+     "task": "Choose three products at home or at work. Find the maker's safety sheet. For each, write on a card: main hazard, protection, first aid for eyes, what must not be nearby. Hang the card where the product is used."
+    },
+    {
+     "title": "Follow the mass",
+     "ideas": [
+      [
+       "Nothing disappears",
+       "What goes in comes out: as product, by-product, waste, vapour or stock."
+      ],
+      [
+       "Draw a box",
+       "Choose a boundary, a time and a unit. Arrows in, arrows out."
+      ],
+      [
+       "Change to one unit",
+       "Litres are not kilos. Use density: mass = volume times density."
+      ],
+      [
+       "Percent of what?",
+       "Solids, water or total? Many quarrels are about the denominator."
+      ],
+      [
+       "The gap is a finding",
+       "If 6% is missing, look at vapour, spills, sampling, meters and the drain."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "100 kg at 40% are mixed with 100 kg of water. What is the new strength?",
+       "options": [
+        "20%",
+        "40%",
+        "80%"
+       ],
+       "answer": 0,
+       "why": "40 kg in 200 kg."
+      },
+      {
+       "q": "Mass is missing but the strength is unchanged. What was lost?",
+       "options": [
+        "Only water",
+        "Nothing",
+        "The mixture itself, such as through a leak"
+       ],
+       "answer": 2,
+       "why": "Evaporation would raise the strength."
+      },
+      {
+       "q": "What must you agree on before a balance?",
+       "options": [
+        "The colour",
+        "The boundary, the time and the unit",
+        "The price"
+       ],
+       "answer": 1,
+       "why": "Otherwise figures cannot be compared."
+      }
+     ],
+     "outcome": "Make a simple mass balance and find where material is lost.",
+     "example": "A mixer receives 200 kg of a 30% salt solution and 100 kg of water. The salt is 60 kg in 300 kg, or 20%. At the end, the tank contains only 285 kg at 20%. So 15 kg are missing, 5%, and with them 3 kg of salt. Vapour would have carried away only water, and the percentage would have risen. As it is still 20%, solution itself was lost. The team looks for a leaking valve and finds it.",
+     "task": "Make a balance for cooking a soup or washing a load of laundry. Weigh everything in and out. Calculate the missing share, and give two likely reasons. How would you test them?"
+    },
+    {
+     "title": "Choose a material for the job",
+     "ideas": [
+      [
+       "What must it do, and where?",
+       "Load, temperature, water, sunlight, contact with food, weight, look, price, repair, end of life."
+      ],
+      [
+       "Strong, stiff and tough are different",
+       "Strong resists breaking, stiff resists bending and tough absorbs a blow. Glass is stiff and not tough."
+      ],
+      [
+       "Compare by weight",
+       "A heavier material can be better, or worse, when you count strength for each kilo."
+      ],
+      [
+       "Musts before wishes",
+       "What fails one must-have drops out, however good its other marks are."
+      ],
+      [
+       "Making it counts",
+       "Can it be cut, moulded, welded, bought in small amounts and by next month?"
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What does \"tough\" mean?",
+       "options": [
+        "Hard to scratch",
+        "Heavy",
+        "It absorbs a blow without breaking"
+       ],
+       "answer": 2,
+       "why": "Glass is hard but not tough."
+      },
+      {
+       "q": "A material wins on all wishes but fails one must. What do you do?",
+       "options": [
+        "Take it",
+        "Reject it",
+        "Take half"
+       ],
+       "answer": 1,
+       "why": "A must cannot be exchanged."
+      },
+      {
+       "q": "Stress allowed is 100 N per mm2 and the load is 6,000 N. How much area is needed?",
+       "options": [
+        "6 mm2",
+        "60 mm2",
+        "600 mm2"
+       ],
+       "answer": 1,
+       "why": "Load divided by allowed stress."
+      }
+     ],
+     "outcome": "Turn a need into requirements and compare materials fairly.",
+     "example": "A bracket must carry 5,000 newtons. With a safety factor of 2, the design uses 10,000. Steel is allowed 200 newtons for each square millimetre in this example, so it needs 50 square millimetres. Aluminium is allowed 100, so it needs 100. For a length of 200 mm, the steel weighs about 79 g at 7.85 g per cubic centimetre, and the aluminium 54 g at 2.7. Aluminium is lighter, and thicker. On a bicycle that matters. On a garden gate, price and rust matter more.",
+     "task": "Choose an everyday object, such as a water bottle. Write three musts and three wishes. Compare three materials in a table with marks from 1 to 5. Remove any that fail a must. Say what the winner does badly."
+    },
+    {
+     "title": "Know why things break",
+     "ideas": [
+      [
+       "Fatigue",
+       "A small load repeated a million times can break what a large single load does not. Cracks often begin at sharp corners, holes or scratches."
+      ],
+      [
+       "Corrosion",
+       "Metal, water and oxygen are enough. Two different metals in contact and wet will often sacrifice one of them."
+      ],
+      [
+       "Creep",
+       "Under load and heat, some materials slowly stretch. Plastics can do it at room temperature."
+      ],
+      [
+       "Ageing",
+       "Sunlight, heat and chemicals make plastics brittle. The colour often changes first."
+      ],
+      [
+       "Read the broken surface",
+       "Keep the pieces, do not fit them together, do not clean them. The surface tells how it broke."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Where do fatigue cracks often begin?",
+       "options": [
+        "At sharp corners, holes or scratches",
+        "In the middle of a smooth surface",
+        "In the paint"
+       ],
+       "answer": 0,
+       "why": "Stress gathers there."
+      },
+      {
+       "q": "Steel and copper touch in a damp place. What may happen?",
+       "options": [
+        "Nothing ever",
+        "They melt",
+        "One of them corrodes faster"
+       ],
+       "answer": 2,
+       "why": "Different metals in water form a small battery."
+      },
+      {
+       "q": "A part has broken. What should you not do?",
+       "options": [
+        "Press the broken faces together",
+        "Photograph it",
+        "Note the date"
+       ],
+       "answer": 0,
+       "why": "It destroys the marks that explain the break."
+      }
+     ],
+     "outcome": "Recognise common kinds of failure, and suggest what to check.",
+     "example": "A machine shaft breaks after 14 months. \"Bad steel\", says the owner. The surface shows fine curved lines beginning at a sharp step, and only the last third is rough. The crack grew slowly over two thirds of the area. The shaft turns 100 times a minute, 10 hours a day: 60,000 turns a day, about 18 million in 300 working days. The new shaft uses the same steel but has a rounded step. It is still turning after three years.",
+     "task": "Collect three broken objects. Look at the surfaces in good light with a magnifying glass. For each, suggest: one blow, repeated load, corrosion or ageing. Write what evidence supports it, and one change that would help."
+    }
+   ],
+   "sums": 11,
+   "title": "Chemicals and materials in practice",
+   "summary": "Four working lessons for people who buy, store, mix or test materials. You will read a safety sheet, balance a process, choose a material and understand why things break.",
+   "seo_title": "Chemicals and materials course: safety sheets, mass balance, choice",
+   "seo_description": "Learn to work with chemicals and materials. Read a safety data sheet, do a mass balance, choose a material and understand failure, with clear worked sums.",
+   "sector": "Chemicals and Advanced Materials",
+   "group": "Making things"
   },
   {
    "code": "climate",
@@ -4457,6 +5417,646 @@
    "group": "Large technology sectors"
   },
   {
+   "code": "electrical-equipment-manufacturing",
+   "careers": [
+    {
+     "role": "Panel wiring technician",
+     "does": "Builds and labels control panels from drawings",
+     "proof": "A wired panel with a point-to-point check sheet"
+    },
+    {
+     "role": "Winding technician",
+     "does": "Winds and insulates coils for motors and transformers",
+     "proof": "A coil record with turns, resistance and tests"
+    },
+    {
+     "role": "Electrical test technician",
+     "does": "Tests finished equipment to a written plan",
+     "proof": "A test report with one fault traced to its cause"
+    },
+    {
+     "role": "Production quality engineer",
+     "does": "Keeps the process capable and defects low",
+     "proof": "A defect study with a proven change"
+    }
+   ],
+   "market": [
+    {
+     "name": "Panel drawing and parts check",
+     "kind": "service",
+     "gets": "Drawing, parts list and ratings reviewed before you buy"
+    },
+    {
+     "name": "Small panel build",
+     "kind": "project",
+     "gets": "Agreed drawing, build, test record and labels by qualified partners"
+    },
+    {
+     "name": "Workshop test sheet set",
+     "kind": "product",
+     "gets": "Editable routine test sheets for panels, coils and cable sets"
+    },
+    {
+     "name": "Joint quality training",
+     "kind": "service",
+     "gets": "Crimping and bolted joints, with sample cuts and pull tests"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly defect review",
+     "result": "Top three defects, causes and one action"
+    },
+    {
+     "job": "Monthly tool check",
+     "result": "Crimp tools, torque tools and meters due for calibration"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I build and sell panels after this course?",
+     "a": "Not on this basis alone. Equipment must meet the standards and marking rules of the market, and testing must be done by competent people."
+    },
+    {
+     "q": "Do the lessons involve live work?",
+     "a": "No. All tasks are on paper or with dead, disconnected parts. Live testing needs training, equipment and authorisation."
+    },
+    {
+     "q": "Is hand skill still needed when robots exist?",
+     "a": "Yes. Panels, repairs, prototypes and small series still depend on careful hands and careful checks."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Read the drawing before you pick up a tool",
+     "ideas": [
+      [
+       "Three views of one thing",
+       "The single-line diagram shows the idea, the wiring diagram each connection and the layout where parts sit."
+      ],
+      [
+       "Check ratings as a chain",
+       "Supply, breaker, cable, contactor and load must fit each other. The weakest link decides."
+      ],
+      [
+       "Leave room",
+       "Heat, bending space for cables, fingers and future changes. A full panel is an expensive one."
+      ],
+      [
+       "Number everything",
+       "Wires, terminals and parts on the drawing and in the panel carry the same mark. The person who repairs it at night will thank you."
+      ],
+      [
+       "A question on paper is cheap",
+       "A wrong part found in the drawing costs a minute. Found at the customer, it costs a week."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which drawing shows each separate connection?",
+       "options": [
+        "Wiring diagram",
+        "Single-line diagram",
+        "Price list"
+       ],
+       "answer": 0,
+       "why": "It is used to connect wire by wire."
+      },
+      {
+       "q": "The load needs 28 A and the contactor is rated for 25 A. What do you do?",
+       "options": [
+        "Use it carefully",
+        "Use a thinner cable",
+        "Stop and ask for the right rating"
+       ],
+       "answer": 2,
+       "why": "The part is too small for the job."
+      },
+      {
+       "q": "Why use the same number on drawing and wire?",
+       "options": [
+        "Decoration",
+        "To use labels up",
+        "So faults can be found quickly"
+       ],
+       "answer": 2,
+       "why": "It connects paper with reality."
+      }
+     ],
+     "outcome": "Use a single-line diagram, a wiring diagram and a parts list together, and find mistakes on paper.",
+     "example": "A drawing shows a three-phase motor of 15 kW at 400 V, with an efficiency of 0.9 and a power factor of 0.85. The current is 15,000 divided by (1.732 times 400 times 0.9 times 0.85), about 28 A. The parts list shows a contactor rated at 25 A for motors. The technician asks before buying. The designer had used the figure for an older 11 kW motor. One question saves a burnt contact.",
+     "task": "Take a simple published wiring diagram. List each part with its rating. Follow the path of the current with a coloured pen, from supply to load and back. Write three questions you would ask the designer."
+    },
+    {
+     "title": "Make joints that stay cool",
+     "ideas": [
+      [
+       "Heat grows with the square of the current",
+       "Double the current and the same resistance gives four times the heat."
+      ],
+      [
+       "A bad joint feeds itself",
+       "It warms, loosens, oxidises, resists more and warms again. Most failures at terminals begin this way."
+      ],
+      [
+       "Crimping is a system",
+       "Right cable, right lug, right die, right tool. A strong hand with ordinary pliers is not a crimp."
+      ],
+      [
+       "Torque is a number",
+       "Too loose heats up, too tight cracks or creeps. Use a calibrated tool, then mark the bolt."
+      ],
+      [
+       "Check by sample",
+       "Pull tests and a cut through the crimp show what the eye cannot see."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "The current doubles. What happens to the heat in a joint?",
+       "options": [
+        "It becomes four times as large",
+        "It doubles",
+        "It stays the same"
+       ],
+       "answer": 0,
+       "why": "Heat follows the square of current."
+      },
+      {
+       "q": "What makes a reliable crimp?",
+       "options": [
+        "A strong hand",
+        "Matching cable, lug, die and tool",
+        "More tape"
+       ],
+       "answer": 1,
+       "why": "It is a tested combination."
+      },
+      {
+       "q": "Why use a torque tool?",
+       "options": [
+        "It is faster",
+        "It looks professional",
+        "Too loose and too tight both cause failures"
+       ],
+       "answer": 2,
+       "why": "The value is part of the design."
+      }
+     ],
+     "outcome": "Explain why joints heat up, and make and check crimped and bolted connections.",
+     "example": "A good joint has a resistance of 0.0001 ohm. At 200 A it makes 4 watts of heat. A poor joint with 0.001 ohm makes 40 watts in the same place, as much as a small soldering iron, all day and inside a closed box. At 100 A it would be only 10 watts. This is why a panel passes a light test on Friday and smells on Monday, under full load.",
+     "task": "With scrap cable and a proper tool, make five crimps. Pull each one by hand or with a scale, following the maker's figures. Cut one open and look for gaps. Write what a good one looks like in three points."
+    },
+    {
+     "title": "Test so that faults stay inside the factory",
+     "ideas": [
+      [
+       "Look first",
+       "Wrong part, loose strand, missing label, tool left inside. Eyes find much, at no risk."
+      ],
+      [
+       "Then the dead tests",
+       "Continuity of the protective earth, correct wiring and insulation resistance, with everything disconnected."
+      ],
+      [
+       "High voltage testing is for trained people",
+       "Fenced area, two-hand control, discharge after the test. Even a small coil can hold a dangerous charge."
+      ],
+      [
+       "Function last",
+       "Try each command, interlock and emergency stop. Try what should not work, too."
+      ],
+      [
+       "Write numbers, not \"OK\"",
+       "Next year, 200 megohms falling to 20 is a warning. \"OK\" and \"OK\" is silence."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What comes first?",
+       "options": [
+        "High voltage",
+        "A careful visual check",
+        "Shipping"
+       ],
+       "answer": 1,
+       "why": "It is safe and finds much."
+      },
+      {
+       "q": "Why record the value and not only \"OK\"?",
+       "options": [
+        "To fill the page",
+        "A trend can be seen later",
+        "Customers like numbers"
+       ],
+       "answer": 1,
+       "why": "A falling value is a warning."
+      },
+      {
+       "q": "Which test shows that an interlock works?",
+       "options": [
+        "Reading the label",
+        "Trying to do what it should prevent",
+        "Measuring the weight"
+       ],
+       "answer": 1,
+       "why": "You must test the forbidden case."
+      }
+     ],
+     "outcome": "Plan a safe order of routine tests, and explain what each can and cannot show.",
+     "example": "A workshop tests 60 panels. 51 pass at the first attempt, which is 85%. Of the 9 failures, 5 are swapped wires, 2 are loose terminals, 1 is a wrong part and 1 a damaged cable. The team adds a point-to-point check by a second person before testing. In the next 60, first-time passes are 57, or 95%. The test was never the cure. It only showed where to look.",
+     "task": "Write a test sheet for a simple item such as an extension lead: visual check, earth continuity, correct wiring, insulation. For each test, give the instrument, limit from your local standard and what to do if it fails. Do not carry out live tests."
+    },
+    {
+     "title": "Keep quality steady, day after day",
+     "ideas": [
+      [
+       "Count by type",
+       "\"Many faults\" cannot be repaired. \"18 of 40 are scratched wires at the door\" can."
+      ],
+      [
+       "Few causes make most trouble",
+       "Work on the largest, finish it and then take the next."
+      ],
+      [
+       "Go and see",
+       "Stand at the place, at that hour. The person who does the job usually knows why."
+      ],
+      [
+       "Change one thing and compare",
+       "The same number of units before and after. Remember that small numbers jump around."
+      ],
+      [
+       "Make it hold",
+       "A fixture, template or new sequence stays. An email does not."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which problem should you tackle first?",
+       "options": [
+        "The most frequent or most serious",
+        "The easiest to say",
+        "The newest"
+       ],
+       "answer": 0,
+       "why": "Effort should go where it counts."
+      },
+      {
+       "q": "Which change will last best?",
+       "options": [
+        "A reminder email",
+        "A stop that makes the wrong length impossible",
+        "A speech"
+       ],
+       "answer": 1,
+       "why": "It works without memory."
+      },
+      {
+       "q": "How do you know that a change helped?",
+       "options": [
+        "It feels better",
+        "Compare similar numbers before and after",
+        "The boss says so"
+       ],
+       "answer": 1,
+       "why": "Only a comparison shows it."
+      }
+     ],
+     "outcome": "Use defect data to choose what to improve, and prove that the change helped.",
+     "example": "A line finds 40 defects in 500 cable sets, or 8%: 22 wrong lengths, 9 bad crimps, 6 missing labels and 3 others. Wrong lengths are 55%. The technician watches and sees that the ruler on the bench has a worn end. A steel stop costs 15. Over the next 500 sets, wrong lengths fall to 2 and all defects to 19, or 3.8%. Now crimps are the largest group.",
+     "task": "Collect 30 defects or complaints from any process. Sort them by type and draw bars from largest to smallest. Go to the place where the largest one arises. Write one change that would work even on a tired Friday."
+    }
+   ],
+   "sums": 10,
+   "title": "Making electrical equipment in practice",
+   "summary": "Four working lessons for people who build panels, transformers, motors and cable assemblies. You will read a drawing, make sound connections, test before shipping and keep quality steady.",
+   "seo_title": "Electrical equipment manufacturing course: panels, tests and quality",
+   "seo_description": "Learn how electrical equipment is built well. Read a panel drawing, make sound joints, control heat, test safely and use defect data, with checked sums.",
+   "sector": "Electrical Equipment Manufacturing",
+   "group": "Making things"
+  },
+  {
+   "code": "electronics-and-semiconductor-manufactur",
+   "careers": [
+    {
+     "role": "Electronics assembler",
+     "does": "Places, solders and inspects parts to a standard",
+     "proof": "Ten boards with inspection results"
+    },
+    {
+     "role": "Clean room operator",
+     "does": "Runs process steps without bringing in particles",
+     "proof": "A shift record showing correct handling"
+    },
+    {
+     "role": "Test and repair technician",
+     "does": "Finds the cause of faults on boards",
+     "proof": "A repair log with cause, not only the part changed"
+    },
+    {
+     "role": "Process or yield engineer",
+     "does": "Finds out where good parts are lost",
+     "proof": "A yield study with a tested improvement"
+    }
+   ],
+   "market": [
+    {
+     "name": "Board design check before production",
+     "kind": "service",
+     "gets": "Spacing, parts, test points and assembly risks reviewed"
+    },
+    {
+     "name": "Static protection visit",
+     "kind": "service",
+     "gets": "Floors, straps, bags and habits measured, with a fix list"
+    },
+    {
+     "name": "Beginner soldering kit",
+     "kind": "product",
+     "gets": "Practice board, parts, picture guide and inspection card"
+    },
+    {
+     "name": "Obsolete part study",
+     "kind": "project",
+     "gets": "Parts at risk in your product, with alternatives and tests needed"
+    }
+   ],
+   "work": [
+    {
+     "job": "Daily yield note",
+     "result": "Good, repaired and scrapped, with the largest cause"
+    },
+    {
+     "job": "Weekly static check",
+     "result": "Straps, mats and packaging tested and recorded"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I need to be good at physics?",
+     "a": "Curiosity is enough for this course. We use pictures, simple sums and everyday comparisons."
+    },
+    {
+     "q": "Is this about a particular company's process?",
+     "a": "No. It explains widely known principles with invented numbers. It contains no confidential process data."
+    },
+    {
+     "q": "Can I repair devices connected to the mains?",
+     "a": "Not without electrical training. Some parts hold a dangerous charge even after unplugging."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "From sand to chip",
+     "ideas": [
+      [
+       "A semiconductor can be steered",
+       "Pure silicon conducts poorly. Tiny additions of other elements, called doping, decide how it conducts."
+      ],
+      [
+       "A transistor is a switch",
+       "A small voltage turns a current on or off. Billions together make a processor or a memory."
+      ],
+      [
+       "Built in layers",
+       "Coat, print a pattern with light, remove or add material, clean. Then again, many dozens of times."
+      ],
+      [
+       "Dust is a boulder",
+       "Parts of a chip are far smaller than a dust grain. That is why people wear suits: to protect the chip from people."
+      ],
+      [
+       "Front end and back end",
+       "First the wafer with its circuits, then cutting, connecting, packaging and testing. This is often done in different countries."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Why do people wear suits in a clean room?",
+       "options": [
+        "To protect them from the chips",
+        "To protect the chips from them",
+        "To keep warm"
+       ],
+       "answer": 1,
+       "why": "People shed particles all the time."
+      },
+      {
+       "q": "What does doping do?",
+       "options": [
+        "Changes how silicon conducts",
+        "Cleans the wafer",
+        "Adds colour"
+       ],
+       "answer": 0,
+       "why": "Small additions steer conduction."
+      },
+      {
+       "q": "What is a transistor used for in a processor?",
+       "options": [
+        "As a lamp",
+        "As a battery",
+        "As a tiny switch"
+       ],
+       "answer": 2,
+       "why": "Switching makes logic."
+      }
+     ],
+     "outcome": "Explain in simple words how a chip is made, and why it needs so many steps.",
+     "example": "A wafer has a diameter of 300 mm, so its area is about 70,700 square millimetres. If a chip measured 100 square millimetres, there would be room for 707 in theory. At the round edge some are incomplete, and the cutting lines need space, so perhaps 600 remain. Each wafer runs through hundreds of steps for weeks. If only one step in the middle is wrong, all 600 may be lost at the end.",
+     "task": "Explain to a child what a transistor does, using a water tap as a picture. Then name three places where the comparison stops being true. Draw the four repeated steps of layer building as a circle."
+    },
+    {
+     "title": "Put parts on a board",
+     "ideas": [
+      [
+       "Print, place, heat",
+       "Solder paste through a stencil, parts placed by machine, then an oven with an exact temperature curve."
+      ],
+      [
+       "Paste is where it begins",
+       "Too little, too much or shifted paste causes many later faults. So check it before the parts go on."
+      ],
+      [
+       "Heat has a shape",
+       "Warm up slowly, hold, peak briefly, cool down in a controlled way. Follow the limits of the paste and of the most sensitive part."
+      ],
+      [
+       "A good joint",
+       "Smooth flow onto both surfaces, enough solder, no bridge. The look depends on the alloy, so compare with a picture standard."
+      ],
+      [
+       "Hidden joints",
+       "Under some parts the joints cannot be seen, and need X-ray or electrical tests."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Where do many soldering faults begin?",
+       "options": [
+        "In the packaging",
+        "At sales",
+        "At paste printing"
+       ],
+       "answer": 2,
+       "why": "Wrong paste cannot become a right joint."
+      },
+      {
+       "q": "50 faults per million joints and 400 joints per board. How many boards of 100 have a fault?",
+       "options": [
+        "50",
+        "None",
+        "About 2"
+       ],
+       "answer": 2,
+       "why": "0.02 for each board."
+      },
+      {
+       "q": "Joints lie hidden under a part. How do you check them?",
+       "options": [
+        "By smell",
+        "By X-ray or electrical test",
+        "Not at all"
+       ],
+       "answer": 1,
+       "why": "The eye does not reach them."
+      }
+     ],
+     "outcome": "Describe the steps of board assembly, and judge a solder joint.",
+     "example": "One board has 400 joints. The line makes 50 faults per million joints. That sounds perfect. For each board it is 0.02 faults, so about 2 of 100 boards have one. With 1,000 boards a day, about 20 need repair. When a stencil is not cleaned, the rate rises to 200 per million, and 80 boards stand in the repair corner by evening. The best tool in the factory is a clean stencil.",
+     "task": "Look at an old, unplugged low-voltage board with a magnifying glass. Find ten joints and compare them with a picture standard. Mark good, doubtful and bad. Do not open devices that run on mains power."
+    },
+    {
+     "title": "Protect parts from static and damp",
+     "ideas": [
+      [
+       "You do not feel it",
+       "You notice a spark from about 3,000 volts. Some parts are damaged by less than 100."
+      ],
+      [
+       "Wounded, not dead",
+       "A damaged part may pass the test and fail at the customer. That makes static so expensive."
+      ],
+      [
+       "Bring everything to the same level",
+       "Wrist strap, mat, floor and shoes connect person and bench to ground through a safe resistance. Test the strap every day."
+      ],
+      [
+       "Bags are not all alike",
+       "Shielding bags protect. Pink bags only reduce charging. Ordinary plastic is a source of static."
+      ],
+      [
+       "Damp cracks parts",
+       "Some packages absorb water from the air. In the oven it turns to steam and splits them. Watch the open time and dry pack."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Why is static damage so expensive?",
+       "options": [
+        "Sparks are loud",
+        "Straps cost a lot",
+        "Damaged parts may fail later, at the customer"
+       ],
+       "answer": 2,
+       "why": "The test does not catch them all."
+      },
+      {
+       "q": "How often should a wrist strap be tested?",
+       "options": [
+        "Every year",
+        "Every working day, before use",
+        "Never"
+       ],
+       "answer": 1,
+       "why": "A broken cord cannot be seen."
+      },
+      {
+       "q": "Why must some parts be kept dry before soldering?",
+       "options": [
+        "They rust",
+        "Trapped water turns to steam and cracks them",
+        "They become heavier"
+       ],
+       "answer": 1,
+       "why": "The oven heats them quickly."
+      }
+     ],
+     "outcome": "Set up a workplace that protects sensitive parts, and explain why it matters.",
+     "example": "In March a workshop has 12 returns in 800 devices, 1.5%. Most fail in the same part, after two or three weeks. Measurements show that 4 of 10 wrist straps have broken cords. Nobody had tested them since autumn. After new straps, a daily test at the door and shielding bags for transport, there are 3 returns in the next 800. The straps cost less than a single return.",
+     "task": "Draw the route of a sensitive part from delivery to finished device. Mark each hand, table, box and bag. For each, write whether it is protected. Find the weakest point, and suggest a check that takes less than one minute a day."
+    },
+    {
+     "title": "Read yield and hunt the cause",
+     "ideas": [
+      [
+       "Yields multiply",
+       "Ten steps at 99% give about 90%, not 99%."
+      ],
+      [
+       "First pass counts",
+       "Repaired boards are not free. Record what passes without repair."
+      ],
+      [
+       "Patterns speak",
+       "Always the same corner, the same machine, the same hour? Draw a map before you change anything."
+      ],
+      [
+       "Halve the search",
+       "Test in the middle. If it is good there, the fault lies behind. Then halve again."
+      ],
+      [
+       "The changed part is not the cause",
+       "\"Replaced chip 7\" is a repair. \"Chip 7 overheated because the fan was fitted the wrong way round\" is an answer."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Two steps each have 90%. What is the total yield?",
+       "options": [
+        "90%",
+        "81%",
+        "180%"
+       ],
+       "answer": 1,
+       "why": "0.9 times 0.9."
+      },
+      {
+       "q": "All faults are at one edge. What does it suggest?",
+       "options": [
+        "A cause at that place, such as a clamp or heat",
+        "Bad luck",
+        "Poor customers"
+       ],
+       "answer": 0,
+       "why": "A pattern points to a source."
+      },
+      {
+       "q": "Which note helps the next person?",
+       "options": [
+        "Chip 7 overheated because the fan was reversed",
+        "Replaced chip 7",
+        "Repaired"
+       ],
+       "answer": 0,
+       "why": "It names the cause."
+      }
+     ],
+     "outcome": "Calculate yield over several steps, and trace a fault with a method.",
+     "example": "Four steps have yields of 98%, 95%, 99% and 90%. The total is about 83%. From 1,000 started, about 830 are good. The team would like to improve everything. The calculation helps: if the last step rises from 90 to 95%, the total becomes 87.6%, or 46 more good boards. If the third step were perfect, it would be only about 8 more. They map the faults at the last step, and find them all at one edge, where a clamp bends the board.",
+     "task": "Take a process with at least three steps, even baking. Estimate the yield of each step, and calculate the total. Work out which step brings most if it improves by half of its loss. Then write how you would find the cause."
+    }
+   ],
+   "sums": 11,
+   "title": "Electronics and chip making explained",
+   "summary": "Four working lessons for beginners, technicians and buyers. You will understand how a chip and a circuit board are made, protect parts from static, read yield and find the cause of a fault.",
+   "seo_title": "Electronics and semiconductor course: chips, boards, static and yield",
+   "seo_description": "Understand how chips and circuit boards are made. Protect parts from static, calculate yield, inspect solder joints and trace faults, with clear examples.",
+   "sector": "Electronics and Semiconductor Manufacturing",
+   "group": "Making things"
+  },
+  {
    "code": "emtech",
    "careers": [
     {
@@ -7311,6 +8911,326 @@
    "seo_description": "Build humanities skills that every job needs. Weigh a source, make a fair argument, write clearly and work across languages and cultures, with examples.",
    "sector": "Humanities",
    "group": "Sciences, arts and service"
+  },
+  {
+   "code": "industrial-automation-and-robotics",
+   "careers": [
+    {
+     "role": "Automation technician",
+     "does": "Installs, wires and maintains sensors, drives and controllers",
+     "proof": "A fault log with causes and times"
+    },
+    {
+     "role": "Robot operator or programmer",
+     "does": "Teaches, runs and adjusts robot tasks",
+     "proof": "A pick-and-place task with cycle time and stops"
+    },
+    {
+     "role": "Controls engineer",
+     "does": "Designs logic, screens and alarms that people can use",
+     "proof": "A small control programme with a test record"
+    },
+    {
+     "role": "Machine safety specialist",
+     "does": "Assesses risks and proves that protection works",
+     "proof": "A risk assessment with validation"
+    }
+   ],
+   "market": [
+    {
+     "name": "Automation shortlist",
+     "kind": "service",
+     "gets": "Tasks observed, ranked by benefit and difficulty, with a first pilot"
+    },
+    {
+     "name": "Small sorting or counting cell",
+     "kind": "project",
+     "gets": "Sensor, logic, guarding, test and training with qualified partners"
+    },
+    {
+     "name": "Alarm clean-up",
+     "kind": "service",
+     "gets": "Alarm list reviewed so that operators see what matters"
+    },
+    {
+     "name": "Fault finding workbook",
+     "kind": "product",
+     "gets": "Methods, exercises and log sheets for a maintenance team"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly stop analysis",
+     "result": "Causes by minutes lost and one repair of the root"
+    },
+    {
+     "job": "Monthly safety function test",
+     "result": "Emergency stops, guards and light curtains tried and recorded"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Will automation take my job?",
+     "a": "Tasks change more often than whole jobs vanish, but change can be hard. People who understand the process and can maintain the machines are usually needed. The course prepares you for that side."
+    },
+    {
+     "q": "Do I need to learn programming?",
+     "a": "Basic logic is enough for the beginning, and is explained here. Later, a controller language is well worth learning."
+    },
+    {
+     "q": "Is a small robot safe without a fence?",
+     "a": "Not automatically. The tool, the part and the movement decide. Each use needs its own risk assessment."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Choose the right thing to automate",
+     "ideas": [
+      [
+       "Repair the process first",
+       "An automated mess is a faster mess."
+      ],
+      [
+       "Good candidates",
+       "Same shape, same place, many times, clear quality, unpleasant or harmful for people."
+      ],
+      [
+       "Difficult ones",
+       "Soft, tangled, always different, or needing judgement. What is easy for a child's hand can be very hard for a robot."
+      ],
+      [
+       "Count all the costs",
+       "Machine, gripper, guarding, connection, training, maintenance and the first bad months."
+      ],
+      [
+       "Ask the people",
+       "They know the exceptions. Tell them early what will happen to their work, and mean it."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What should you do before automating?",
+       "options": [
+        "Buy the robot",
+        "Dismiss staff",
+        "Simplify and steady the process"
+       ],
+       "answer": 2,
+       "why": "Otherwise you automate the mess."
+      },
+      {
+       "q": "Which task suits a robot best?",
+       "options": [
+        "Moving the same part to the same place all day",
+        "Untangling cables",
+        "Calming a customer"
+       ],
+       "answer": 0,
+       "why": "It is regular and predictable."
+      },
+      {
+       "q": "Why do exceptions matter so much?",
+       "options": [
+        "They are interesting",
+        "A person may still have to stay",
+        "They cost nothing"
+       ],
+       "answer": 1,
+       "why": "They can destroy the payback."
+      }
+     ],
+     "outcome": "Judge whether a task is suitable, and work out whether it pays.",
+     "example": "Two people pack boxes in two shifts. A cell would cost 90,000, with 6,000 a year for care. It would free 1.5 full posts at 24,000, or 36,000 a year, for a job at inspection that is now paid as overtime. The net gain is 30,000 a year, and it pays back in 3 years. But 20% of the boxes are odd sizes. If a person has to stay for those, only 0.7 posts are freed, 16,800, a net 10,800, and it takes more than 8 years. The firm first reduces the box sizes from 14 to 5.",
+     "task": "Watch a repeated task for 20 minutes. Count the cycles, and write down every exception. Calculate the share of exceptions. List all the costs of automating it, and calculate the payback. Then suggest a simpler improvement without a robot."
+    },
+    {
+     "title": "Sense, decide, act",
+     "ideas": [
+      [
+       "Three questions",
+       "What do I know (sensor), what do I decide (controller), what do I do (motor, valve, lamp)?"
+      ],
+      [
+       "Choose the sensor for the dirt",
+       "Light sensors suffer from dust, magnetic ones see only metal, switches wear out. Ask what the worst day looks like."
+      ],
+      [
+       "Logic in plain words",
+       "\"Run the belt if start was pressed AND the guard is closed AND the box is not at the end.\" Write it so before you program it."
+      ],
+      [
+       "What if a wire breaks?",
+       "Design it so that a broken wire means stop. A sensor that says \"all is well\" by silence is dangerous."
+      ],
+      [
+       "Do not rush",
+       "A controller that corrects too strongly makes the system swing. Like a driver who jerks the wheel."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "How should a safety signal be designed?",
+       "options": [
+        "A broken wire leads to a stop",
+        "Silence means safe",
+        "With a louder horn"
+       ],
+       "answer": 0,
+       "why": "A failure must fall to the safe side."
+      },
+      {
+       "q": "Limits are set very close together. What can happen?",
+       "options": [
+        "The pump starts far too often",
+        "Perfect quiet",
+        "The tank grows"
+       ],
+       "answer": 0,
+       "why": "Each start stresses the motor."
+      },
+      {
+       "q": "Dust is everywhere. Which sensor will need special care?",
+       "options": [
+        "A magnetic one",
+        "An optical one",
+        "None"
+       ],
+       "answer": 1,
+       "why": "Dust blocks light."
+      }
+     ],
+     "outcome": "Explain the control loop and write simple logic with safe states.",
+     "example": "A tank should stay between 40% and 60%. The pump switches on below 40 and off above 60. It fills 5% a minute while 3% flows out, so the level rises by 2% a minute, and it takes 10 minutes from 40 to 60. Then the pump stops, and it takes about 6.7 minutes back down. That is 3.6 starts an hour. Someone sets the limits to 49 and 51 \"for accuracy\". Now it starts 36 times an hour, and the motor burns out in a week.",
+     "task": "Describe a lift door or washing machine as sense, decide, act. Write its logic in three sentences with AND, OR and NOT. For each sensor, ask: what happens if it fails or its wire breaks?"
+    },
+    {
+     "title": "Keep people safe beside machines",
+     "ideas": [
+      [
+       "It moves without asking",
+       "A robot waits, looks as if it has stopped and then moves at once. Waiting is not off."
+      ],
+      [
+       "Danger is the whole use",
+       "The arm may be gentle and the knife in its gripper is not."
+      ],
+      [
+       "Design, guard, inform",
+       "First remove the danger, then keep people away by guards and sensors, and only then use signs and training."
+      ],
+      [
+       "Lock before you enter",
+       "Switch off, own lock, release stored air pressure and springs, try to start it. Each person hangs their own lock."
+      ],
+      [
+       "Never bypass",
+       "If a guard is bridged, ask why. Usually it makes the work impossible, and that is a design fault to be repaired."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "The robot stands still. Is it safe to walk in?",
+       "options": [
+        "No, it may only be waiting",
+        "Yes",
+        "After counting to three"
+       ],
+       "answer": 0,
+       "why": "Only a proven lock-out makes it safe."
+      },
+      {
+       "q": "Which protection comes first?",
+       "options": [
+        "Removing the danger by design",
+        "A sign",
+        "Gloves"
+       ],
+       "answer": 0,
+       "why": "What is not there cannot hurt."
+      },
+      {
+       "q": "Someone has bypassed a guard. What do you do besides restoring it?",
+       "options": [
+        "Nothing",
+        "Hide it",
+        "Find out why it was in the way"
+       ],
+       "answer": 2,
+       "why": "Otherwise it will happen again."
+      }
+     ],
+     "outcome": "Recognise the dangers of a robot cell, and explain the order of protection.",
+     "example": "A light curtain stands in front of a press. A hand moves at up to 1.6 m a second, a figure often used in standards. The machine takes 0.25 seconds to stop. In this time the hand travels 0.4 m, so the curtain must stand at least that far away, plus an allowance that the standard prescribes. In the hall it stands at 0.2 m, moved closer \"because it is handier\". It looks like protection, but the hand arrives first.",
+     "task": "Look at a machine with moving parts from a safe distance: a garage door, an escalator, a food mixer. List where it could trap, cut or hit. Name the protection for each. What could tempt someone to go around it?"
+    },
+    {
+     "title": "Find the fault with a method",
+     "ideas": [
+      [
+       "What exactly? Since when?",
+       "\"Broken\" is not a description. Which axis, which message, since which hour, what was changed?"
+      ],
+      [
+       "Look at the lamps",
+       "Supply, input, output. The lights on a controller often show in a minute which half is healthy."
+      ],
+      [
+       "Halve it",
+       "Is the signal present in the middle? Then the fault lies behind it."
+      ],
+      [
+       "One change at a time",
+       "Five changed things and it runs: now nobody knows why, and it will come back."
+      ],
+      [
+       "Minutes, not number",
+       "Ten stops of one minute matter less than one of two hours. Or do they? Count both."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "The machine runs again after you changed five things. What is missing?",
+       "options": [
+        "You do not know which one was the cause",
+        "Nothing",
+        "A sixth change"
+       ],
+       "answer": 0,
+       "why": "Change one thing at a time."
+      },
+      {
+       "q": "Which cause should you tackle first?",
+       "options": [
+        "The one that costs most in total",
+        "The most talked about",
+        "The newest"
+       ],
+       "answer": 0,
+       "why": "Add up the minutes before you choose."
+      },
+      {
+       "q": "The signal is good at the midpoint. Where is the fault?",
+       "options": [
+        "Before it",
+        "Nowhere",
+        "After it"
+       ],
+       "answer": 2,
+       "why": "The first half has been proven."
+      }
+     ],
+     "outcome": "Diagnose a stop step by step, and prevent it from returning.",
+     "example": "In a month a line stands still for 600 minutes: jams 240, sensor faults 180, waiting for material 120, others 60. The jams number 80, at 3 minutes each. Everybody talks about the one long sensor fault, which took 150 minutes. Yet the jams are the largest at 40%. They happen when boxes have a loose flap. A guide rail for 60 cuts the jams to 15 a month, and 195 minutes come back every month.",
+     "task": "Record each stop of a machine or process for a week: time, minutes, message, cause. Add up the minutes and the number by cause. Take the largest and ask \"why?\" until you reach something that you can change."
+    }
+   ],
+   "sums": 14,
+   "title": "Automation and robotics in practice",
+   "summary": "Four working lessons for technicians, supervisors and owners. You will choose what to automate, understand sensors and control, keep people safe beside robots and find a fault with method.",
+   "seo_title": "Automation and robotics course: sensors, PLC logic, safety, payback",
+   "seo_description": "Learn practical industrial automation. Choose the right task, understand sensors and control logic, keep people safe near robots and fix faults, with examples.",
+   "sector": "Industrial Automation and Robotics",
+   "group": "Making things"
   },
   {
    "code": "industry",
