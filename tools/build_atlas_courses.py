@@ -30,8 +30,11 @@ def load_text():
     for f in sorted(TEXT.glob('*.txt')):
         for ln in f.read_text(encoding='utf-8').splitlines():
             if not ln.strip() or ln.startswith('#'): continue
-            code, title, third, lessons, task, std, checks = ln.split('|')
-            c = dict(title=title.strip(), third=third.strip(), task=task.strip(), standard=std.strip(),
+            # Two optional last fields replace the outline's own two outcomes on the page, for outlines
+            # whose outcomes are the same for both courses of a step or point at "the book".
+            code, title, third, lessons, task, std, checks, *own = ln.split('|')
+            assert len(own) in (0, 2), code
+            c = dict(own=[x.strip() for x in own], title=title.strip(), third=third.strip(), task=task.strip(), standard=std.strip(),
                      lessons=[tuple(y.strip() for y in x.split(': ', 1)) for x in lessons.split(';;')],
                      checks=[qa(x.strip()) for x in checks.split(';;')])
             assert len(c['lessons']) == 4 and all(len(l) == 2 for l in c['lessons']) and len(c['checks']) == 3, code
@@ -51,12 +54,13 @@ def tidy(o):
 
 def page(p, c, t, order):
     code = c['code']; f = fname(code); url = BASE + f; title_txt = t['title']
-    outcomes = [tidy(o) for o in c['outcomes']] + [tidy(t['third'])]
+    base = t['own'] or c['outcomes']
+    outcomes = [tidy(o) for o in base] + [tidy(t['third'])]
     title = next((x for x in (f'{title_txt}: {c["level"]} course | House for Learning', f'{title_txt}: {c["level"]} course | HFL',
                               f'{title_txt} | HFL') if len(x) <= 70), f'{title_txt} | HFL')
-    second = c['outcomes'][1] if len(c['outcomes']) > 1 else t['third']   # some outlines carry one outcome only
-    d1 = f'{c["level"]} course in {p["name"].lower()}, {c["hours"]} hours. Learn to {can(c["outcomes"][0])} and {can(second)}.'
-    desc = d1 if len(d1) <= 160 else f'{c["level"]} course in {p["name"].lower()}. Learn to {can(c["outcomes"][0])}.'
+    second = base[1] if len(base) > 1 else t['third']   # some outlines carry one outcome only
+    d1 = f'{c["level"]} course in {p["name"].lower()}, {c["hours"]} hours. Learn to {can(base[0])} and {can(second)}.'
+    desc = d1 if len(d1) <= 160 else f'{c["level"]} course in {p["name"].lower()}. Learn to {can(base[0])}.'
     if len(desc) > 160: desc = desc[:157].rsplit(' ', 1)[0] + '…'
     i = order.index(code)
     prev = order[i - 1] if i else None; nxt = order[i + 1] if i + 1 < len(order) else None
