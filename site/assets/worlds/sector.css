@@ -3,6 +3,9 @@
 .sec70 h1{margin:4px 0 12px}.sec70 h2{margin:28px 0 8px}.sec70 h3{margin:16px 0 4px;font-size:1.05rem}
 .sec-crumb,.sec-k{font-size:.95rem;color:#4a5b6e;margin:0 0 6px}
 .sec-lead{font-size:1.1rem}
+.sec-brief{background:#f6f8fa;border:1px solid #d7dee6;border-radius:12px;padding:4px 18px 8px;margin:18px 0 8px}
+.sec-brief h2{margin:12px 0 8px}
+.sec-note{font-size:.95rem;color:#4a5b6e}
 .sec70 li{margin:0 0 6px}
 .sec-fam{columns:2;column-gap:32px;padding-left:18px}
 .sec-nav{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:28px;border-top:1px solid #d7dee6;padding-top:14px}

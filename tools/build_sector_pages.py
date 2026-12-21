@@ -5,6 +5,8 @@ Sources, all in this repo:
   site/assets/worlds/sectors70.json   name, family, welcome text, scene, Industry 4.0 and 5.0 lines
   data/sector-worlds/library.json     free reading on the Internet Archive, with the reason each item is free to read
   data/sector-worlds/family-NN.json   the depth text for each sector: the work, tasks, tools, standards, first jobs, questions
+  data/sector-worlds/brief.json       the In brief block (answer, three points, example, next step), more questions, and the
+                                      plain note shown on health, finance, law and safety-critical sectors
   site/sector-worlds.html             the course and career pathway links already shown for each sector
 Each page has its own address, title, description, breadcrumb and question data for search engines, and links to its
 family, its neighbours, the pathways atlas and the 3D world. The overview page gets one link per sector to its guide.
@@ -22,13 +24,17 @@ def load():
     for f in sorted((ROOT / 'data/sector-worlds').glob('family-*.json')):
         for s in json.loads(f.read_text(encoding='utf-8')): deep[s['n']] = s
     lib = json.loads((ROOT / 'data/sector-worlds/library.json').read_text(encoding='utf-8'))['sectors']
+    brief = json.loads((ROOT / 'data/sector-worlds/brief.json').read_text(encoding='utf-8'))['sectors']
     over = (SITE / 'sector-worlds.html').read_text(encoding='utf-8')
     paths = {int(n): ul for n, ul in re.findall(r'<article id="sector-(\d+)">.*?<div class="w70-path"><h4>[^<]*</h4>(<ul>.*?</ul>)</div>', over, re.S)}
     out = []
     for s in base['sectors']:
         n = s['n']
         if n not in deep: raise SystemExit(f'No depth text for sector {n}')
-        out.append({**s, **deep[n], 'family': base['families'][(n - 1) // 7], 'fam_n': (n - 1) // 7 + 1, 'file': slug(s['name']), 'paths': paths.get(n, ''), 'library': lib.get(str(n), [])})
+        if str(n) not in brief: raise SystemExit(f'No In brief text for sector {n}')
+        b = brief[str(n)]
+        out.append({**s, **deep[n], 'faq': [*deep[n]['faq'], *b['faq']], 'brief': b, 'family': base['families'][(n - 1) // 7], 'fam_n': (n - 1) // 7 + 1,
+                    'file': slug(s['name']), 'paths': paths.get(n, ''), 'library': lib.get(str(n), [])})
     if len(out) != 70 or len({s['file'] for s in out}) != 70: raise SystemExit('Expected 70 sectors with 70 different addresses')
     return out, over
 
@@ -38,8 +44,21 @@ def title(name):
     return name[:70]
 
 def describe(s):
+    """A search description of its own for each sector: the name, what the field is about, then what the page covers."""
+    for tail in (' Daily tasks, tools, standards, first jobs and courses.', ' Tasks, tools, standards, first jobs and courses.', ''):
+        d = f"{s['name']}: {s['brief']['hook']}.{tail}"
+        if len(d) <= 160: return d
     d = f"{s['name']}: what the work is, daily tasks, tools, standards, first jobs and the courses that lead in."
     return d if len(d) <= 160 else f"{s['name']}: the work, daily tasks, tools, standards, first jobs and courses."
+
+def brief_block(s):
+    """The In brief block: answer first, three points, an example, the next step, a one-line recap, and the plain note where one applies."""
+    b = s['brief']
+    note = f'<p class="sec-note">{E_(b["note"])}</p>\n' if b.get('note') else ''
+    return ('<section class="sec-brief" aria-labelledby="brief-h">\n<h2 id="brief-h">In brief</h2>\n'
+            f'<p>{E_(b["answer"])}</p>\n{ul(b["points"])}\n<p><b>Example:</b> {E_(b["example"])}</p>\n'
+            f'<p><b>Next step:</b> <a href="#sector-pathways">Follow the course and career pathways</a> for {E_(b["focus"])}.</p>\n'
+            f'<p>In short, this field is about {E_(b["hook"])}.</p>\n{note}</section>\n')
 
 def library(s):
     if not s['library']: return ''
@@ -102,7 +121,7 @@ def page(s, all_):
 <p class="sec-k">Sector {n} of 70 &middot; {E_(s['family'])}</p>
 <h1>{E_(name)}</h1>
 <p class="sec-lead">{E_(s['say'])}</p>
-<h2>What the work is</h2>
+{brief_block(s)}<h2>What the work is</h2>
 <p>{E_(s['work'])}</p>
 <h2>What people do day to day</h2>
 {ul(s['tasks'])}
@@ -112,7 +131,7 @@ def page(s, all_):
 {ul(s['standards'])}
 <h2>First jobs in this sector</h2>
 {ul(s['first_jobs'])}
-<h2>Course and career pathways</h2>
+<h2 id="sector-pathways">Course and career pathways</h2>
 <div class="w70-path">{s['paths'] or '<p>See the <a href="pathways-atlas.html">pathways atlas</a> for the routes into this sector.</p>'}</div>
 <p><a href="pathways-atlas.html">See every pathway in the atlas</a> or <a href="catalogue.html">browse the course catalogue</a>.</p>
 <p>New to working life? Start with the <a href="foundation.html">Foundation course</a>: seven short lessons for any sector, and lesson 1 is free to read.</p>
@@ -136,6 +155,9 @@ CSS = '''/* Sector guide pages: one page for each of the 70 sector worlds */
 .sec70 h1{margin:4px 0 12px}.sec70 h2{margin:28px 0 8px}.sec70 h3{margin:16px 0 4px;font-size:1.05rem}
 .sec-crumb,.sec-k{font-size:.95rem;color:#4a5b6e;margin:0 0 6px}
 .sec-lead{font-size:1.1rem}
+.sec-brief{background:#f6f8fa;border:1px solid #d7dee6;border-radius:12px;padding:4px 18px 8px;margin:18px 0 8px}
+.sec-brief h2{margin:12px 0 8px}
+.sec-note{font-size:.95rem;color:#4a5b6e}
 .sec70 li{margin:0 0 6px}
 .sec-fam{columns:2;column-gap:32px;padding-left:18px}
 .sec-nav{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:28px;border-top:1px solid #d7dee6;padding-top:14px}

@@ -1,0 +1,2053 @@
+{
+ "_note": "In brief text for the 70 sector guide pages, written 21 Dec 2026. Original wording, no figures, names, standards or prices. Read by tools/build_sector_pages.py: answer, three points, one example, the next step, the questions added to each guide, and for health, finance, law and safety-critical sectors a plain note. Tier B marks the sectors proposed for human approval before release.",
+ "sectors": {
+  "1": {
+   "tier": "A",
+   "hook": "using field sensors and data to decide when to sow, water and harvest",
+   "answer": "Agriculture grows food, fibre and fuel crops, and precision farming brings connected field sensors, weather data and farm records into every decision, while the farmer and the agronomist stay in charge. It suits growers who want steadier harvests with careful use of water, seed and inputs.",
+   "points": [
+    "Sensors in the soil and on machines report moisture, temperature and crop condition, so work can be timed and placed where it matters.",
+    "Data tools turn those readings into simple maps and alerts. People decide what to do with them.",
+    "Good records help a farm plan its inputs, show how a crop was grown and improve season after season."
+   ],
+   "example": "A grower reads a moisture map in the morning, walks the two driest fields to confirm it, and schedules irrigation only for those fields.",
+   "focus": "crop management and farm data",
+   "faq": [
+    [
+     "What does a precision farming specialist do?",
+     "The role joins agronomy with data work. A specialist sets up and checks sensors, reads field maps, advises on the timing of sowing, irrigation and harvest, and keeps farm records accurate. Judgement stays with the people who know the land."
+    ],
+    [
+     "Which skills matter most in this field?",
+     "Crop and soil basics, careful observation, comfort with simple data tools and clear record keeping. Safe operation of machinery and respect for local rules on inputs and water also matter."
+    ],
+    [
+     "Which careers does Agriculture and Precision Farming offer?",
+     "Roles include farm technician, agronomy adviser, farm data coordinator, irrigation planner and supplier support. Some people build their own advisory or contract services for neighbouring farms."
+    ]
+   ]
+  },
+  "2": {
+   "tier": "A",
+   "hook": "growing vegetables, fruit and flowers with automated climate control",
+   "answer": "Horticulture covers growing vegetables, fruit, flowers and nursery plants, often under cover where automated climate controls hold steady conditions. Growers and technicians watch the monitors, set the targets and decide how each crop is cared for.",
+   "points": [
+    "Controls for temperature, humidity, light and watering keep a crop in its best range, and alarms warn when a reading drifts.",
+    "Healthy plants start with clean propagation, careful nutrition and regular inspection by trained eyes.",
+    "Records of each batch support quality, traceability and better planning of the next planting."
+   ],
+   "example": "A greenhouse supervisor sees humidity rising overnight, checks the vents on site and adjusts the schedule before leaf disease can take hold.",
+   "focus": "protected cultivation and plant health",
+   "faq": [
+    [
+     "Who oversees the automated systems?",
+     "Trained growers and technicians do. The systems carry out routine adjustments, but people set the targets, check the plants directly and respond when something unexpected happens."
+    ],
+    [
+     "Can I begin with a small plot or a home nursery?",
+     "Yes. Many people begin with a few beds or trays and learn plant care, watering and record keeping before adding sensors or automation. The learning route follows the same order."
+    ],
+    [
+     "Which careers does Horticulture and Protected Cultivation offer?",
+     "Nursery assistant, greenhouse technician, crop supervisor, plant health inspector, post-harvest handler and supplier adviser are common roles. Others grow produce or plants for local markets."
+    ]
+   ]
+  },
+  "3": {
+   "tier": "A",
+   "hook": "caring for livestock with health tracking, veterinary support and humane oversight",
+   "answer": "Animal husbandry is the care of farm animals for milk, meat, eggs, fibre and work, and veterinary services protect their health. Health tracking tools help spot problems early, and caring people, with qualified veterinarians where needed, remain responsible for the welfare of every animal.",
+   "points": [
+    "Tags, records and simple sensors show feeding, activity and breeding patterns, so unusual changes stand out quickly.",
+    "Welfare comes first: clean housing, enough space, fresh water, suitable feed and gentle handling.",
+    "Early advice from a veterinarian prevents small problems from becoming large ones."
+   ],
+   "example": "A dairy worker sees from an alert that one cow has eaten less than usual, examines her at once and calls the veterinarian the same morning.",
+   "focus": "livestock care and farm records",
+   "faq": [
+    [
+     "What does a livestock technician do?",
+     "A livestock technician feeds, observes and handles animals, keeps health and breeding records, supports vaccination and milking routines, and reports concerns early. The work calls for patience, hygiene and calm handling."
+    ],
+    [
+     "How do digital tools help without replacing care?",
+     "Tools collect the numbers, and people read the animal. A tag can show reduced activity, but only a caring person can examine the animal, decide on action and keep it comfortable."
+    ],
+    [
+     "Is it possible to start with a few animals?",
+     "Yes. Many keepers begin with a small flock, herd or poultry unit. The learning route covers housing, feed, hygiene and records, and grows with the size of the enterprise."
+    ],
+    [
+     "Which careers does Animal Husbandry and Veterinary Services offer?",
+     "Herd or flock assistant, dairy technician, poultry supervisor, feed adviser, animal health assistant and farm manager are typical. Many people also supply services such as feed delivery or record keeping."
+    ]
+   ]
+  },
+  "4": {
+   "tier": "A",
+   "hook": "keeping fish and shellfish healthy through water quality monitoring",
+   "answer": "Fisheries and aquaculture provide fish and shellfish through careful harvesting and farming. Sensors track water quality and tank or pond conditions, and trained workers decide on feeding, treatment and harvest.",
+   "points": [
+    "Probes measure temperature, oxygen, clarity and acidity, and alerts show when water conditions need attention.",
+    "Feeding plans, stocking levels and clean handling protect animal health and the quality of the catch.",
+    "Responsible harvest and good records support a living for coastal and inland communities for years to come."
+   ],
+   "example": "A pond manager receives a low-oxygen alert at night, switches on the aerators, and checks the fish at first light before deciding on the day's feeding.",
+   "focus": "water quality and aquatic health",
+   "faq": [
+    [
+     "What is the difference between fisheries and aquaculture?",
+     "Fisheries harvest fish from natural waters, while aquaculture raises fish and shellfish in ponds, tanks, cages or other managed systems. Both depend on healthy water and careful records."
+    ],
+    [
+     "Which digital tools are used?",
+     "Water probes, simple controllers, feeding records and traceability tags are common. People interpret the readings, look at the animals directly and make the decisions."
+    ],
+    [
+     "Can a small family enterprise take part?",
+     "Yes. Small ponds and shared hatchery services are common. The learning route begins with water care, feeding and hygiene before moving to larger systems and markets."
+    ],
+    [
+     "Which careers does Fisheries and Aquaculture offer?",
+     "Hatchery assistant, pond or tank technician, water quality monitor, feed supplier, post-harvest handler and farm supervisor are typical roles, along with cold storage and market support."
+    ]
+   ]
+  },
+  "5": {
+   "tier": "A",
+   "hook": "making safe, traceable food with digital checks at every step",
+   "answer": "Food processing turns farm produce into safe, tasty and lasting products. Digital records follow every batch from raw material to pack, and trained people carry out and sign off the safety checks.",
+   "points": [
+    "Hygiene, temperature control and clean equipment are the base of food safety at every step.",
+    "Batch records and labels make it possible to trace an ingredient forward and backward within minutes.",
+    "Quality checks by trained staff confirm taste, texture and packaging before anything leaves the site."
+   ],
+   "example": "A quality supervisor scans a batch label, finds the supplier lot, confirms the cooling record and releases the pack only after the checks are signed.",
+   "focus": "food safety and traceability",
+   "faq": [
+    [
+     "What does a food processing technician do?",
+     "A technician operates equipment, follows hygiene and safety procedures, records temperatures and batch details, and reports problems straight away. Clear habits and careful attention keep food safe."
+    ],
+    [
+     "Why does traceability matter?",
+     "If a problem is found, traceability shows exactly which batches are affected, so action is quick and limited. It also builds trust with buyers and families."
+    ],
+    [
+     "Which careers does Food Processing and Preservation offer?",
+     "Production operator, quality checker, packaging supervisor, laboratory assistant, storage and dispatch coordinator and product developer are common. Many people also start local food enterprises."
+    ]
+   ]
+  },
+  "6": {
+   "tier": "A",
+   "hook": "mapping forests and habitats from images and field surveys to protect living systems",
+   "answer": "Forestry and biodiversity management protect the forests, plants, animals and habitats that people depend on. Satellite images and digital maps show where change is happening, and field teams and local communities confirm what is on the ground.",
+   "points": [
+    "Remote sensing reveals changes in forests, wetlands and grasslands over time, helping teams choose where to look first.",
+    "Field surveys and local knowledge check the maps and record species, habitat condition and threats.",
+    "Restoration and protection plans work best when communities take part in planning and care."
+   ],
+   "example": "A survey team compares two seasons of images, walks the edge of a shrinking wetland with local residents, and agrees a plan to restore its water flow.",
+   "focus": "habitat mapping and conservation planning",
+   "faq": [
+    [
+     "What does a biodiversity officer do?",
+     "An officer plans surveys, studies maps and field records, works with communities and landowners, and prepares plans to protect or restore habitats. Clear reporting is an important part of the role."
+    ],
+    [
+     "How are digital maps used?",
+     "Maps built from images and survey points show habitat boundaries and change over time. People check them in the field, because a map shows patterns but not the full story."
+    ],
+    [
+     "Can volunteers and local groups take part?",
+     "Yes. Community monitoring is valuable. The learning route shows how to record observations carefully, so that local knowledge can sit beside professional surveys."
+    ],
+    [
+     "Which careers does Forestry and Biodiversity Management offer?",
+     "Conservation assistant, habitat surveyor, mapping technician, community liaison, nursery and restoration worker and environmental educator are typical roles."
+    ]
+   ]
+  },
+  "7": {
+   "tier": "A",
+   "hook": "moving produce from farm to consumer with connected tracking",
+   "answer": "Agricultural supply chains carry produce from the farm to the buyer through collection, grading, storage, transport and sale. Connected tracking keeps goods fresh and visible, and people manage the relationships that make fair trade work.",
+   "points": [
+    "Cold storage and transport records show whether produce stayed within safe limits on the way to market.",
+    "Grading, packing and clear labels help farmers earn a fair return for quality and reduce waste.",
+    "Shared market information helps growers and buyers plan together and agree dependable arrangements."
+   ],
+   "example": "A cooperative coordinator checks a truck's temperature log, confirms the delivery window with the buyer and tells the growers when payment will follow.",
+   "focus": "produce handling and farm-to-market planning",
+   "faq": [
+    [
+     "What does a supply chain coordinator do in agriculture?",
+     "A coordinator plans collection, storage and transport, keeps records, works with growers and buyers, and solves problems on the way. Good communication and careful timing are central to the role."
+    ],
+    [
+     "How does tracking reduce waste?",
+     "Records of temperature, time and handling show where losses happen, so teams can improve packing, storage or transport. Less spoilage means more produce reaching customers."
+    ],
+    [
+     "Can small growers join a connected chain?",
+     "Yes. Cooperatives and shared services let small growers use grading, storage and tracking together, and learn the record keeping that buyers expect."
+    ],
+    [
+     "Which careers does Agricultural Supply Chains and Food Security offer?",
+     "Collection centre assistant, grader, cold store operator, transport planner, procurement officer and market linkage coordinator are common roles."
+    ]
+   ]
+  },
+  "8": {
+   "tier": "A",
+   "hook": "keeping solar and wind installations productive with predictive maintenance",
+   "answer": "Renewable energy work covers the design, installation and care of solar, wind and related systems. Sensors and software warn of faults before they cause a stoppage, and technicians and engineers read the signals, decide and repair safely.",
+   "points": [
+    "Monitoring readings reveal early signs of wear in panels, inverters and blades, so visits can be planned instead of rushed.",
+    "Safe work at height and with electricity is a core skill, practised through drills and clear procedures.",
+    "Storage and grid connection are growing areas of work alongside generation itself."
+   ],
+   "example": "A technician sees a rising temperature trend on an inverter, plans a visit for the next quiet period and replaces a fan before it fails.",
+   "focus": "installation, monitoring and maintenance",
+   "faq": [
+    [
+     "What does a solar or wind technician do?",
+     "A technician installs, inspects and repairs equipment, reads monitoring data, follows safety procedures and keeps maintenance records. The work is practical and often outdoors, with clear routines for safe working."
+    ],
+    [
+     "What is predictive maintenance?",
+     "It means using data trends to predict when a part may need attention, so repairs happen before a breakdown. People still inspect the equipment and decide what work is needed."
+    ],
+    [
+     "Can I start with rooftop or community projects?",
+     "Yes. Small installations are a good place to learn site checks, safe wiring, measurement and customer care. The learning route builds from these basics to larger systems."
+    ],
+    [
+     "Which careers does Renewable Energy offer?",
+     "Installer, operations and maintenance technician, site supervisor, energy analyst, project coordinator and customer support roles are common, with openings in storage and grid work as well."
+    ]
+   ]
+  },
+  "9": {
+   "tier": "B",
+   "hook": "running power plants safely with digital monitoring and trained operators",
+   "answer": "Power generation turns fuel, heat, water or sunlight into electricity. Control rooms use digital monitoring to watch each part of a plant, and trained operators make the final decisions, especially where safety is concerned.",
+   "points": [
+    "Monitoring covers temperature, pressure, vibration and output, with alarms set to warn well before limits are reached.",
+    "Operators follow written procedures and practise emergency drills, so that actions are calm and consistent.",
+    "Planned maintenance keeps plants available and reduces unplanned stops."
+   ],
+   "example": "An operator notices a slow pressure drift on the screen, follows the procedure to isolate the line and informs the maintenance team before output is affected.",
+   "focus": "plant operation, monitoring and safety",
+   "faq": [
+    [
+     "What does a plant operator do?",
+     "An operator monitors equipment from the control room and the field, records readings, follows procedures, starts and stops units safely, and reports faults. Alertness and disciplined routines matter most."
+    ],
+    [
+     "How are digital systems used for safety?",
+     "Sensors and alarms give early warning, and interlocks stop equipment automatically in dangerous conditions. Trained people verify the situation, apply procedures and decide how to restore normal operation."
+    ],
+    [
+     "Is a technical background needed to begin?",
+     "A basic grounding in mathematics, mechanics and electricity helps. The learning route starts with these foundations and adds plant systems and safety practice in steps."
+    ],
+    [
+     "Which careers does Conventional Energy and Power Generation offer?",
+     "Plant assistant, control room operator, shift supervisor, maintenance planner, performance analyst and safety officer are typical roles within generation companies and service providers."
+    ]
+   ],
+   "kind": "safety",
+   "note": "This guide describes a field of work. It does not replace safety rules, engineering standards or the instructions of licensed professionals and local authorities."
+  },
+  "10": {
+   "tier": "B",
+   "hook": "balancing supply and demand on smart grids that include battery storage",
+   "answer": "Electrical grids carry power from where it is made to where it is used. Smart monitoring and battery storage help balance supply and demand moment by moment, and grid operators keep the system safe and reliable.",
+   "points": [
+    "Meters and line sensors show load and faults, so crews can find and fix problems faster.",
+    "Batteries store spare energy and release it when demand rises, which helps the grid take in more renewable power.",
+    "Strict safety rules for switching and line work protect both crews and the public."
+   ],
+   "example": "A control room team sees a feeder nearing its limit, shifts some load to a neighbouring line and asks a field crew to inspect the overloaded section.",
+   "focus": "grid operation and energy storage",
+   "faq": [
+    [
+     "What does a grid operator do?",
+     "An operator watches the network, plans switching, responds to faults, coordinates field crews and keeps records. The work requires careful communication and strict adherence to safety procedures."
+    ],
+    [
+     "What is a smart grid?",
+     "A smart grid adds sensors, communication and control to a conventional network. It gives operators a clearer picture and supports small producers, storage and flexible demand."
+    ],
+    [
+     "Can I begin without an engineering qualification?",
+     "Yes. Entry roles such as meter technician or line assistant exist, and the learning route introduces electrical basics and safety before moving to network operation."
+    ],
+    [
+     "Which careers does Electrical Grids and Energy Storage offer?",
+     "Line crew member, substation technician, control room operator, protection technician, network planner and storage system specialist are common roles in utilities and contractors."
+    ]
+   ],
+   "kind": "safety",
+   "note": "This guide describes a field of work. It does not replace safety rules, engineering standards or the instructions of licensed professionals and local authorities."
+  },
+  "11": {
+   "tier": "A",
+   "hook": "testing, treating and delivering clean water with connected monitoring",
+   "answer": "Water management covers sourcing, treating, delivering and recovering water, including wastewater. Connected monitoring tracks quality and flow, and skilled teams make sure that every household and farm receives safe water.",
+   "points": [
+    "Regular testing of samples and sensor readings confirms that water is safe to drink and safe to return to the environment.",
+    "Leak detection and flow records reduce losses in pipes and channels.",
+    "Treated wastewater can be reused for farming or industry when it is managed with care."
+   ],
+   "example": "A treatment plant operator sees a change in clarity at the inlet, takes a sample for testing, adjusts the dosing and logs the action for the next shift.",
+   "focus": "water testing and treatment",
+   "faq": [
+    [
+     "What does a water treatment operator do?",
+     "An operator runs treatment equipment, takes and tests samples, adjusts dosing, records results and reports faults. Attention to hygiene and safe handling of chemicals is part of daily work."
+    ],
+    [
+     "How does monitoring help communities?",
+     "It shows quality and pressure in real time, so problems are noticed early and repaired quickly. Communities receive steadier supply and clearer information."
+    ],
+    [
+     "Can small communities manage their own systems?",
+     "Yes. Village schemes and cooperatives run small systems well when operators are trained in testing, upkeep and records. The learning route supports this level of work."
+    ],
+    [
+     "Which careers does Water Supply and Wastewater Management offer?",
+     "Treatment operator, laboratory technician, network fitter, leak detection crew member, irrigation planner and sanitation supervisor are typical roles."
+    ]
+   ]
+  },
+  "12": {
+   "tier": "A",
+   "hook": "sorting and recovering materials so products and resources are reused",
+   "answer": "Waste management and the circular economy keep products and materials in use for as long as possible through collection, repair, reuse, remanufacture and recycling. Sensors help sort materials accurately, and people design the systems and make the quality decisions.",
+   "points": [
+    "Sorting lines with cameras and sensors separate plastics, metals and paper more precisely, which raises the value of recovered material.",
+    "Repair and reuse keep goods in service and create skilled local work.",
+    "Clear records show where materials go, so that recyclers and manufacturers can rely on what they receive."
+   ],
+   "example": "A recovery centre supervisor checks a sorted bale against quality records, rejects a mixed load and agrees a cleaner collection routine with the supplier.",
+   "focus": "material recovery and reuse",
+   "faq": [
+    [
+     "What does a recycling or recovery technician do?",
+     "A technician operates sorting and processing equipment, checks material quality, keeps records, and follows safety rules around machinery and mixed waste. Careful sorting raises the value of what is recovered."
+    ],
+    [
+     "What is the difference between recycling and reuse?",
+     "Reuse keeps an item in service, often after repair. Recycling breaks an item down into raw material for new products. Reuse usually saves the most resources."
+    ],
+    [
+     "Can a small repair or collection enterprise take part?",
+     "Yes. Repair shops, community collection points and refurbishers are central to a circular economy. The learning route covers handling, quality and simple business records."
+    ],
+    [
+     "Which careers does Waste Management and Circular Economy offer?",
+     "Collection coordinator, sorting line operator, repair technician, refurbishment specialist, materials analyst and sustainability coordinator are typical roles."
+    ]
+   ]
+  },
+  "13": {
+   "tier": "A",
+   "hook": "measuring air, water and soil quality and acting on what the readings show",
+   "answer": "Environmental monitoring and pollution control mean measuring the quality of air, water and soil and acting to keep it within safe limits. Sensor networks give a continuous picture, and trained specialists interpret the readings and guide corrective action.",
+   "points": [
+    "Fixed and portable sensors report dust, gases and water quality around the clock.",
+    "Specialists check instruments against known references so that readings can be trusted.",
+    "Findings lead to practical steps, such as cleaner processes, better filters and clear public information."
+   ],
+   "example": "A monitoring officer notices a rise in dust near a site, visits to confirm it, and works with the operator to improve covering and watering.",
+   "focus": "environmental monitoring and control",
+   "faq": [
+    [
+     "What does an environmental monitoring technician do?",
+     "A technician installs and maintains instruments, collects samples, records and checks data, and reports results to managers and communities. Accuracy and honest reporting are essential."
+    ],
+    [
+     "Why are calibrated instruments important?",
+     "Instruments drift over time. Regular checking against known references keeps readings reliable, so decisions and public statements rest on sound evidence."
+    ],
+    [
+     "Can citizens take part in monitoring?",
+     "Yes. Community monitoring complements professional networks when volunteers follow clear methods and share results openly. The learning route explains the basics of careful measurement."
+    ],
+    [
+     "Which careers does Environmental Monitoring and Pollution Control offer?",
+     "Monitoring technician, laboratory analyst, compliance assistant, plant environment officer, filter and treatment technician and environmental educator are typical roles."
+    ]
+   ]
+  },
+  "14": {
+   "tier": "A",
+   "hook": "using risk models to plan communities that withstand heat, floods and storms",
+   "answer": "Climate adaptation prepares homes, farms and cities for heat, floods, storms and changing seasons. Digital models show where the risks are greatest, and planners, engineers and communities choose practical measures together.",
+   "points": [
+    "Risk maps combine weather records, terrain and settlement data to show which places need protection first.",
+    "Practical measures include shade and cooling, drainage, flood barriers, resilient crops and early warning systems.",
+    "Plans work best when residents help shape them and know what to do when conditions change."
+   ],
+   "example": "A town planner reviews a flood risk map with residents, agrees where to widen a drain and where to plant trees for shade, and schedules the work before the rains.",
+   "focus": "risk assessment and resilient planning",
+   "faq": [
+    [
+     "What does a climate adaptation planner do?",
+     "A planner studies risk information, consults communities, designs practical measures with engineers and ecologists, and monitors whether they work. Clear communication is central to the role."
+    ],
+    [
+     "How do digital models help?",
+     "Models test how places may respond to heavy rain, heat or sea level change, so that limited funds are used where they protect the most people. Experts check the results against local knowledge."
+    ],
+    [
+     "Can I contribute at community level?",
+     "Yes. Neighbourhood groups map local risks, keep drains clear, plan safe shelters and share warnings. The learning route covers basic risk mapping and communication."
+    ],
+    [
+     "Which careers does Climate Adaptation and Sustainability Management offer?",
+     "Risk analyst, urban resilience officer, drainage and water planner, community preparedness coordinator, agricultural adviser and project officer are typical roles."
+    ]
+   ]
+  },
+  "15": {
+   "tier": "A",
+   "hook": "designing and maintaining machines with digital twins and predictive upkeep",
+   "answer": "Mechanical engineering designs, builds and maintains machines and mechanical systems. Digital twins, which are virtual copies of equipment, and condition monitoring help engineers test ideas and plan upkeep, while skilled people judge, build and verify the result.",
+   "points": [
+    "Design software lets engineers test strength, motion and heat before anything is made.",
+    "Condition monitoring shows wear in bearings, gears and motors, so upkeep happens at the right time.",
+    "Workshop skills, measurement and safe practice remain the backbone of dependable machines."
+   ],
+   "example": "A maintenance engineer sees vibration rising on a pump, checks the digital twin for likely causes, and replaces a worn bearing during a planned stop.",
+   "focus": "machine design and maintenance",
+   "faq": [
+    [
+     "What does a mechanical technician do?",
+     "A technician assembles, tests, services and repairs machines, reads drawings, uses measuring tools and records the work. Care, accuracy and safe practice are central."
+    ],
+    [
+     "Can I start with workshop skills?",
+     "Yes. Many careers begin with practical skills in fitting, turning, welding or maintenance. The learning route adds drawings, measurement and digital tools step by step."
+    ],
+    [
+     "Which careers does Mechanical Engineering and Machinery offer?",
+     "Machine operator, maintenance technician, design draughtsperson, quality inspector, production planner and service engineer are common roles, with paths into design and project management."
+    ]
+   ]
+  },
+  "16": {
+   "tier": "A",
+   "hook": "building electrical equipment with automated testing and strict safety checks",
+   "answer": "Electrical manufacturing produces switchgear, cables, motors, transformers and many other components. Automated test stations check each unit, and trained staff review the results and decide whether a product is safe to ship.",
+   "points": [
+    "Automated testing measures insulation, current and temperature, and records every result against the unit.",
+    "Assembly follows clear drawings and work instructions, with checks at each stage.",
+    "Safe handling and clear marking protect the people who install and use the equipment."
+   ],
+   "example": "A test technician runs a finished panel through the automated station, reviews the printed results with the supervisor, and releases it only when every reading is within limits.",
+   "focus": "assembly, testing and quality",
+   "faq": [
+    [
+     "What does an electrical assembly technician do?",
+     "A technician assembles components from drawings, wires and labels equipment, runs tests, records results and reports defects. Neat work and strict safety habits are essential."
+    ],
+    [
+     "Why is testing so important?",
+     "Electrical faults can cause harm. Testing confirms that each unit performs as designed and meets safety limits before it reaches a customer."
+    ],
+    [
+     "Can I begin without prior factory experience?",
+     "Yes. Entry roles include assembly helper and test assistant. The learning route introduces safe practice, reading drawings and measurement before more advanced work."
+    ],
+    [
+     "Which careers does Electrical Equipment Manufacturing offer?",
+     "Assembler, wiring technician, test engineer, quality inspector, production supervisor and field service technician are typical roles."
+    ]
+   ]
+  },
+  "17": {
+   "tier": "A",
+   "hook": "making electronics and chips with precision inspection in controlled cleanrooms",
+   "answer": "Electronics and semiconductor manufacturing makes the circuit boards and small electronic chips found in phones, vehicles and machines. Work happens in clean, controlled areas, where automated inspection finds tiny defects, and trained engineers and technicians control the processes.",
+   "points": [
+    "Cleanroom discipline keeps dust and contamination away from delicate processes.",
+    "Automated inspection compares each wafer or device against expected patterns and flags differences.",
+    "Process engineers use data to improve yield, which is the share of good chips from each batch."
+   ],
+   "example": "An inspection technician reviews flagged images, confirms a repeating defect and passes the pattern to the process engineer, who adjusts the equipment settings.",
+   "focus": "cleanroom practice and inspection basics",
+   "faq": [
+    [
+     "What does a cleanroom technician do?",
+     "A technician follows strict gowning and handling rules, operates and monitors process tools, checks results and records each step. Discipline and attention to detail are central."
+    ],
+    [
+     "How is inspection automated?",
+     "Cameras and software compare images with reference patterns and mark possible defects. Trained staff review the marks and decide what action is needed."
+    ],
+    [
+     "Do I need an advanced technical background?",
+     "Entry roles for technicians exist for people with a solid foundation in science and mathematics. The learning route supports this with units on cleanroom practice and electronics."
+    ],
+    [
+     "Which careers does Electronics and Semiconductor Manufacturing offer?",
+     "Process technician, inspection specialist, equipment technician, yield analyst, test engineer and quality coordinator are typical roles."
+    ]
+   ]
+  },
+  "18": {
+   "tier": "A",
+   "hook": "building cars and electric vehicles with robotic assembly and skilled human teams",
+   "answer": "Automotive and electric mobility manufacturing covers the design, assembly, charging and care of vehicles, increasingly electric ones. Robots handle repetitive and heavy tasks, and skilled people work beside them on inspection, fitting and problem solving.",
+   "points": [
+    "Robots lift, weld and place parts with steady accuracy, while people handle fine fitting and final checks.",
+    "Battery and charging knowledge is a growing skill for technicians and service teams.",
+    "Safe working rules around high voltage protect everyone on the line and in the workshop."
+   ],
+   "example": "A line worker and a collaborative robot fit a battery pack together, and the worker completes the connection checks and signs the quality card.",
+   "focus": "electric vehicle systems and high voltage safety",
+   "faq": [
+    [
+     "What does an electric vehicle technician do?",
+     "A technician diagnoses and repairs electric drive systems, batteries and chargers, follows high voltage safety procedures, and records the work. Training in safe isolation is a must."
+    ],
+    [
+     "How do robots and people work together?",
+     "Robots take on repetitive or heavy tasks with guarded or force-limited motion. People supervise, handle tasks needing judgement and stop work whenever safety demands it."
+    ],
+    [
+     "Can I move from conventional vehicle work?",
+     "Yes. Many vehicle technicians retrain through units on electric systems and safety. The learning route builds on existing mechanical skills."
+    ],
+    [
+     "Which careers does Automotive and Electric Mobility Manufacturing offer?",
+     "Assembly technician, battery technician, charging installer, vehicle diagnostics specialist, quality inspector and service adviser are common roles."
+    ]
+   ]
+  },
+  "19": {
+   "tier": "B",
+   "hook": "making aircraft and parts with digital modelling and strict safety checks",
+   "answer": "Aerospace and defence manufacturing designs and builds aircraft, engines and related systems under strict controls. Digital models test designs before flight, and rigorous verification and inspection make sure every part meets safety requirements.",
+   "points": [
+    "Simulation shows how structures and airflows behave, which reduces the need for costly physical trials.",
+    "Verification means checking each design and each part against documented requirements, with independent review.",
+    "Traceable records for materials and work steps are essential in a safety-critical industry."
+   ],
+   "example": "An inspector compares a machined bracket with the approved drawing, records the measurements and signs the release only when all dimensions are within tolerance.",
+   "focus": "aerospace manufacturing and quality",
+   "faq": [
+    [
+     "What does an aerospace technician do?",
+     "A technician assembles, inspects and maintains aircraft components, follows approved procedures, uses precise measuring tools and keeps full records. Accuracy and honesty in reporting are fundamental."
+    ],
+    [
+     "Why is documentation so strict?",
+     "Every part must be traceable to its material, process and inspection. If an issue arises later, records show exactly what is affected and how to correct it safely."
+    ],
+    [
+     "Can I enter through a maintenance or workshop route?",
+     "Yes. Many careers begin in workshops or maintenance teams. The learning route introduces drawings, measurement and quality systems alongside practical skills."
+    ],
+    [
+     "Which careers does Aerospace and Defence Manufacturing offer?",
+     "Manufacturing technician, inspector, maintenance technician, design engineer, test engineer and quality coordinator are typical roles."
+    ]
+   ],
+   "kind": "safety",
+   "note": "This guide describes a field of work. It does not replace safety rules, engineering standards or the instructions of licensed professionals and local authorities."
+  },
+  "20": {
+   "tier": "A",
+   "hook": "developing stronger, lighter and cleaner materials with careful process testing",
+   "answer": "Advanced materials include composites, special alloys, coatings and polymers designed for strength, lightness or resistance to heat and wear. Process monitoring and laboratory testing keep quality consistent, and technicians and engineers decide how each batch is made and approved.",
+   "points": [
+    "Sensors track temperature, pressure and mixing so that each batch follows its recipe.",
+    "Laboratory tests confirm strength, purity and durability before material is released.",
+    "Safe handling of chemicals and clear labelling protect workers and the environment."
+   ],
+   "example": "A laboratory technician tests a sample from a composite batch, compares the result with the specification and informs the production team that the batch can be released.",
+   "focus": "materials testing and process control",
+   "faq": [
+    [
+     "What does a materials technician do?",
+     "A technician prepares samples, runs tests, records results, operates process equipment and follows chemical safety practice. Precision and tidy records matter greatly."
+    ],
+    [
+     "Why does process monitoring matter?",
+     "Small changes in temperature or mixing can alter a material's properties. Monitoring keeps each batch consistent, which gives buyers confidence and reduces waste."
+    ],
+    [
+     "Can I begin with a science foundation?",
+     "Yes. Basic chemistry, physics and mathematics are a strong start. The learning route adds testing methods, safety and process thinking step by step."
+    ],
+    [
+     "Which careers does Chemicals and Advanced Materials offer?",
+     "Laboratory technician, process operator, coating specialist, quality analyst, product developer and technical sales support are typical roles."
+    ]
+   ]
+  },
+  "21": {
+   "tier": "A",
+   "hook": "running supervised robotic cells and control systems on the factory floor",
+   "answer": "Industrial automation uses controllers, sensors and robots to run production with consistency. Technicians program, supervise and maintain these systems, and people decide how work is arranged and when to intervene.",
+   "points": [
+    "Programmable controllers and sensors carry out repeated steps with steady timing and accuracy.",
+    "Robotic cells are guarded and supervised, with emergency stops and clear safe working procedures.",
+    "Good documentation and tidy wiring make faults easier to find and fix."
+   ],
+   "example": "An automation technician sees a robot cell stop on a sensor fault, isolates power safely, replaces the sensor and restarts the cell with the supervisor's approval.",
+   "focus": "controllers, sensors and robotic cells",
+   "faq": [
+    [
+     "What does an automation technician do?",
+     "A technician installs, programs, tests and maintains controllers, sensors, drives and robots, diagnoses faults, and keeps documentation current. Safety and methodical thinking are key."
+    ],
+    [
+     "How is human oversight maintained?",
+     "Machines run inside guarded areas with safety devices, and people set the limits, authorise changes and can stop equipment at any time. Supervisors review performance and incidents."
+    ],
+    [
+     "Can I start from an electrical or mechanical trade?",
+     "Yes. Electricians and fitters often move into automation. The learning route adds controllers, networks and safe robot work to existing skills."
+    ],
+    [
+     "Which careers does Industrial Automation and Robotics offer?",
+     "Automation technician, controls programmer, robot cell operator, maintenance engineer, commissioning technician and systems integrator are common roles."
+    ]
+   ]
+  },
+  "22": {
+   "tier": "A",
+   "hook": "designing buildings and neighbourhoods with shared digital models and public input",
+   "answer": "Architecture and planning shape buildings, streets and neighbourhoods so that people can live, work and move well. Shared digital models let teams coordinate design, test daylight and movement, and involve the community, while qualified professionals make the final decisions.",
+   "points": [
+    "A shared building model keeps drawings, quantities and schedules consistent, so changes are noticed early.",
+    "Planners study land use, transport, open space and local needs to propose places that serve everyone.",
+    "Accessible and inclusive design is part of every stage, from the first sketch to the finished building."
+   ],
+   "example": "A design team tests a school layout in the shared model, checks daylight and step-free routes, and shares the options with parents and neighbours before choosing one.",
+   "focus": "design and planning practice",
+   "faq": [
+    [
+     "What does an architectural assistant do?",
+     "An assistant prepares drawings and models, researches materials and regulations, joins site visits and supports senior designers. The role builds the skills needed for registered practice."
+    ],
+    [
+     "What is urban planning?",
+     "Urban planning guides how land is used for housing, work, transport, parks and services. Planners combine data, law and public views to propose places that are practical, fair and sustainable."
+    ],
+    [
+     "Do I need to draw well to begin?",
+     "Not at first. Many roles value clear thinking, communication and attention to detail. The learning route teaches drawing, modelling and presentation step by step."
+    ],
+    [
+     "Which careers does Architecture and Urban Planning offer?",
+     "Architectural technologist, planner, urban designer, landscape designer, building modeller and project coordinator are common roles, each with a clear route towards more responsibility."
+    ]
+   ]
+  },
+  "23": {
+   "tier": "B",
+   "hook": "building roads, bridges and water systems with structural models and careful checks",
+   "answer": "Civil infrastructure covers the roads, bridges, water systems and public works that communities depend on. Structural models help engineers test designs against loads and conditions, and licensed professionals review, approve and take responsibility for every safety decision.",
+   "points": [
+    "Structural models estimate how bridges, tunnels and foundations respond to weight, wind, water and time.",
+    "Inspection and monitoring keep ageing assets safe, with sensors and site visits working together.",
+    "Safety codes, independent review and professional sign-off are essential at every stage."
+   ],
+   "example": "An inspection engineer reviews sensor readings on an older bridge, visits the site to confirm what the readings indicate, and recommends a repair that a licensed engineer approves.",
+   "focus": "civil design, inspection and site practice",
+   "faq": [
+    [
+     "What does a civil engineering technician do?",
+     "A technician supports surveys, tests materials, checks work on site, prepares drawings and records measurements. Careful records and safe practice help ensure that public works are built as designed."
+    ],
+    [
+     "Why is professional sign-off needed?",
+     "Roads, bridges and water systems affect public safety. Licensed engineers review designs and take responsibility, so software and automated checks support their judgement and never replace it."
+    ],
+    [
+     "Can I start on site rather than in an office?",
+     "Yes. Many careers begin as site assistants, survey helpers or materials testers. The learning route adds design, codes and digital tools step by step."
+    ],
+    [
+     "Which careers does Civil Engineering and Infrastructure offer?",
+     "Site engineer, structural designer, highway engineer, water engineer, inspector, planner and project manager are common roles, with routes towards chartered or licensed status."
+    ]
+   ],
+   "kind": "safety",
+   "note": "This guide describes a field of work. It does not replace safety rules, engineering standards or the instructions of licensed professionals and local authorities."
+  },
+  "24": {
+   "tier": "B",
+   "hook": "constructing with prefabricated parts and digital progress tracking on site",
+   "answer": "Building technology brings factory-made components, site robotics and digital tracking to construction. Teams compare progress with the plan each day, find delays early and keep work safe, while qualified supervisors control quality and make safety decisions.",
+   "points": [
+    "Prefabricated walls, floors and services are made under cover, then assembled quickly on site.",
+    "Progress tracking compares what is built with the plan, using photographs, scans and site records.",
+    "Safe working, clear instructions and trained supervision protect everyone on the site."
+   ],
+   "example": "A site supervisor scans a finished floor, compares it with the plan, spots a missing service opening and has it corrected before the next team arrives.",
+   "focus": "site practice and building systems",
+   "faq": [
+    [
+     "What does a construction site assistant do?",
+     "An assistant helps set out work, checks materials, records progress, supports safety briefings and keeps the site tidy. It is a practical first step towards supervision and management."
+    ],
+    [
+     "What is prefabrication?",
+     "Prefabrication means making parts of a building in a factory and assembling them on site. It can reduce waste, improve quality control and shorten the time spent working at height."
+    ],
+    [
+     "Is construction only for people who like heavy work?",
+     "No. The sector also needs planners, quantity surveyors, estimators, safety officers and coordinators. The learning route introduces both practical and digital roles."
+    ],
+    [
+     "Which careers does Construction and Building Technology offer?",
+     "Site supervisor, building technician, quantity surveyor, planner, safety officer, estimator and project manager are common roles, with clear routes to senior positions."
+    ]
+   ],
+   "kind": "safety",
+   "note": "This guide describes a field of work. It does not replace safety rules, engineering standards or the instructions of licensed professionals and local authorities."
+  },
+  "25": {
+   "tier": "A",
+   "hook": "developing and managing property with asset records and inclusive, welcoming design",
+   "answer": "Real estate development and management create and look after homes, offices and public buildings so that they stay safe, useful and valued. Digital asset records show condition and upkeep needs, and managers work with owners, tenants and communities to keep buildings inclusive and well maintained.",
+   "points": [
+    "Asset records list each building, its condition, its upkeep history and its next planned work.",
+    "Fair and clear communication with tenants, owners and contractors builds trust.",
+    "Inclusive design, such as step-free access and clear signs, helps every visitor use a building with dignity."
+   ],
+   "example": "A property manager reviews the asset record, schedules a lift service before it fails, and informs residents in plain language about the date and the arrangements.",
+   "focus": "property and asset management",
+   "faq": [
+    [
+     "What does a property assistant do?",
+     "An assistant handles enquiries, arranges viewings and repairs, keeps records up to date and supports tenants and owners. Courtesy, accuracy and organisation are the core skills."
+    ],
+    [
+     "What is an asset record?",
+     "It is a digital file for a building or an item of equipment, showing its details, condition, repairs and planned work. Managers use it to plan upkeep and explain decisions clearly."
+    ],
+    [
+     "Do I need a sales background?",
+     "No. Property management values organisation, communication and fairness. Sales, leasing, maintenance and finance each offer separate starting points, and the learning route covers them."
+    ],
+    [
+     "Which careers does Real Estate Development and Management offer?",
+     "Property manager, leasing coordinator, asset analyst, valuation assistant, facilities coordinator and community manager are typical roles."
+    ]
+   ]
+  },
+  "26": {
+   "tier": "A",
+   "hook": "running comfortable, safe buildings with smart sensors and ventilation control",
+   "answer": "Facility management keeps buildings comfortable, safe and efficient for the people who use them. Sensors track air quality, temperature and equipment health, and automated controls adjust ventilation, while facility teams inspect, repair and respond to what people need.",
+   "points": [
+    "Sensors show air quality, temperature and equipment health, so teams can act before problems grow.",
+    "Ventilation and lighting controls use less energy by following how rooms are actually used.",
+    "Planned maintenance, clear logs and quick response keep buildings dependable for everyone."
+   ],
+   "example": "A facility technician sees stale air reported in a meeting room, checks the ventilation unit, replaces a worn part and confirms that the readings return to normal.",
+   "focus": "building services and facility operations",
+   "faq": [
+    [
+     "What does a facility technician do?",
+     "A technician inspects equipment, carries out planned maintenance, responds to faults, records the work and keeps occupants informed. Safe practice and reliable records are central."
+    ],
+    [
+     "What are smart building controls?",
+     "They are systems that read sensors and adjust heating, cooling, ventilation or lighting automatically. Staff set the limits, review alerts and step in when something unusual happens."
+    ],
+    [
+     "Can I start without an engineering background?",
+     "Yes. Entry roles include helpdesk coordinator and maintenance assistant. The learning route introduces building systems, safety and digital tools gradually."
+    ],
+    [
+     "Which careers does Building Services and Facility Management offer?",
+     "Facility technician, helpdesk coordinator, building services engineer, energy analyst, contracts supervisor and facility manager are common roles."
+    ]
+   ]
+  },
+  "27": {
+   "tier": "A",
+   "hook": "improving daily urban life with sensor networks and shared digital city models",
+   "answer": "Smart cities use sensors, data and digital models to improve transport, energy, water and public services. City teams and residents review the information together, with privacy, openness and fairness guiding every project.",
+   "points": [
+    "Sensor networks measure traffic, air quality, noise and water use across a city.",
+    "A digital city model lets planners test changes, such as a new bus lane, before building anything.",
+    "Privacy, security and open communication keep technology trustworthy and useful for all residents."
+   ],
+   "example": "A transport analyst reviews anonymous traffic counts, tests a signal change in the city model, and presents the results to a neighbourhood meeting before any work begins.",
+   "focus": "city data and public services",
+   "faq": [
+    [
+     "What does a smart city analyst do?",
+     "An analyst gathers and checks data from sensors and services, prepares clear charts and reports, and helps city teams decide where improvements will help residents most."
+    ],
+    [
+     "How is personal privacy protected?",
+     "Good projects collect only what they need, remove personal details, store information securely and explain their purpose openly. Residents and oversight bodies review how data is used."
+    ],
+    [
+     "Do I need to be an engineer?",
+     "No. The sector also needs planners, data specialists, communicators and community liaison staff. The learning route offers a path for each background."
+    ],
+    [
+     "Which careers does Smart Cities and Urban Infrastructure offer?",
+     "Urban data analyst, sensor technician, transport planner, energy coordinator, community engagement officer and city project manager are typical roles."
+    ]
+   ]
+  },
+  "28": {
+   "tier": "A",
+   "hook": "measuring land, buildings and parts with precise instruments and terrain models",
+   "answer": "Surveying and metrology are the sciences of accurate measurement. Surveyors map land and structures, and metrologists measure parts and instruments. Terrain models and careful calibration turn measurements into trustworthy maps, drawings and quality records.",
+   "points": [
+    "Surveyors use optical instruments, satellite positioning and laser scanners to record positions and shapes.",
+    "Terrain models show slopes, levels and drainage, helping teams plan roads, buildings and farmland.",
+    "Calibration and uncertainty records show how far each measurement can be trusted."
+   ],
+   "example": "A surveyor scans a building site, builds a terrain model, checks the control points against known marks and hands over a verified plan to the design team.",
+   "focus": "measurement and mapping",
+   "faq": [
+    [
+     "What does a survey assistant do?",
+     "An assistant carries equipment, sets up targets, records measurements, checks notes and helps prepare plans. Accuracy, patience and clear records are the key habits."
+    ],
+    [
+     "What is metrology?",
+     "Metrology is the science of measurement. It ensures that instruments are calibrated and that results can be compared reliably between workshops, laboratories and countries."
+    ],
+    [
+     "Is this work mostly outdoors?",
+     "Surveying includes fieldwork and office processing. Metrology is often indoors in workshops and laboratories. The learning route introduces both settings."
+    ],
+    [
+     "Which careers does Surveying, Geospatial Technology and Metrology offer?",
+     "Survey technician, mapping technician, geospatial analyst, calibration technician, quality inspector and chartered surveyor are common roles."
+    ]
+   ]
+  },
+  "29": {
+   "tier": "A",
+   "hook": "building dependable software with automated testing and human-centred design",
+   "answer": "Software engineering designs, builds and maintains the programs that people and organisations rely on. Automated testing catches mistakes early, and teams design with real users so that software is dependable, accessible and respectful of privacy.",
+   "points": [
+    "Version control and automated tests let teams change software safely and see problems at once.",
+    "Human-centred design starts with the needs of real users, including people with different abilities.",
+    "Reviews, clear documentation and secure habits keep software maintainable and trustworthy."
+   ],
+   "example": "A developer writes a small feature, runs the automated tests, asks a colleague to review the change, and releases it after a user confirms that it is easy to use.",
+   "focus": "programming and software practice",
+   "faq": [
+    [
+     "What does a junior developer do?",
+     "A junior developer writes and tests small pieces of code, fixes defects, reads other people's work and learns from reviews. Curiosity and careful habits matter more than speed."
+    ],
+    [
+     "How do automated tests help?",
+     "Tests run the same checks every time, so a change that breaks something is found within minutes. Developers then fix it before users are affected."
+    ],
+    [
+     "Which careers does Software Engineering and Application Development offer?",
+     "Developer, tester, interface designer, reliability engineer, data engineer, product analyst and engineering manager are common roles."
+    ]
+   ]
+  },
+  "30": {
+   "tier": "A",
+   "hook": "building and checking learning systems with clear limits and human oversight",
+   "answer": "Artificial intelligence uses data and learning methods to help people with language, images, forecasts and decisions. Responsible teams test models for accuracy and fairness, explain what systems can and cannot do, and keep people in charge of decisions that matter.",
+   "points": [
+    "Machine learning finds patterns in examples, and good results depend on careful data and honest testing.",
+    "Fairness, privacy and safety checks are part of building every model, not an afterthought.",
+    "People review important outputs, correct errors and decide when a system should not be used."
+   ],
+   "example": "A data practitioner trains a model to sort support messages, tests it on cases from different groups, reports where it is weak, and keeps a person reviewing the difficult messages.",
+   "focus": "data, models and responsible use",
+   "faq": [
+    [
+     "What does an AI practitioner do?",
+     "A practitioner prepares data, trains and tests models, documents limits and works with experts in the field to put useful tools into practice, with human review where needed."
+    ],
+    [
+     "Will AI replace people?",
+     "AI changes tasks more than it removes the need for people. Judgement, care, accountability and creativity stay human, and the learning route teaches how to work well alongside these tools."
+    ],
+    [
+     "Which careers does Artificial Intelligence and Machine Learning offer?",
+     "Data practitioner, model tester, product analyst, workflow designer, ethics reviewer and machine learning engineer are common roles."
+    ]
+   ]
+  },
+  "31": {
+   "tier": "A",
+   "hook": "turning raw records into clear findings with automated processing and charts",
+   "answer": "Data analytics turns records into findings that help people decide. Automated pipelines clean and combine data, while analysts choose measures, build clear charts and explain what the results mean and where they are uncertain.",
+   "points": [
+    "Automated pipelines collect, clean and combine data so that analysis starts from reliable tables.",
+    "Clear charts and plain language help decision makers understand the findings quickly.",
+    "Honest analysts state assumptions and uncertainty, and protect personal information."
+   ],
+   "example": "An analyst combines weekly records from three clinics, checks for gaps, builds a simple chart of waiting times and explains to managers which result is firm and which needs more data.",
+   "focus": "data handling and reporting",
+   "faq": [
+    [
+     "What does a data analyst do?",
+     "An analyst gathers and checks data, calculates measures, builds charts and reports, and explains the results to the people who must act on them."
+    ],
+    [
+     "Which tools should I learn first?",
+     "Begin with spreadsheets and basic statistics, then add a query language and a charting tool. The learning route introduces each one with practical exercises."
+    ],
+    [
+     "Can I move into analytics from another field?",
+     "Yes. Knowledge of a sector such as health, retail or transport is valuable, because good analysis depends on understanding the questions that matter in that field."
+    ],
+    [
+     "Which careers does Data Science and Analytics offer?",
+     "Data analyst, reporting specialist, business intelligence developer, data engineer, research analyst and analytics manager are common roles."
+    ]
+   ]
+  },
+  "32": {
+   "tier": "A",
+   "hook": "protecting people and systems with threat monitoring and calm incident response",
+   "answer": "Cybersecurity protects information, systems and people from misuse. Automated monitoring spots unusual activity, and trained responders investigate, contain problems and restore services, while good habits, clear rules and honest reporting build lasting trust.",
+   "points": [
+    "Monitoring tools raise alerts when activity looks unusual, and analysts decide which alerts matter.",
+    "Incident response follows a rehearsed plan to contain a problem, restore service and learn from it.",
+    "Strong passwords, updates, backups and careful sharing protect everyone, not only specialists."
+   ],
+   "example": "A security analyst reviews an alert about repeated failed sign-ins, confirms it is an attack, blocks the source, informs the account owners and records what was learned.",
+   "focus": "security practice and incident response",
+   "faq": [
+    [
+     "What does a security analyst do?",
+     "An analyst watches alerts, investigates suspicious activity, helps contain problems, records findings and recommends improvements. Calm judgement and careful notes are essential."
+    ],
+    [
+     "Is cybersecurity only for technical people?",
+     "No. Policy, training, risk, audit and communication roles are equally important. The learning route offers both technical and non-technical paths."
+    ],
+    [
+     "How can I protect myself at home?",
+     "Use long, unique passwords, turn on a second step when signing in, keep devices updated, make backups and be careful with unexpected links and attachments."
+    ],
+    [
+     "Which careers does Cybersecurity and Digital Trust offer?",
+     "Security analyst, incident responder, security engineer, risk and compliance officer, awareness trainer and security manager are common roles."
+    ]
+   ]
+  },
+  "33": {
+   "tier": "A",
+   "hook": "running reliable online services with automated set-up and careful data governance",
+   "answer": "Cloud infrastructure provides the computing, storage and networks behind online services. Automation sets up and scales these resources quickly, while engineers keep them reliable and secure and follow clear rules about where data is kept and who may use it.",
+   "points": [
+    "Automated provisioning creates servers, storage and networks from written definitions, so set-ups are repeatable.",
+    "Monitoring and backups help services stay available and recover quickly after faults.",
+    "Data governance sets rules for location, access and retention, protecting privacy and meeting legal duties."
+   ],
+   "example": "An engineer defines a test environment in code, creates it in minutes, checks the access rules with a colleague and removes it when the project ends.",
+   "focus": "cloud operations and data governance",
+   "faq": [
+    [
+     "What does a cloud support engineer do?",
+     "An engineer helps keep online services running, answers technical requests, checks monitoring, applies updates and documents fixes. Clear communication is as important as technical skill."
+    ],
+    [
+     "What is meant by data governance?",
+     "It is the set of rules and roles that decide how data is collected, stored, shared and deleted, so that information is accurate, protected and used lawfully."
+    ],
+    [
+     "Can I begin without server experience?",
+     "Yes. Basic networking and operating system skills are enough to start. The learning route builds hands-on practice in small, safe steps."
+    ],
+    [
+     "Which careers does Cloud Computing and Digital Infrastructure offer?",
+     "Cloud support engineer, systems administrator, platform engineer, reliability engineer, data governance officer and cloud architect are common roles."
+    ]
+   ]
+  },
+  "34": {
+   "tier": "A",
+   "hook": "keeping people connected with intelligent network monitoring and fast repairs",
+   "answer": "Telecommunications carries voice, video and data across cables, towers and satellites. Intelligent monitoring spots faults and congestion early, and technicians and engineers build, repair and expand networks so that communities stay connected, including in remote places.",
+   "points": [
+    "Network monitoring shows traffic, faults and signal quality, so teams can fix problems before users notice.",
+    "Fibre, radio and satellite links each suit different distances, places and needs.",
+    "Reliable connectivity supports learning, health, trade and emergency services for everyone."
+   ],
+   "example": "A field technician receives an alert about a weak signal, tests the link on site, replaces a faulty connector and confirms with the control room that service has recovered.",
+   "focus": "networks and field service",
+   "faq": [
+    [
+     "What does a telecom technician do?",
+     "A technician installs, tests and repairs equipment and lines, follows safety rules, records faults and works with network control teams. Careful, safe fieldwork is central."
+    ],
+    [
+     "How do networks reach remote areas?",
+     "Operators combine long-distance fibre, wireless links and satellite services. Planning teams choose the mix that suits the terrain, the number of users and the cost of upkeep."
+    ],
+    [
+     "Do I need an electronics background?",
+     "It helps, but is not required. The learning route covers basic electricity, signals and networking before more advanced topics."
+    ],
+    [
+     "Which careers does Telecommunications and Connected Systems offer?",
+     "Field technician, network operations analyst, radio planner, fibre installer, network engineer and service manager are typical roles."
+    ]
+   ]
+  },
+  "35": {
+   "tier": "A",
+   "hook": "building interactive virtual spaces and prototypes that people can try early",
+   "answer": "Digital product design and immersive technology build interactive three-dimensional experiences for learning, planning, health and play. Virtual prototypes let people try a product or space before it exists, and designers test comfort, clarity and accessibility with real users.",
+   "points": [
+    "Virtual prototypes show how a product or room will look and feel before anything is built.",
+    "Interaction design shapes how people move, choose and learn inside a virtual space.",
+    "Comfort, accessibility and privacy matter, because headsets and sensors affect real bodies and real people."
+   ],
+   "example": "A designer builds a virtual training room, invites staff to walk through it, notes where they hesitate and adjusts signs and layout before the real room is fitted.",
+   "focus": "interactive design and virtual prototyping",
+   "faq": [
+    [
+     "What does an immersive designer do?",
+     "A designer plans and builds virtual spaces and interactions, tests them with users, and improves comfort, clarity and accessibility, working with artists, engineers and subject experts."
+    ],
+    [
+     "Do I need expensive equipment to start?",
+     "No. Many designs can be created and tested on an ordinary computer or phone. The learning route introduces headsets and advanced tools only when they are useful."
+    ],
+    [
+     "Where is this used besides games?",
+     "Immersive tools are used for training, architecture, healthcare, education, retail, heritage and engineering, wherever seeing and trying something helps people understand it."
+    ],
+    [
+     "Which careers does Digital Product Design and Immersive Technology offer?",
+     "Interactive designer, three-dimensional artist, prototype developer, user experience researcher, training designer and project producer are typical roles."
+    ]
+   ]
+  },
+  "36": {
+   "tier": "B",
+   "hook": "supporting patient care with digital records and decision tools clinicians review",
+   "answer": "Clinical healthcare cares for people through assessment, treatment and follow-up. Digital health records and decision support tools help clinicians see the full picture and spot risks, while qualified professionals examine, decide and remain responsible for every patient's care.",
+   "points": [
+    "Digital records bring a patient's history, results and medicines into one place for authorised staff.",
+    "Decision support tools suggest checks and warnings, and clinicians decide what is right for the person in front of them.",
+    "Consent, privacy and respectful communication are part of safe care."
+   ],
+   "example": "A nurse records observations in the digital record, sees a warning about a medicine interaction, asks the prescriber to review it and explains the change to the patient.",
+   "focus": "health records and patient-centred care",
+   "faq": [
+    [
+     "What does a healthcare assistant do?",
+     "An assistant supports patients with daily needs, takes basic measurements, helps nurses and doctors and records care accurately. Kindness, observation and clear reporting are central."
+    ],
+    [
+     "Do decision support tools replace clinicians?",
+     "No. They offer prompts and warnings, and trained clinicians weigh them against the patient's wishes, history and examination before deciding."
+    ],
+    [
+     "Which careers does Medicine and Clinical Healthcare offer?",
+     "Healthcare assistant, nurse, clinical coordinator, medical records officer, health informatics analyst and clinician are typical roles, each with its own registration and training requirements."
+    ]
+   ],
+   "kind": "health",
+   "note": "This guide describes a field of work. It is general information and not medical advice. For a health concern, speak to a qualified clinician or your local health service."
+  },
+  "37": {
+   "tier": "B",
+   "hook": "coordinating nursing and therapy with connected monitoring and shared care plans",
+   "answer": "Nursing and allied healthcare include nurses, therapists, technicians and support professionals who work alongside doctors. Connected monitoring and shared care plans help these teams coordinate, and each professional works within their own training, registration and safety rules.",
+   "points": [
+    "Nursing care, physiotherapy, occupational therapy, speech therapy, nutrition and imaging each offer distinct ways to support recovery and wellbeing.",
+    "Connected monitoring lets teams follow progress at home, with the person's consent.",
+    "Shared care plans keep the whole team and the family informed and aligned."
+   ],
+   "example": "A therapist reviews exercise records shared by a patient at home, adjusts the plan with the patient's agreement, and updates the shared care plan so that the whole team can see the change.",
+   "focus": "therapy support and coordinated care",
+   "faq": [
+    [
+     "What counts as allied healthcare?",
+     "It covers nursing and professions such as physiotherapy, occupational therapy, speech and language therapy, dietetics, radiography and laboratory science, as well as support roles that work alongside them."
+    ],
+    [
+     "Can I start in a support role?",
+     "Yes. Therapy assistant and technician roles are common starting points. The learning route explains the training and registration needed for each professional path."
+    ],
+    [
+     "Which careers does Nursing and Allied Healthcare offer?",
+     "Nurse, therapy assistant, physiotherapist, occupational therapist, dietitian, radiographer, laboratory technologist and care coordinator are typical roles."
+    ]
+   ],
+   "kind": "health",
+   "note": "This guide describes a field of work. It is general information and not medical advice. For a health concern, speak to a qualified clinician or your local health service."
+  },
+  "38": {
+   "tier": "B",
+   "hook": "developing medicines responsibly with automated labs and strict quality control",
+   "answer": "Pharmaceuticals and biotechnology research, test and make medicines and related products. Automated laboratory workflows speed routine tasks, while scientists, quality specialists and regulators check evidence, protect safety and make sure that innovation serves patients responsibly.",
+   "points": [
+    "Automated laboratory workflows handle samples and records consistently, freeing scientists for analysis and design.",
+    "Quality control and good manufacturing practice protect every batch from error and contamination.",
+    "Ethics, trial oversight and regulation keep research honest and protect the people who take part."
+   ],
+   "example": "A laboratory technician prepares samples for an automated analyser, checks the instrument log, reviews the results with a scientist and records any result outside the expected range.",
+   "focus": "laboratory practice and quality systems",
+   "faq": [
+    [
+     "What does a laboratory technician do?",
+     "A technician prepares samples, runs tests, maintains instruments, records results accurately and follows safety and quality procedures. Precision and honest records are essential."
+    ],
+    [
+     "How are new medicines checked for safety?",
+     "Medicines pass through laboratory studies, supervised clinical studies and independent regulatory review before use, and monitoring continues after approval to detect problems early."
+    ],
+    [
+     "Which careers does Pharmaceuticals and Biotechnology offer?",
+     "Laboratory technician, quality analyst, production operator, regulatory affairs officer, research scientist and process engineer are typical roles."
+    ]
+   ],
+   "kind": "health",
+   "note": "This guide describes a field of work. It is general information and not medical advice. For a health concern, speak to a qualified clinician or your local health service."
+  },
+  "39": {
+   "tier": "B",
+   "hook": "supporting accurate diagnosis with connected instruments and careful patient safety",
+   "answer": "Medical diagnostics covers the tests, images and instruments that help clinicians understand a person's health. Connected devices and software assist with measurement and analysis, while trained specialists check quality, interpret results and protect patient safety and privacy.",
+   "points": [
+    "Laboratory tests, imaging and monitoring devices give clinicians evidence to support their decisions.",
+    "Calibration, quality checks and clear records keep every result reliable.",
+    "Software can highlight patterns for review, but trained specialists interpret findings and take responsibility."
+   ],
+   "example": "A radiographer prepares a patient for a scan, checks the equipment settings, reviews the image quality and passes the images to a specialist who writes the report.",
+   "focus": "diagnostic support and quality assurance",
+   "faq": [
+    [
+     "What does a diagnostic technician do?",
+     "A technician prepares equipment and samples, performs tests or scans within protocol, checks quality and records results, always putting patient comfort and safety first."
+    ],
+    [
+     "Can software read scans on its own?",
+     "Software can assist by highlighting areas for attention, but a qualified specialist reviews the images and takes responsibility for the report."
+    ],
+    [
+     "Which careers does Medical Devices and Diagnostics offer?",
+     "Laboratory assistant, biomedical scientist, radiographer, sonographer, equipment technician and quality coordinator are common roles, with registration requirements that vary by country."
+    ]
+   ],
+   "kind": "health",
+   "note": "This guide describes a field of work. It is general information and not medical advice. For a health concern, speak to a qualified clinician or your local health service."
+  },
+  "40": {
+   "tier": "B",
+   "hook": "protecting communities with health surveillance, clear data and early prevention",
+   "answer": "Public health protects and improves the health of whole communities. Surveillance and analytics reveal patterns in illness and risk, and teams use that evidence for prevention, education and fair access to services, with privacy and community trust at the centre.",
+   "points": [
+    "Surveillance collects anonymous information on illness and risk factors, so that problems are noticed early.",
+    "Analysts and field teams turn evidence into prevention plans, such as vaccination campaigns and clean water programmes.",
+    "Clear, honest communication helps communities understand risks and act on them."
+   ],
+   "example": "An analyst notices that reports of a stomach illness are rising in one district, alerts the local team, and helps share advice on safe water with the community.",
+   "focus": "health data and community prevention",
+   "faq": [
+    [
+     "What does a public health officer do?",
+     "An officer plans and runs prevention programmes, works with communities, gathers and reviews data and helps explain risks clearly, with care for fairness and privacy."
+    ],
+    [
+     "Is the data about me personally?",
+     "Public health reporting normally uses anonymous or grouped data, protected by law and by strict handling rules, so that patterns are visible while individuals are not."
+    ],
+    [
+     "Which careers does Public Health and Preventive Care offer?",
+     "Health educator, community health worker, surveillance officer, epidemiology analyst, programme coordinator and policy adviser are typical roles."
+    ]
+   ],
+   "kind": "health",
+   "note": "This guide describes a field of work. It is general information and not medical advice. For a health concern, speak to a qualified clinician or your local health service."
+  },
+  "41": {
+   "tier": "B",
+   "hook": "helping people move, communicate and live independently with adaptive devices",
+   "answer": "Assistive technology helps people with disabilities, injuries or age-related needs to move, communicate and live more independently. Sensors and adaptive devices support rehabilitation, and designers and therapists work with each person so that tools fit their needs and wishes.",
+   "points": [
+    "Adaptive mobility aids, hearing and vision supports and communication devices open new possibilities for daily life.",
+    "Sensors can track exercise and recovery, so therapists can adjust plans with the person's consent.",
+    "Co-design with users ensures that devices are comfortable, dignified and genuinely useful."
+   ],
+   "example": "A technician fits and adjusts a wheelchair control, checks it with the user and a therapist, and makes changes until the user feels comfortable and confident.",
+   "focus": "assistive devices and inclusive design",
+   "faq": [
+    [
+     "What does an assistive technology technician do?",
+     "A technician assembles, fits, repairs and adjusts devices, trains users and records changes, working closely with therapists and always listening to the person who will use the device."
+    ],
+    [
+     "Why is co-design important?",
+     "People who use a device know best what works in daily life. Involving them from the start leads to tools that are comfortable, respectful and used for years."
+    ],
+    [
+     "Which careers does Rehabilitation and Assistive Technology offer?",
+     "Assistive technology technician, rehabilitation engineer, accessibility consultant, occupational therapy assistant, product designer and device trainer are typical roles."
+    ]
+   ],
+   "kind": "health",
+   "note": "This guide describes a field of work. It is general information and not medical advice. For a health concern, speak to a qualified clinician or your local health service."
+  },
+  "42": {
+   "tier": "B",
+   "hook": "supporting wellbeing with careful tracking, balanced routines and honest guidance",
+   "answer": "Wellness, naturopathy and integrative health look at wellbeing as a whole, including movement, nutrition, sleep and mental balance, alongside conventional care. Wellness tracking can help people notice habits, and qualified practitioners give guidance that is honest about the evidence and respects medical advice.",
+   "points": [
+    "Tracking sleep, activity and mood helps people notice patterns and discuss them with practitioners.",
+    "Guidance should rest on evidence, be honest about what is not known and work alongside medical care.",
+    "Privacy and consent matter, because wellness data is personal."
+   ],
+   "example": "A wellness coach reviews a client's activity record, agrees a gentle routine with the client, and suggests a visit to a clinician when the record shows a concern.",
+   "focus": "wellbeing support and responsible guidance",
+   "faq": [
+    [
+     "What does a wellness coach do?",
+     "A coach listens, helps people set realistic goals for activity, nutrition and rest, and encourages steady habits, referring clients to clinicians whenever health questions arise."
+    ],
+    [
+     "Is wellness tracking reliable?",
+     "Devices give useful trends but are not medical instruments. Treat the numbers as prompts for conversation, not as a diagnosis."
+    ],
+    [
+     "Which careers does Wellness, Naturopathy and Integrative Health offer?",
+     "Wellness coach, fitness instructor, nutrition assistant, mindfulness teacher, community wellbeing officer and programme coordinator are typical roles, with training and standards that vary by country."
+    ]
+   ],
+   "kind": "health",
+   "note": "This guide describes a field of work. It is general information and not medical advice. For a health concern, speak to a qualified clinician or your local health service."
+  },
+  "43": {
+   "tier": "B",
+   "hook": "keeping honest accounts with automated bookkeeping and ethical financial oversight",
+   "answer": "Financial reporting records and explains what an organisation owns, owes and earns. Automated bookkeeping speeds routine entries, while accountants review the figures, apply standards and report honestly, so that owners, lenders and regulators can trust the accounts.",
+   "points": [
+    "Bookkeeping software matches receipts, payments and invoices, and flags entries that need attention.",
+    "Accounting standards set common rules, so reports can be compared and trusted.",
+    "Independent review, clear records and ethical habits protect organisations from error and misconduct."
+   ],
+   "example": "A bookkeeper reviews automated entries, finds a payment recorded twice, corrects it with a note and passes the month's accounts to a senior accountant for review.",
+   "focus": "bookkeeping and financial reporting",
+   "faq": [
+    [
+     "What does a bookkeeper do?",
+     "A bookkeeper records transactions, reconciles accounts, prepares routine reports and keeps documents in order, with accuracy and honesty as the guiding habits."
+    ],
+    [
+     "Which careers does Accounting and Financial Reporting offer?",
+     "Bookkeeper, accounts assistant, payroll officer, financial analyst, auditor and finance manager are typical roles, with professional qualifications that vary by country."
+    ]
+   ],
+   "kind": "finance",
+   "note": "This guide describes a field of work. It is general information and not financial, tax or investment advice. For decisions about money, speak to a qualified and registered professional."
+  },
+  "44": {
+   "tier": "B",
+   "hook": "serving customers fairly with transaction monitoring and wider financial inclusion",
+   "answer": "Banking services help people and businesses save, pay, borrow and manage risk. Intelligent monitoring spots unusual transactions and protects customers, and banks work to include people who have been underserved, with regulated staff making the important decisions.",
+   "points": [
+    "Transaction monitoring flags unusual activity, and trained staff review each alert before acting.",
+    "Digital channels and agent networks bring simple accounts and payments to people far from branches.",
+    "Clear terms, fair treatment and strong privacy are the foundations of customer trust."
+   ],
+   "example": "A banking officer reviews an alert on an unusual transfer, calls the customer to confirm it, releases the payment and notes the case for the monitoring team.",
+   "focus": "customer service and banking operations",
+   "faq": [
+    [
+     "What does a customer service officer do?",
+     "An officer helps customers open accounts, make payments and resolve problems, follows security and conduct rules, and explains products in clear language."
+    ],
+    [
+     "Which careers does Banking and Financial Services offer?",
+     "Customer service officer, operations analyst, fraud analyst, relationship manager, credit analyst and compliance officer are typical roles."
+    ]
+   ],
+   "kind": "finance",
+   "note": "This guide describes a field of work. It is general information and not financial, tax or investment advice. For decisions about money, speak to a qualified and registered professional."
+  },
+  "45": {
+   "tier": "B",
+   "hook": "understanding uncertainty with risk models, clear policies and transparent claims",
+   "answer": "Risk management identifies what could go wrong and prepares sensible responses. Insurance and risk models estimate how likely events are and how serious they could be, and honest, transparent claims handling helps people recover when events occur.",
+   "points": [
+    "Risk models use past records and careful assumptions, and analysts explain their limits.",
+    "Clear policy wording and fair claims handling build trust between insurers and customers.",
+    "Prevention, such as safer buildings and better planning, reduces harm before it happens."
+   ],
+   "example": "A claims handler reviews photographs and a repair estimate, explains each step to the policyholder in plain language and records the reason for the decision.",
+   "focus": "risk assessment and claims practice",
+   "faq": [
+    [
+     "What does a risk analyst do?",
+     "An analyst gathers data, builds simple models, tests assumptions and explains likely events and their impact so that managers can plan sensibly."
+    ],
+    [
+     "How is a claim assessed?",
+     "A handler checks the policy terms, reviews the evidence, may ask experts to inspect, and decides according to the policy, explaining the reasons clearly to the customer."
+    ],
+    [
+     "Which careers does Insurance and Risk Management offer?",
+     "Risk analyst, underwriting assistant, claims handler, loss adjuster, actuarial assistant and risk manager are typical roles, with professional examinations that vary by country."
+    ]
+   ],
+   "kind": "finance",
+   "note": "This guide describes a field of work. It is general information and not financial, tax or investment advice. For decisions about money, speak to a qualified and registered professional."
+  },
+  "46": {
+   "tier": "B",
+   "hook": "growing businesses with sound financial models and responsible investment choices",
+   "answer": "Enterprise development helps businesses start, grow and prepare for investment. Digital financial models test plans and show how a business may perform, and advisers help owners make careful, honest choices that benefit customers, workers and communities.",
+   "points": [
+    "Financial models turn assumptions into forecasts, so owners can see risks and options before committing.",
+    "Responsible investment weighs social and environmental effects as well as financial results.",
+    "Honest planning, good records and clear communication help small businesses earn the trust of partners and lenders."
+   ],
+   "example": "A business adviser helps a small bakery test two expansion plans in a simple model, discusses the risks with the owner and prepares a clear summary for a lender.",
+   "focus": "business planning and enterprise support",
+   "faq": [
+    [
+     "What does a business adviser do?",
+     "An adviser listens to owners, helps them set goals, builds plans and models, connects them with support and reviews progress, always with honesty about risks."
+    ],
+    [
+     "Is a financial model a promise?",
+     "No. A model shows what might happen if its assumptions are right. Good advisers explain the assumptions, test alternatives and update the model as facts change."
+    ],
+    [
+     "Which careers does Investment and Enterprise Development offer?",
+     "Business adviser, enterprise coach, financial analyst, investment analyst, programme officer and small business manager are typical roles."
+    ]
+   ],
+   "kind": "finance",
+   "note": "This guide describes a field of work. It is general information and not financial, tax or investment advice. For decisions about money, speak to a qualified and registered professional."
+  },
+  "47": {
+   "tier": "A",
+   "hook": "leading teams and new ventures with automated workflows and care for wellbeing",
+   "answer": "Business management and entrepreneurship set direction, build teams and start or grow ventures that affect many people. Workflow automation removes repetitive effort, so leaders and founders can spend more time on purpose, fairness, learning and the wellbeing of the people they serve.",
+   "points": [
+    "Automated workflows handle approvals, reports and reminders, giving teams time for thoughtful work.",
+    "Good leaders listen, set clear goals and give honest feedback with respect.",
+    "Wellbeing, fair workloads and inclusion help teams perform well and stay healthy."
+   ],
+   "example": "A team leader automates the weekly report, uses the saved time for one-to-one conversations, and adjusts workloads after hearing that two colleagues feel overloaded.",
+   "focus": "leading people and managing work",
+   "faq": [
+    [
+     "What does a team leader do?",
+     "A team leader sets priorities, supports colleagues, solves problems, reports progress and keeps standards, balancing results with fairness and care for people."
+    ],
+    [
+     "Do I need to manage people already?",
+     "No. Leadership begins with small responsibilities such as coordinating a project or helping a new colleague. The learning route builds these skills step by step."
+    ],
+    [
+     "How does automation help leaders?",
+     "It removes routine tasks and gives timely information, so leaders can focus on conversations, decisions and development that only people can do well."
+    ],
+    [
+     "Which careers does Business Management and Entrepreneurship offer?",
+     "Team leader, project coordinator, operations manager, business analyst, department head and general manager are typical roles."
+    ]
+   ]
+  },
+  "48": {
+   "tier": "B",
+   "hook": "helping organisations follow the rules with document review and sound ethics",
+   "answer": "Legal, regulatory and compliance services help organisations understand and follow laws, regulations and their own policies. Software can search and compare documents quickly, while qualified legal and compliance professionals interpret the rules, advise and uphold professional ethics.",
+   "points": [
+    "Document review tools find clauses, dates and differences across many records.",
+    "Professionals interpret the rules, advise on action and keep clear, honest records.",
+    "Confidentiality, independence and integrity are the foundations of this work."
+   ],
+   "example": "A compliance officer uses a search tool to find policy documents that mention a new regulation, reviews them with a lawyer and updates the training for staff.",
+   "focus": "compliance practice and records",
+   "faq": [
+    [
+     "What does a compliance assistant do?",
+     "An assistant keeps registers, gathers documents, prepares checklists, helps with training and reports concerns, with accuracy and discretion as key habits."
+    ],
+    [
+     "Can software decide what the law requires?",
+     "No. Software can search and compare, but qualified professionals interpret the rules and take responsibility for advice and decisions."
+    ],
+    [
+     "Which careers does Legal, Regulatory and Compliance Services offer?",
+     "Compliance assistant, records officer, compliance analyst, paralegal, auditor and compliance manager are typical roles, with professional requirements that vary by country."
+    ]
+   ],
+   "kind": "law",
+   "note": "This guide describes a field of work. It is general information and not legal advice. For a legal matter, speak to a lawyer in the relevant country."
+  },
+  "49": {
+   "tier": "A",
+   "hook": "supporting people at work with fair processes, digital records and inclusive growth",
+   "answer": "Human resources and organisational development support people throughout their working lives, from recruitment and induction to development and fair treatment. Digital records and workforce tools save time, and skilled professionals keep decisions fair, confidential and focused on inclusive growth.",
+   "points": [
+    "Digital records and scheduling tools reduce paperwork and help teams plan fairly.",
+    "Inclusive recruitment and development open opportunities to people of every background.",
+    "Confidentiality, consistency and respect are essential when handling personal matters."
+   ],
+   "example": "A human resources coordinator schedules interviews using a shared calendar, prepares the same questions for each candidate and records the reasons for the panel's decision.",
+   "focus": "people practice and workforce development",
+   "faq": [
+    [
+     "What does a human resources assistant do?",
+     "An assistant maintains records, helps with recruitment and induction, answers staff questions, prepares letters and keeps personal information confidential."
+    ],
+    [
+     "How do digital tools make hiring fairer?",
+     "Tools can standardise questions and record decisions, but people must still design fair criteria and review results to prevent bias."
+    ],
+    [
+     "Can I move into human resources from another field?",
+     "Yes. Experience in teaching, operations or customer service is valuable. The learning route covers employment practice, communication and workforce planning."
+    ],
+    [
+     "Which careers does Human Resources and Organisational Development offer?",
+     "Human resources assistant, recruiter, learning and development officer, payroll officer, employee relations adviser and human resources manager are typical roles."
+    ]
+   ]
+  },
+  "50": {
+   "tier": "A",
+   "hook": "serving shoppers in stores and online with smart stock tracking and friendly service",
+   "answer": "Retail and e-commerce bring goods and services to customers in shops and online. Smart inventory tracking keeps popular items in stock, and helpful, honest customer service builds loyalty and trust.",
+   "points": [
+    "Inventory tracking shows what is selling, what is running low and what should be ordered next.",
+    "Clear product information, fair returns and prompt replies make shopping easier and more trustworthy.",
+    "Accessible websites and stores welcome customers of every ability."
+   ],
+   "example": "A store assistant sees low stock on a popular item, reorders it through the inventory system and tells a waiting customer when it will arrive.",
+   "focus": "retail operations and online selling",
+   "faq": [
+    [
+     "What does a retail assistant do?",
+     "An assistant helps customers, arranges displays, handles payments, checks stock and keeps the shop or online listings accurate. Friendliness and reliability are central."
+    ],
+    [
+     "What is e-commerce?",
+     "E-commerce is buying and selling through websites and apps. It needs product listings, payments, delivery and customer support that work smoothly together."
+    ],
+    [
+     "Which careers does Retail and Electronic Commerce offer?",
+     "Retail assistant, merchandiser, inventory coordinator, online store manager, customer service agent and buyer are typical roles."
+    ]
+   ]
+  },
+  "51": {
+   "tier": "A",
+   "hook": "moving goods in bulk with automated warehouses and reliable supplier tracking",
+   "answer": "Wholesale and distribution move goods in bulk from makers to shops, businesses and communities. Automated warehouses and supplier tracking improve speed and accuracy, while people plan, supervise and solve the problems that machines cannot.",
+   "points": [
+    "Barcode and scanner systems record each item as it enters, moves through and leaves the warehouse.",
+    "Supplier tracking shows delivery times and quality, helping buyers choose reliable partners.",
+    "Safe handling and clear procedures protect warehouse staff and the goods they move."
+   ],
+   "example": "A warehouse supervisor reviews the day's scans, finds a pallet in the wrong bay, has it moved and informs the supplier of a labelling mistake.",
+   "focus": "warehouse operations and supply records",
+   "faq": [
+    [
+     "What does a warehouse operative do?",
+     "An operative receives goods, checks them against orders, stores items, gathers and packs shipments and works safely with trolleys and scanners."
+    ],
+    [
+     "How does automation help a warehouse?",
+     "Scanners, conveyors and planning software reduce errors and walking time. People still supervise, handle exceptions and keep the operation safe."
+    ],
+    [
+     "Which careers does Wholesale Trade and Distribution offer?",
+     "Yes. Many people progress to team leader, inventory controller or logistics planner. The learning route shows the skills needed at each step."
+    ],
+    [
+     "Which careers does Wholesale Trade and Distribution offer?",
+     "Warehouse operative, equipment operator, inventory controller, purchasing assistant, supply coordinator and distribution manager are typical roles."
+    ]
+   ]
+  },
+  "52": {
+   "tier": "A",
+   "hook": "delivering on time with predictive supply chain analytics and better route planning",
+   "answer": "Logistics management plans how goods, information and people move through a supply chain. Predictive analytics and route planning reduce delays and waste, while logistics professionals coordinate partners, solve disruptions and keep deliveries reliable and safe.",
+   "points": [
+    "Predictive analytics forecasts demand and delays, so teams can prepare ahead.",
+    "Route planning tools compare options for time, distance and fuel use.",
+    "Clear communication with drivers, ports, warehouses and customers keeps the chain moving."
+   ],
+   "example": "A logistics planner sees a forecast storm, reroutes two deliveries through another road, informs the customers and updates the schedule for the driver.",
+   "focus": "logistics planning and supply chain coordination",
+   "faq": [
+    [
+     "What does a logistics coordinator do?",
+     "A coordinator arranges transport, tracks shipments, prepares documents, talks to carriers and customers and solves problems when plans change."
+    ],
+    [
+     "What is a supply chain?",
+     "It is the whole journey of a product from raw materials through making, storage and transport to the customer, with information moving alongside the goods."
+    ],
+    [
+     "Do I need a driving licence?",
+     "Not for planning and coordination roles. Driving roles need the right licence, and the learning route explains the requirements for each path."
+    ],
+    [
+     "Which careers does Logistics and Supply Chain Management offer?",
+     "Logistics coordinator, transport planner, customs documentation officer, supply chain analyst, procurement officer and logistics manager are typical roles."
+    ]
+   ]
+  },
+  "53": {
+   "tier": "A",
+   "hook": "moving people and goods safely with connected fleets and trained, alert crews",
+   "answer": "Rail and road transport carry people and goods across towns and countries. Connected fleet monitoring helps operators schedule vehicles and spot faults early, while trained drivers, engineers and controllers keep passengers safe and services dependable.",
+   "points": [
+    "Fleet monitoring shows vehicle location, condition and maintenance needs.",
+    "Safety rules, rest periods and training protect passengers, crews and other road users.",
+    "Clear timetables and passenger information make public transport easier to use."
+   ],
+   "example": "A control room officer sees a warning from a bus engine, arranges a replacement vehicle, informs waiting passengers and sends the first bus for inspection.",
+   "focus": "transport operations and passenger safety",
+   "faq": [
+    [
+     "What does a transport controller do?",
+     "A controller monitors services, coordinates drivers and vehicles, responds to delays and incidents and keeps passengers informed, working carefully under pressure."
+    ],
+    [
+     "Is safety training required?",
+     "Yes. Drivers, engineers and controllers complete approved training and follow strict safety rules. The learning route explains what each role needs."
+    ],
+    [
+     "Which careers does Road and Rail Transportation offer?",
+     "Yes. Planners, mechanics, depot staff, customer service teams and data analysts all keep transport running."
+    ],
+    [
+     "Which careers does Road and Rail Transportation offer?",
+     "Driver, controller, vehicle technician, scheduler, station or depot supervisor and transport planner are typical roles, with licences that vary by country."
+    ]
+   ]
+  },
+  "54": {
+   "tier": "A",
+   "hook": "keeping flights and airports running with digital control rooms and careful handling",
+   "answer": "Aviation and airport services bring together airlines, passenger handling, baggage, ground operations and control teams. Digital control centres and automated baggage systems help flights run on time, while trained staff protect safety, security and the dignity of every traveller.",
+   "points": [
+    "Operations control screens show gates, aircraft, staff and delays in one shared view.",
+    "Automated baggage systems sort and track bags, and staff resolve exceptions by hand.",
+    "Safety, security and clear assistance for all travellers, including those with special needs, come first."
+   ],
+   "example": "A ground handling supervisor sees a delayed arrival on the control screen, moves the team to another gate and tells passengers in plain language what will happen next.",
+   "focus": "airport operations and passenger service",
+   "faq": [
+    [
+     "What does a passenger service agent do?",
+     "An agent checks in travellers, answers questions, helps people with special needs and works with gate and baggage teams to keep journeys smooth."
+    ],
+    [
+     "How do baggage systems work?",
+     "Each bag receives a tag that scanners read as it moves along conveyors. Staff handle bags that cannot be read and bags that need special care."
+    ],
+    [
+     "Are security checks part of every role?",
+     "Everyone working at an airport follows security rules and completes required checks and training. The learning route explains these steps."
+    ],
+    [
+     "Which careers does Aviation and Airport Services offer?",
+     "Passenger service agent, baggage handler, ramp agent, operations controller, airport safety officer and duty manager are typical roles."
+    ]
+   ]
+  },
+  "55": {
+   "tier": "A",
+   "hook": "connecting trade by sea with automated container tracking and marine safety",
+   "answer": "Maritime and port services load, unload and store the containers and cargo that carry most of the world's trade, and keep ships moving safely. Automated tracking and cranes improve speed and accuracy, and trained crews, pilots and controllers protect marine safety and the environment.",
+   "points": [
+    "Container tracking records where each container is, when it arrives and where it should go next.",
+    "Crane and yard operators work with planning systems to move cargo safely.",
+    "Pilots, tug crews and harbour controllers keep vessels and waters safe."
+   ],
+   "example": "A yard planner sees a container due for early loading, rearranges the stack plan, informs the crane team and updates the shipping agent.",
+   "focus": "port operations and marine safety",
+   "faq": [
+    [
+     "What does a port operations assistant do?",
+     "An assistant records arrivals and departures, prepares cargo documents, helps coordinate cranes and trucks and follows safety rules around moving equipment and vessels."
+    ],
+    [
+     "Why are containers tracked?",
+     "Tracking tells shippers, customs and port teams where goods are and when they will move, which reduces delay, loss and confusion."
+    ],
+    [
+     "Is port work only physical?",
+     "No. Planning, documentation, safety, customer service and data roles are all important alongside crane and yard work."
+    ],
+    [
+     "Which careers does Maritime and Port Services offer?",
+     "Port operations assistant, crane operator, yard planner, marine pilot, cargo documentation officer and terminal manager are typical roles, with licences that vary by country."
+    ]
+   ]
+  },
+  "56": {
+   "tier": "A",
+   "hook": "welcoming guests with easy digital booking and warm, inclusive service",
+   "answer": "Hospitality and tourism welcome visitors to hotels, restaurants, attractions and destinations. Digital reservations make booking simple, and well-trained, kind staff create experiences that are inclusive, safe and respectful of local culture and nature.",
+   "points": [
+    "Digital reservation systems handle bookings, rooms and requests in one place.",
+    "Inclusive service means welcoming guests of every age, ability, background and dietary need.",
+    "Respect for local communities and the environment keeps tourism sustainable."
+   ],
+   "example": "A front desk agent sees that a guest has requested a quiet, step-free room, confirms the arrangement before arrival and welcomes the guest by name.",
+   "focus": "guest service and hospitality operations",
+   "faq": [
+    [
+     "What does a front desk agent do?",
+     "An agent welcomes guests, manages bookings and payments, answers questions and coordinates with housekeeping and other teams, always with courtesy and care."
+    ],
+    [
+     "Can I start without hotel experience?",
+     "Yes. Many roles in kitchens, service and housekeeping welcome new entrants. The learning route builds service skills and product knowledge step by step."
+    ],
+    [
+     "What is sustainable tourism?",
+     "It means visitors and operators care for local people, culture and nature, so that destinations remain welcoming and healthy for future generations."
+    ],
+    [
+     "Which careers does Hospitality, Tourism and Travel offer?",
+     "Front desk agent, guest service officer, chef, event coordinator, tour guide, travel consultant and hotel manager are typical roles."
+    ]
+   ]
+  },
+  "57": {
+   "tier": "A",
+   "hook": "building knowledge and skills with competency tracking and personalised learning",
+   "answer": "Education and professional training help people gain and prove the skills their work and lives require. Competency tracking shows what a learner has mastered and what to learn next, and teachers, trainers, assessors and mentors give guidance, feedback and fair evaluation.",
+   "points": [
+    "Competency records show skills mastered, evidence collected and the next step in a learning route.",
+    "Personalised learning adapts pace and practice to each learner, with trainers reviewing progress.",
+    "Fair assessment uses clear criteria and evidence, not only test results."
+   ],
+   "example": "A trainer reviews a learner's practical evidence, gives feedback on one weak area, records the skill as mastered and assigns the next module.",
+   "focus": "training delivery and assessment",
+   "faq": [
+    [
+     "What does a workplace trainer do?",
+     "A trainer plans sessions, demonstrates skills, gives feedback, assesses practical work and keeps records, helping colleagues to become safe and confident in their jobs."
+    ],
+    [
+     "How is a competency recorded?",
+     "A learner shows the skill in a real or simulated task, an assessor checks the evidence against clear criteria, and the result is entered in the learner's record."
+    ],
+    [
+     "Can I become a trainer from my own field?",
+     "Yes. Practical experience is valuable, and the learning route adds planning, teaching and assessment skills to help you share it well."
+    ],
+    [
+     "Which careers does Education and Professional Training offer?",
+     "Trainer, assessor, learning coordinator, skills mentor, training manager and workforce development officer are typical roles."
+    ]
+   ]
+  },
+  "58": {
+   "tier": "A",
+   "hook": "designing courses and simulations that adapt to learners and keep them engaged",
+   "answer": "Learning design plans how people learn best. Designers combine clear goals, practice, feedback and adaptive tools or simulations, and they test their materials with real learners so that courses are accessible, motivating and effective.",
+   "points": [
+    "Clear learning goals guide every activity, example and assessment.",
+    "Simulations and adaptive tools let learners practise safely and receive timely feedback.",
+    "Accessibility, such as captions, plain language and flexible pacing, helps every learner take part."
+   ],
+   "example": "A designer builds a short simulation for new nurses, tests it with a small group, finds a confusing step and rewrites it before releasing the course.",
+   "focus": "course design and learning technology",
+   "faq": [
+    [
+     "What does an instructional designer do?",
+     "A designer works with experts to plan lessons, write activities, build materials, test them with learners and improve them using feedback and results."
+    ],
+    [
+     "Do I need to be a teacher?",
+     "No. Teaching helps, but designers also come from writing, technology, design and subject expert backgrounds. The learning route covers the core methods."
+    ],
+    [
+     "How do adaptive tools work?",
+     "They adjust the order or difficulty of material according to learner responses, while teachers and designers set the goals and review the results."
+    ],
+    [
+     "Which careers does Educational Technology and Learning Design offer?",
+     "Instructional designer, course developer, learning technologist, educational content writer, assessment designer and learning manager are typical roles."
+    ]
+   ]
+  },
+  "59": {
+   "tier": "A",
+   "hook": "telling accurate stories in print, audio and video with strong editorial ethics",
+   "answer": "Media, broadcasting and journalism inform, explain and connect communities. Digital production tools help teams gather, edit and publish stories quickly, while editors and reporters check facts, protect sources and follow ethical standards that keep the public's trust.",
+   "points": [
+    "Digital workflows let reporters, editors and designers prepare text, images, audio and video together.",
+    "Verification means checking sources, dates and claims before publishing.",
+    "Corrections, fairness and respect for privacy keep a newsroom accountable."
+   ],
+   "example": "A reporter receives a video from a reader, checks the place and date with two other sources, asks an editor to review it and publishes it with a clear note on how it was verified.",
+   "focus": "reporting, editing and production",
+   "faq": [
+    [
+     "What does a reporter do?",
+     "A reporter researches stories, interviews people, checks facts, writes or records the report and works with editors to make it accurate, fair and clear."
+    ],
+    [
+     "How can I recognise reliable news?",
+     "Look for named sources, dates, evidence, and a clear way to contact the publisher or request a correction. Compare several trusted outlets before sharing."
+    ],
+    [
+     "How is AI used in newsrooms?",
+     "It helps with transcription, translation and search. Editors still decide what is published, and good newsrooms are open about how they use such tools."
+    ],
+    [
+     "Which careers does Media, Broadcasting and Journalism offer?",
+     "Reporter, editor, producer, photographer, video editor, fact checker and digital content manager are typical roles."
+    ]
+   ]
+  },
+  "60": {
+   "tier": "A",
+   "hook": "bringing stories to life with film, animation, digital effects and smart rendering",
+   "answer": "Film, animation and visual effects create moving images for cinema, games, education and design. Procedural tools and digital rendering speed repetitive work, while artists and directors shape story, movement, light and emotion with careful judgement and craft.",
+   "points": [
+    "Procedural tools generate crowds, plants and effects from rules, saving time on repetitive work.",
+    "Rendering turns models, lights and materials into finished images, and artists review the results closely.",
+    "Teams of modellers, animators, lighting artists and compositors collaborate to tell the story."
+   ],
+   "example": "An animator tests a walking motion on a simple model, adjusts the timing after feedback from the director and passes the shot to the lighting team.",
+   "focus": "animation and digital imaging",
+   "faq": [
+    [
+     "What does an animator do?",
+     "An animator plans and creates movement for characters and objects, studies real motion for reference and works with directors to match the story's tone."
+    ],
+    [
+     "Do I need to draw to work in animation?",
+     "Drawing helps, but not every role needs it. Technical artists, riggers and compositors rely more on software and problem solving. The learning route covers each area."
+    ],
+    [
+     "Can I learn this at home?",
+     "Yes. Free and affordable software lets learners practise on an ordinary computer, and the learning route offers projects that build a portfolio of work."
+    ],
+    [
+     "Which careers does Film, Animation and Visual Effects offer?",
+     "Animator, modeller, lighting artist, compositor, technical artist, motion designer and production coordinator are typical roles."
+    ]
+   ]
+  },
+  "61": {
+   "tier": "A",
+   "hook": "shaping useful, beautiful things with digital design tools and sustainable materials",
+   "answer": "Creative arts and design shape the look, feel and use of everyday things, from clothing and furniture to graphics and craft. Computer-assisted design speeds drafting and testing, and thoughtful designers choose sustainable materials and respect makers and communities.",
+   "points": [
+    "Digital design tools let designers draft, adjust and test ideas quickly before making them.",
+    "Sustainable materials and careful production reduce waste and respect the environment.",
+    "Respect for makers, traditions and original ideas keeps creative work fair and honest."
+   ],
+   "example": "A product designer sketches a chair on the computer, tests two materials in a small model and chooses the one made from recycled content that meets the strength needed.",
+   "focus": "design practice and making",
+   "faq": [
+    [
+     "What does a graphic designer do?",
+     "A designer combines text, images and layout to communicate ideas clearly, works with clients and test readers and prepares files for print or screen."
+    ],
+    [
+     "Which careers does Arts, Design and Creative Production offer?",
+     "Many designers work for organisations, studios or themselves. A strong portfolio, reliable habits and good communication help careers last. The learning route supports each of these."
+    ],
+    [
+     "How can I protect my original designs?",
+     "Keep dated records of your work, learn the basics of copyright and design rights in your country, and seek professional advice before sharing or selling important designs."
+    ],
+    [
+     "Which careers does Arts, Design and Creative Production offer?",
+     "Graphic designer, product designer, interior designer, textile designer, craft maker and creative producer are typical roles."
+    ]
+   ]
+  },
+  "62": {
+   "tier": "A",
+   "hook": "sharing knowledge online with organised content and respect for authors' rights",
+   "answer": "Digital publishing prepares and shares books, articles, courses and media online. Content management systems organise text and images, and publishers protect authors' rights, make content accessible and check that what they publish is accurate and lawful.",
+   "points": [
+    "Content management systems keep drafts, images and versions organised and ready to publish.",
+    "Rights management tracks who may use a work, where and for how long.",
+    "Accessible formats, such as captions and screen reader support, widen the audience."
+   ],
+   "example": "An editor prepares a new article in the content system, adds descriptions to the images, confirms that the permissions are in place and publishes it on the agreed date.",
+   "focus": "editing, publishing and content management",
+   "faq": [
+    [
+     "What does a digital editor do?",
+     "An editor commissions and improves content, checks facts and language, manages the publishing calendar and makes sure that the work is accessible and properly credited."
+    ],
+    [
+     "What are authors' rights?",
+     "They are the legal protections that let creators decide how their work is used and be recognised and paid. Publishers need permission before sharing protected work."
+    ],
+    [
+     "What are open licences?",
+     "An open licence tells people how they may reuse a work, for example with credit. Publishers read the terms and follow them carefully."
+    ],
+    [
+     "Which careers does Publishing and Digital Content Development offer?",
+     "Digital editor, content coordinator, rights and permissions assistant, proofreader, metadata specialist and publishing manager are typical roles."
+    ]
+   ]
+  },
+  "63": {
+   "tier": "A",
+   "hook": "running safe, welcoming sports events with connected venues and careful planning",
+   "answer": "Sports event management plans and runs competitions, tournaments and community games. Connected venue systems help with tickets, crowds and timing, and event teams put participant and spectator safety, fair play and inclusion first.",
+   "points": [
+    "Venue systems manage tickets, entry, scoring and schedules in real time.",
+    "Risk assessments, first aid plans and trained stewards keep participants and spectators safe.",
+    "Inclusive events welcome players and fans of every ability, age and background."
+   ],
+   "example": "An event coordinator checks the crowd count at a gate, opens a second entry lane, tells stewards and updates the live schedule for spectators.",
+   "focus": "event planning and venue operations",
+   "faq": [
+    [
+     "What does an event coordinator do?",
+     "A coordinator plans schedules, books venues and staff, manages budgets and suppliers, checks safety plans and solves problems on the day."
+    ],
+    [
+     "How do events stay safe?",
+     "Organisers complete risk assessments, train staff and volunteers, plan routes and medical support, and follow local rules and guidance."
+    ],
+    [
+     "Can I begin as a volunteer?",
+     "Yes. Volunteering is an excellent way to learn how events work. The learning route explains how to move from volunteer tasks to coordination roles."
+    ],
+    [
+     "Which careers does Sports, Recreation and Event Management offer?",
+     "Event coordinator, venue operations officer, ticketing officer, sports development officer, steward supervisor and event manager are typical roles."
+    ]
+   ]
+  },
+  "64": {
+   "tier": "A",
+   "hook": "serving the public with transparent decisions and well-organised digital workflows",
+   "answer": "Governance and administration run the services that communities depend on, such as records, permits, schools and local planning. Automated workflows speed routine work, and public officials keep decisions transparent, fair and accountable to the people they serve.",
+   "points": [
+    "Digital workflows route applications, approvals and records, so people wait less and nothing is lost.",
+    "Transparency means publishing clear rules and explaining decisions in plain language.",
+    "Accountability, fairness and respect for privacy are the foundations of public trust."
+   ],
+   "example": "An administrative officer processes a permit application through the digital workflow, checks it against published rules and explains the decision to the applicant in plain language.",
+   "focus": "public administration and records",
+   "faq": [
+    [
+     "What does an administrative officer do?",
+     "An officer processes applications, maintains records, answers public enquiries, supports meetings and follows rules and procedures carefully and fairly."
+    ],
+    [
+     "How does automation help public services?",
+     "It speeds routine checks and keeps records tidy. Officials still handle complex cases and make or review decisions that affect people's rights."
+    ],
+    [
+     "Why does transparency matter?",
+     "People are more likely to trust decisions when they can see the rules, the process and the reasons. Transparency also helps correct mistakes."
+    ],
+    [
+     "Which careers does Public Administration and Governance offer?",
+     "Administrative officer, records manager, policy assistant, programme officer, public service coordinator and department manager are typical roles."
+    ]
+   ]
+  },
+  "65": {
+   "tier": "A",
+   "hook": "supporting families and communities with careful records and respectful practice",
+   "answer": "Social services support people through difficult times and help communities grow stronger. Digital case management keeps records organised and safe, while social workers and community staff listen, respect people's choices and protect privacy and dignity.",
+   "points": [
+    "Case management systems keep notes, plans and appointments together, with strict access controls.",
+    "Community development brings residents together to identify needs and create local solutions.",
+    "Respect, confidentiality and cultural awareness guide every contact with the people being supported."
+   ],
+   "example": "A community worker records a family's agreed support plan in the case system, shares only what is needed with the housing team and arranges a follow-up visit.",
+   "focus": "community support and case practice",
+   "faq": [
+    [
+     "What does a community support worker do?",
+     "A worker listens to people, helps them find services, supports their plans, keeps careful confidential records and works with other professionals."
+    ],
+    [
+     "Is personal information safe in case systems?",
+     "Good systems limit who can see each record, log every access and follow privacy laws. Staff are trained to share only what is necessary."
+    ],
+    [
+     "Which careers does Social Development and Community Services offer?",
+     "Community support worker, case coordinator, youth worker, housing support officer, social worker and programme manager are typical roles."
+    ]
+   ]
+  },
+  "66": {
+   "tier": "B",
+   "hook": "preparing for hazards with monitoring, clear safety plans and coordinated response",
+   "answer": "Safety, emergency and disaster management prepares communities and workplaces for floods, fires, storms and other hazards. Monitoring systems give early warning, and trained planners and responders coordinate, communicate and act safely, with human commanders making the final decisions.",
+   "points": [
+    "Hazard monitoring uses sensors, satellites and weather data to warn communities early.",
+    "Plans, drills and clear public messages help people know what to do.",
+    "Responder safety, training and command structures protect those who protect others."
+   ],
+   "example": "A planner receives a flood warning, activates the shelter plan, informs community leaders and sends clear instructions to residents through several channels.",
+   "focus": "emergency planning and coordination",
+   "faq": [
+    [
+     "What does an emergency planner do?",
+     "A planner studies local hazards, prepares response and recovery plans, organises drills, works with agencies and helps communities become better prepared."
+    ],
+    [
+     "What should I do in a real emergency?",
+     "Follow the instructions of your local emergency services and official warnings. This page describes the sector and its careers and does not replace official guidance."
+    ],
+    [
+     "Can volunteers take part?",
+     "Yes. Community response teams and preparedness groups welcome trained volunteers. The learning route introduces first aid, communication and safety basics."
+    ],
+    [
+     "Which careers does Safety, Emergency and Disaster Management offer?",
+     "Emergency planner, control room operator, community preparedness officer, first aid trainer, response coordinator and emergency services officer are typical roles."
+    ]
+   ],
+   "kind": "emergency",
+   "note": "This guide describes a field of work. It does not replace safety rules, engineering standards or the instructions of licensed professionals and local authorities. In an emergency, follow the instructions of your local emergency services."
+  },
+  "67": {
+   "tier": "A",
+   "hook": "turning research into useful products with open collaboration and careful rights",
+   "answer": "Research, innovation and technology transfer move ideas from laboratories and universities into products, services and public benefit. Automated research environments speed experiments, and transfer teams protect intellectual property, build partnerships and help new ventures reach real users.",
+   "points": [
+    "Automated research environments run and record experiments consistently, so findings can be repeated.",
+    "Intellectual property protection and clear agreements help inventors and partners share benefits fairly.",
+    "Pilot projects test ideas with real users before wider launch."
+   ],
+   "example": "A transfer officer meets a research team with a new water filter, helps arrange a pilot with a rural clinic and agrees how credit and benefits will be shared.",
+   "focus": "innovation support and technology transfer",
+   "faq": [
+    [
+     "What does a technology transfer officer do?",
+     "An officer identifies promising research, helps protect it, connects researchers with businesses and communities and supports agreements and pilots."
+    ],
+    [
+     "Do I need to be a scientist?",
+     "No. Transfer teams also need people with business, legal, communication and project skills. The learning route offers paths for each background."
+    ],
+    [
+     "What is a pilot project?",
+     "A pilot is a small, well-planned trial of a new idea with real users. It shows what works, what needs to change and what support is needed."
+    ],
+    [
+     "Which careers does Research, Innovation and Technology Transfer offer?",
+     "Technology transfer officer, research coordinator, innovation analyst, incubator manager, intellectual property assistant and venture support officer are typical roles."
+    ]
+   ]
+  },
+  "68": {
+   "tier": "A",
+   "hook": "using satellites and simulation to observe Earth, connect people and explore space",
+   "answer": "Space technology designs, launches and operates satellites and spacecraft. Simulation tests designs on the ground, and satellite monitoring supports communication, navigation, farming, weather and climate work, with engineers and controllers following strict safety and testing rules.",
+   "points": [
+    "Simulations let engineers test spacecraft and operations on the ground before launch.",
+    "Satellite data supports weather forecasts, farming, mapping, navigation and disaster response.",
+    "Careful testing, reviews and cooperation between countries keep space activity safe and responsible."
+   ],
+   "example": "A ground controller reviews the health data from a small satellite, schedules a software update during a quiet period and confirms that the update succeeded.",
+   "focus": "space systems and satellite data",
+   "faq": [
+    [
+     "What does a satellite operations technician do?",
+     "A technician monitors satellite health, sends commands under supervision, tracks passes and records anomalies, working with engineers to keep missions on track."
+    ],
+    [
+     "How do satellites help everyday life?",
+     "They carry communications, support navigation, observe weather and crops, and help emergency teams see affected areas quickly."
+    ],
+    [
+     "Do I need to be a rocket scientist?",
+     "No. The sector also needs technicians, data analysts, software developers, project managers and educators. The learning route offers many starting points."
+    ],
+    [
+     "Which careers does Space Technology and Satellite Applications offer?",
+     "Satellite operations technician, systems engineer, Earth observation analyst, ground station engineer, mission planner and space project manager are typical roles."
+    ]
+   ]
+  },
+  "69": {
+   "tier": "A",
+   "hook": "sourcing materials responsibly with geological models and thorough land restoration",
+   "answer": "Mining and mineral resources supply the metals, stone and minerals used in homes, vehicles and technology. Geological models guide where and how to work, and responsible operators protect workers, communities and nature, and restore land when work ends.",
+   "points": [
+    "Geological models show where minerals lie, helping teams plan with less disturbance.",
+    "Safety systems, training and ventilation protect miners and neighbouring communities.",
+    "Restoration plans return land to useful, healthy condition after mining ends."
+   ],
+   "example": "A geologist updates the model with new drill results, shares the findings with the planning team and recommends a layout that protects a nearby stream.",
+   "focus": "geology, safe operations and restoration",
+   "faq": [
+    [
+     "What does a mining technician do?",
+     "A technician operates and maintains equipment, takes samples, monitors conditions and follows strict safety procedures, working closely with geologists and supervisors."
+    ],
+    [
+     "How can mining be responsible?",
+     "Responsible mining protects workers, respects communities, manages water and waste carefully, reduces energy use and restores land after operations end."
+    ],
+    [
+     "Is mining only underground work?",
+     "No. Many roles are in surface operations, laboratories, planning offices, environmental monitoring and community liaison."
+    ],
+    [
+     "Which careers does Mining and Mineral Resources offer?",
+     "Mining technician, geologist, surveyor, environmental officer, safety officer, processing operator and mine manager are typical roles."
+    ]
+   ]
+  },
+  "70": {
+   "tier": "A",
+   "hook": "solving large problems with high-performance computing and responsible technology",
+   "answer": "Advanced computing and emerging technologies build and use powerful systems for science, engineering and industry. High-performance architectures solve large problems quickly, and specialists consider energy use, fairness and security so that new technology serves society responsibly.",
+   "points": [
+    "High-performance computers split large problems into parts that run at the same time.",
+    "Energy-efficient design and careful use reduce the environmental cost of computing.",
+    "Ethics, security and openness guide how powerful technology is built and shared."
+   ],
+   "example": "A research engineer divides a weather simulation across many processors, checks that the results match a smaller test and shares the method openly with colleagues.",
+   "focus": "high-performance computing and responsible technology",
+   "faq": [
+    [
+     "What does a high-performance computing engineer do?",
+     "An engineer sets up and tunes powerful systems, helps researchers run large jobs, monitors performance and fixes faults, with care for energy use and reliability."
+    ],
+    [
+     "Do I need to build computers myself?",
+     "No. Roles include programming, data handling, system operation and user support. The learning route introduces the basics before specialist topics."
+    ],
+    [
+     "What are quantum computers?",
+     "They are experimental machines that use the rules of quantum physics to solve certain problems. They remain a research field, and classical computers handle almost all work today."
+    ],
+    [
+     "Which careers does Advanced Computing and Emerging Technologies offer?",
+     "Systems engineer, research software engineer, performance analyst, data centre technician, scientific programmer and computing manager are typical roles."
+    ]
+   ]
+  }
+ }
+}

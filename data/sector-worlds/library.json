@@ -1,5 +1,5 @@
 {
- "_note": "Free reading from the Internet Archive for the sector guide pages. Chosen by hand on 21 Dec 2026 from archive.org search results: only library scans published before 1929, NASA technical reports whose record is marked public domain, and United States government publications. The pages link to the archive.org record; no text is copied. \"basis\" records why each item is free to read.",
+ "_note": "Free reading from the Internet Archive for the sector guide pages. Chosen by hand on 21 Dec 2026 from archive.org search results: only library scans published before 1929, NASA technical reports whose record is marked public domain, and United States government publications. The pages link to the archive.org record; no text is copied. \"basis\" records why each item is free to read. Further items were added on 21 Dec 2026 under the same rules: each was checked against its archive.org record (open to read, not lending, with open text files), and the new entries show the title and year only.",
  "sectors": {
   "1": [
    {
@@ -95,6 +95,16 @@
     "url": "https://archive.org/details/coldstorage00wallrich"
    }
   ],
+  "8": [
+   {
+    "id": "onconservationof00siemrich",
+    "title": "On the conservation of solar energy: a collection of papers and discussions",
+    "author": "",
+    "year": 1883,
+    "basis": "Published before 1929; in the public domain in the United States",
+    "url": "https://archive.org/details/onconservationof00siemrich"
+   }
+  ],
   "9": [
    {
     "id": "steamturbineprin00crof",
@@ -123,6 +133,34 @@
     "url": "https://archive.org/details/electricpowertra00stiliala"
    }
   ],
+  "11": [
+   {
+    "id": "manualamericanw02bakegoog",
+    "title": "The manual of American water-works",
+    "author": "",
+    "year": 1888,
+    "basis": "Published before 1929; in the public domain in the United States",
+    "url": "https://archive.org/details/manualamericanw02bakegoog"
+   }
+  ],
+  "12": [
+   {
+    "id": "nasa_techdoc_20040015105",
+    "title": "Solid waste management requirements definition for advanced life support missions",
+    "author": "",
+    "year": 2002,
+    "basis": "NASA technical report; marked public domain on its Internet Archive record",
+    "url": "https://archive.org/details/nasa_techdoc_20040015105"
+   },
+   {
+    "id": "nasa_techdoc_19930074219",
+    "title": "Waste management in a lunar base: summary report",
+    "author": "",
+    "year": 1989,
+    "basis": "NASA technical report; marked public domain on its Internet Archive record",
+    "url": "https://archive.org/details/nasa_techdoc_19930074219"
+   }
+  ],
   "13": [
    {
     "id": "nasa_techdoc_19930072988",
@@ -131,6 +169,24 @@
     "year": 1989,
     "basis": "NASA technical report; marked public domain on its Internet Archive record",
     "url": "https://archive.org/details/nasa_techdoc_19930072988"
+   }
+  ],
+  "14": [
+   {
+    "id": "nasa_techdoc_19970022564",
+    "title": "Application of high-resolution thermal infrared remote sensing and GIS to assess the urban heat island effect",
+    "author": "",
+    "year": 1997,
+    "basis": "NASA technical report; marked public domain on its Internet Archive record",
+    "url": "https://archive.org/details/nasa_techdoc_19970022564"
+   },
+   {
+    "id": "nasa_techdoc_19980210208",
+    "title": "Linkages between global vegetation and climate",
+    "author": "",
+    "year": 1998,
+    "basis": "NASA technical report; marked public domain on its Internet Archive record",
+    "url": "https://archive.org/details/nasa_techdoc_19980210208"
    }
   ],
   "15": [
@@ -149,6 +205,34 @@
     "year": 1911,
     "basis": "Published before 1929; in the public domain in the United States",
     "url": "https://archive.org/details/pocketbookofmech00sameuoft"
+   }
+  ],
+  "16": [
+   {
+    "id": "dynamoelectricma00thomrich",
+    "title": "Dynamo-electric machinery: a manual for students of electrotechnics",
+    "author": "",
+    "year": 1886,
+    "basis": "Published before 1929; in the public domain in the United States",
+    "url": "https://archive.org/details/dynamoelectricma00thomrich"
+   }
+  ],
+  "17": [
+   {
+    "id": "nasa_techdoc_19840025142",
+    "title": "Polycrystalline silicon study: low-cost silicon refining technology prospects",
+    "author": "",
+    "year": 1984,
+    "basis": "NASA technical report; marked public domain on its Internet Archive record",
+    "url": "https://archive.org/details/nasa_techdoc_19840025142"
+   },
+   {
+    "id": "nasa_techdoc_19720005118",
+    "title": "Radiation damage in MOS integrated circuits, part 1",
+    "author": "",
+    "year": 1971,
+    "basis": "NASA technical report; marked public domain on its Internet Archive record",
+    "url": "https://archive.org/details/nasa_techdoc_19720005118"
    }
   ],
   "18": [
@@ -217,6 +301,42 @@
     "url": "https://archive.org/details/cassellscarpentr00hasl"
    }
   ],
+  "26": [
+   {
+    "id": "handbookheating00hoffrich",
+    "title": "Handbook for heating and ventilating engineers",
+    "author": "",
+    "year": 1920,
+    "basis": "Published before 1929; in the public domain in the United States",
+    "url": "https://archive.org/details/handbookheating00hoffrich"
+   },
+   {
+    "id": "heatingventilati00bfstrich",
+    "title": "The heating and ventilating of buildings",
+    "author": "",
+    "year": 1916,
+    "basis": "Published before 1929; in the public domain in the United States",
+    "url": "https://archive.org/details/heatingventilati00bfstrich"
+   }
+  ],
+  "27": [
+   {
+    "id": "nasa_techdoc_19730024113",
+    "title": "A study of the potential of remote sensors in urban transportation planning",
+    "author": "",
+    "year": 1973,
+    "basis": "NASA technical report; marked public domain on its Internet Archive record",
+    "url": "https://archive.org/details/nasa_techdoc_19730024113"
+   },
+   {
+    "id": "nasa_techdoc_19760010474",
+    "title": "LUMIS: a land use management information system for urban planning",
+    "author": "",
+    "year": 1975,
+    "basis": "NASA technical report; marked public domain on its Internet Archive record",
+    "url": "https://archive.org/details/nasa_techdoc_19760010474"
+   }
+  ],
   "28": [
    {
     "id": "cu31924031221165",
@@ -253,6 +373,24 @@
     "year": 1988,
     "basis": "NASA technical report; marked public domain on its Internet Archive record",
     "url": "https://archive.org/details/nasa_techdoc_19880019967"
+   }
+  ],
+  "31": [
+   {
+    "id": "nasa_techdoc_19970034695",
+    "title": "Accelerometer data analysis and presentation techniques",
+    "author": "",
+    "year": 1997,
+    "basis": "NASA technical report; marked public domain on its Internet Archive record",
+    "url": "https://archive.org/details/nasa_techdoc_19970034695"
+   },
+   {
+    "id": "nasa_techdoc_19780010852",
+    "title": "Numerical methods for the statistical analysis of random processes by means of computers",
+    "author": "",
+    "year": 1978,
+    "basis": "NASA technical report; marked public domain on its Internet Archive record",
+    "url": "https://archive.org/details/nasa_techdoc_19780010852"
    }
   ],
   "32": [
@@ -417,6 +555,26 @@
     "url": "https://archive.org/details/personnelmanagem00scot"
    }
   ],
+  "50": [
+   {
+    "id": "1954censusofbusi01unse",
+    "title": "1954 Census of Business: retail trade, summary statistics",
+    "author": "",
+    "year": 1954,
+    "basis": "United States government publication",
+    "url": "https://archive.org/details/1954censusofbusi01unse"
+   }
+  ],
+  "51": [
+   {
+    "id": "1954censusofbusi04unse",
+    "title": "1954 Census of Business: wholesale trade, area statistics",
+    "author": "",
+    "year": 1954,
+    "basis": "United States government publication",
+    "url": "https://archive.org/details/1954censusofbusi04unse"
+   }
+  ],
   "52": [
    {
     "id": "LogisticsInWorldWarII",
@@ -425,6 +583,16 @@
     "year": 1947,
     "basis": "United States government publication",
     "url": "https://archive.org/details/LogisticsInWorldWarII"
+   }
+  ],
+  "53": [
+   {
+    "id": "engineeringfield00searrich",
+    "title": "Field engineering: a handbook of the theory and practice of railway surveying, location, and construction",
+    "author": "",
+    "year": 1882,
+    "basis": "Published before 1929; in the public domain in the United States",
+    "url": "https://archive.org/details/engineeringfield00searrich"
    }
   ],
   "54": [
@@ -445,6 +613,16 @@
     "year": 1908,
     "basis": "Published before 1929; in the public domain in the United States",
     "url": "https://archive.org/details/encyclopaediash01masogoog"
+   }
+  ],
+  "56": [
+   {
+    "id": "CAT10744995",
+    "title": "Linking tourism, the environment, and sustainability",
+    "author": "",
+    "year": 1995,
+    "basis": "United States government publication",
+    "url": "https://archive.org/details/CAT10744995"
    }
   ],
   "57": [
@@ -475,6 +653,34 @@
     "year": 1917,
     "basis": "Published before 1929; in the public domain in the United States",
     "url": "https://archive.org/details/streetofinkintim00simouoft"
+   }
+  ],
+  "60": [
+   {
+    "id": "Var53-1919-01",
+    "title": "Variety (January 1919)",
+    "author": "",
+    "year": 1919,
+    "basis": "Published before 1929; in the public domain in the United States",
+    "url": "https://archive.org/details/Var53-1919-01"
+   }
+  ],
+  "61": [
+   {
+    "id": "japanitsarchitec00dres",
+    "title": "Japan: its architecture, art, and art manufactures",
+    "author": "",
+    "year": 1882,
+    "basis": "Published before 1929; in the public domain in the United States",
+    "url": "https://archive.org/details/japanitsarchitec00dres"
+   },
+   {
+    "id": "artjournalillust00bradrich",
+    "title": "The Art journal illustrated catalogue: the industry of all nations, 1851",
+    "author": "",
+    "year": 1851,
+    "basis": "Published before 1929; in the public domain in the United States",
+    "url": "https://archive.org/details/artjournalillust00bradrich"
    }
   ],
   "62": [
@@ -515,6 +721,24 @@
     "year": 1983,
     "basis": "United States government publication",
     "url": "https://archive.org/details/emergencymanagem00netc"
+   }
+  ],
+  "67": [
+   {
+    "id": "nasa_techdoc_19940025935",
+    "title": "Technology 2003: the fourth national technology transfer conference and exposition, volume 1",
+    "author": "",
+    "year": 1994,
+    "basis": "NASA technical report; marked public domain on its Internet Archive record",
+    "url": "https://archive.org/details/nasa_techdoc_19940025935"
+   },
+   {
+    "id": "nasa_techdoc_19960047065",
+    "title": "An analysis of NASA technology transfer",
+    "author": "",
+    "year": 1996,
+    "basis": "NASA technical report; marked public domain on its Internet Archive record",
+    "url": "https://archive.org/details/nasa_techdoc_19960047065"
    }
   ],
   "68": [
