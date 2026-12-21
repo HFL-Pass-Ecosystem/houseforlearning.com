@@ -641,6 +641,326 @@
    "group": "Sustainability"
   },
   {
+   "code": "arts",
+   "careers": [
+    {
+     "role": "Studio or stage assistant",
+     "does": "Prepares, supports and learns how work gets done",
+     "proof": "A project diary with photographs of your part"
+    },
+    {
+     "role": "Freelance artist or performer",
+     "does": "Makes and sells work, and leads commissions",
+     "proof": "A portfolio of ten pieces with a short text for each"
+    },
+    {
+     "role": "Community arts worker",
+     "does": "Uses art to bring people together",
+     "proof": "A workshop plan with what participants made"
+    },
+    {
+     "role": "Arts producer or manager",
+     "does": "Turns an idea into an event with a budget and a team",
+     "proof": "One event with plan, accounts and review"
+    }
+   ],
+   "market": [
+    {
+     "name": "Commissioned artwork",
+     "kind": "project",
+     "gets": "Brief, sketch, agreed changes, final work and care notes"
+    },
+    {
+     "name": "Community arts workshop",
+     "kind": "service",
+     "gets": "A planned session with materials, for mixed ages and abilities"
+    },
+    {
+     "name": "Digital prints and patterns",
+     "kind": "product",
+     "gets": "Original designs with clear rules of use"
+    },
+    {
+     "name": "Portfolio review",
+     "kind": "service",
+     "gets": "One hour of honest comments and three next steps"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly studio hour for staff",
+     "result": "A guided creative session and a small display"
+    },
+    {
+     "job": "Event visuals and stage set-up",
+     "result": "Agreed designs, delivery dates and a check on the day"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I need talent?",
+     "a": "You need interest and regular practice. Skill grows with both. What people call talent is often time that nobody saw."
+    },
+    {
+     "q": "May I use pictures or music I find online?",
+     "a": "Only if the licence allows your use, or the owner agrees. Finding something online does not make it free."
+    },
+    {
+     "q": "Can I really live from art?",
+     "a": "Some do, and many combine it with teaching or other work. This course helps you to count honestly and plan the mix that suits you."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Build a practice that survives busy weeks",
+     "ideas": [
+      [
+       "Small and fixed",
+       "Twenty minutes at the same hour, with tools already out, beats a free Sunday that never comes."
+      ],
+      [
+       "Limits help",
+       "One pencil, three chords, a page the size of your hand. Fewer choices, more beginnings."
+      ],
+      [
+       "Copy to learn, but do not sell the copy",
+       "Studying a master by copying is an old and good exercise. Say whose it is, and keep it for practice."
+      ],
+      [
+       "Keep the bad ones",
+       "Date everything. In six months your failures will show how far you have come."
+      ],
+      [
+       "Practise the difficult part",
+       "Musicians who always play from the beginning know the beginning very well."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which routine is most likely to last?",
+       "options": [
+        "One free Sunday a month",
+        "When inspiration comes",
+        "Twenty minutes a day at a fixed time"
+       ],
+       "answer": 2,
+       "why": "Small and regular survives."
+      },
+      {
+       "q": "May you copy a master's painting?",
+       "options": [
+        "Yes, and sell it as yours",
+        "Yes, to learn, saying whose it is",
+        "Never even look"
+       ],
+       "answer": 1,
+       "why": "Learning is fine and passing it off is not."
+      },
+      {
+       "q": "Which part should a musician practise most?",
+       "options": [
+        "The part they already play well",
+        "The title",
+        "The part that goes wrong"
+       ],
+       "answer": 2,
+       "why": "Effort belongs where the difficulty is."
+      }
+     ],
+     "outcome": "Set up a small, regular routine and learn from what you make.",
+     "example": "Lina paints for 25 minutes on five days a week, which is 125 minutes. Over 48 weeks this makes 100 hours. Before, she waited for free Saturdays, had 9 in the year and used 3 hours on each: 27 hours. She did not find more time. She made it smaller and moved it to before breakfast.",
+     "task": "Choose one small exercise, with one limit, and do it at the same time each day for ten days. Date each result. On the eleventh day, lay them all out and write three things you notice. Do not judge before then."
+    },
+    {
+     "title": "Shape a piece until it is finished",
+     "ideas": [
+      [
+       "Say what it is about in one line",
+       "Not what is in it, but what it is about. \"My grandmother's kitchen\" is in it. \"What remains when a person leaves\" is what it is about."
+      ],
+      [
+       "Contrast makes things visible",
+       "Light needs dark, loud needs quiet, a busy corner needs an empty one. If everything shouts, nothing is heard."
+      ],
+      [
+       "Lead the attention",
+       "What should be noticed first, second and last? Try looking at the work in a mirror, or listening from the next room."
+      ],
+      [
+       "Ask for the right feedback",
+       "\"What do you see? Where did you get lost?\" helps. \"Do you like it?\" does not."
+      ],
+      [
+       "Decide when it stops",
+       "Set a date and three conditions for finished. The next piece will teach you more than the hundredth correction."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which question brings useful feedback?",
+       "options": [
+        "Do you like it?",
+        "Am I good?",
+        "Where did you get lost?"
+       ],
+       "answer": 2,
+       "why": "It points to a place in the work."
+      },
+      {
+       "q": "Everything in a poster is large and bright. What is missing?",
+       "options": [
+        "More colour",
+        "A frame",
+        "Contrast"
+       ],
+       "answer": 2,
+       "why": "Without quiet, nothing stands out."
+      },
+      {
+       "q": "What helps you to finish?",
+       "options": [
+        "A date and clear conditions",
+        "Waiting for perfection",
+        "Starting three more"
+       ],
+       "answer": 0,
+       "why": "You decide what done means."
+      }
+     ],
+     "outcome": "Take a work from idea to finish with clear choices and useful feedback.",
+     "example": "A dance group has a nine-minute piece. They ask twelve people to raise a hand when their attention drifts. Eight hands go up between minutes four and six. The dancers do not add effects there. They cut those two minutes down to 30 seconds of stillness. The piece is now seven and a half minutes long, and in the next showing nobody raises a hand until the end.",
+     "task": "Take an unfinished piece. Write its one line. Remove one element that does not serve that line. Show it to two people, and ask only what they saw and where they got lost. Change one thing, sign it and stop."
+    },
+    {
+     "title": "Show the work so people can meet it",
+     "ideas": [
+      [
+       "Choose less",
+       "Twelve strong pieces say more than thirty mixed ones. A portfolio is remembered by its weakest page."
+      ],
+      [
+       "Help people in",
+       "A short text in plain words: what it is, how it was made, what made you make it. Leave room for their own thoughts."
+      ],
+      [
+       "Everyone should be able to come",
+       "Step-free entry, seats, large print, captions, quiet hours, descriptions of images. Ask people with disabilities what is missing."
+      ],
+      [
+       "Plan it backwards",
+       "Opening day, set-up, printing, invitations, permissions. Put the longest waiting time first."
+      ],
+      [
+       "Look after the work",
+       "Fixings, light, damp and insurance. Write who is responsible, from the door of your studio to the door of theirs."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What makes a portfolio stronger?",
+       "options": [
+        "Removing the weakest work",
+        "More pages",
+        "A heavier folder"
+       ],
+       "answer": 0,
+       "why": "People remember the weak page."
+      },
+      {
+       "q": "A label should do what?",
+       "options": [
+        "Prove you are clever",
+        "Give the price only",
+        "Help people in and leave room"
+       ],
+       "answer": 2,
+       "why": "It opens a door."
+      },
+      {
+       "q": "Which should you plan first?",
+       "options": [
+        "Snacks",
+        "Your clothes",
+        "Whatever takes longest to arrive"
+       ],
+       "answer": 2,
+       "why": "Long waits decide the calendar."
+      }
+     ],
+     "outcome": "Prepare a small exhibition, performance or online display that is welcoming and clear.",
+     "example": "Eight artists share a hall for 400, plus 160 for printing and drinks: 560 in all, or 70 each. In the first plan each brings ten works. The wall is 40 metres long, and with 80 works there would be only half a metre for each. They choose three works each, 24 in all, and every work has more than a metre and a half. Visitors stay longer, and people sit down on the four chairs in the middle.",
+     "task": "Choose five of your works for an imagined show. Write 40 words about each. Draw the wall or the running order. List three things that would make it easier for someone who uses a wheelchair, someone who sees poorly and someone who is shy of galleries."
+    },
+    {
+     "title": "Earn fairly from your work",
+     "ideas": [
+      [
+       "Count all the hours",
+       "Talking, sketching, making, packing, travel and accounts. Most artists forget half of them."
+      ],
+      [
+       "Price has three parts",
+       "Materials, time at a rate you can live on, and a share of your yearly costs. Then compare with similar work in your market."
+      ],
+      [
+       "Write it down before you begin",
+       "What, by when, how many changes, how much, when it is paid and what happens if it is cancelled. Ask for part in advance."
+      ],
+      [
+       "Selling a painting is not selling the right to print it",
+       "In most countries the maker keeps copyright unless it is given away in writing. Say exactly which uses are included."
+      ],
+      [
+       "Say no politely",
+       "\"I cannot do it for that price. For that budget I could offer this smaller version.\""
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A customer buys your painting. May they print it on mugs?",
+       "options": [
+        "Always",
+        "Only in blue",
+        "Only if you gave that right"
+       ],
+       "answer": 2,
+       "why": "Owning the object is not owning the copyright."
+      },
+      {
+       "q": "Which hours belong in the price?",
+       "options": [
+        "All the hours the job needs",
+        "Only painting",
+        "Only the pleasant ones"
+       ],
+       "answer": 0,
+       "why": "Meetings and travel are work too."
+      },
+      {
+       "q": "The budget is too low. What is a good answer?",
+       "options": [
+        "Work for free",
+        "Get angry",
+        "Offer a smaller version"
+       ],
+       "answer": 2,
+       "why": "It respects both sides."
+      }
+     ],
+     "outcome": "Price a piece, agree terms and protect your rights.",
+     "example": "A mural seems to take 20 hours. Counted properly, there are 6 for meetings and sketches, 20 for painting and 4 for travel and accounts: 30 hours. At 25 an hour that is 750. Materials cost 180 and a share of yearly costs 120. The price is 1,050. At the first offer of 600, after costs, only 300 would have been left, or 10 an hour. The artist offers a smaller wall for 600.",
+     "task": "Take one work you made. List every hour and every cost. Calculate the price using a rate you can live on. Then write a half-page agreement with work, dates, changes, payment and permitted uses."
+    }
+   ],
+   "sums": 12,
+   "title": "Arts: make it, finish it and live from it",
+   "summary": "Four working lessons for makers in any art form. You will build a practice, shape a piece, show it and earn from it fairly.",
+   "seo_title": "Arts course for makers: practice, finish, exhibit, price and protect",
+   "seo_description": "Practical learning for artists, designers, musicians and performers. Build a steady practice, finish work, show it well and earn fairly, with real sums.",
+   "sector": "Arts",
+   "group": "Sciences, arts and service"
+  },
+  {
    "code": "climate",
    "careers": [
     {
@@ -4449,6 +4769,326 @@
    "group": "Large technology sectors"
   },
   {
+   "code": "experts",
+   "careers": [
+    {
+     "role": "Course author",
+     "does": "Turns experience into lessons that work without the author in the room",
+     "proof": "One lesson tested with three beginners"
+    },
+    {
+     "role": "Mentor",
+     "does": "Helps another person to think and grow",
+     "proof": "A six-meeting mentoring record, with permission"
+    },
+    {
+     "role": "Subject reviewer",
+     "does": "Checks content for accuracy, safety and fairness",
+     "proof": "A review with sources and clear priorities"
+    },
+    {
+     "role": "Independent adviser",
+     "does": "Solves defined problems for clients",
+     "proof": "A case study with problem, method, result and limits"
+    }
+   ],
+   "market": [
+    {
+     "name": "Expert review of a course or document",
+     "kind": "service",
+     "gets": "Errors, risks and gaps, ranked and with sources"
+    },
+    {
+     "name": "One-hour question session",
+     "kind": "service",
+     "gets": "A prepared conversation about your specific problem, with written notes"
+    },
+    {
+     "name": "Recorded know-how project",
+     "kind": "project",
+     "gets": "A retiring expert's key judgement captured, tested and handed over"
+    },
+    {
+     "name": "Short course by an expert",
+     "kind": "product",
+     "gets": "Four lessons with examples, tasks and answers"
+    }
+   ],
+   "work": [
+    {
+     "job": "Monthly expert hour",
+     "result": "Staff bring real cases, with answers collected in a list"
+    },
+    {
+     "job": "Yearly content check",
+     "result": "Lessons and procedures confirmed, corrected or withdrawn"
+    }
+   ],
+   "faq": [
+    {
+     "q": "I am not a trained teacher. Can I contribute?",
+     "a": "Yes. You bring the experience and the lesson structure here gives you a frame. Test your lesson with a few learners before you offer it."
+    },
+    {
+     "q": "Who owns what I write?",
+     "a": "That must be agreed in writing before you begin, including payment and how your name is used. Do not contribute anything that belongs to an employer or a client."
+    },
+    {
+     "q": "How many years of experience do I need?",
+     "a": "There is no magic number. What counts is that you can show results and explain why your method works, and where it does not."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Find what only you can teach",
+     "ideas": [
+      [
+       "Your knowledge has become invisible",
+       "You no longer notice what you notice. Ask a beginner to watch you, and to stop you each time you decide something."
+      ],
+      [
+       "Narrow is useful",
+       "\"Electrical work\" is a library. \"Finding an earth fault in an old house within an hour\" is a lesson."
+      ],
+      [
+       "Teach decisions, not only steps",
+       "The steps are in the manual. When do you break off, what do you look at first, and what makes you suspicious?"
+      ],
+      [
+       "Collect your mistakes",
+       "Learners trust and remember them more than your successes."
+      ],
+      [
+       "Check the need",
+       "Ask five possible learners what they have already tried. If nobody has tried anything, perhaps nobody needs it."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which topic is best for a first lesson?",
+       "options": [
+        "Hearing whether a bearing is about to fail",
+        "Everything about engines",
+        "My life"
+       ],
+       "answer": 0,
+       "why": "It is narrow and useful."
+      },
+      {
+       "q": "What is hardest to find in a manual?",
+       "options": [
+        "The list of parts",
+        "Why and when an expert decides",
+        "The address"
+       ],
+       "answer": 1,
+       "why": "Judgement is rarely written down."
+      },
+      {
+       "q": "How do you find your invisible knowledge?",
+       "options": [
+        "Think harder",
+        "Let a beginner watch and ask why",
+        "Buy a course"
+       ],
+       "answer": 1,
+       "why": "They see what you no longer notice."
+      }
+     ],
+     "outcome": "Turn long experience into one narrow topic that somebody needs.",
+     "example": "Joseph repaired pumps for 30 years. He wants to write \"Everything about pumps\". A young colleague watches him for one day and counts 14 moments when he decided something without saying why. Nine of them concern listening and feeling before opening the pump. That is about 64%. His first lesson becomes \"What a pump tells you before you take it apart\". Five workshops ask for it, before it is finished.",
+     "task": "Do a familiar task while someone asks \"why?\" at each step. Write down every decision. Choose the group of decisions that beginners most often get wrong. Write a title that promises one ability, in at most ten words."
+    },
+    {
+     "title": "Explain it to a beginner",
+     "ideas": [
+      [
+       "Begin with a case",
+       "\"The pump is running and no water comes\" makes people think. A definition makes them wait."
+      ],
+      [
+       "Define or remove",
+       "Each special word costs attention. Explain it at once or do without it."
+      ],
+      [
+       "Show, then share, then let go",
+       "A complete example, then one with gaps, and then a new case alone."
+      ],
+      [
+       "Give the reason",
+       "Someone who knows why can handle the case you forgot."
+      ],
+      [
+       "Test it on real people",
+       "Watch in silence. Wherever they stop, the lesson is wrong, not the reader."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What is a good way to begin a lesson?",
+       "options": [
+        "A definition",
+        "A real case",
+        "Your biography"
+       ],
+       "answer": 1,
+       "why": "A problem wakes curiosity."
+      },
+      {
+       "q": "The reader does not understand. Where is the fault?",
+       "options": [
+        "In the reader",
+        "In the paper",
+        "In the lesson, so rewrite it"
+       ],
+       "answer": 2,
+       "why": "The lesson must work without you."
+      },
+      {
+       "q": "What comes after a complete example?",
+       "options": [
+        "An example with gaps to fill",
+        "An examination",
+        "Nothing"
+       ],
+       "answer": 0,
+       "why": "Support is taken away step by step."
+      }
+     ],
+     "outcome": "Write a short lesson that works when you are not there to help.",
+     "example": "An accountant writes a page on cash flow. Three beginners read it aloud. They stop 11 times, and 8 of these stops are at special words. She removes five words, explains the other three and adds an example with a market stall. The next three readers stop twice. She has cut the stops from 11 to 2, without making the idea any less true.",
+     "task": "Explain one idea from your field in 150 words, beginning with a case. Give it to three people from outside. Count where they stop and ask what they think it means. Rewrite it until a reader can solve a new small case alone."
+    },
+    {
+     "title": "Mentor and review with care",
+     "ideas": [
+      [
+       "Agree on the frame",
+       "How often, how long, what about, what stays private and how either of you can end it kindly."
+      ],
+      [
+       "Ask before you advise",
+       "\"What have you tried? What would you do if I were not here?\" Your story comes later, if it helps."
+      ],
+      [
+       "Do not build a copy of yourself",
+       "Your path was yours, in another time. Help them to find theirs."
+      ],
+      [
+       "Review the work, not the person",
+       "First what is dangerous or wrong, then what is unclear, and last your taste. Mark which is which."
+      ],
+      [
+       "Know your edge",
+       "\"This is outside my field, please ask someone in tax law\" is a mark of an expert. Say if you have an interest in the result."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Someone brings you a problem. What do you say first?",
+       "options": [
+        "When I was your age...",
+        "What have you tried so far?",
+        "Do it like this"
+       ],
+       "answer": 1,
+       "why": "It lets them think."
+      },
+      {
+       "q": "Which comments come first in a review?",
+       "options": [
+        "What is wrong or dangerous",
+        "Your taste",
+        "Commas"
+       ],
+       "answer": 0,
+       "why": "Weight decides the order."
+      },
+      {
+       "q": "The question is outside your field. What do you do?",
+       "options": [
+        "Guess with confidence",
+        "Change the subject",
+        "Say so and point to someone suitable"
+       ],
+       "answer": 2,
+       "why": "Honesty about limits earns trust."
+      }
+     ],
+     "outcome": "Hold a mentoring talk that lets the other person think, and write a review that improves the work.",
+     "example": "A reviewer returns a chapter with 40 comments. The author is crushed, and corrects the 25 easy ones. Of the other 15, two concerned a dangerous instruction. The reviewer changes her method: \"Must be changed: 2, because of safety, with the source. Should be clearer: 8. My taste, please ignore if you wish: 30.\" The two dangerous points are corrected that same day.",
+     "task": "Review a text or a piece of work. Sort your comments into must, should and taste. Give a reason or source for each must. Remove half of the taste comments. Ask the author which comment helped most."
+    },
+    {
+     "title": "Offer your expertise on fair terms",
+     "ideas": [
+      [
+       "Offer a result",
+       "\"Consulting\" is vague. \"In two days I will find your three largest energy losses and show how to measure them\" can be bought."
+      ],
+      [
+       "Say what you will not do",
+       "Limits protect both sides. Put them in the agreement, along with who decides and who is liable."
+      ],
+      [
+       "Price the value and the preparation",
+       "One hour in front of people may need six at home."
+      ],
+      [
+       "Keep secrets and rights clean",
+       "What you learned at a former employer may be your skill. Their documents, customer lists and drawings are not yours."
+      ],
+      [
+       "Do not promise more than the evidence",
+       "\"In three plants it saved between 4% and 9%\" is honest. \"It saves 9%\" is not."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which offer can be bought?",
+       "options": [
+        "I do consulting",
+        "In two days I find your three largest energy losses",
+        "I know a lot"
+       ],
+       "answer": 1,
+       "why": "It promises a clear result."
+      },
+      {
+       "q": "May you use a former employer's drawings?",
+       "options": [
+        "Yes, I made them",
+        "No, unless they agree",
+        "Only at night"
+       ],
+       "answer": 1,
+       "why": "Your skill is yours and their documents are not."
+      },
+      {
+       "q": "Your method saved between 4% and 9%. What do you say?",
+       "options": [
+        "It saves 9%",
+        "It saved between 4% and 9% in three plants",
+        "It always works"
+       ],
+       "answer": 1,
+       "why": "Give the range and where it comes from."
+      }
+     ],
+     "outcome": "Describe your offer, agree its limits and look after your good name.",
+     "example": "Farida is offered 300 for a two-hour workshop. She counts 9 hours of preparation, 2 of teaching and 1 of follow-up: 12 hours, or 25 an hour. Her rate is 50. She offers two options: the same workshop for 600, or 300 for a one-hour talk from material she already has, 6 hours in total. The client takes the workshop, books it twice, and the second time she needs only 5 hours.",
+     "task": "Write your offer on half a page: for whom, which result, how you work, what is not included, price, dates and proof. Read it to someone who might buy it. Ask what they would still need to know in order to say yes."
+    }
+   ],
+   "sums": 9,
+   "title": "For subject experts: share what you know",
+   "summary": "Four working lessons for experienced people who want to teach, write, mentor or review. You will find your topic, explain it to beginners, mentor well and offer your expertise fairly.",
+   "seo_title": "For subject experts: teach, write, mentor and review what you know",
+   "seo_description": "Turn experience into something others can use. Find your topic, explain it to beginners, mentor with care, review fairly and set your terms, with examples.",
+   "sector": "Subject experts",
+   "group": "Sciences, arts and service"
+  },
+  {
    "code": "fintech",
    "careers": [
     {
@@ -5077,6 +5717,326 @@
    "group": "Large technology sectors"
   },
   {
+   "code": "humanities",
+   "careers": [
+    {
+     "role": "Editor or proofreader",
+     "does": "Makes text clear, correct and true to its author",
+     "proof": "A page before and after, with reasons for each change"
+    },
+    {
+     "role": "Translator or interpreter",
+     "does": "Carries meaning between languages",
+     "proof": "A translated page with notes on hard choices"
+    },
+    {
+     "role": "Archive or library assistant",
+     "does": "Keeps records safe and helps people to find them",
+     "proof": "A small collection described and indexed"
+    },
+    {
+     "role": "Heritage or cultural officer",
+     "does": "Connects people with places and stories",
+     "proof": "An oral history or trail made with local people"
+    }
+   ],
+   "market": [
+    {
+     "name": "Oral history project",
+     "kind": "project",
+     "gets": "Trained interviewers, recordings, permissions and a public evening"
+    },
+    {
+     "name": "Plain language editing",
+     "kind": "service",
+     "gets": "Public or business text rewritten and tested with readers"
+    },
+    {
+     "name": "Translation with review",
+     "kind": "service",
+     "gets": "A first translator, a second reader and a list of terms"
+    },
+    {
+     "name": "Local history walk",
+     "kind": "product",
+     "gets": "Ten stops with sources, a map and an audio text"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly text clinic",
+     "result": "Three important texts made clearer"
+    },
+    {
+     "job": "Terms list upkeep",
+     "result": "Agreed words in each language, with notes"
+    }
+   ],
+   "faq": [
+    {
+     "q": "What jobs do the humanities lead to?",
+     "a": "Teaching, publishing, law, public service, heritage, communication and many office roles. Reading closely and writing clearly are useful nearly everywhere."
+    },
+    {
+     "q": "Will computers replace translators?",
+     "a": "Machine translation is fast and useful for a rough idea. People are still needed where meaning, tone, law or safety matter, and to check the result."
+    },
+    {
+     "q": "Do I have to read long books?",
+     "a": "Not here. We use short texts and read them slowly."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Weigh a source before you trust it",
+     "ideas": [
+      [
+       "Close or far?",
+       "A letter written that day and a book written later are both useful, for different things. Know which one you hold."
+      ],
+      [
+       "Everyone writes for someone",
+       "Who was meant to read this, and what did the writer want them to do?"
+      ],
+      [
+       "Compare independent voices",
+       "Three websites that copied each other are one source. Follow the claim back to where it began."
+      ],
+      [
+       "Listen for the silence",
+       "Whose view is absent? Records of a factory seldom include the cleaners."
+      ],
+      [
+       "Do not judge the past in one breath",
+       "Understand first what people could know and choose then. Understanding is not approval."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Five sites copied one page. How many independent sources are there?",
+       "options": [
+        "One",
+        "Five",
+        "Six"
+       ],
+       "answer": 0,
+       "why": "Copies add no evidence."
+      },
+      {
+       "q": "What does a letter written that day offer?",
+       "options": [
+        "Complete truth",
+        "Nothing",
+        "A close view, limited by its writer"
+       ],
+       "answer": 2,
+       "why": "Close is not the same as complete."
+      },
+      {
+       "q": "What should you ask about every source?",
+       "options": [
+        "Who made it, for whom and why?",
+        "Is it long?",
+        "Is it printed?"
+       ],
+       "answer": 0,
+       "why": "Purpose shapes content."
+      }
+     ],
+     "outcome": "Judge a text, picture or post by asking who made it, when, why and what is missing.",
+     "example": "A village website says the bridge was built in 1901. Five other pages say the same, so it seems certain. A student finds that four of them copied the first, so 6 pages are 2 sources. The council minutes of 1904 pay a builder \"for the new bridge\". A photograph dated 1903 shows only a ferry. The student writes: \"Probably 1904, based on the minutes and the photograph. The date 1901 has no known source.\"",
+     "task": "Choose one claim from a post or a family story. Find where it began. List who said it, when and for whom. Find one independent source that supports or contradicts it. Write your conclusion using \"certain\", \"probable\" or \"unknown\"."
+    },
+    {
+     "title": "Build an argument that is fair",
+     "ideas": [
+      [
+       "Claim, reason, evidence",
+       "\"The library should open on Sundays. Most workers are free then. In our survey 130 of 200 asked for it.\""
+      ],
+      [
+       "Meet the strongest objection",
+       "State it so well that its supporters would say \"exactly\". Then answer."
+      ],
+      [
+       "Know the common tricks",
+       "Attacking the person, giving only two choices when there are more, a single case for a general rule, and \"everyone knows\"."
+      ],
+      [
+       "Separate facts from values",
+       "\"It costs 9,000\" can be checked. \"It is worth it\" must be argued. Mixing them makes people shout."
+      ],
+      [
+       "Say what would change your mind",
+       "If nothing could, it is not an argument but a flag."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which is a fact that can be checked?",
+       "options": [
+        "It costs 9,000 a year",
+        "It is worth it",
+        "It is beautiful"
+       ],
+       "answer": 0,
+       "why": "A cost can be verified."
+      },
+      {
+       "q": "\"You are too young to have an opinion.\" What is wrong here?",
+       "options": [
+        "Nothing",
+        "It is too long",
+        "It attacks the person, not the argument"
+       ],
+       "answer": 2,
+       "why": "Age does not make a reason false."
+      },
+      {
+       "q": "How should you present the opposing view?",
+       "options": [
+        "In its strongest form",
+        "In its weakest form",
+        "Not at all"
+       ],
+       "answer": 0,
+       "why": "Only then have you answered it."
+      }
+     ],
+     "outcome": "State a claim, support it, meet the best objection and change your mind when you should.",
+     "example": "\"The library should open on Sundays, since 130 of 200 people asked, or 65%.\" The objection is that those people were asked in the library, and that Sunday staff cost 9,000 a year. A fair answer: \"That is right about the sample. So let us try it for three months, at a quarter of the cost, 2,250. If fewer than 40 people come each Sunday, we stop.\" The council agrees, because the test can fail.",
+     "task": "Choose a question you care about. Write the best argument against your own view in 100 words. Show it to someone who holds that view, and ask if it is fair. Then write your answer and the fact that would change your mind."
+    },
+    {
+     "title": "Write so that a busy reader understands",
+     "ideas": [
+      [
+       "Decide what the reader should know or do",
+       "Write that sentence first. If you cannot, you are still thinking, which is fine, but do not send it yet."
+      ],
+      [
+       "Verbs carry the weight",
+       "\"We decided\" instead of \"a decision was taken by the committee in respect of\"."
+      ],
+      [
+       "One idea, one sentence",
+       "Long sentences are not wrong, but give each a reason to be long."
+      ],
+      [
+       "Read it aloud",
+       "Where you run out of breath, the reader runs out of patience."
+      ],
+      [
+       "Cut last, and cut twice",
+       "Remove the first paragraph and see if anyone misses it."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which sentence is clearest?",
+       "options": [
+        "We decided to close on Friday",
+        "A decision was taken in respect of closure",
+        "Closure has been the subject of a decision"
+       ],
+       "answer": 0,
+       "why": "It names who, what and when."
+      },
+      {
+       "q": "What should you write first?",
+       "options": [
+        "The one thing the reader must know or do",
+        "A long introduction",
+        "Your job title"
+       ],
+       "answer": 0,
+       "why": "The rest serves that sentence."
+      },
+      {
+       "q": "What does reading aloud reveal?",
+       "options": [
+        "Your accent",
+        "Places where sentences are too heavy",
+        "Spelling only"
+       ],
+       "answer": 1,
+       "why": "Your breath finds the problem."
+      }
+     ],
+     "outcome": "Edit a text until it says one thing clearly, in fewer words.",
+     "example": "Before: \"It should be noted that, in the event that applicants are not in possession of the requisite documentation, processing of the application will be subject to delay.\" After: \"If papers are missing, your application will take longer.\" From 27 words to 9. The meaning is all there. A test with ten readers shows that 9 now know what to do, where before only 4 did.",
+     "task": "Take an official letter or email of about 150 words. Write its message in one sentence. Then rewrite the whole in at most 75 words without losing anything a reader needs. Ask someone what they would do after reading each version."
+    },
+    {
+     "title": "Work across languages and cultures",
+     "ideas": [
+      [
+       "Words travel, meanings pack differently",
+       "\"We will consider it\" can be a promise in one place and a polite no in another. Ask what happens next, and by when."
+      ],
+      [
+       "People are not their country",
+       "Culture gives you a question to ask, never an answer about the person in front of you."
+      ],
+      [
+       "Translate the meaning, not the dictionary",
+       "A saying, a joke or a form of address needs an equivalent and not a copy."
+      ],
+      [
+       "Use interpreters well",
+       "Speak to the person, not the interpreter. Use short sentences, pause, and share the key terms beforehand. Children should not interpret for their parents in serious matters."
+      ],
+      [
+       "Check by a second path",
+       "Someone else translates it back or explains it aloud. Do this for safety, health and contracts."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Someone says \"we will consider it\". What do you do?",
+       "options": [
+        "Celebrate",
+        "Ask what happens next and by when",
+        "Give up"
+       ],
+       "answer": 1,
+       "why": "The phrase means different things."
+      },
+      {
+       "q": "You work with an interpreter. Whom do you address?",
+       "options": [
+        "The person you are talking with",
+        "The interpreter",
+        "The wall"
+       ],
+       "answer": 0,
+       "why": "It is their conversation."
+      },
+      {
+       "q": "How do you check a safety translation?",
+       "options": [
+        "Have another person explain it back",
+        "Count the words",
+        "Trust the first version"
+       ],
+       "answer": 0,
+       "why": "Meaning must arrive, not only words."
+      }
+     ],
+     "outcome": "Prepare for a meeting or translation where meaning can easily go wrong.",
+     "example": "A safety notice reads \"Do not use the lift in case of fire\". One translation says, in effect, \"Do not use the lift, because there may be a fire\", and workers now carry loads up the stairs all year. A second reader catches it. The new version is: \"If there is a fire: use the stairs, not the lift.\" Of 20 workers asked, all 20 explain it correctly, compared with 12 of 20 before.",
+     "task": "Take five short sentences that matter at work. Have them translated by a person or a tool. Ask someone who speaks that language to explain, without seeing the original, what they mean. Repair whatever came back changed."
+    }
+   ],
+   "sums": 8,
+   "title": "Humanities: read, reason, write and connect",
+   "summary": "Four working lessons for anyone who works with words, ideas and people from different places. You will weigh a source, build an argument, write clearly and work across cultures and languages.",
+   "seo_title": "Humanities course: read sources, argue fairly, write and translate",
+   "seo_description": "Build humanities skills that every job needs. Weigh a source, make a fair argument, write clearly and work across languages and cultures, with examples.",
+   "sector": "Humanities",
+   "group": "Sciences, arts and service"
+  },
+  {
    "code": "industry",
    "careers": [
     {
@@ -5383,6 +6343,326 @@
    "seo_description": "Learn how industrial sites really run. Find the bottleneck, work out equipment effectiveness, plan maintenance and control risky work, with worked examples.",
    "sector": "Industry",
    "group": "Investment, enterprise, development and management"
+  },
+  {
+   "code": "life-sciences",
+   "careers": [
+    {
+     "role": "Laboratory assistant",
+     "does": "Prepares materials, keeps order and records",
+     "proof": "A week of preparation records without gaps"
+    },
+    {
+     "role": "Laboratory technician",
+     "does": "Runs tests to a written method and checks quality",
+     "proof": "One method run three times, with the variation shown"
+    },
+    {
+     "role": "Research associate",
+     "does": "Plans and carries out experiments with a team",
+     "proof": "A small study plan with controls and limits"
+    },
+    {
+     "role": "Quality officer in life sciences",
+     "does": "Makes sure methods and records can be trusted",
+     "proof": "A record review with corrections followed up"
+    }
+   ],
+   "market": [
+    {
+     "name": "Lab maths practice book",
+     "kind": "product",
+     "gets": "Dilutions, concentrations and counts, with worked answers"
+    },
+    {
+     "name": "Lab record review",
+     "kind": "service",
+     "gets": "Ten records checked for gaps, with a short team lesson"
+    },
+    {
+     "name": "Classroom biology kit guide",
+     "kind": "product",
+     "gets": "Safe experiments with kitchen materials, with teacher notes"
+    },
+    {
+     "name": "Method writing support",
+     "kind": "project",
+     "gets": "A bench habit turned into a clear, tested written method"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly stock and equipment check",
+     "result": "Dates, temperatures, calibration due and reorders"
+    },
+    {
+     "job": "Monthly control chart review",
+     "result": "Control results plotted and any drift explained"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I need a laboratory for this course?",
+     "a": "No. The tasks use paper and safe household materials. Work with chemicals or living samples needs a proper laboratory, training and supervision."
+    },
+    {
+     "q": "Does it qualify me for medical laboratory work?",
+     "a": "No. In many countries that work needs a recognised qualification and registration."
+    },
+    {
+     "q": "Is there much mathematics?",
+     "a": "Mostly multiplying, dividing and percentages. Every sum is shown in full."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Design a fair test",
+     "ideas": [
+      [
+       "Turn curiosity into a question",
+       "\"Is light good for plants?\" is too wide. \"Do bean seedlings grow taller in ten days with 12 hours of light than with 6?\" can be tested."
+      ],
+      [
+       "Change one thing",
+       "If you change light and water together, you will never know which one worked."
+      ],
+      [
+       "Keep a control",
+       "A group treated the same in every way except for the change. Without it, you have a story."
+      ],
+      [
+       "Repeat, because living things vary",
+       "One seed proves nothing. Several in each group show what is usual and how much they differ."
+      ],
+      [
+       "Share out by chance",
+       "Do not put the strongest seedlings in your favourite group. Draw lots."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What is a control group?",
+       "options": [
+        "The best plants",
+        "A group treated the same except for the change",
+        "The people in charge"
+       ],
+       "answer": 1,
+       "why": "It shows what happens without the change."
+      },
+      {
+       "q": "Why use ten seedlings and not one?",
+       "options": [
+        "For a nicer photograph",
+        "Because seeds are cheap",
+        "Because living things vary"
+       ],
+       "answer": 2,
+       "why": "Repeats show what is usual."
+      },
+      {
+       "q": "You changed both light and water. What can you conclude?",
+       "options": [
+        "You cannot tell which one caused the result",
+        "Light worked",
+        "Water worked"
+       ],
+       "answer": 0,
+       "why": "Two changes were mixed."
+      }
+     ],
+     "outcome": "Plan a small experiment with one change, a control and enough repeats.",
+     "example": "Ten seedlings get 6 hours of light and ten get 12. After ten days, the first group averages 8 cm and the second 10 cm, a difference of 25%. But in the second group two plants stood beside a warm window. The student writes this down, moves both trays to the same shelf and repeats. The difference is now 1 cm. The first result was partly heat.",
+     "task": "Write a plan for one safe experiment at home: question, the one change, what stays the same, control, number of repeats and what you will measure. Before you begin, write what result would prove you wrong."
+    },
+    {
+     "title": "Get the lab maths right",
+     "ideas": [
+      [
+       "Concentration is amount in volume",
+       "Five grams in 100 millilitres is 50 grams in a litre. Always write the units."
+      ],
+      [
+       "Dilution keeps the amount",
+       "You add liquid and not substance. So the starting concentration times its volume equals the final concentration times the final volume."
+      ],
+      [
+       "Make it in steps",
+       "For very weak solutions, dilute ten times, and then ten times again. Tiny volumes are hard to measure."
+      ],
+      [
+       "Ask if it makes sense",
+       "You should always need less strong stock than the final volume. If not, the sum is upside down."
+      ],
+      [
+       "Label at once",
+       "Name, concentration, date, your initials and hazard. A clear liquid without a label is waste."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "You dilute ten times and then ten times again. How much weaker is it?",
+       "options": [
+        "20 times",
+        "10 times",
+        "100 times"
+       ],
+       "answer": 2,
+       "why": "Multiply the two steps."
+      },
+      {
+       "q": "Your sum says you need 700 ml of stock to make 500 ml. What does it tell you?",
+       "options": [
+        "The sum is wrong",
+        "Use a larger bottle",
+        "The stock is strong"
+       ],
+       "answer": 0,
+       "why": "A dilution never needs more stock than the final volume."
+      },
+      {
+       "q": "A clear liquid has no label. What do you do?",
+       "options": [
+        "Smell it",
+        "Treat it as unknown and dispose of it by the rules",
+        "Use it as water"
+       ],
+       "answer": 1,
+       "why": "You cannot know what it is."
+      }
+     ],
+     "outcome": "Calculate dilutions and concentrations, and check them by common sense.",
+     "example": "You need 500 ml at 2 g per litre from a stock at 50 g per litre. The volume of stock is 2 times 500, divided by 50, which is 20 ml. Add water up to 500 ml, so about 480 ml. Check: 20 ml of a 50 g per litre stock holds 1 g, and 1 g in half a litre is 2 g per litre. Two ways, one answer.",
+     "task": "Practise with safe fruit syrup. Mix one part with nine parts of water, then one part of that with nine of water. Calculate how many times weaker the last glass is. Label all three glasses, and see if a friend can put them in order by colour."
+    },
+    {
+     "title": "Keep records others can trust",
+     "ideas": [
+      [
+       "Write it now",
+       "Memory improves results. Write at the bench, not in the evening."
+      ],
+      [
+       "Never erase",
+       "Strike through once, so that it can still be read, then write the correction, date and initials. In electronic records, the change history does this."
+      ],
+      [
+       "Record what went wrong",
+       "The spilled tube and the late reading may explain everything next month."
+      ],
+      [
+       "Trace every material",
+       "Batch numbers, dates and equipment. If one batch turns out to be faulty, you must know which results it touched."
+      ],
+      [
+       "Keep raw data",
+       "The first reading is the evidence. A tidy chart is only an interpretation of it."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "You wrote a wrong number. What do you do?",
+       "options": [
+        "Cover it with white paint",
+        "Strike through once, correct, date and initial",
+        "Tear out the page"
+       ],
+       "answer": 1,
+       "why": "The history must stay visible."
+      },
+      {
+       "q": "Why record batch numbers?",
+       "options": [
+        "To please the supplier",
+        "To find every result affected by a fault",
+        "To fill the form"
+       ],
+       "answer": 1,
+       "why": "It limits the damage."
+      },
+      {
+       "q": "When should you write the record?",
+       "options": [
+        "While you work",
+        "At the end of the week",
+        "When asked"
+       ],
+       "answer": 0,
+       "why": "Memory changes things."
+      }
+     ],
+     "outcome": "Write a record so complete that a stranger could repeat your work.",
+     "example": "A laboratory finds that one bottle of reagent was faulty. It was used from the 3rd to the 11th. Because every record shows the batch number, staff find 36 affected tests out of 400 in the month, or 9%, in one hour, and repeat them. A second laboratory used the same bottle but did not write down batches. It has to repeat all 400.",
+     "task": "Cook a simple dish and keep a laboratory record: materials with amounts and brand, times, temperatures, what you did differently and the result. Ask someone to repeat it from your page alone. Note every question they ask, and mend the record."
+    },
+    {
+     "title": "Read results with care",
+     "ideas": [
+      [
+       "Show the spread",
+       "An average hides whether the values agree. Give the lowest and highest, or show every point."
+      ],
+      [
+       "Check the instrument first",
+       "Before you announce a discovery, test a known sample. Most surprises are errors."
+      ],
+      [
+       "Together is not because",
+       "Two things can rise together because of a third. Ice cream does not cause sunburn."
+      ],
+      [
+       "Do not drop a point because it is ugly",
+       "Remove a value only for a reason written down, such as a known spill, and say that you did."
+      ],
+      [
+       "Repeat before you believe",
+       "A result that others can repeat becomes knowledge."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "One reading looks very odd. What is right?",
+       "options": [
+        "Delete it",
+        "Average it and stay silent",
+        "Look for a recorded cause, repeat and report it"
+       ],
+       "answer": 2,
+       "why": "A reason is needed and must be shown."
+      },
+      {
+       "q": "Ice cream sales and sunburn rise together. Why?",
+       "options": [
+        "Ice cream burns skin",
+        "Pure magic",
+        "Sunny weather raises both"
+       ],
+       "answer": 2,
+       "why": "A third factor explains both."
+      },
+      {
+       "q": "What does an average hide?",
+       "options": [
+        "The units",
+        "How much the values vary",
+        "The title"
+       ],
+       "answer": 1,
+       "why": "Spread matters as much as the centre."
+      }
+     ],
+     "outcome": "Describe a result with its variation, and separate cause from coincidence.",
+     "example": "Five readings are 10.1, 9.9, 10.0, 10.2 and 14.8. The average is 11.0, which none of the first four is near. The technician does not simply delete 14.8. She looks at the record and finds \"air bubble seen, tube 5\". She repeats that tube and gets 9.8. The new average is 10.0. The report states both the bubble and the repeat.",
+     "task": "Measure the same thing ten times, such as your pulse for 30 seconds after sitting still. Write every value, the average, the lowest and the highest. Suggest three reasons for the differences."
+    }
+   ],
+   "sums": 8,
+   "title": "Life sciences: think and work like a laboratory",
+   "summary": "Four working lessons for students, technicians and career changers. You will design a fair test, make solutions correctly, keep records others can trust and read results with care.",
+   "seo_title": "Life sciences course: fair tests, lab maths, records and results",
+   "seo_description": "Learn core life science skills. Design a fair experiment, do dilution sums, keep a proper lab record and read results honestly, with checked examples.",
+   "sector": "Life sciences",
+   "group": "Sciences, arts and service"
   },
   {
    "code": "nature",
@@ -6949,6 +8229,326 @@
    "group": "Investment, enterprise, development and management"
   },
   {
+   "code": "social-sciences",
+   "careers": [
+    {
+     "role": "Field interviewer",
+     "does": "Meets people and records what they say, faithfully",
+     "proof": "Five interviews with consent and clean notes"
+    },
+    {
+     "role": "Community development worker",
+     "does": "Helps a community to name and solve its problems",
+     "proof": "A small project led by residents"
+    },
+    {
+     "role": "Social researcher",
+     "does": "Designs studies and explains what they show",
+     "proof": "A study plan, findings and stated limits"
+    },
+    {
+     "role": "Policy or programme evaluator",
+     "does": "Tests whether a programme did what it promised",
+     "proof": "An evaluation with a fair comparison"
+    }
+   ],
+   "market": [
+    {
+     "name": "Community listening project",
+     "kind": "project",
+     "gets": "Interviews, group talks and a public feedback meeting"
+    },
+    {
+     "name": "Programme evaluation",
+     "kind": "service",
+     "gets": "What changed, for whom, compared with what, and at what cost"
+    },
+    {
+     "name": "Interview skills day",
+     "kind": "service",
+     "gets": "Practice, feedback and ready-to-use consent forms"
+    },
+    {
+     "name": "Field research toolkit",
+     "kind": "product",
+     "gets": "Question guides, consent sheets, note forms and a data care checklist"
+    }
+   ],
+   "work": [
+    {
+     "job": "Monthly community pulse",
+     "result": "Ten short talks, themes and one action to raise"
+    },
+    {
+     "job": "Quarterly programme review",
+     "result": "Who took part, who did not and what changed"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is social research just opinion?",
+     "a": "No. Good research states its method, shows its evidence and looks for what would prove it wrong. Its conclusions are also careful about their limits."
+    },
+    {
+     "q": "Do I need permission to interview people?",
+     "a": "You always need their informed agreement. Universities, health services and work with children usually need a formal ethics review as well."
+    },
+    {
+     "q": "Can one interview matter?",
+     "a": "Yes. It can show how something happens or suggest a new question. It cannot tell you how common it is."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Ask a question worth answering",
+     "ideas": [
+      [
+       "Separate the puzzle from the solution",
+       "\"How do we get lazy youth to work?\" has already decided the answer. \"What do young people here do between school and their first job?\" has not."
+      ],
+      [
+       "Say who, where and when",
+       "\"Women aged 18 to 30 in two streets, this year\" can be studied."
+      ],
+      [
+       "How many or why?",
+       "Counting questions need numbers. Meaning questions need conversations. Many good studies use both."
+      ],
+      [
+       "Look at what exists",
+       "Official figures, older studies and the local clinic may already know half of it."
+      ],
+      [
+       "Ask who gains",
+       "If the answer cannot help the people you are asking, why should they give you their time?"
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which question is fair?",
+       "options": [
+        "Why are they so lazy?",
+        "How do we fix them?",
+        "What do young people do between school and a first job?"
+       ],
+       "answer": 2,
+       "why": "It does not assume the answer."
+      },
+      {
+       "q": "You want to know how many families have no transport. What do you need?",
+       "options": [
+        "One moving story",
+        "Numbers from a fair sample",
+        "A slogan"
+       ],
+       "answer": 1,
+       "why": "It is a counting question."
+      },
+      {
+       "q": "What should you do before collecting new data?",
+       "options": [
+        "Print shirts",
+        "Look for what is already known",
+        "Announce the results"
+       ],
+       "answer": 1,
+       "why": "Do not ask people twice for nothing."
+      }
+     ],
+     "outcome": "Turn a broad worry into a clear, answerable and fair question.",
+     "example": "A council asks, \"Why don't parents care about school?\" The researcher first looks at attendance at the parents' evening: 24 of 120 families, or 20%. Then she changes the question to: \"What makes it hard to come to school meetings?\" In 15 talks, 9 parents mention work shifts and 4 a lack of transport. Nobody says that school does not matter. The evening moves to Saturday morning.",
+     "task": "Write down a complaint you often hear about a group of people. Turn it into three questions that contain no blame and no solution. Choose one that you could answer in a month, and say who, where and when."
+    },
+    {
+     "title": "Listen so that people can speak",
+     "ideas": [
+      [
+       "Consent is a conversation",
+       "Who you are, why you ask, what will happen to the words, that they may stop at any time, and that saying no costs nothing."
+      ],
+      [
+       "Begin easy, go deep, end gently",
+       "Start with daily life. Put the difficult question in the middle. Finish with something they are proud of."
+      ],
+      [
+       "Open questions and silence",
+       "\"Tell me about the last time that...\" brings more than \"Do you like...?\" Then wait."
+      ],
+      [
+       "Do not correct them",
+       "You came to learn how they see it, not to win."
+      ],
+      [
+       "Protect them",
+       "Names off the notes, notes locked, details that could reveal someone changed. In a small village, \"the teacher with three sons\" is a name."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What does consent include?",
+       "options": [
+        "Knowing the purpose and being free to stop",
+        "A signature only",
+        "A small payment"
+       ],
+       "answer": 0,
+       "why": "Agreement must be informed and free."
+      },
+      {
+       "q": "Which opening brings the most?",
+       "options": [
+        "Tell me about the last time you went",
+        "Do you like it?",
+        "It is good, isn't it?"
+       ],
+       "answer": 0,
+       "why": "A real event has details."
+      },
+      {
+       "q": "Names are removed. Is the person always protected?",
+       "options": [
+        "Yes",
+        "Only in cities",
+        "Not always, as details can reveal them"
+       ],
+       "answer": 2,
+       "why": "Small places make people easy to recognise."
+      }
+     ],
+     "outcome": "Lead a respectful interview with consent, open questions and faithful notes.",
+     "example": "An interviewer asks, \"Are you happy with the clinic?\" Seven of eight people say yes. She changes it to, \"Tell me about the last time you went to the clinic.\" Now 5 of the 8 describe waiting more than three hours, and two left without being seen. People were being polite. The story told what the yes had covered.",
+     "task": "Interview someone for fifteen minutes about their first job. Prepare five open questions. Count your own words and theirs in a two-minute part, with their permission to record. Aim to speak less than a quarter of the time."
+    },
+    {
+     "title": "Choose people fairly",
+     "ideas": [
+      [
+       "Easy to reach is not typical",
+       "Asking people at the market at noon misses those at work, at school and unable to leave home."
+      ],
+      [
+       "Give everyone a chance",
+       "Take a list of households and choose by lot. When there is no list, use a rule such as every tenth door from a random start."
+      ],
+      [
+       "Make sure small groups are seen",
+       "If one group is small, choose it separately, or its voice will vanish in the average."
+      ],
+      [
+       "Come back to closed doors",
+       "People who are out differ from those at home. Two more visits at different hours improve the result."
+      ],
+      [
+       "For meaning, choose for variety",
+       "In interviews, look for different experiences, including the person who disagrees with everyone."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "You survey only at the market at noon. Who is missing?",
+       "options": [
+        "People at work, at school or at home",
+        "Nobody",
+        "Only tourists"
+       ],
+       "answer": 0,
+       "why": "The place chooses the people for you."
+      },
+      {
+       "q": "The hill has a quarter of the homes. In a sample of 80, how many should come from it?",
+       "options": [
+        "4",
+        "20",
+        "40"
+       ],
+       "answer": 1,
+       "why": "A quarter of 80 is 20."
+      },
+      {
+       "q": "Nobody is home at a chosen house. What is best?",
+       "options": [
+        "Take the neighbour",
+        "Return at another time",
+        "Invent the answer"
+       ],
+       "answer": 1,
+       "why": "People who are out differ from those who stay."
+      }
+     ],
+     "outcome": "Explain who your findings speak for, and avoid common traps in choosing people.",
+     "example": "A town has 800 households: 600 in the centre and 200 on the hill. A team surveys 80 at the market, and 76 are from the centre. The hill is a quarter of the town but 5% of the sample. The survey says water is \"no problem\". The team starts again with 60 from the centre and 20 from the hill, chosen by lot. Now 15 of the 20 hill homes report no water on most days.",
+     "task": "You want to learn what people in your street or workplace think about one issue. Write how you would choose 20 people, who would be missed and how you would reach them. Compare it with the easy way."
+    },
+    {
+     "title": "Turn findings into change",
+     "ideas": [
+      [
+       "Read before you sort",
+       "Read all your notes twice. Then mark each idea with a short label, and group the labels."
+      ],
+      [
+       "Look for the case that does not fit",
+       "If one family does well in the same conditions, find out why. It may hold the solution."
+      ],
+      [
+       "Let people speak in the report",
+       "Short, true quotes, with permission, carry more than your summary."
+      ],
+      [
+       "Do not claim cause too quickly",
+       "\"Those who joined did better\" may only mean that the keen ones joined."
+      ],
+      [
+       "Take it back first",
+       "Present to the community before the officials. Ask what you got wrong. It is their life."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Members of a programme did better. What must you ask first?",
+       "options": [
+        "How do we celebrate?",
+        "Who paid?",
+        "Compared with whom?"
+       ],
+       "answer": 2,
+       "why": "A fair comparison shows what the programme added."
+      },
+      {
+       "q": "One family does well where others struggle. What do you do?",
+       "options": [
+        "Learn why",
+        "Ignore it as odd",
+        "Remove it from the data"
+       ],
+       "answer": 0,
+       "why": "It may hold a solution."
+      },
+      {
+       "q": "Who should hear the findings first?",
+       "options": [
+        "The people who took part",
+        "The newspaper",
+        "Nobody"
+       ],
+       "answer": 0,
+       "why": "They can correct you, and it concerns them."
+      }
+     ],
+     "outcome": "Find themes, report with care and take the results back to the people.",
+     "example": "A job programme says 60% of its 50 members found work. That is 30 people. In a similar group nearby with no programme, 22 of 50 found work, or 44%. So the difference is 16 points, not 60. It may still be worth it. The report then asks who did not benefit, and finds that few mothers of young children finished, because there was no childcare. That line changes the next programme.",
+     "task": "Take ten answers to one open question. Label each idea, group them into no more than four themes and choose one quote for each. Then write one finding that surprised you, and one action that someone could take on Monday."
+    }
+   ],
+   "sums": 9,
+   "title": "Social sciences: understand people and communities",
+   "summary": "Four working lessons for community workers, students, planners and managers. You will ask a good question, listen well, sample fairly and turn findings into change.",
+   "seo_title": "Social research course: interviews, fair samples and useful findings",
+   "seo_description": "Learn practical social research. Form a good question, interview with respect, sample fairly and report findings that help a community, with clear examples.",
+   "sector": "Social sciences",
+   "group": "Sciences, arts and service"
+  },
+  {
    "code": "water",
    "careers": [
     {
@@ -7583,6 +9183,326 @@
    "seo_description": "Learn practical wildlife conservation. Survey animals fairly, reduce conflict with people, guide visitors with care and report wildlife crime safely.",
    "sector": "Wildlife",
    "group": "Sustainability"
+  },
+  {
+   "code": "women-leadership",
+   "careers": [
+    {
+     "role": "Team leader",
+     "does": "Turns a goal into work people can do and be proud of",
+     "proof": "A 90-day plan with one result and what you learned"
+    },
+    {
+     "role": "Project leader",
+     "does": "Brings different people to one result on time",
+     "proof": "A project story with choices, conflict and result"
+    },
+    {
+     "role": "Head of department",
+     "does": "Sets priorities, budget and standards",
+     "proof": "A one-page plan showing what will stop"
+    },
+    {
+     "role": "Board or committee member",
+     "does": "Asks the questions that keep an organisation honest",
+     "proof": "Three questions that improved a decision"
+    }
+   ],
+   "market": [
+    {
+     "name": "Leadership circle",
+     "kind": "service",
+     "gets": "Eight women, six meetings, one guide, with trust and real problems"
+    },
+    {
+     "name": "Negotiation practice",
+     "kind": "service",
+     "gets": "Private rehearsal for a salary, contract or budget talk"
+    },
+    {
+     "name": "Fair promotion review",
+     "kind": "project",
+     "gets": "Data, rules and three changes to how people are chosen"
+    },
+    {
+     "name": "Return to work guide",
+     "kind": "product",
+     "gets": "A plan for the first 100 days after a career break"
+    }
+   ],
+   "work": [
+    {
+     "job": "Quarterly pay and promotion check",
+     "result": "Gaps by level, reasons and actions"
+    },
+    {
+     "job": "Monthly sponsor meeting",
+     "result": "Who is ready, who opens which door, and by when"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is this only for women?",
+     "a": "It is written with women's experience in mind. Everyone who wants fairer teams is welcome."
+    },
+    {
+     "q": "I have no title. Can I lead?",
+     "a": "Yes. Leading begins when you take responsibility for something that matters and others join you."
+    },
+    {
+     "q": "Will it tell me to be more confident?",
+     "a": "Not much. Confidence usually follows preparation and support. And sometimes the thing that needs repair is the system, not you."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Set a direction and choose what to leave",
+     "ideas": [
+      [
+       "Say where and why",
+       "\"In 90 days, every new patient is seen within a week, because waiting makes them worse.\" People can walk towards that."
+      ],
+      [
+       "Three is many",
+       "A leader with ten priorities has none. Choose what must succeed."
+      ],
+      [
+       "Decide what stops",
+       "Each new task takes its time from an old one. Name it, or your team will pay with their evenings."
+      ],
+      [
+       "Give away the work, keep the responsibility",
+       "Say what result you need, the limits and when you will look at it. Then let them choose how."
+      ],
+      [
+       "Watch who does the invisible work",
+       "Notes, birthdays, comforting, organising. It often falls to women. Put it on the list and share it out."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "The work needs 30% more hours than the team has. What is leadership here?",
+       "options": [
+        "A speech about effort",
+        "Deciding what will stop",
+        "Longer days"
+       ],
+       "answer": 1,
+       "why": "Time does not stretch."
+      },
+      {
+       "q": "How do you delegate well?",
+       "options": [
+        "Agree on result, limits and review date",
+        "Explain every step",
+        "Send it at night"
+       ],
+       "answer": 0,
+       "why": "People need the aim and room to act."
+      },
+      {
+       "q": "Notes and organising always fall to the same woman. What helps?",
+       "options": [
+        "Thank her more",
+        "Nothing",
+        "Make it visible and share it out"
+       ],
+       "answer": 2,
+       "why": "Invisible work must be seen to be shared."
+      }
+     ],
+     "outcome": "Write a clear direction for 90 days, with one result and a list of what will stop.",
+     "example": "Sana takes over a team of 6 people with 40 hours each, 240 hours a week. The tasks on the list add up to 312 hours, which is 30% more than they have. She does not ask for more energy. The team marks each task as must, should or stop. Reports that nobody reads take 45 hours, and a double check takes 27. Stopping both removes 72 hours, exactly the excess. The one result for 90 days goes at the top of the wall.",
+     "task": "List everything you or your team do in a week, with hours. Compare the sum with the hours you really have. Mark one result for 90 days and at least two things that will stop. Tell the people affected why."
+    },
+    {
+     "title": "Speak, ask and negotiate",
+     "ideas": [
+      [
+       "Know three numbers",
+       "What you ask for, what you would accept, and what you will do if there is no agreement. The last is your strength."
+      ],
+      [
+       "Bring evidence",
+       "Results, comparisons and the value of the work. \"I deserve it\" is a feeling. \"I brought in four clients\" is a reason."
+      ],
+      [
+       "Name the interest",
+       "\"I want to stay and grow here. For that the pay must match the role.\""
+      ],
+      [
+       "Use silence",
+       "Say your number, then stop talking. Most people reduce their own offer because the silence feels long."
+      ],
+      [
+       "When you are interrupted",
+       "\"I'd like to finish my thought.\" Say it calmly, every time. Allies can help: \"Let us go back to what Amina was saying.\""
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What gives you the most strength in a negotiation?",
+       "options": [
+        "A loud voice",
+        "An angry face",
+        "A good alternative if there is no agreement"
+       ],
+       "answer": 2,
+       "why": "You can afford to say no."
+      },
+      {
+       "q": "You have stated your number. What next?",
+       "options": [
+        "Apologise",
+        "Wait quietly",
+        "Lower it"
+       ],
+       "answer": 1,
+       "why": "Let the other side answer."
+      },
+      {
+       "q": "A colleague is interrupted. How can you help?",
+       "options": [
+        "\"Let us return to what she was saying\"",
+        "Tell her later that it was unfair",
+        "Look at the table"
+       ],
+       "answer": 0,
+       "why": "Support counts most in the moment."
+      }
+     ],
+     "outcome": "Prepare for an important conversation and hold your position with calm.",
+     "example": "Nadia is offered 48,000. Her research shows 52,000 to 60,000 for the role. She asks for 58,000 and gives three results. The reply is 52,000, \"our limit\". She waits, then says: \"I understand the limit on salary. Could we agree on 54,000 with a review in six months, or 52,000 with the training paid, which is worth 3,000?\" They agree on 54,000. That is 6,000 a year more than the first offer, 12.5%.",
+     "task": "Choose a real request. Write your three numbers or conditions, three pieces of evidence and the sentence with which you will begin. Practise with someone who says no twice. Notice what you do in the silence."
+    },
+    {
+     "title": "Build support around you",
+     "ideas": [
+      [
+       "Mentor, sponsor, friend",
+       "A mentor gives advice. A sponsor uses their name to open a door for you. A friend tells you the truth and brings soup. You need all three."
+      ],
+      [
+       "Sponsors need proof",
+       "They risk their name. Show them your work, and tell them what you want next."
+      ],
+      [
+       "Ask small and clear",
+       "\"Could you look at this page for ten minutes by Thursday?\" gets more yes than \"Will you be my mentor?\""
+      ],
+      [
+       "Give too",
+       "Introduce people, share credit, pass on work. A network is a garden and not a vending machine."
+      ],
+      [
+       "Know when to rest",
+       "A leader who never stops teaches her team that nobody may. Plan the pause as you plan the work."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What does a sponsor do?",
+       "options": [
+        "Gives advice only",
+        "Uses their influence to open a door for you",
+        "Pays your salary"
+       ],
+       "answer": 1,
+       "why": "A sponsor acts for you when you are not in the room."
+      },
+      {
+       "q": "Which request is most likely to get a yes?",
+       "options": [
+        "Could you read this page by Thursday?",
+        "Will you change my life?",
+        "Any ideas?"
+       ],
+       "answer": 0,
+       "why": "Small, clear and with a date."
+      },
+      {
+       "q": "What does a leader who never rests teach?",
+       "options": [
+        "Discipline",
+        "Nothing",
+        "That nobody may rest"
+       ],
+       "answer": 2,
+       "why": "People copy what you do."
+      }
+     ],
+     "outcome": "Map the people who help you, find what is missing and ask well.",
+     "example": "Grace lists 20 people she talks with about work. Fourteen are at her own level, 5 are below and only 1 decides about promotions. That is 5%. In three months she takes part in two projects led by other departments and asks one director for fifteen minutes about a specific question. By the end, four decision makers know her work, and one invites her to present it.",
+     "task": "Draw your support map with three circles: advice, open doors, truth and comfort. Write names in each. Find the emptiest circle and write one small, clear request to one person. Send it this week. Then offer something to someone else."
+    },
+    {
+     "title": "Change the system, not only yourself",
+     "ideas": [
+      [
+       "Look at the whole path",
+       "Who applies, who is invited, who is hired, who is promoted, who leaves? The gap opens at one particular step."
+      ],
+      [
+       "Decide the criteria first",
+       "Write what counts before you see the names. Ask every candidate the same questions and score separately before you talk."
+      ],
+      [
+       "\"Not a good fit\" needs a reason",
+       "If nobody can say what was missing in the work, it may only mean \"not like us\"."
+      ],
+      [
+       "Flexibility for everyone",
+       "When only mothers use it, it becomes a mark against them. When leaders of all kinds use it, it becomes normal."
+      ],
+      [
+       "Take harassment seriously",
+       "A safe way to report, a fair and quick process, and no punishment for speaking. If you are affected, seek support and advice where you live. It is not your fault."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "40% of applicants are women but only 10% of those chosen. Where is the gap?",
+       "options": [
+        "At applying",
+        "At school",
+        "At choosing"
+       ],
+       "answer": 2,
+       "why": "The share falls at that step."
+      },
+      {
+       "q": "What makes selection fairer?",
+       "options": [
+        "A gut feeling",
+        "A longer lunch",
+        "The same questions and criteria decided beforehand"
+       ],
+       "answer": 2,
+       "why": "It compares people on the same things."
+      },
+      {
+       "q": "Someone says \"not a good fit\". What do you ask?",
+       "options": [
+        "Nothing",
+        "Where are they from?",
+        "Which criterion was not met?"
+       ],
+       "answer": 2,
+       "why": "A reason can be checked."
+      }
+     ],
+     "outcome": "Use facts to find unfairness in how people are chosen, paid and heard, and change one rule.",
+     "example": "A firm says it \"finds no women for management\". The data shows 200 staff, half of them women. Of 30 who applied for management, 12 were women, or 40%. Of the 10 chosen, 1 was a woman. For men the success rate is 9 of 18, or 50%, and for women 1 of 12, about 8%. So the gap is not at applying but at choosing. The firm writes its criteria down, uses the same questions for all and scores before discussing. It will count again in a year.",
+     "task": "Choose one path in your workplace or association: hiring, promotion, speaking time or pay. Count each step for women and men. Find the step with the largest gap and propose one rule that would change it. Remember that small numbers need care."
+    }
+   ],
+   "sums": 11,
+   "title": "Women in leadership: lead as yourself",
+   "summary": "Four working lessons for women who lead or are about to, and for those who support them. You will set direction, speak and negotiate, build support and make the system fairer.",
+   "seo_title": "Women in leadership course: direction, voice, support, fair systems",
+   "seo_description": "Practical leadership learning for women in any sector. Set direction, speak up, negotiate, build support and change unfair systems, with worked examples.",
+   "sector": "Women in leadership",
+   "group": "Sciences, arts and service"
   }
  ]
 }
