@@ -16,7 +16,8 @@
       wrap.appendChild(el('div', {'class':'pa-lvl'}, lv + ' · ' + items.length + (items.length === 1 ? ' course' : ' courses')));
       items.forEach(function(c){
         var box = el('div', {'class':'pa-course'});
-        box.appendChild(el('b', null, c.title));
+        if (c.page){ var b = el('b'); b.appendChild(el('a', {href: c.page}, c.title)); box.appendChild(b); box.appendChild(el('div', {'class':'pa-meta'}, 'Full course: four lessons, a practice task and check questions')); }
+        else box.appendChild(el('b', null, c.title));
         box.appendChild(el('div', {'class':'pa-meta'}, c.hours + ' hours · ' + c.mode));
         if (c.outcomes && c.outcomes.length){
           var ul = el('ul');

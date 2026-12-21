@@ -67,7 +67,7 @@ def pathway_block(p):
     for lv in LEVELS:
         if lv not in by: continue
         rows.append(f'<h4>{lv} courses ({len(by[lv])})</h4><ul class="sw-courses">' + ''.join(
-            f'<li><b>{E(c["title"])}</b> <span>{c["hours"]} h</span><br>{E("; ".join(c["outcomes"]))}.</li>' for c in by[lv]) + '</ul>')
+            f'<li><b>{("<a href=" + chr(34) + E(c["page"]) + chr(34) + ">" + E(c["title"]) + "</a>") if c.get("page") else E(c["title"])}</b> <span>{c["hours"]} h</span><br>{E("; ".join(c["outcomes"]))}.</li>' for c in by[lv]) + '</ul>')
     return (f'<section class="sw-path" id="{p["code"]}"><h3>{E(p["name"])}</h3>'
             f'<p>Career ladder: {lad}. {p["course_count"]} courses, {p["hours"]} learning hours. '
             f'The first trade it prepares you for: {E(p["trade"])}.</p>'
