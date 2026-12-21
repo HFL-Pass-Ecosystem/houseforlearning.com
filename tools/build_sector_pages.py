@@ -3,6 +3,7 @@
 
 Sources, all in this repo:
   site/assets/worlds/sectors70.json   name, family, welcome text, scene, Industry 4.0 and 5.0 lines
+  data/sector-worlds/library.json     free reading on the Internet Archive, with the reason each item is free to read
   data/sector-worlds/family-NN.json   the depth text for each sector: the work, tasks, tools, standards, first jobs, questions
   site/sector-worlds.html             the course and career pathway links already shown for each sector
 Each page has its own address, title, description, breadcrumb and question data for search engines, and links to its
@@ -20,13 +21,14 @@ def load():
     deep = {}
     for f in sorted((ROOT / 'data/sector-worlds').glob('family-*.json')):
         for s in json.loads(f.read_text(encoding='utf-8')): deep[s['n']] = s
+    lib = json.loads((ROOT / 'data/sector-worlds/library.json').read_text(encoding='utf-8'))['sectors']
     over = (SITE / 'sector-worlds.html').read_text(encoding='utf-8')
     paths = {int(n): ul for n, ul in re.findall(r'<article id="sector-(\d+)">.*?<div class="w70-path"><h4>[^<]*</h4>(<ul>.*?</ul>)</div>', over, re.S)}
     out = []
     for s in base['sectors']:
         n = s['n']
         if n not in deep: raise SystemExit(f'No depth text for sector {n}')
-        out.append({**s, **deep[n], 'family': base['families'][(n - 1) // 7], 'fam_n': (n - 1) // 7 + 1, 'file': slug(s['name']), 'paths': paths.get(n, '')})
+        out.append({**s, **deep[n], 'family': base['families'][(n - 1) // 7], 'fam_n': (n - 1) // 7 + 1, 'file': slug(s['name']), 'paths': paths.get(n, ''), 'library': lib.get(str(n), [])})
     if len(out) != 70 or len({s['file'] for s in out}) != 70: raise SystemExit('Expected 70 sectors with 70 different addresses')
     return out, over
 
@@ -38,6 +40,13 @@ def title(name):
 def describe(s):
     d = f"{s['name']}: what the work is, daily tasks, tools, standards, first jobs and the courses that lead in."
     return d if len(d) <= 160 else f"{s['name']}: the work, daily tasks, tools, standards, first jobs and courses."
+
+def library(s):
+    if not s['library']: return ''
+    rows = ''.join(f'<li><a href="{E_(b["url"])}" rel="noopener">{E_(b["title"])}</a>' + (f', {E_(b["author"])}' if b['author'] else '') +
+                   f', {b["year"]}. Internet Archive. {E_(b["basis"])}.</li>' for b in s['library'])
+    return ('<h2>Free reading from the public library</h2>\n<p>Older books and public reports show how this field was built. Read them for background, '
+            'and check current practice before you rely on a method or a figure.</p>\n<ul>' + rows + '</ul>\n')
 
 def ul(items): return '<ul>' + ''.join(f'<li>{E_(i)}</li>' for i in items) + '</ul>'
 
@@ -106,11 +115,12 @@ def page(s, all_):
 <h2>Course and career pathways</h2>
 <div class="w70-path">{s['paths'] or '<p>See the <a href="pathways-atlas.html">pathways atlas</a> for the routes into this sector.</p>'}</div>
 <p><a href="pathways-atlas.html">See every pathway in the atlas</a> or <a href="catalogue.html">browse the course catalogue</a>.</p>
+<p>New to working life? Start with the <a href="foundation.html">Foundation course</a>: seven short lessons for any sector, and lesson 1 is free to read.</p>
 <h2>Industry 4.0 and Industry 5.0 here</h2>
 <p><b>Industry 4.0:</b> {E_(s['i4'])}</p>
 <p><b>Industry 5.0:</b> {E_(s['i5'])}</p>
 <p><b>In the 3D world:</b> {E_(s['scene'])} <a href="sector-worlds.html#sector-{n}">Step inside from the sector worlds page</a>.</p>
-<h2>Questions people ask</h2>
+{library(s)}<h2>Questions people ask</h2>
 {''.join(f'<h3>{E_(q)}</h3><p>{E_(a)}</p>' for q, a in s['faq'])}
 <h2>More in {E_(s['family'])}</h2>
 <ul class="sec-fam">{''.join(f'<li><a href="{x["file"]}">{E_(x["name"])}</a></li>' for x in fam)}</ul>
