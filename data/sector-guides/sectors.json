@@ -1597,6 +1597,326 @@
    "group": "Building and running places"
   },
   {
+   "code": "artificial-intelligence-and-machine-lear",
+   "careers": [
+    {
+     "role": "Data labelling specialist",
+     "does": "Marks examples by clear rules, consistently",
+     "proof": "A labelling guide and an agreement check"
+    },
+    {
+     "role": "AI user champion",
+     "does": "Helps colleagues to use tools well and safely",
+     "proof": "Three proven uses with time and quality measured"
+    },
+    {
+     "role": "Machine learning engineer",
+     "does": "Trains, tests and runs models",
+     "proof": "A model with honest test results and limits"
+    },
+    {
+     "role": "AI risk and quality reviewer",
+     "does": "Checks fairness, safety, data and claims",
+     "proof": "A review that led to a change or a stop"
+    }
+   ],
+   "market": [
+    {
+     "name": "AI use case check",
+     "kind": "service",
+     "gets": "Is it suitable, what data, what risk, how to test it in two weeks?"
+    },
+    {
+     "name": "Text AI training for teams",
+     "kind": "service",
+     "gets": "Your real tasks, safe rules and practice with checking"
+    },
+    {
+     "name": "Document sorting pilot",
+     "kind": "project",
+     "gets": "Sample, labels, model, measured errors and human review"
+    },
+    {
+     "name": "Prompt and check library",
+     "kind": "product",
+     "gets": "Tested prompts, each with a list of what to verify"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly sample review of AI results",
+     "result": "Errors by type and adjustment"
+    },
+    {
+     "job": "Quarterly model check",
+     "result": "Has the world changed since training?"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does AI think like a person?",
+     "a": "No. It finds patterns in data and can produce surprisingly good results, and also convincing mistakes."
+    },
+    {
+     "q": "Do I need advanced mathematics?",
+     "a": "To use and judge it, no. To develop models, you will later need statistics, linear algebra and programming."
+    },
+    {
+     "q": "May I enter customer data into an AI tool?",
+     "a": "Only if your organisation and the law allow it and the tool is approved. When in doubt, leave it out."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "See how a machine learns",
+     "ideas": [
+      [
+       "Rules or examples",
+       "Ordinary programs follow rules that people write. Machine learning finds its own rule from many examples."
+      ],
+      [
+       "Three kinds",
+       "With labelled answers, without labels to find groups, and by trial with reward."
+      ],
+      [
+       "Learning is adjusting",
+       "The model guesses, compares with the answer and changes its numbers a little. Millions of times."
+      ],
+      [
+       "Learning by heart is not learning",
+       "A model can know its training examples perfectly and fail with new ones. This is overfitting."
+      ],
+      [
+       "Not everything needs AI",
+       "If a clear rule exists, use it. \"Over 30 days = reminder\" needs no model."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What is overfitting?",
+       "options": [
+        "Too much electricity",
+        "Knowing the examples by heart and failing with new ones",
+        "A large screen"
+       ],
+       "answer": 1,
+       "why": "It has not understood the pattern."
+      },
+      {
+       "q": "When do you not need machine learning?",
+       "options": [
+        "With many pictures",
+        "When a clear, simple rule exists",
+        "On Mondays"
+       ],
+       "answer": 1,
+       "why": "Rules are easier to check."
+      },
+      {
+       "q": "A model learned from 20 to 30 degrees. How is it at 5 degrees?",
+       "options": [
+        "Equally good",
+        "Unreliable",
+        "Perfect"
+       ],
+       "answer": 1,
+       "why": "It lies outside what it has seen."
+      }
+     ],
+     "outcome": "Explain learning from examples, and say when it is unsuitable.",
+     "example": "A shop would like to predict ice cream sales. For temperatures of 20, 25 and 30 degrees it sold 100, 150 and 200. Each degree brings 10 more. For 28 degrees, the simple rule gives 180. For 5 degrees it gives minus 50. The model has never seen winter. It does not know that, and it does not say so. You must know it.",
+     "task": "Teach a friend an invented rule by examples only, such as \"words with two equal letters\". Show ten examples, and then test with ten new ones. Did they learn your rule or another one? What does this say about training data?"
+    },
+    {
+     "title": "Prepare data you can trust",
+     "ideas": [
+      [
+       "Who is in it and who is missing?",
+       "A model for skin images trained mostly on light skin will be worse on dark skin."
+      ],
+      [
+       "Labels are opinions",
+       "Let two people label the same examples. If they disagree often, the task is not clear."
+      ],
+      [
+       "Leak",
+       "If the answer is hidden in the data, the test looks brilliant and reality does not. For example, a hospital stamp on the X-ray."
+      ],
+      [
+       "Split before you look",
+       "Training, tuning, test. The test set stays locked until the end."
+      ],
+      [
+       "Permission and purpose",
+       "May these data be used for this? Remove what you do not need about people."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Two people agree on only 60% of labels. What do you do?",
+       "options": [
+        "Train at once",
+        "Make the rule clearer",
+        "Take the average"
+       ],
+       "answer": 1,
+       "why": "The model cannot be clearer than its labels."
+      },
+      {
+       "q": "Why keep a test set locked away?",
+       "options": [
+        "So that the final test is honest",
+        "It is secret",
+        "To save space"
+       ],
+       "answer": 0,
+       "why": "Otherwise you adapt to it."
+      },
+      {
+       "q": "A model recognises illness by the hospital's stamp. What is that?",
+       "options": [
+        "Clever",
+        "A feature",
+        "A leak that will fail elsewhere"
+       ],
+       "answer": 2,
+       "why": "It has learned the wrong sign."
+      }
+     ],
+     "outcome": "Check a data set for gaps, bad labels and unfairness before training.",
+     "example": "Two staff label 200 emails as \"urgent\" or \"not\". They agree on 150, 75%. The 50 disputes show that one means \"angry\" and the other \"deadline this week\". They write a rule with six examples and label again: 186 agreements, 93%. Only now does it make sense to train a model. Otherwise it would have learned the quarrel between two people.",
+     "task": "Sort 30 messages, pictures or receipts into two groups by a rule that you write first. Ask someone else to do the same from your rule alone. Calculate the agreement. Improve the rule where you differ."
+    },
+    {
+     "title": "Judge a model without being fooled",
+     "ideas": [
+      [
+       "99% can be worthless",
+       "If 1 in 100 cases is fraud, \"never fraud\" is 99% right."
+      ],
+      [
+       "Two kinds of error",
+       "False alarm and missed case. Which is worse? It depends on the task, and people decide this, not the model."
+      ],
+      [
+       "Precision and recall",
+       "Of the alarms, how many are true? Of the true cases, how many were found?"
+      ],
+      [
+       "Look at groups",
+       "A good average can hide a group for which it works badly."
+      ],
+      [
+       "Compare with today",
+       "Better than the present method, or only impressive?"
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "1 of 100 cases is positive. A model always says no. What is its accuracy?",
+       "options": [
+        "1%",
+        "99%",
+        "50%"
+       ],
+       "answer": 1,
+       "why": "It is right 99 times, and useless."
+      },
+      {
+       "q": "40 alarms, 30 of them right. What is the precision?",
+       "options": [
+        "30%",
+        "40%",
+        "75%"
+       ],
+       "answer": 2,
+       "why": "30 divided by 40."
+      },
+      {
+       "q": "Who decides whether false alarms or misses are worse?",
+       "options": [
+        "The model",
+        "People who are responsible for the consequences",
+        "The computer supplier"
+       ],
+       "answer": 1,
+       "why": "It is a question of values."
+      }
+     ],
+     "outcome": "Read a table of errors, and choose the right measure for the purpose.",
+     "example": "Of 1,000 payments, 20 are fraud. A model raises 50 alarms, and 16 of them are right. So precision is 32% and recall 80%. 4 are missed and 34 honest customers are stopped. The accuracy is 96.2%. \"Never fraud\" would be 98% accurate, and would find nothing. The bank decides: an alarm leads to a short question, not to a block. For that, 34 false alarms are acceptable.",
+     "task": "Judge a spam filter over a week. Count true alarms, false alarms and missed spam. Calculate precision and recall. Which error bothers you more? How would you set it?"
+    },
+    {
+     "title": "Use text AI with good sense",
+     "ideas": [
+      [
+       "It writes what is likely",
+       "A language model produces likely text. It can invent sources, figures and quotations in perfect style."
+      ],
+      [
+       "Good instructions",
+       "Role, task, material, form, limits. \"If it is not in the text, say so.\""
+      ],
+      [
+       "Give it the source",
+       "Answers from a document that you supply are easier to check than answers from memory."
+      ],
+      [
+       "Check by risk",
+       "A birthday poem: smile. A contract, dose or calculation: an expert, every line."
+      ],
+      [
+       "Keep secrets out, and be open",
+       "No personal data in tools that are not approved. Say when AI helped, where it matters."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "The AI gives a perfect looking source. What do you do?",
+       "options": [
+        "Use it",
+        "Look it up and check it",
+        "Admire it"
+       ],
+       "answer": 1,
+       "why": "It may be invented."
+      },
+      {
+       "q": "Which instruction is better?",
+       "options": [
+        "Summarise this text in five sentences for new staff, and say what is missing",
+        "Write something about safety",
+        "Be brilliant"
+       ],
+       "answer": 0,
+       "why": "It names task, material, form and limits."
+      },
+      {
+       "q": "Which text needs the strictest check?",
+       "options": [
+        "A medicine leaflet",
+        "A birthday poem",
+        "A joke"
+       ],
+       "answer": 0,
+       "why": "The harm would be greatest."
+      }
+     ],
+     "outcome": "Write a clear instruction, check the answer and protect data.",
+     "example": "A clerk needs 45 minutes for a summary. With AI it takes 5 to create and 15 to check, 20 in all. So 25 minutes are saved. In 40 summaries, she finds 6 with an error, 15%, twice a wrong amount. If she stopped checking, she would save 15 minutes more, and one letter in seven would be wrong. She keeps on checking, and adds to her instruction: \"Quote each amount with its page number.\"",
+     "task": "Take a public text of two pages. Ask an AI tool for a summary in five sentences with quotations. Check each sentence against the text. Count the errors. Improve your instruction, and compare."
+    }
+   ],
+   "sums": 15,
+   "title": "Artificial intelligence and machine learning in practice",
+   "summary": "Four working lessons for people who use, buy or begin to build AI. You will understand how machines learn, prepare data, judge a model honestly and use text AI with good sense.",
+   "seo_title": "AI and machine learning course for beginners: data, tests, prompts",
+   "seo_description": "Learn how AI works without hype. Understand training, prepare fair data, measure a model properly and use text AI safely, with worked numbers and tasks.",
+   "sector": "Artificial Intelligence and Machine Learning",
+   "group": "Digital systems"
+  },
+  {
    "code": "arts",
    "careers": [
     {
@@ -3195,6 +3515,326 @@
    "seo_description": "Learn climate action you can use at work. Build a simple carbon count, choose the best cuts, prepare for heat and floods and report honestly, with examples.",
    "sector": "Climate action",
    "group": "Sustainability"
+  },
+  {
+   "code": "cloud-computing-and-digital-infrastructu",
+   "careers": [
+    {
+     "role": "Cloud support associate",
+     "does": "Solves questions about access, storage and settings",
+     "proof": "Ten solved cases with clear steps"
+    },
+    {
+     "role": "Systems administrator",
+     "does": "Keeps servers, accounts and backups healthy",
+     "proof": "A monthly report with updates and restores"
+    },
+    {
+     "role": "Cloud engineer",
+     "does": "Builds and runs environments by code and rules",
+     "proof": "A small environment with cost, safety and restart tested"
+    },
+    {
+     "role": "Cloud cost analyst",
+     "does": "Connects use, money and value",
+     "proof": "A saving found and proven"
+    }
+   ],
+   "market": [
+    {
+     "name": "Cloud readiness check",
+     "kind": "service",
+     "gets": "Systems, data, laws, network and a sensible order"
+    },
+    {
+     "name": "Cost clean-up",
+     "kind": "service",
+     "gets": "Unused, oversized and forgotten items listed with savings"
+    },
+    {
+     "name": "Small office migration",
+     "kind": "project",
+     "gets": "Email, files and accounts moved, tested and handed over"
+    },
+    {
+     "name": "Service responsibility chart",
+     "kind": "product",
+     "gets": "Who does what: provider, you, partner"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly cost and alarm review",
+     "result": "Changes, causes and action"
+    },
+    {
+     "job": "Quarterly restart exercise",
+     "result": "One system restored, with the time taken"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is the cloud safer than our own server?",
+     "a": "The buildings and base are usually very well protected. Your accounts, settings and data remain your responsibility, and most problems begin there."
+    },
+    {
+     "q": "Is the cloud always cheaper?",
+     "a": "No. For changing needs it often is. For a steady load, your own or reserved capacity can cost less."
+    },
+    {
+     "q": "May our data be stored abroad?",
+     "a": "It depends on your country, sector and contracts. Clarify this before you move."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Know what you are renting",
+     "ideas": [
+      [
+       "Somebody else's computer, by the hour",
+       "You rent computing, storage and network, and pay for use."
+      ],
+      [
+       "Three levels",
+       "Infrastructure: you get a server and manage the rest. Platform: you bring only your program. Software: you simply use it."
+      ],
+      [
+       "Think of a meal",
+       "Rent a kitchen, order ingredients in a box, or go to a restaurant. With each step you do less and decide less."
+      ],
+      [
+       "Shared responsibility",
+       "The provider protects the building and the base. You protect accounts, settings and data. This never changes."
+      ],
+      [
+       "Region",
+       "Data lies in real places. Distance costs time, and borders bring law."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "You use email in the browser. Which kind is it?",
+       "options": [
+        "Infrastructure",
+        "Software as a service",
+        "A server room"
+       ],
+       "answer": 1,
+       "why": "You only use it."
+      },
+      {
+       "q": "Someone guesses your weak password in the cloud. Whose task was it?",
+       "options": [
+        "The provider's",
+        "Nobody's",
+        "Yours"
+       ],
+       "answer": 2,
+       "why": "Accounts and settings stay with you."
+      },
+      {
+       "q": "Why does the region matter?",
+       "options": [
+        "The weather",
+        "Speed and applicable law",
+        "The colour of the servers"
+       ],
+       "answer": 1,
+       "why": "Data has a real address."
+      }
+     ],
+     "outcome": "Explain infrastructure, platform and software as a service, and who is responsible for what.",
+     "example": "A clinic wants an appointment system. On a rented server, its helper would spend 10 hours a month on updates and backups. At 30 an hour that is 300, plus 60 rent: 360. A finished service costs 9 for each of 20 users, 180. The finished one can do less, but nobody needs to get up at night. The clinic checks three things before it signs: where the data lies, how it gets the data back, and who sees it.",
+     "task": "List five digital services that you use. Mark each as infrastructure, platform or software. For one, write who is responsible for the building, updates, accounts, backup and deletion. Check in its terms whether you are right."
+    },
+    {
+     "title": "Keep the bill under control",
+     "ideas": [
+      [
+       "What costs",
+       "Computing time, storage, data leaving the cloud, extra services. The last two are often overlooked."
+      ],
+      [
+       "Forgotten things run on",
+       "Test servers, old disks, unused addresses. Nobody notices, except accounting."
+      ],
+      [
+       "The right size",
+       "Many servers are 10% busy. Measure for two weeks and then make them smaller."
+      ],
+      [
+       "Switch off at night",
+       "Test systems are needed about 50 of 168 hours a week."
+      ],
+      [
+       "Labels and limits",
+       "Each thing has an owner, purpose and end date. An alarm at 80% of the budget."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A test server is needed only during working hours. What do you do?",
+       "options": [
+        "Switch it off automatically at night",
+        "Leave it on",
+        "Buy a second"
+       ],
+       "answer": 0,
+       "why": "You pay by the hour."
+      },
+      {
+       "q": "Which cost is often forgotten?",
+       "options": [
+        "Data leaving the cloud",
+        "Electricity in the office",
+        "The logo"
+       ],
+       "answer": 0,
+       "why": "It appears only on the bill."
+      },
+      {
+       "q": "How do you avoid a surprise?",
+       "options": [
+        "A budget alarm and clear owners",
+        "Look once a year",
+        "Trust"
+       ],
+       "answer": 0,
+       "why": "You notice it early."
+      }
+     ],
+     "outcome": "Estimate a monthly bill, and find the three commonest kinds of waste.",
+     "example": "A firm pays for 6 test servers at 0.25 an hour, day and night. With 730 hours a month, that is 1,095. If they run for 10 hours on 22 days, 220 hours, it is 330. That saves 765 a month. Two of the six belong to a project that ended in spring. Without these it is 220. Nobody had done anything wrong. Nobody had simply looked.",
+     "task": "Estimate the monthly cost of a small website with a provider's public price calculator: server, storage, data out, backup. Then change one assumption at a time. Which one has the greatest effect?"
+    },
+    {
+     "title": "Plan for things to fail",
+     "ideas": [
+      [
+       "Everything fails some day",
+       "Disk, server, building, supplier, person. Ask what happens then."
+      ],
+      [
+       "99.9% sounds perfect",
+       "It is still nearly nine hours a year."
+      ],
+      [
+       "In a row it gets worse, side by side better",
+       "Three parts that all must work multiply their availability. Two that can replace each other multiply their failure."
+      ],
+      [
+       "Really independent?",
+       "Two servers in the same rack with the same plug are one."
+      ],
+      [
+       "How good must it be?",
+       "Each further nine costs a lot. A canteen menu does not need five."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Two parts must both work, each at 90%. What is the total?",
+       "options": [
+        "90%",
+        "99%",
+        "81%"
+       ],
+       "answer": 2,
+       "why": "They multiply."
+      },
+      {
+       "q": "Two servers can replace each other, each at 90% and independent. How often is at least one working?",
+       "options": [
+        "90%",
+        "81%",
+        "99%"
+       ],
+       "answer": 2,
+       "why": "Both fail in only 1 of 100 cases."
+      },
+      {
+       "q": "Two servers hang on the same plug. What is wrong?",
+       "options": [
+        "Nothing",
+        "They are too fast",
+        "They fail together"
+       ],
+       "answer": 2,
+       "why": "They are not independent."
+      }
+     ],
+     "outcome": "Calculate availability, and remove single points of failure where it is worth it.",
+     "example": "A website needs a server, database and network, each at 99.5%. Together it is about 98.5%, or 131 hours of failure a year. A second server beside the first makes this part 99.9975%. The whole rises to about 99.0%, 87 hours. The next weakest parts are now the database and the network. The team doubles the database too, and leaves the network, because the shop is closed at night anyway.",
+     "task": "Draw a service that you depend on, with all its parts, including people and electricity. Mark each part that exists only once. Choose the worst one, and describe a replacement or a manual way of working."
+    },
+    {
+     "title": "Move without chaos",
+     "ideas": [
+      [
+       "Clear out before you move",
+       "What nobody uses is not moved but archived or deleted, by the rules."
+      ],
+      [
+       "Who talks to whom?",
+       "Systems depend on each other. Draw the arrows before you separate them."
+      ],
+      [
+       "Easy first",
+       "Begin with something unimportant and learn. The heart comes later."
+      ],
+      [
+       "Test like a user",
+       "Not \"the server is running\" but \"Maria can print the invoice\"."
+      ],
+      [
+       "Finish it",
+       "Switch off the old system, delete data safely, end contracts. Otherwise you pay for both."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What do you do before moving?",
+       "options": [
+        "Copy everything",
+        "Sort out what is no longer needed",
+        "Cancel the old contract"
+       ],
+       "answer": 1,
+       "why": "Less to move and less to pay for."
+      },
+      {
+       "q": "Which test is best?",
+       "options": [
+        "The server answers",
+        "A user completes a real task",
+        "The light is green"
+       ],
+       "answer": 1,
+       "why": "It shows that work is possible."
+      },
+      {
+       "q": "1 GB at 80 megabits a second. How long, roughly?",
+       "options": [
+        "100 seconds",
+        "10 seconds",
+        "1,000 seconds"
+       ],
+       "answer": 0,
+       "why": "80 megabits are 10 MB a second."
+      }
+     ],
+     "outcome": "Plan a migration in waves, with tests, a way back and a clean end.",
+     "example": "An office moves 800 GB. At 100 megabits a second, theoretically 12.5 MB a second, it takes 64,000 seconds, nearly 18 hours, and in reality rather more. So it copies during the week and transfers only the changes on Saturday. Before that, it finds 300 GB that nobody has opened for five years. They go to the archive. Wave 1: two people. Wave 2: eight. Wave 3: the rest. After wave 1 the team changes 11 points in the guide.",
+     "task": "Plan the move of your photographs or an office drive: what goes, what stays, order, test, way back, end. Calculate the time using your real upload speed. Move ten files as a trial, and check them."
+    }
+   ],
+   "sums": 15,
+   "title": "Cloud and digital infrastructure in practice",
+   "summary": "Four working lessons for IT beginners, business owners and project teams. You will understand what you rent, estimate costs, plan for failure and move with order.",
+   "seo_title": "Cloud computing course: services, costs, uptime and safe migration",
+   "seo_description": "Learn cloud computing in plain words. Understand services, estimate and cut costs, plan for failure and move systems in safe steps, with worked calculations.",
+   "sector": "Cloud Computing and Digital Infrastructure",
+   "group": "Digital systems"
   },
   {
    "code": "cme-medicine",
@@ -5745,6 +6385,326 @@
    "group": "Professional development"
   },
   {
+   "code": "cybersecurity-and-digital-trust",
+   "careers": [
+    {
+     "role": "IT support with security focus",
+     "does": "Keeps devices updated and helps users to report early",
+     "proof": "A device list with updates and exceptions"
+    },
+    {
+     "role": "Security analyst",
+     "does": "Watches signals, checks alarms and responds",
+     "proof": "An alarm investigated, with timeline and conclusion"
+    },
+    {
+     "role": "Security awareness trainer",
+     "does": "Helps people to build good habits without shame",
+     "proof": "A campaign with report rates before and after"
+    },
+    {
+     "role": "Information security officer",
+     "does": "Sets priorities, rules and proof",
+     "proof": "A risk register with decisions by management"
+    }
+   ],
+   "market": [
+    {
+     "name": "Small business security check",
+     "kind": "service",
+     "gets": "Accounts, devices, backups, access and a 30-day plan"
+    },
+    {
+     "name": "Restore rehearsal",
+     "kind": "service",
+     "gets": "A real restore test with times, gaps and written steps"
+    },
+    {
+     "name": "Incident plan on one page",
+     "kind": "product",
+     "gets": "Who, whom to call, what to switch off, what to preserve"
+    },
+    {
+     "name": "Leavers and access clean-up",
+     "kind": "project",
+     "gets": "Old accounts, shared passwords and rights put in order"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly update and backup check",
+     "result": "Devices behind, backups failed and what was done"
+    },
+    {
+     "job": "Quarterly access review",
+     "result": "Who can reach what, and what is taken away"
+    }
+   ],
+   "faq": [
+    {
+     "q": "We are small. Who would attack us?",
+     "a": "Many attacks are automatic and look for open doors, not famous names. Small firms are often easier."
+    },
+    {
+     "q": "Does the course teach hacking?",
+     "a": "No. It teaches defence. Test systems only if you own them or have written permission."
+    },
+    {
+     "q": "Is a good antivirus program enough?",
+     "a": "It helps, but accounts, updates, backups and people's habits matter at least as much."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Lock the accounts that open everything",
+     "ideas": [
+      [
+       "Email is the master key",
+       "Whoever holds it can reset the other passwords. Protect it first."
+      ],
+      [
+       "Long and different",
+       "Length beats strange characters. A password manager remembers a different one for each account."
+      ],
+      [
+       "A second step",
+       "An app, a key or a passkey. Codes by text message are better than nothing, but easier to steal."
+      ],
+      [
+       "As much access as needed",
+       "Nobody should do daily work with an administrator account."
+      ],
+      [
+       "Say goodbye properly",
+       "When someone leaves, close all their access on the same day."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which account should you protect first?",
+       "options": [
+        "The newsletter",
+        "The games account",
+        "Your email"
+       ],
+       "answer": 2,
+       "why": "It can reset the others."
+      },
+      {
+       "q": "Which password is best?",
+       "options": [
+        "Four random words, used only once",
+        "P@ss1!",
+        "Your dog's name"
+       ],
+       "answer": 0,
+       "why": "Long, random and unique."
+      },
+      {
+       "q": "When does a leaver lose access?",
+       "options": [
+        "At the end of the year",
+        "When someone remembers",
+        "On the last day"
+       ],
+       "answer": 2,
+       "why": "Open doors are forgotten."
+      }
+     ],
+     "outcome": "Protect the most important accounts with strong sign-in and few rights.",
+     "example": "A firm with 25 staff checks its accounts. 7 people use the same password at several places, 28%. 9 accounts belong to people who left, one with full rights. Only 6 of 25 have a second step on their email. In the first week, it closes the 9 accounts. In the second, all 25 get a second step, starting with bookkeeping and management. The cost: one afternoon and a cake.",
+     "task": "List your ten most important accounts. Mark whether each has its own password, a second step and a current recovery address. Repair email and bank today. Then decide where you will keep the recovery codes."
+    },
+    {
+     "title": "See through deception",
+     "ideas": [
+      [
+       "Feelings are the tool",
+       "Hurry, fear, authority, curiosity, love, a prize. If you feel pushed, pause."
+      ],
+      [
+       "Look at the address, not the name",
+       "The last part before the first single slash tells where a link leads. \"bank.example.evil.com\" belongs to evil.com."
+      ],
+      [
+       "Second route",
+       "Call the number you already have. Never use the one in the message."
+      ],
+      [
+       "Voices and faces can be copied",
+       "A video or call from \"the boss\" is not proof any more. Agree on a question or a code word."
+      ],
+      [
+       "Thank those who report",
+       "Also when they have already clicked. Early reports save companies. Shame makes them silent."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "The boss writes: \"Transfer now, do not call.\" What do you do?",
+       "options": [
+        "Transfer it",
+        "Call them on the known number",
+        "Answer the email"
+       ],
+       "answer": 1,
+       "why": "The second route uncovers the trick."
+      },
+      {
+       "q": "Where does \"mybank.login.shop-xy.com\" lead?",
+       "options": [
+        "To the bank",
+        "To shop-xy.com",
+        "To both"
+       ],
+       "answer": 1,
+       "why": "The end before the slash decides."
+      },
+      {
+       "q": "A colleague has clicked and tells you. What do you say?",
+       "options": [
+        "How could you!",
+        "Nothing",
+        "Thank you for telling us at once"
+       ],
+       "answer": 2,
+       "why": "Early reporting limits the damage."
+      }
+     ],
+     "outcome": "Recognise typical tricks, and check a request by a second route.",
+     "example": "\"This is the director. I'm in a meeting. Please transfer 18,400 by 3 pm. Do not call me.\" The bookkeeper feels hurry, authority and secrecy: three signs. She calls the director on the known number. He knows nothing about it. In a practice test, 12 of 60 staff had clicked, 20%, and only 6 had reported it. Three months later 5 click and 33 report. The second number, 55%, is the one that protects the firm.",
+     "task": "Collect three suspicious messages, without clicking on anything. Mark hurry, authority, reward, false address and odd request in each. Agree on a code word with your family or team for urgent money requests."
+    },
+    {
+     "title": "Be able to come back",
+     "ideas": [
+      [
+       "3-2-1",
+       "Three copies, on two kinds of storage, one of them somewhere else. And one copy that malware cannot change."
+      ],
+      [
+       "How much may you lose, how long may it take?",
+       "One day of data? Four hours without the system? These two answers decide everything else."
+      ],
+      [
+       "Untested is a hope",
+       "Restore a file every month and a whole system every year. Measure the time."
+      ],
+      [
+       "Update, because doors stand open",
+       "Many attacks use faults for which a repair has existed for a long time."
+      ],
+      [
+       "Encrypt what travels",
+       "Laptops and telephones get lost. With a lock and encryption, only the device is gone."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What does the 1 in 3-2-1 stand for?",
+       "options": [
+        "One copy somewhere else",
+        "One password",
+        "One year"
+       ],
+       "answer": 0,
+       "why": "Fire and theft take everything in one place."
+      },
+      {
+       "q": "How do you know that a backup works?",
+       "options": [
+        "The light is green",
+        "The supplier says so",
+        "You have restored from it"
+       ],
+       "answer": 2,
+       "why": "Only restoring is proof."
+      },
+      {
+       "q": "Why disconnect a backup disk?",
+       "options": [
+        "To save power",
+        "Malware cannot reach it",
+        "It gets tired"
+       ],
+       "answer": 1,
+       "why": "What is not connected cannot be encrypted."
+      }
+     ],
+     "outcome": "Set up backups by a simple rule and prove that they can be restored.",
+     "example": "A practice backs up every night to a disk beside the computer. The test: restoring 600 GB at 50 MB a second takes 12,000 seconds, about 3.3 hours. That would be fine. But the disk is always connected, so malware would encrypt it as well. They add a second disk that is connected only for the backup, and a copy in a protected cloud. The next test takes 5 hours, and one database is missing. Better on a quiet Friday than on the worst Monday.",
+     "task": "Choose ten files that you could not do without. Where are their copies? Restore one of them to another device and open it. Write the time, and what was missing. Set a date for the next test."
+    },
+    {
+     "title": "Stay calm in an incident",
+     "ideas": [
+      [
+       "Recognise",
+       "Strange logins, files that do not open, unknown programs, money gone, customers asking about odd emails."
+      ],
+      [
+       "Contain, do not clean up",
+       "Disconnect from the network, but do not delete or reinstall. Evidence helps with finding the cause, insurance and police."
+      ],
+      [
+       "Call the right people",
+       "Name and number on paper, because the computer may be down. Bank first, if money is involved."
+      ],
+      [
+       "Say it honestly and on time",
+       "Many laws require notice to authorities and those affected, sometimes within 72 hours or less. Ask early."
+      ],
+      [
+       "Close the door behind you",
+       "Restoring without finding the way in means inviting them back."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Files are being encrypted before your eyes. What is first?",
+       "options": [
+        "Pay",
+        "Restart several times",
+        "Disconnect the device from the network"
+       ],
+       "answer": 2,
+       "why": "It stops the spread."
+      },
+      {
+       "q": "Why should you not delete everything at once?",
+       "options": [
+        "It takes time",
+        "Traces are needed to find the cause",
+        "It is forbidden"
+       ],
+       "answer": 1,
+       "why": "Evidence shows how they came in."
+      },
+      {
+       "q": "Where should the emergency numbers be?",
+       "options": [
+        "On paper as well",
+        "Only on the server",
+        "In the boss's head"
+       ],
+       "answer": 0,
+       "why": "The server may be down."
+      }
+     ],
+     "outcome": "Take the first steps in the right order, and learn from it afterwards.",
+     "example": "9:05 an employee reports files with a strange ending. 9:12 her computer is off the network, 9:20 the shared drive is blocked. The log shows that it began at 8:47. In 25 minutes, 1,900 of 76,000 files were encrypted, 2.5%. They are restored from the night's copy by the afternoon. The way in was an old remote access with no second step. It is closed. In the review, the first sentence is a thank you to the employee.",
+     "task": "Write a one-page plan: signs, first three steps, telephone numbers, who decides, who speaks to customers. Print it. Play through a case with three people for 20 minutes, and note what nobody knew."
+    }
+   ],
+   "sums": 9,
+   "title": "Cybersecurity and digital trust in practice",
+   "summary": "Four working lessons for every office, small business and family. You will protect accounts, recognise deception, be able to restore data and act calmly in an incident.",
+   "seo_title": "Cybersecurity course for small business: accounts, phishing, backup",
+   "seo_description": "Learn practical cybersecurity for work and home. Protect accounts, spot phishing, keep backups that really restore and handle an incident calmly, with tasks.",
+   "sector": "Cybersecurity and Digital Trust",
+   "group": "Digital systems"
+  },
+  {
    "code": "data",
    "careers": [
     {
@@ -6059,6 +7019,326 @@
    "seo_description": "Learn to improve customer experience with honest data. Map the journey, ask fair questions, clean records and use data with consent, with worked examples.",
    "sector": "Digital customer experience and data",
    "group": "Investment, enterprise, development and management"
+  },
+  {
+   "code": "digital-product-design-and-immersive-tec",
+   "careers": [
+    {
+     "role": "UX researcher",
+     "does": "Finds out what people need and where they stumble",
+     "proof": "Five user tests with findings and changes"
+    },
+    {
+     "role": "Interface designer",
+     "does": "Creates clear, consistent screens",
+     "proof": "A flow of five screens with reasons"
+    },
+    {
+     "role": "Accessibility specialist",
+     "does": "Makes sure that disabled people can use a product",
+     "proof": "A review with repairs confirmed by users"
+    },
+    {
+     "role": "Immersive experience designer",
+     "does": "Creates training and scenes in 3D",
+     "proof": "A short scene with a learning result measured"
+    }
+   ],
+   "market": [
+    {
+     "name": "Five-user test",
+     "kind": "service",
+     "gets": "Tasks, recordings with consent, top problems and quick repairs"
+    },
+    {
+     "name": "Checkout or form improvement",
+     "kind": "project",
+     "gets": "Measured before, redesigned, tested, measured after"
+    },
+    {
+     "name": "Accessibility check",
+     "kind": "service",
+     "gets": "Keyboard, contrast, text, screen reader and priorities"
+    },
+    {
+     "name": "Virtual practice scene",
+     "kind": "project",
+     "gets": "One risky or rare task, practised safely, with a learning check"
+    }
+   ],
+   "work": [
+    {
+     "job": "Monthly user hour",
+     "result": "The team watches a real person using the product"
+    },
+    {
+     "job": "Design library upkeep",
+     "result": "Buttons, colours, texts and examples kept consistent"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I need to be able to draw?",
+     "a": "Boxes and arrows are enough. Clear thinking matters more than beautiful lines."
+    },
+    {
+     "q": "Do I need a headset?",
+     "a": "No. The tasks on immersive technology work with paper and a telephone."
+    },
+    {
+     "q": "Is good design a matter of taste?",
+     "a": "Partly. But whether people find the button can be measured."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Watch people use it",
+     "ideas": [
+      [
+       "Watch instead of asking",
+       "People say that it is easy, and need four minutes to find the button."
+      ],
+      [
+       "Give a task, not a path",
+       "\"You want to change your appointment to Friday.\" Not \"Click on Calendar\"."
+      ],
+      [
+       "Be silent",
+       "When someone gets stuck, count to ten. That is where you learn most."
+      ],
+      [
+       "Few people, often",
+       "Five people show many of the large problems. Repair them and test again. For numbers you need many more."
+      ],
+      [
+       "You are testing the page",
+       "Say it at the beginning: \"You cannot do anything wrong here.\""
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which instruction is best in a test?",
+       "options": [
+        "Click on Profile",
+        "Do you like this page?",
+        "You want to move your appointment to Friday"
+       ],
+       "answer": 2,
+       "why": "It gives a goal and not the way."
+      },
+      {
+       "q": "The person gets stuck. What do you do?",
+       "options": [
+        "Show them at once",
+        "End the test",
+        "Wait and observe"
+       ],
+       "answer": 2,
+       "why": "The search shows the problem."
+      },
+      {
+       "q": "What can five people not tell you?",
+       "options": [
+        "Where it hurts",
+        "The exact share of all users with a problem",
+        "What confuses them"
+       ],
+       "answer": 1,
+       "why": "For that the sample is too small."
+      }
+     ],
+     "outcome": "Run a small user test, and turn it into three changes.",
+     "example": "Five people are to change an appointment. Two manage it. Three look under \"Profile\", because the button there is called \"Manage booking\" in small grey letters. The team renames it \"Change appointment\" and moves it beside the date. In the next test, 5 of 5 manage it. On the real site, the share who finish rises from 52% to 71% in a month, and calls about it fall by a third.",
+     "task": "Write three tasks for a website or an app. Let two people try them, one after the other, and be silent. Note each hesitation with time and place. Choose the three largest problems and suggest a change for each."
+    },
+    {
+     "title": "Arrange a screen so that it speaks",
+     "ideas": [
+      [
+       "One main thing",
+       "What should people do here? Only one button may shout."
+      ],
+      [
+       "Near belongs together",
+       "Space groups better than lines."
+      ],
+      [
+       "Say what it does",
+       "\"Pay 24.50 now\" instead of \"Continue\". \"Delete photograph\" instead of \"OK\"."
+      ],
+      [
+       "Show what is happening",
+       "Loading, empty, error, done. The empty state is often the first thing that a new person sees."
+      ],
+      [
+       "Good error messages",
+       "What happened, why, and how to go on. \"Error 402\" is an insult."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which label is best on a button?",
+       "options": [
+        "OK",
+        "Continue",
+        "Pay 24.50 now"
+       ],
+       "answer": 2,
+       "why": "It says what will happen."
+      },
+      {
+       "q": "What does a good error message contain?",
+       "options": [
+        "What went wrong and how to continue",
+        "A number",
+        "An apology only"
+       ],
+       "answer": 0,
+       "why": "It helps people onwards."
+      },
+      {
+       "q": "How many buttons should shout?",
+       "options": [
+        "One",
+        "All",
+        "None, never"
+       ],
+       "answer": 0,
+       "why": "The main thing must be clear."
+      }
+     ],
+     "outcome": "Design a screen with a clear order, plain words and visible states.",
+     "example": "A form has 14 fields. The team asks of each: who uses this? Five are used by nobody. Two can be worked out from the postcode. Seven remain, half. The time to fill it in falls from 3 minutes 20 seconds to 1 minute 40. The message \"Invalid entry\" becomes \"Please enter the date like this: 24.12.2026\". The support team notices the difference before the statistics do.",
+     "task": "Choose a confusing screen. Write what the main task is. Draw it again on paper with one main button, groups and clear words. Draw the empty and the error state as well. Show both versions to someone for five seconds each: what do they remember?"
+    },
+    {
+     "title": "Design for every body and mind",
+     "ideas": [
+      [
+       "Disability is part of life",
+       "From birth, by accident, by age, or for an hour with a baby on your arm."
+      ],
+      [
+       "Contrast and size",
+       "Text needs a contrast of at least 4.5 to 1 by the usual standard, and must be able to grow."
+      ],
+      [
+       "Without a mouse",
+       "Everything must work with the keyboard, and you must see where you are."
+      ],
+      [
+       "Not by colour alone",
+       "\"The red fields are wrong\" does not reach everyone. Add a symbol and text."
+      ],
+      [
+       "Words for pictures and sound",
+       "Descriptions, captions, headings in the right order. Then test with people who use these aids."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "\"Red fields are wrong.\" What is missing?",
+       "options": [
+        "A symbol or text as well as colour",
+        "More red",
+        "Music"
+       ],
+       "answer": 0,
+       "why": "Not everyone sees the colour."
+      },
+      {
+       "q": "How do you test keyboard use most simply?",
+       "options": [
+        "By reading the code",
+        "Put the mouse away and try",
+        "By asking the boss"
+       ],
+       "answer": 1,
+       "why": "You notice at once where it stops."
+      },
+      {
+       "q": "Which barrier comes first?",
+       "options": [
+        "The most frequent",
+        "The prettiest",
+        "The one that stops people completing the main task"
+       ],
+       "answer": 2,
+       "why": "Not being able to pay excludes people."
+      }
+     ],
+     "outcome": "Find and repair common barriers in a digital product.",
+     "example": "A shop checks ten pages: 6 have text that is too pale, 4 cannot be used by keyboard and 8 have pictures without a description. The most serious one is not the most frequent: at the checkout, the button \"Pay\" cannot be reached with the keyboard. So some people can fill a basket but not pay. This is repaired on the first day. The pale text needs one change in one colour value, for all pages at once.",
+     "task": "Put your mouse away. Complete a task on a website with the keyboard only. Then turn on the screen reader of your telephone and find a product. Note three barriers, and what would remove each."
+    },
+    {
+     "title": "Use virtual and augmented reality where it helps",
+     "ideas": [
+      [
+       "Three kinds",
+       "Virtual reality replaces the surroundings, augmented reality adds to them, and a normal screen is often enough."
+      ],
+      [
+       "Good reasons",
+       "Dangerous, rare, expensive, far away, or too large and too small to see. \"It looks modern\" is not one of them."
+      ],
+      [
+       "The body has a vote",
+       "Moving the view without the person causes sickness. Keep it short, smooth, with a fixed point and a way out."
+      ],
+      [
+       "Real space is still there",
+       "Clear the floor, mark a boundary, have someone watch. Clean the headset. Check the maker's age advice."
+      ],
+      [
+       "Measure learning, not amazement",
+       "Can they do it better afterwards, in reality, a month later? And movement and gaze data are personal."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What is a good reason for virtual reality?",
+       "options": [
+        "It is modern",
+        "A free headset",
+        "Practising something dangerous safely"
+       ],
+       "answer": 2,
+       "why": "It gives what reality does not allow."
+      },
+      {
+       "q": "Users feel sick. What helps?",
+       "options": [
+        "Shorter, calmer scenes and control of movement",
+        "Longer sessions",
+        "More speed"
+       ],
+       "answer": 0,
+       "why": "The eye and the balance must agree."
+      },
+      {
+       "q": "How do you measure whether the training worked?",
+       "options": [
+        "Performance in the real task later",
+        "Applause",
+        "The number of pictures"
+       ],
+       "answer": 0,
+       "why": "Learning shows in what people can do."
+      }
+     ],
+     "outcome": "Judge whether an immersive solution makes sense, and plan a comfortable, safe trial.",
+     "example": "A firm trains the evacuation of a plant. The real exercise costs 2,000 for 20 people, 100 each, and stops work. A virtual scene costs 12,000 to make and 10 per person. For 200 people that is 14,000, or 70 each. For 50 people it would be 250 each, and the ordinary exercise would be better. The trial with 10 people: 9 find the exit, and 2 feel sick. They shorten it from 15 minutes to 6 and remove a fast lift ride. The real drill stays, once a year.",
+     "task": "Choose a task that is hard to practise in reality. Decide between screen, augmented and virtual, and give the reason. Draw six pictures of the scene. Write how someone can stop, how you prevent sickness and how you will measure learning."
+    }
+   ],
+   "sums": 11,
+   "title": "Digital product design and immersive technology in practice",
+   "summary": "Four working lessons for designers, developers, trainers and shop owners. You will learn from users, arrange screens clearly, design for everyone and use virtual and augmented reality where it helps.",
+   "seo_title": "UX and immersive design course: user tests, layout, access, AR and VR",
+   "seo_description": "Learn digital product design by doing. Watch users, make clear screens, design for all abilities and judge when AR or VR really helps, with practical tasks.",
+   "sector": "Digital Product Design and Immersive Technology",
+   "group": "Digital systems"
   },
   {
    "code": "edtech",
@@ -13665,6 +14945,326 @@
    "group": "Sciences, arts and service"
   },
   {
+   "code": "software-engineering-and-application-dev",
+   "careers": [
+    {
+     "role": "Junior developer",
+     "does": "Builds and repairs small parts with review",
+     "proof": "Three small changes with tests and review comments"
+    },
+    {
+     "role": "Software tester",
+     "does": "Finds risks before users do",
+     "proof": "A test plan with one important fault found"
+    },
+    {
+     "role": "Software engineer",
+     "does": "Designs, builds and runs reliable parts of a system",
+     "proof": "A feature from need to use, with measurements"
+    },
+    {
+     "role": "Product owner",
+     "does": "Chooses what is built, and why",
+     "proof": "A backlog with reasons and a result"
+    }
+   ],
+   "market": [
+    {
+     "name": "Requirements workshop",
+     "kind": "service",
+     "gets": "Users, problem, first version and what is left out"
+    },
+    {
+     "name": "Small web tool",
+     "kind": "project",
+     "gets": "One clear task solved, tested, documented and handed over"
+    },
+    {
+     "name": "Code health review",
+     "kind": "service",
+     "gets": "Risks, tests, dependencies and a ranked list of repairs"
+    },
+    {
+     "name": "Release check sheet",
+     "kind": "product",
+     "gets": "Steps, checks, way back and people to inform"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly fault review",
+     "result": "Causes, patterns and one prevention"
+    },
+    {
+     "job": "Monthly dependency update",
+     "result": "Outdated or unsafe parts renewed and tested"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which programming language should I learn?",
+     "a": "One that is used where you want to work. The ideas in this course are the same in all of them."
+    },
+    {
+     "q": "Does AI write all code now?",
+     "a": "AI tools can draft code quickly. Someone must still know what is needed, check the result, test it and be responsible for it."
+    },
+    {
+     "q": "Is there programming in the course?",
+     "a": "We read short examples in plain words. The tasks can be done on paper or in any language."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Build the right thing first",
+     "ideas": [
+      [
+       "Ask for the problem",
+       "\"We need an app\" is a solution. \"Parents don't know when the bus is late\" is a problem."
+      ],
+      [
+       "Who, what, why",
+       "\"As a parent, I want a message when the bus is more than ten minutes late, so that my child does not wait in the rain.\""
+      ],
+      [
+       "Say when it is done",
+       "Given the bus is 11 minutes late, when the driver confirms it, then all parents on that route get a message within one minute."
+      ],
+      [
+       "Smallest useful step",
+       "What could be used next week? Perhaps a list and one button is enough."
+      ],
+      [
+       "Write down what you leave out",
+       "It saves many arguments."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which sentence describes a problem?",
+       "options": [
+        "We need an app",
+        "Use the cloud",
+        "Parents do not know when the bus is late"
+       ],
+       "answer": 2,
+       "why": "It names whom it hurts and how."
+      },
+      {
+       "q": "What does \"done when\" give you?",
+       "options": [
+        "A clear test for finished",
+        "A deadline",
+        "A price"
+       ],
+       "answer": 0,
+       "why": "Everybody checks the same thing."
+      },
+      {
+       "q": "Why start small?",
+       "options": [
+        "To earn less",
+        "You learn early what is really needed",
+        "Large is forbidden"
+       ],
+       "answer": 1,
+       "why": "Real use corrects your guesses."
+      }
+     ],
+     "outcome": "Turn a wish into a small, testable first version.",
+     "example": "A school asks for an app with maps, chat and payment, estimated at 60 days. The team watches for one morning. Of 40 calls to the office, 31 ask, \"Where is the bus?\" That is about 78%. The first version is one page where the driver presses \"10 minutes late\", and parents get a message. It takes 5 days. In the second week there are 9 calls instead of 40. The chat is never built.",
+     "task": "Choose a small nuisance at work or home. Describe the problem without naming a solution. Write one user story with two \"done when\" sentences. Draw the smallest version that would help, and a list of what is left out."
+    },
+    {
+     "title": "Write code that others can read",
+     "ideas": [
+      [
+       "Code is read far more often than written",
+       "Write for the tired colleague at 2 am. It may be you."
+      ],
+      [
+       "Names tell the truth",
+       "\"days_until_expiry\" needs no comment. \"x2\" needs a detective."
+      ],
+      [
+       "One thing, one place",
+       "A rule copied into five places will one day be right in four."
+      ],
+      [
+       "Comments say why",
+       "The code shows what. \"The bank rejects names over 35 letters\" is worth writing."
+      ],
+      [
+       "Small commits with a sentence",
+       "\"Round tax at the end, not on each line (rule 4)\". The history becomes a diary."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which name is best?",
+       "options": [
+        "d",
+        "data2",
+        "days_until_expiry"
+       ],
+       "answer": 2,
+       "why": "It says what it holds."
+      },
+      {
+       "q": "What is a good comment?",
+       "options": [
+        "\"adds 1\"",
+        "\"The bank rejects more than 35 letters\"",
+        "\"do not touch\""
+       ],
+       "answer": 1,
+       "why": "It gives the reason."
+      },
+      {
+       "q": "A rule is copied in five places. What is the danger?",
+       "options": [
+        "They will drift apart",
+        "More paper",
+        "It becomes faster"
+       ],
+       "answer": 0,
+       "why": "One is changed and four are forgotten."
+      }
+     ],
+     "outcome": "Improve names, structure and version history so that a stranger can change the code.",
+     "example": "The price with 5% tax is calculated in 6 places. In one of them, the tax is rounded on each line. For three items at 0.33, the tax on each is 0.0165, rounded to 0.02, and in all 0.06. Calculated on the sum of 0.99 it is 0.0495, or 0.05. One cent of difference, 8,000 invoices, 80 in the books and two days of searching. After the repair there is one function, used in six places, with one test.",
+     "task": "Take a page of code or a complicated spreadsheet. Rename five things so that they say what they are. Find one rule that exists twice, and bring it together. Ask someone who does not know it to explain what it does."
+    },
+    {
+     "title": "Test where it hurts",
+     "ideas": [
+      [
+       "You cannot test everything",
+       "So ask: what would be worst, and what is most likely?"
+      ],
+      [
+       "Go to the edges",
+       "0, 1, the limit, the limit plus 1, empty, very long, wrong type, twice in a row, no network."
+      ],
+      [
+       "Many small, few large",
+       "Fast tests for rules, some for connections, a handful for the whole path of a user."
+      ],
+      [
+       "A fault becomes a test",
+       "First write a test that shows it, then repair. It will not come back unnoticed."
+      ],
+      [
+       "Report so that it can be repeated",
+       "Steps, expected, seen, version, device. \"It doesn't work\" helps nobody."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "The rule says \"from 18 years\". Which ages do you test first?",
+       "options": [
+        "30 and 40",
+        "5 and 90",
+        "17 and 18"
+       ],
+       "answer": 2,
+       "why": "Faults live at the border."
+      },
+      {
+       "q": "A fault was repaired. What should remain?",
+       "options": [
+        "A memory",
+        "An automatic test for it",
+        "An apology"
+       ],
+       "answer": 1,
+       "why": "It protects against its return."
+      },
+      {
+       "q": "Which report helps?",
+       "options": [
+        "Steps, expected, seen, version",
+        "Doesn't work!",
+        "Please hurry"
+       ],
+       "answer": 0,
+       "why": "It can be repeated."
+      }
+     ],
+     "outcome": "Choose test cases by risk, and write a useful fault report.",
+     "example": "Children under 12 pay half and those over 65 pay a quarter less. A tester tries 11, 12, 65 and 66. At 12 the system gives half price, although the rule says \"under 12\". Of 900 tickets a day, about 20 are for children who are 12. 5 are lost on each, 100 a day. A test with the age of 30 would have been green for years. The most valuable tests stand at the border.",
+     "task": "Take a form you use, such as booking a ticket. Write ten tests at the edges. Try them with harmless data. Write one report with steps, expected, seen and version, so clear that a stranger can repeat it."
+    },
+    {
+     "title": "Release small and safely",
+     "ideas": [
+      [
+       "Small steps, often",
+       "Ten changes in ten releases are easy to understand. A hundred in one are a riddle."
+      ],
+      [
+       "Copy of reality",
+       "Test in an environment that resembles real life, with invented or protected data and never with a careless copy of customers' data."
+      ],
+      [
+       "Not to everyone at once",
+       "First 5%, then look, then the rest."
+      ],
+      [
+       "The way back",
+       "How do you undo it within minutes? Try this before you need it. Data changes are the hardest."
+      ],
+      [
+       "Watch after you release",
+       "Errors, speed, use. And keep passwords and keys out of the code."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Why release to 5% first?",
+       "options": [
+        "A fault then harms few and is found early",
+        "To annoy people",
+        "To save electricity"
+       ],
+       "answer": 0,
+       "why": "You look before everyone is affected."
+      },
+      {
+       "q": "What must be ready before each release?",
+       "options": [
+        "A party",
+        "A new logo",
+        "A tested way back"
+       ],
+       "answer": 2,
+       "why": "It may be needed within minutes."
+      },
+      {
+       "q": "Where do passwords belong?",
+       "options": [
+        "In a protected place for secrets, outside the code",
+        "In the code",
+        "In a comment"
+       ],
+       "answer": 0,
+       "why": "Code is copied and shared."
+      }
+     ],
+     "outcome": "Plan a release with checks, a way back and measurement.",
+     "example": "An online shop has 20,000 orders a day, and normally 0.2% fail, 40. A new version goes to 5% of customers, 1,000 orders. After three hours, 1.6% of them are failing, eight times as many as usual. The team switches back in four minutes. Over a full day, that rate would have meant 16 failed orders in the small group. If everyone had received the new version, it would have meant 320. The fault was one missing field for customers with no second name.",
+     "task": "Plan the release of a small change, such as a new form at work. Write: checks before, first group, what you watch, at what number you go back, how, and who is informed. Read the plan aloud to someone who will be affected."
+    }
+   ],
+   "sums": 12,
+   "title": "Software engineering in practice",
+   "summary": "Four working lessons for new developers, testers and people who order software. You will define a small useful step, write code others can read, test what matters and release without fear.",
+   "seo_title": "Software engineering course: requirements, clean code, tests, release",
+   "seo_description": "Learn practical software engineering. Write clear requirements, keep code readable, test the risky parts and release in small safe steps, with worked examples.",
+   "sector": "Software Engineering and Application Development",
+   "group": "Digital systems"
+  },
+  {
    "code": "surveying-geospatial-technology-and-metr",
    "careers": [
     {
@@ -13983,6 +15583,330 @@
    "seo_description": "Learn surveying and mapping basics. Carry out a level check, understand satellite positions, build a clear map and state measuring doubt, with worked sums.",
    "sector": "Surveying, Geospatial Technology and Metrology",
    "group": "Building and running places"
+  },
+  {
+   "code": "telecommunications-and-connected-systems",
+   "careers": [
+    {
+     "role": "Network installer",
+     "does": "Lays, connects, tests and labels cables",
+     "proof": "A test report with every line passed"
+    },
+    {
+     "role": "Wireless technician",
+     "does": "Plans and measures coverage",
+     "proof": "A coverage plan with before and after readings"
+    },
+    {
+     "role": "Network operations technician",
+     "does": "Watches the network and removes faults",
+     "proof": "A fault timeline with cause and prevention"
+    },
+    {
+     "role": "Connected systems engineer",
+     "does": "Joins sensors, network and use",
+     "proof": "A small sensor system with a year of data"
+    }
+   ],
+   "market": [
+    {
+     "name": "Wi-Fi survey and plan",
+     "kind": "service",
+     "gets": "Measurement, positions, channels and a check afterwards"
+    },
+    {
+     "name": "Cabling for a small office",
+     "kind": "project",
+     "gets": "Plan, installation, test and labels with qualified partners"
+    },
+    {
+     "name": "Community network study",
+     "kind": "project",
+     "gets": "Need, places, partners, costs, permits and operation"
+    },
+    {
+     "name": "Sensor starter guide",
+     "kind": "product",
+     "gets": "Choice, power, range, safety and data for ten common uses"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly network health note",
+     "result": "Failures, load, updates and next step"
+    },
+    {
+     "job": "Quarterly device check",
+     "result": "Unknown, outdated and unused devices removed"
+    }
+   ],
+   "faq": [
+    {
+     "q": "May I put up a mast or transmitter?",
+     "a": "Usually only with permission. Frequencies, power, height and building are regulated. Working at height needs training."
+    },
+    {
+     "q": "Is 5G always faster than Wi-Fi?",
+     "a": "No. It depends on distance, walls, load and equipment. Both have their place."
+    },
+    {
+     "q": "Do I need mathematics?",
+     "a": "Only multiplying and dividing. The signal lesson explains decibels with simple steps."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Speed, delay and loss",
+     "ideas": [
+      [
+       "Three values",
+       "Throughput is how much gets through. Delay is how long it takes. Loss is what does not arrive."
+      ],
+      [
+       "Bits and bytes",
+       "Lines are sold in megabits. Files are measured in megabytes. There are 8 bits in a byte."
+      ],
+      [
+       "A wide road is not a fast one",
+       "Large files need throughput. Conversations need short, steady delay."
+      ],
+      [
+       "The narrowest place decides",
+       "The best line does not help if the old router in the cellar holds it back."
+      ],
+      [
+       "Shared means divided",
+       "In the evening everyone is online. Measure at different times."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which value matters most for a phone conversation?",
+       "options": [
+        "Short, steady delay",
+        "Large throughput",
+        "The colour of the cable"
+       ],
+       "answer": 0,
+       "why": "Speech needs little data, but on time."
+      },
+      {
+       "q": "80 megabits a second. How many megabytes a second?",
+       "options": [
+        "80",
+        "10",
+        "640"
+       ],
+       "answer": 1,
+       "why": "Divided by 8."
+      },
+      {
+       "q": "By cable it is fast, by Wi-Fi slow. Where do you look?",
+       "options": [
+        "At the provider",
+        "At the file",
+        "At the wireless network"
+       ],
+       "answer": 2,
+       "why": "The line has been shown to be good."
+      }
+     ],
+     "outcome": "Measure a connection, and explain which value matters for which use.",
+     "example": "An office pays for 100 megabits a second. A file of 1.5 GB should take 120 seconds. It takes 8 minutes, 480 seconds: only 25 megabits. By cable, straight at the router, it takes 130 seconds. So the line is good, and the Wi-Fi is the narrow place. Without this test they would have ordered a more expensive contract, and it would have been just as slow.",
+     "task": "Measure your connection at three times and in three places: by cable at the router, nearby and far away. Write down download, upload and delay. Where is the narrowest place? What would be the cheapest improvement?"
+    },
+    {
+     "title": "Plan wireless that reaches everyone",
+     "ideas": [
+      [
+       "Decibels are steps",
+       "3 dB more is twice the power, 10 dB ten times. Minus 50 is strong, and minus 80 is weak."
+      ],
+      [
+       "Walls eat signal",
+       "Wood little, concrete much, metal and water most of all. A full aquarium is a wall."
+      ],
+      [
+       "More power is not the answer",
+       "The access point may shout, but the phone can only whisper back."
+      ],
+      [
+       "Channels like lanes",
+       "Neighbours on the same channel wait for each other. On 2.4 GHz there are only few that do not overlap. 5 GHz has more, but less range."
+      ],
+      [
+       "Count people, not only square metres",
+       "A hall with 200 telephones needs more points than an empty warehouse."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "3 dB more means what?",
+       "options": [
+        "Three times the power",
+        "3% more",
+        "About twice the power"
+       ],
+       "answer": 2,
+       "why": "It is a logarithmic scale."
+      },
+      {
+       "q": "Which wall weakens the signal most?",
+       "options": [
+        "Wood",
+        "Reinforced concrete",
+        "Plasterboard"
+       ],
+       "answer": 1,
+       "why": "Mass and metal stop waves."
+      },
+      {
+       "q": "A stronger transmitter does not help. Why?",
+       "options": [
+        "It is too new",
+        "The air is full",
+        "The phone's weak answer still does not arrive"
+       ],
+       "answer": 2,
+       "why": "The connection needs both directions."
+      }
+     ],
+     "outcome": "Read signal values, place access points and avoid interference.",
+     "example": "At the access point the signal is minus 40. The distance takes 25 dB, two brick walls 5 each and a concrete wall 12. At the desk there is minus 87, too weak to work with. The office wants stronger equipment with 6 dB more. That would give minus 81, still weak. Moving the point into the corridor avoids the concrete wall and one brick wall: minus 70. That is enough. It cost a cable of 15 m.",
+     "task": "Measure the signal in ten places with a free app. Draw a map with three colours. Move the router or access point once, and measure again. What helped more: distance or fewer walls?"
+    },
+    {
+     "title": "Lay cables you can trust",
+     "ideas": [
+      [
+       "Copper has a limit",
+       "In usual building networks 100 m in all, including patch cables."
+      ],
+      [
+       "Do not squeeze, bend or pull hard",
+       "The damage is inside, and shows only under load."
+      ],
+      [
+       "Keep away from power",
+       "Separate paths, crossings at right angles. Follow the electrical rules."
+      ],
+      [
+       "Fibre is light",
+       "Long distances and no electrical interference. But dirt on the end is the commonest fault: inspect, clean, inspect."
+      ],
+      [
+       "Never look into a fibre",
+       "The light may be invisible and harm your eyes. And collect glass splinters."
+      ],
+      [
+       "Test and label",
+       "Both ends, same number, on the plan too. \"The blue one\" is not a name."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A copper line is 115 m long. What do you do?",
+       "options": [
+        "Pull harder",
+        "Shorten it with a cabinet in between, or use fibre",
+        "Ignore it"
+       ],
+       "answer": 1,
+       "why": "The limit is 100 m."
+      },
+      {
+       "q": "What is the commonest fault with fibre?",
+       "options": [
+        "Wrong colour",
+        "Dirt on the connector",
+        "Too much light"
+       ],
+       "answer": 1,
+       "why": "A grain of dust is as large as the core."
+      },
+      {
+       "q": "May you check with your eye whether there is light in a fibre?",
+       "options": [
+        "Yes, briefly",
+        "No, never",
+        "Only at night"
+       ],
+       "answer": 1,
+       "why": "It can harm the eye unseen."
+      }
+     ],
+     "outcome": "Plan, install, test and label copper and fibre lines cleanly.",
+     "example": "An installer plans 24 sockets with an average of 35 m each: 840 m. With 10% for reserve and routes, it is 924 m, so four boxes of 305 m, or 1,220. One line measures 92 m on the plan, plus 5 m patch cable at each end: 102 m. Too long. It gets fibre, or a small cabinet halfway. The tester shows 2 of 24 as failed, both bent sharply at the same corner. A larger curve solves it.",
+     "task": "Draw a cable plan for six rooms: paths, lengths, distance from power lines, numbers. Calculate the material with 10% reserve. Check which line comes closest to the limit of 100 m."
+    },
+    {
+     "title": "Connect sensors that last",
+     "ideas": [
+      [
+       "What decision depends on it?",
+       "If nobody acts on the value, save yourself the sensor."
+      ],
+      [
+       "Range, amount, power: choose two",
+       "Long range radio carries little data for years on a battery. Video needs a lot of everything."
+      ],
+      [
+       "Report less often",
+       "Sending uses most power. Every 15 minutes instead of every minute can mean years."
+      ],
+      [
+       "Protect it",
+       "Own password, updates, a separate network, no open access from outside. Many devices come with a known password."
+      ],
+      [
+       "Look at silence",
+       "No message is not good news. Plan a sign of life."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What usually uses most battery in a radio sensor?",
+       "options": [
+        "Sending",
+        "Sleeping",
+        "The housing"
+       ],
+       "answer": 0,
+       "why": "Fewer messages mean a longer life."
+      },
+      {
+       "q": "The sensor has sent nothing since yesterday. What does it mean?",
+       "options": [
+        "All is well",
+        "It is on holiday",
+        "Unknown, so check it"
+       ],
+       "answer": 2,
+       "why": "Silence can mean failure."
+      },
+      {
+       "q": "A new camera has the password \"admin\". What do you do?",
+       "options": [
+        "Change it at once and update the device",
+        "Leave it",
+        "Write it on the wall"
+       ],
+       "answer": 0,
+       "why": "Known passwords are tried automatically."
+      }
+     ],
+     "outcome": "Choose radio, power and data for a sensor, and protect it.",
+     "example": "A water sensor has a battery of 2,400 mAh. Asleep it uses 0.24 mAh a day. Each message costs 0.02 mAh. Every minute, that is 1,440 messages, 28.8 mAh a day: empty after about 83 days. Every 15 minutes it is 96 messages and 1.92 mAh, 2.16 in all: about 1,111 days, three years in theory. Cold and ageing take some of that away. For a water tank, every 15 minutes is quite enough.",
+     "task": "Plan a sensor for a real need, such as a freezer or water tank. Write: which decision, how often, which radio, power, alarm, sign of life, protection. What happens if it fails without anyone noticing?"
+    }
+   ],
+   "sums": 13,
+   "title": "Telecoms and connected devices in practice",
+   "summary": "Four working lessons for installers, IT staff and community networks. You will understand speed and delay, plan wireless coverage, lay clean cables and connect sensors safely.",
+   "seo_title": "Telecoms and IoT course: networks, Wi-Fi planning, cabling, sensors",
+   "seo_description": "Learn telecoms basics that work on site. Understand speed and delay, plan Wi-Fi, install clean cabling and connect sensors safely, with clear calculations.",
+   "sector": "Telecommunications and Connected Systems",
+   "group": "Digital systems"
   },
   {
    "code": "waste-management-and-circular-economy",
