@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 const [repo, unitsOut, listOut] = process.argv.slice(2);
 const site = path.join(repo, 'site');
-const files = fs.readdirSync(site).filter((f) => /^(course-(gl|eu)-|learn-(flagship|brazil|ca|loc|ent)-).*\.html$/.test(f)).sort();
+const files = fs.readdirSync(site).filter((f) => /^(course-(gl|eu)-|learn-(flagship|brazil|ca|loc|ent|sector)-).*\.html$/.test(f)).sort();
 const units = {};
 for (const f of files) {
   const t = fs.readFileSync(path.join(site, f), 'utf8');

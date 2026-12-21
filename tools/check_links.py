@@ -6,7 +6,7 @@ For every page in site/ (and site subfolders):
   - no link to a Russia page (names with "russia" or "-ru-"), and no link to another brand's domain.
 Prints a short list and exits 1 if anything is wrong. No network.
 Allowed external hosts: ALLOWED_HOSTS below (this site, standards, payment/legal pointers). Add to it only on purpose."""
-import re, sys, pathlib, collections
+import json, re, sys, pathlib, collections
 from urllib.parse import urlsplit, unquote
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = ROOT / 'site'
@@ -25,6 +25,9 @@ def ids_of(p):
         s = p.read_text(encoding='utf-8', errors='replace')
         s = re.sub(r'<!--.*?-->', '', s, flags=re.S)
         _ids[p] = {a or b for a, b in ID.findall(s)}
+        if p.name == 'pathways-atlas.html':  # its pathway cards (#P01 ...) are drawn in the browser from this file
+            data = json.loads((SITE / 'assets/pathways/pathways-v2.json').read_text(encoding='utf-8'))
+            _ids[p] |= {w['code'] for w in data['pathways']}
     return _ids[p]
 errors = collections.defaultdict(list)
 pages = sorted(SITE.rglob('*.html'))
