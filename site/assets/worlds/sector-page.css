@@ -1,0 +1,32 @@
+/* One page per sector (sector-world-*.html) */
+.sw{max-width:920px;margin:0 auto;padding:20px 18px 56px;color:#0a2540;line-height:1.6;font-size:17px}
+.sw h1{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:4px 0 12px}
+.sw h2{font-size:25px;margin:40px 0 10px;padding-top:14px;border-top:1px solid #d7dee6}
+.sw h3{font-size:20px;margin:22px 0 6px}
+.sw h4{font-size:16px;margin:16px 0 6px}
+.sw a{color:#0b4f8a}
+.sw a:focus-visible,.sw summary:focus-visible{outline:3px solid #ffb81c;outline-offset:2px}
+.sw-crumb{font-size:14px;color:#3d5166}
+.sw-kicker{margin:18px 0 0;font-size:14px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#3d5166}
+.sw-lead{font-size:19px}
+.sw-toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.sw-toc a{padding:8px 14px;border:1px solid #b9c4d1;border-radius:999px;text-decoration:none;font-size:15px;background:#fff}
+.sw-chain,.sw-ladder{padding:0;list-style:none;display:grid;gap:8px}
+.sw-chain{counter-reset:step}
+.sw-chain li{counter-increment:step;padding:10px 14px 10px 52px;position:relative;background:#eef3f8;border-radius:10px}
+.sw-chain li::before{content:counter(step);position:absolute;left:14px;top:9px;width:26px;height:26px;border-radius:50%;background:#0a2540;color:#fff;font-weight:700;font-size:14px;display:grid;place-items:center}
+.sw-ladder li{padding:10px 14px;border-left:5px solid #2b5d8a;background:#f6f8fb;border-radius:0 10px 10px 0}
+.sw-ladder span{display:inline-block;min-width:74px;font-weight:700;color:#2b5d8a}
+.sw-path{margin:16px 0;padding:6px 18px 12px;border:1px solid #d7dee6;border-radius:12px;background:#fff}
+.sw-path summary,.sw-q summary{cursor:pointer;font-weight:700;padding:10px 0;min-height:44px}
+.sw-courses{padding-left:20px}
+.sw-courses li{margin:0 0 10px}
+.sw-courses span{color:#3d5166;font-size:14px;white-space:nowrap}
+.sw-full,.sw-rel{columns:2;column-gap:28px;padding-left:20px}
+.sw-full li,.sw-rel li{break-inside:avoid;margin:0 0 6px}
+.sw-task{padding:16px 18px;background:#fff7e0;border-left:5px solid #ffb81c;border-radius:0 10px 10px 0;font-size:18px}
+.sw-q{border-bottom:1px solid #d7dee6}
+.sw-cta{margin-top:36px;display:flex;flex-wrap:wrap;gap:10px}
+.sw-btn{display:inline-block;padding:12px 22px;border-radius:10px;background:#0a2540;color:#fff!important;text-decoration:none;font-weight:700;border:2px solid #0a2540}
+.sw-btn.ghost{background:#fff;color:#0a2540!important}
+@media (max-width:640px){.sw-full,.sw-rel{columns:1}.sw{font-size:16px}}
