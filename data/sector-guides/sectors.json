@@ -1,6 +1,322 @@
 {
  "sectors": [
   {
+   "code": "agricultural-supply-chains-and-food-secu",
+   "careers": [
+    {
+     "role": "Collection centre worker",
+     "does": "Receives, weighs, grades and records produce",
+     "proof": "A week of receipts with fair grading"
+    },
+    {
+     "role": "Warehouse and stock controller",
+     "does": "Keeps food dry, safe and moving in the right order",
+     "proof": "A stock count with differences explained"
+    },
+    {
+     "role": "Produce buyer",
+     "does": "Builds fair, steady supply from many growers",
+     "proof": "A supply plan with a second source for each item"
+    },
+    {
+     "role": "Food security officer",
+     "does": "Watches prices, stocks and needs, and plans help",
+     "proof": "A monthly note that led to early action"
+    }
+   ],
+   "market": [
+    {
+     "name": "Loss survey for one crop",
+     "kind": "service",
+     "gets": "Where, how much and why food is lost, with three tested fixes"
+    },
+    {
+     "name": "Shared storage plan",
+     "kind": "project",
+     "gets": "Size, site, rules, fees and management for a farmer group"
+    },
+    {
+     "name": "Fair grading cards",
+     "kind": "product",
+     "gets": "Pictures and limits for each grade, agreed with growers"
+    },
+    {
+     "name": "Emergency food stock plan",
+     "kind": "service",
+     "gets": "Need, rotation, sites and rules for release"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly stock and expiry check",
+     "result": "What to move first, and what must not be used"
+    },
+    {
+     "job": "Monthly price and supply note",
+     "result": "Changes, causes and a recommended step"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is food security only about growing more?",
+     "a": "No. Food must also be affordable, reach people, be safe and nourishing, and stay so through the year."
+    },
+    {
+     "q": "I am a small trader. Does this concern me?",
+     "a": "Yes. Most losses and many price jumps happen between farm and shop, which is where you work."
+    },
+    {
+     "q": "Are the prices in the examples real?",
+     "a": "No. They are invented so that you can follow the arithmetic. Use your own market's prices."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Follow the food",
+     "ideas": [
+      [
+       "Draw hands, not only places",
+       "Who owns it at each step, who carries it, who decides the price?"
+      ],
+      [
+       "Three flows",
+       "Food goes forward, money comes back and information should go both ways. Often the farmer is the last to hear the price."
+      ],
+      [
+       "The price gap is not all profit",
+       "Between farm and shop lie transport, sorting, losses, rent, risk and wages. Count before you accuse, and then ask who has the power."
+      ],
+      [
+       "Look for the narrow point",
+       "One bridge, one buyer, one cold room, one mill. If it fails, everything stops."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "The farm price is 0.40 and the shop price 1.20. Who earns 0.80?",
+       "options": [
+        "The trader, all of it",
+        "It covers transport, losses, wages, rent and margin",
+        "Nobody"
+       ],
+       "answer": 1,
+       "why": "Several costs share the gap."
+      },
+      {
+       "q": "Which place is a narrow point?",
+       "options": [
+        "The only cold room in the district",
+        "One of ten roads",
+        "A popular shop"
+       ],
+       "answer": 0,
+       "why": "If it fails, there is no second way."
+      },
+      {
+       "q": "Which information reaches farmers last too often?",
+       "options": [
+        "The price in the market",
+        "The weather",
+        "Their own harvest"
+       ],
+       "answer": 0,
+       "why": "Knowing the price gives strength."
+      }
+     ],
+     "outcome": "Map a food chain with its people, prices, times and weak points.",
+     "example": "Tomatoes leave the farm at 0.40 a kilo and are sold at 1.20 in the city. It looks as if 0.80 is somebody's profit. A trader opens the books for 1,000 kg. He pays 400, transport costs 150, market fees and labour 170. 200 kg are lost on the way. He sells 800 kg to the shop at 1.00, or 800. His profit is 80, not 600. The largest item that nobody wrote on the bill is the 200 crushed kilos.",
+     "task": "Choose one food on your table. Ask in the shop where it came from and follow it back as far as you can. Write each step with time, price if known, and what can go wrong. Circle the narrowest point."
+    },
+    {
+     "title": "Lose less on the way",
+     "ideas": [
+      [
+       "Lost in small steps",
+       "5% at harvest, 8% in transport, 6% in storage. None looks terrible, but together they do."
+      ],
+      [
+       "Percentages follow each other",
+       "Each step loses a part of what is left, so multiply and do not just add."
+      ],
+      [
+       "The box matters",
+       "Hard, stackable crates protect soft crops better than sacks, if they come back."
+      ],
+      [
+       "Shade, cool, soon",
+       "For fruit and vegetables, the first hours decide the last days."
+      ],
+      [
+       "Dry before you store",
+       "Grain that is stored damp goes mouldy and may form poisons called mycotoxins. Test the moisture, and do not trust a feeling."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "10% is lost, and then 10% of the rest. How much is lost in all?",
+       "options": [
+        "20%",
+        "100%",
+        "19%"
+       ],
+       "answer": 2,
+       "why": "0.9 times 0.9 leaves 81%."
+      },
+      {
+       "q": "Why is damp grain dangerous?",
+       "options": [
+        "It is heavy",
+        "Mould can form poisons",
+        "It germinates too slowly"
+       ],
+       "answer": 1,
+       "why": "Some mould poisons survive cooking."
+      },
+      {
+       "q": "Which fix should you choose?",
+       "options": [
+        "The newest",
+        "The largest",
+        "The one whose benefit is greater than its cost"
+       ],
+       "answer": 2,
+       "why": "Measure both before you buy."
+      }
+     ],
+     "outcome": "Measure losses by step and choose the fix that pays.",
+     "example": "From 1,000 kg of tomatoes, 5% is lost at picking, 20% in transport and 10% at market. The rest is 950, then 760 and then 684 kg. In all 31.6% is lost, not 35%. Crates instead of sacks reduce transport loss to 8%. Now 950 becomes 874 and then 786.6 kg. That is about 103 kg more to sell. At 1.00 a kilo it brings 103 for each trip. Renting the crates costs 40.",
+     "task": "Follow one box of produce. Weigh what is good at the start, after transport and after two days. Calculate the loss at each step. Suggest one change, and estimate its cost and benefit for ten boxes."
+    },
+    {
+     "title": "Store and plan so that it lasts",
+     "ideas": [
+      [
+       "Oldest out first",
+       "Sort by expiry date and arrange the shelves so that the right choice is also the easy one."
+      ],
+      [
+       "Off the floor, away from the wall",
+       "Air must move, and you must be able to see pests. Keep food away from chemicals."
+      ],
+      [
+       "How many days will it last?",
+       "Stock divided by daily use. This number says more than the tonnes."
+      ],
+      [
+       "Order in time",
+       "Reorder point = daily use times delivery days, plus a safety stock for delays."
+      ],
+      [
+       "Do not put everything in one place",
+       "Two suppliers, two routes, two stores for what people cannot do without."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "You have 300 kg and use 25 kg a day. How long does it last?",
+       "options": [
+        "25 days",
+        "12 days",
+        "7,500 days"
+       ],
+       "answer": 1,
+       "why": "300 divided by 25."
+      },
+      {
+       "q": "What is safety stock for?",
+       "options": [
+        "To cover delays and surprises",
+        "To fill the room",
+        "To sell at a high price"
+       ],
+       "answer": 0,
+       "why": "It buys you time."
+      },
+      {
+       "q": "Which sack should be used first?",
+       "options": [
+        "The one that expires first",
+        "The nearest",
+        "The newest"
+       ],
+       "answer": 0,
+       "why": "Otherwise the old one spoils at the back."
+      }
+     ],
+     "outcome": "Plan a stock with a safety margin, rotation and clear reorder points.",
+     "example": "A school kitchen uses 40 kg of rice a day. Delivery takes 10 days and is sometimes 5 days late. The safety stock is 5 times 40, or 200 kg, and the reorder point is 400 plus 200, which is 600 kg. Today there are 720 kg, enough for 18 days. The cook has 3 days until the order must go out. Before, she ordered \"when the shelf looked empty\", and in March the pupils ate bread for four days.",
+     "task": "Choose three foods from your home, shop or canteen. Work out the daily use, days of stock, delivery time and reorder point for each. Mark the shelf with a line at the reorder point."
+    },
+    {
+     "title": "Protect people from hunger",
+     "ideas": [
+      [
+       "Four legs of the table",
+       "Food is available, people can reach and pay for it, bodies can use it, and all this stays steady over time. If one leg breaks, the table falls."
+      ],
+      [
+       "Hunger hides in full markets",
+       "The shelves may be full while wages no longer reach. Watch prices together with incomes."
+      ],
+      [
+       "Early signs",
+       "Cheaper food, fewer meals, mothers eating last, selling tools or animals, children missing school. Act at the first signs, not the last."
+      ],
+      [
+       "Do no harm",
+       "Free food at the wrong moment can ruin local farmers. If markets work, cash or vouchers may help more. Ask first."
+      ],
+      [
+       "Dignity",
+       "Choice, short queues, no photographs without consent, and a way to complain. People in need are not a backdrop."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "The market is full, but many go hungry. Why?",
+       "options": [
+        "People are not hungry",
+        "They cannot afford the food",
+        "The market is too small"
+       ],
+       "answer": 1,
+       "why": "Access is one of the four parts."
+      },
+      {
+       "q": "Which is an early sign of trouble?",
+       "options": [
+        "New restaurants",
+        "Larger portions",
+        "Families skip meals and sell their tools"
+       ],
+       "answer": 2,
+       "why": "They are using up their reserves."
+      },
+      {
+       "q": "When might cash help more than free food?",
+       "options": [
+        "Never",
+        "When markets work and food is available",
+        "During a festival"
+       ],
+       "answer": 1,
+       "why": "People choose, and traders stay in business."
+      }
+     ],
+     "outcome": "Explain what food security means and spot early signs that people are cutting back.",
+     "example": "A family earns 300 a month and spends 150 on food, or half. Then food prices rise by 40%. The same basket costs 210, which is 70% of income. 90 is left for rent, school and medicine, not 150. The first thing to disappear is not rice but vegetables, milk and the school bus. The officer who knows this looks at attendance and what is on the plates, before anyone is visibly thin.",
+     "task": "Write down the price of ten basic foods in your area, and repeat it for four weeks. Calculate the change of the whole basket. Find one local group that helps people with food, and ask what they are seeing and what they need."
+    }
+   ],
+   "sums": 16,
+   "title": "Food supply chains and food security in practice",
+   "summary": "Four working lessons for people who move, store, buy and share food. You will follow a crop from farm to plate, cut losses, store and plan stocks and help to protect those most at risk of hunger.",
+   "seo_title": "Food supply chain course: cut losses, store safely, plan for shortage",
+   "seo_description": "Learn how food moves from farm to plate. Map a supply chain, cut losses, plan stocks and understand food security, with clear sums and practical tasks.",
+   "sector": "Agricultural Supply Chains and Food Security",
+   "group": "Food, land and materials"
+  },
+  {
    "code": "agritech",
    "careers": [
     {
@@ -5405,6 +5721,646 @@
    "group": "Large technology sectors"
   },
   {
+   "code": "fisheries-and-aquaculture",
+   "careers": [
+    {
+     "role": "Fish farm worker",
+     "does": "Feeds, observes, nets and keeps records",
+     "proof": "A month of pond records with one problem caught early"
+    },
+    {
+     "role": "Hatchery technician",
+     "does": "Raises healthy young fish in clean, steady conditions",
+     "proof": "A batch record from egg to sale"
+    },
+    {
+     "role": "Fisheries observer or officer",
+     "does": "Records catches and helps to protect stocks",
+     "proof": "A landing record with sizes and species"
+    },
+    {
+     "role": "Seafood quality technician",
+     "does": "Protects freshness and safety from boat to buyer",
+     "proof": "A temperature record with actions"
+    }
+   ],
+   "market": [
+    {
+     "name": "Pond health check",
+     "kind": "service",
+     "gets": "Water readings, fish behaviour, stocking and a short plan"
+    },
+    {
+     "name": "Feeding plan",
+     "kind": "service",
+     "gets": "Ration by sampled weight, a feed log and monthly correction"
+    },
+    {
+     "name": "Catch handling kit",
+     "kind": "product",
+     "gets": "Ice guide, temperature sheets, cleaning plan and training cards"
+    },
+    {
+     "name": "Small fish farm study",
+     "kind": "project",
+     "gets": "Site, water, permits, budget and risks before any digging"
+    }
+   ],
+   "work": [
+    {
+     "job": "Daily pond log",
+     "result": "Oxygen, temperature, feed given, losses and action"
+    },
+    {
+     "job": "Monthly sample weigh-in",
+     "result": "Average weight, growth and the new ration"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is fish farming easy money?",
+     "a": "No. Fish can die in one night when oxygen fails. Learn with a small pond, keep records and have a buyer before you harvest."
+    },
+    {
+     "q": "Do I need a permit?",
+     "a": "Usually, for water use, discharge, species and food safety. Ask your fisheries and environment offices first."
+    },
+    {
+     "q": "Are farmed fish bad for nature?",
+     "a": "It depends on species, feed, waste, escapes and place. Good practice reduces all of these, and the course shows what to look at."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Read the water before the fish",
+     "ideas": [
+      [
+       "Oxygen comes first",
+       "Fish breathe what is dissolved in water. Warm water holds less, while fish and waste use more."
+      ],
+      [
+       "Dawn is the dangerous hour",
+       "Plants and algae make oxygen by day and use it at night. The lowest point comes just before sunrise."
+      ],
+      [
+       "Fish tell you",
+       "Gasping at the surface, crowding at the inlet, refusing feed. If you see this, stop feeding, add air or fresh water at once and look for the cause."
+      ],
+      [
+       "Ammonia from waste",
+       "It comes from droppings and uneaten feed, and is more poisonous in warm, alkaline water. Less feed and more water exchange help."
+      ],
+      [
+       "Same place, same time",
+       "One reading is a photograph. A log is a film."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "When is oxygen in a green pond usually lowest?",
+       "options": [
+        "At noon",
+        "Just before sunrise",
+        "At sunset"
+       ],
+       "answer": 1,
+       "why": "Plants use oxygen all night."
+      },
+      {
+       "q": "Fish gasp at the surface. What do you do?",
+       "options": [
+        "Feed them more",
+        "Stop feeding and add air or fresh water at once",
+        "Wait until tomorrow"
+       ],
+       "answer": 1,
+       "why": "They lack oxygen."
+      },
+      {
+       "q": "What feeds ammonia in the water?",
+       "options": [
+        "Droppings and uneaten feed",
+        "Sunlight",
+        "Stones"
+       ],
+       "answer": 0,
+       "why": "Waste breaks down into it."
+      }
+     ],
+     "outcome": "Check the main water values, and recognise a shortage of oxygen in time.",
+     "example": "A farmer reads the oxygen at 6 am and 3 pm. On Monday it is 5.0 and 9.0 mg per litre, on Wednesday 4.0 and 10.5 and on Friday 2.8 and 12.0. The afternoon looks better every day, but the gap has grown from 4.0 to 9.2. The water is turning thick green: too many algae. On Friday night he runs the aerator from midnight, halves the feed and changes part of the water. He did not wait for dead fish to tell him.",
+     "task": "Draw one page for a daily pond log: time, temperature, oxygen, colour of the water, behaviour, feed, losses, action. If you have no pond, visit one or an aquarium at two different hours and fill it in. Write your own alarm level, after checking the needs of the species."
+    },
+    {
+     "title": "Feed for growth, not for the bottom",
+     "ideas": [
+      [
+       "Feed is usually the largest cost",
+       "Every handful that sinks uneaten is paid for twice, once as feed and once as dirty water."
+      ],
+      [
+       "Ration by body weight",
+       "Weigh a sample, estimate the total and feed a percentage of it. Small fish need a larger percentage than big ones."
+      ],
+      [
+       "Watch them eat",
+       "Feed slowly in the same place. When they slow down, stop. Less in cold water, in very hot water and when oxygen is low."
+      ],
+      [
+       "Conversion tells the truth",
+       "Feed given divided by weight gained. Lower is better. Compare with your own last crop first."
+      ],
+      [
+       "Protect the feed",
+       "Dry, cool, off the floor, oldest first. Mouldy feed can poison fish."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "360 kg of feed gave 180 kg of growth. What is the conversion?",
+       "options": [
+        "2.0",
+        "0.5",
+        "180"
+       ],
+       "answer": 0,
+       "why": "Feed divided by gain."
+      },
+      {
+       "q": "Pellets are left after half an hour. What does it mean?",
+       "options": [
+        "You are feeding too much",
+        "They are saving it",
+        "The feed is too good"
+       ],
+       "answer": 0,
+       "why": "Watch the appetite."
+      },
+      {
+       "q": "Why weigh a sample each month?",
+       "options": [
+        "For fun",
+        "So that the ration follows growth",
+        "To tire the fish"
+       ],
+       "answer": 1,
+       "why": "The total weight changes."
+      }
+     ],
+     "outcome": "Calculate a daily ration and the feed conversion, and correct both by sampling.",
+     "example": "A pond holds 2,000 fish. A sample of 50 weighs 10 kg, so the average is 200 g and the total about 400 kg. At 3% a day, the ration is 12 kg. After 30 days a new sample averages 290 g. The gain is 90 g each, 180 kg in all if few died. 360 kg were fed, so the conversion is 2.0. The last pond had 1.7. The farmer watches a feeding and sees pellets still floating after half an hour. He was feeding by habit, not by appetite.",
+     "task": "Use the sums above with new numbers: 3,000 fish, a sample of 40 weighing 6 kg, and a ration of 4%. Calculate the average weight, total weight and daily feed. Then write three reasons why your estimate could be wrong."
+    },
+    {
+     "title": "Fish so that there are fish tomorrow",
+     "ideas": [
+      [
+       "Take the interest, leave the capital",
+       "A stock grows by a certain amount each year. Take more than that and next year begins poorer."
+      ],
+      [
+       "Let them breed once",
+       "A minimum size gives each fish the chance to spawn before it is caught."
+      ],
+      [
+       "Protect places and seasons",
+       "Nurseries in mangroves and seagrass, and spawning weeks. A closed corner can refill the open sea beside it."
+      ],
+      [
+       "Choose gear with care",
+       "A larger mesh lets the young escape. Lost nets go on killing for years, so mark them and bring them home."
+      ],
+      [
+       "Records protect fishers",
+       "With no numbers, you cannot show that the stock is falling, or that your rules are working."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Total catch is steady but hours at sea have doubled. What is happening?",
+       "options": [
+        "The stock may be falling",
+        "All is well",
+        "The boats are lazy"
+       ],
+       "answer": 0,
+       "why": "Catch per hour has halved."
+      },
+      {
+       "q": "Why a minimum size?",
+       "options": [
+        "Larger fish look better",
+        "To help ice sellers",
+        "So fish can breed before being caught"
+       ],
+       "answer": 2,
+       "why": "Young fish are the future catch."
+      },
+      {
+       "q": "What does a lost net do?",
+       "options": [
+        "Dissolves in a week",
+        "Feeds fish",
+        "Goes on catching animals"
+       ],
+       "answer": 2,
+       "why": "Synthetic nets last for years."
+      }
+     ],
+     "outcome": "Explain why size, season and place rules work, and keep useful catch records.",
+     "example": "A cooperative notes its catch for each hour at sea: 12 kg five years ago and 7.5 kg today. The total catch has hardly changed, because the boats now stay out longer. The fall per hour is 37.5%. The members agree on a larger mesh and two closed months in the bay. In the first year they earn less. In the third year it is 9 kg per hour, a rise of 20%, with shorter days and less fuel. They know that weather may have helped, and they go on counting.",
+     "task": "Ask a fisher or fish seller what sizes and species they saw ten years ago, and what they see now. Look up the minimum size and closed season for one local species. Write one paragraph that explains the reason for the rule to a customer."
+    },
+    {
+     "title": "Keep the catch cold, clean and honest",
+     "ideas": [
+      [
+       "The clock starts at capture",
+       "Shade, quick bleeding and gutting where suitable, clean water and ice at once."
+      ],
+      [
+       "Ice, not only cold air",
+       "Melting ice holds fish near 0 degrees and keeps it moist. Layers of ice and fish, drain the water, cover the box."
+      ],
+      [
+       "Signs of freshness",
+       "Clear bulging eyes, red gills, firm flesh, a smell of the sea. Doubt means no."
+      ],
+      [
+       "Some danger cannot be smelled",
+       "In fish such as tuna and mackerel, histamine forms when they are warm for too long, and neither cooking nor freezing removes it. Only cold from the start prevents it."
+      ],
+      [
+       "Sell the true name",
+       "Species, place, date, and whether it was frozen. Cheating with names cheats people with allergies too."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which fish looks fresh?",
+       "options": [
+        "Sunken eyes and brown gills",
+        "Soft flesh",
+        "Clear eyes and red gills"
+       ],
+       "answer": 2,
+       "why": "These are the common signs."
+      },
+      {
+       "q": "A tuna was warm for hours, then well cooked. Is it safe?",
+       "options": [
+        "No, histamine survives cooking",
+        "Yes, heat repairs it",
+        "Only with lemon"
+       ],
+       "answer": 0,
+       "why": "Cold must be kept from the start."
+      },
+      {
+       "q": "Why drain the ice water?",
+       "options": [
+        "To save weight only",
+        "It looks nicer",
+        "Fish standing in dirty melt water spoils faster"
+       ],
+       "answer": 2,
+       "why": "Clean cold is the aim."
+      }
+     ],
+     "outcome": "Protect freshness from water to buyer, and recognise fish that should not be sold.",
+     "example": "A boat lands 200 kg on a hot day. By a local rule of thumb it uses one kilo of ice for each kilo of fish, 200 kg. It costs 20. Before, it used half as much, and 15% of the fish was sold cheaply as second quality: 30 kg, at 2 less per kilo, a loss of 60. Now it is 4%, or 8 kg, a loss of 16. The extra 10 for ice saves 44. The buyer now calls before the boat lands.",
+     "task": "Visit a fish counter. Look at eyes, gills, ice, drainage and labels. Give each a score from 1 to 5 and write one improvement. At home, measure the temperature in your refrigerator where fish would lie."
+    }
+   ],
+   "sums": 15,
+   "title": "Fisheries and fish farming in practice",
+   "summary": "Four working lessons for fishers, fish farmers and people who handle the catch. You will read water, feed without waste, fish so that stocks last and keep fish safe to eat.",
+   "seo_title": "Fish farming and fisheries course: water, feed, stocks, cold chain",
+   "seo_description": "Practical fisheries and aquaculture lessons. Check water quality, feed without waste, fish within limits and keep the catch cold and safe, with worked sums.",
+   "sector": "Fisheries and Aquaculture",
+   "group": "Food, land and materials"
+  },
+  {
+   "code": "food-processing-and-preservation",
+   "careers": [
+    {
+     "role": "Food production worker",
+     "does": "Makes food to a standard, cleanly and safely",
+     "proof": "A shift record without gaps"
+    },
+    {
+     "role": "Food quality technician",
+     "does": "Checks temperature, weight, seals and samples",
+     "proof": "A trend chart that led to a correction"
+    },
+    {
+     "role": "Product developer",
+     "does": "Turns an idea into a safe product that can be repeated",
+     "proof": "Three versions of a recipe with test results"
+    },
+    {
+     "role": "Food business owner",
+     "does": "Joins product, safety, costs and customers",
+     "proof": "A costed product with approvals and first sales"
+    }
+   ],
+   "market": [
+    {
+     "name": "Hygiene plan for a small kitchen",
+     "kind": "service",
+     "gets": "Flow, hazards, control points, records and staff training"
+    },
+    {
+     "name": "Recipe scaling and costing",
+     "kind": "service",
+     "gets": "Weights, losses, packaging and price for each pack"
+    },
+    {
+     "name": "Label review",
+     "kind": "service",
+     "gets": "Ingredients, allergens, dates and claims checked against your local rules"
+    },
+    {
+     "name": "Surplus harvest project",
+     "kind": "project",
+     "gets": "Drying, jam or pickle from local surplus, with process tests"
+    }
+   ],
+   "work": [
+    {
+     "job": "Daily safety record check",
+     "result": "Temperatures, cleaning and corrections signed"
+    },
+    {
+     "job": "Monthly waste review",
+     "result": "Kilos, causes, money and one improvement"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I sell food made at home?",
+     "a": "In some places, with registration and for certain foods. Ask your food authority before you sell."
+    },
+    {
+     "q": "May I invent my own canning process?",
+     "a": "Not for sale, and not at home. Low-acid foods in sealed jars can cause deadly botulism. Use only processes tested for that recipe and jar, or ask a process expert."
+    },
+    {
+     "q": "How do I find the shelf life?",
+     "a": "By tests under realistic conditions with a competent laboratory. Copying the date from a similar product is not safe."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Know why food spoils",
+     "ideas": [
+      [
+       "Three workers of decay",
+       "Germs, the food's own enzymes, and air and light. Each needs a different answer."
+      ],
+      [
+       "Germs need warmth, water, food and time",
+       "Take one away and they slow down or stop."
+      ],
+      [
+       "The danger zone",
+       "Many harmful germs multiply between about 5 and 60 degrees. Keep hot food hot, cold food cold, and pass through the middle quickly."
+      ],
+      [
+       "Spoiled is not the same as dangerous",
+       "Bad smell warns you. Food can carry harmful germs and still smell, look and taste perfectly normal."
+      ],
+      [
+       "Water that is free",
+       "Salt, sugar and drying bind or remove water, so germs cannot use it. That is why jam keeps longer than fresh fruit."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Food smells fine. Is it safe?",
+       "options": [
+        "Always",
+        "Only if warm",
+        "Not necessarily"
+       ],
+       "answer": 2,
+       "why": "Harmful germs may give no warning."
+      },
+      {
+       "q": "How does sugar preserve jam?",
+       "options": [
+        "It poisons germs",
+        "It hides the taste",
+        "It binds water that germs need"
+       ],
+       "answer": 2,
+       "why": "Without usable water they stop growing."
+      },
+      {
+       "q": "What is the best way to cool a big pot of rice?",
+       "options": [
+        "Leave it on the stove",
+        "Close the lid tightly",
+        "Spread it thinly and refrigerate quickly"
+       ],
+       "answer": 2,
+       "why": "Shallow layers lose heat fast."
+      }
+     ],
+     "outcome": "Name the causes of spoilage, and choose which conditions to change.",
+     "example": "A pot of rice has 100 of a certain germ in each gram. In a warm kitchen, suppose the number doubles every 20 minutes. After one hour it is 800, after two hours 6,400 and after four hours over 400,000. The cook used to leave the pot out \"until it cools\". Now the rice is spread on flat trays, cools quickly and is in the refrigerator within the hour.",
+     "task": "Choose five foods from your kitchen. For each, write what keeps it from spoiling: cold, dryness, salt, sugar, acid, heat or a closed pack. Then write what would happen if that one protection failed."
+    },
+    {
+     "title": "Control the points that matter",
+     "ideas": [
+      [
+       "Three kinds of hazard",
+       "Living, such as germs. Chemical, such as cleaning fluid or an undeclared allergen. Physical, such as glass or metal."
+      ],
+      [
+       "Draw the flow",
+       "From delivery to customer, every step, including waiting. Waiting is where most trouble grows."
+      ],
+      [
+       "Critical means the last chance",
+       "If this step fails and nothing later repairs it, it is critical. Cooking is a common example."
+      ],
+      [
+       "Limit, check, correct, record",
+       "\"Core at least 75 degrees, each batch, thermometer, cook longer if below, sign.\" Use the limit required where you work."
+      ],
+      [
+       "Raw and ready must not meet",
+       "Separate boards, tools, times and hands. Allergens need the same care."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What makes a step critical?",
+       "options": [
+        "It takes longest",
+        "It is expensive",
+        "No later step would remove the danger"
+       ],
+       "answer": 2,
+       "why": "It is the last chance."
+      },
+      {
+       "q": "The core is only 71 degrees and your limit is 75. What do you do?",
+       "options": [
+        "Cook longer, check again and record both",
+        "Write 75",
+        "Serve it quickly"
+       ],
+       "answer": 0,
+       "why": "Correct it and show it."
+      },
+      {
+       "q": "Six batches have no record. What does that mean?",
+       "options": [
+        "Nobody can show whether they were safe",
+        "They were safe",
+        "They were dangerous, for sure"
+       ],
+       "answer": 0,
+       "why": "No record, no proof."
+      }
+     ],
+     "outcome": "Draw a process, find the critical points and set limits, checks and corrections.",
+     "example": "A kitchen makes 40 batches of chicken filling in a month. The records show the core temperature for 34 of them. For 6, or 15%, nothing was written. Of the 34, two reached only 71 degrees, and the note says \"cooked 5 minutes more, 77\". That is good control: the fault was found and corrected. The six empty lines are the real problem, because nobody can say what happened. The thermometer now hangs beside the pot, and not in the office.",
+     "task": "Draw the flow of one dish from shopping to plate. Mark the hazards at each step. Choose the critical points and write for each: limit, how checked, by whom, and what to do if it fails."
+    },
+    {
+     "title": "Preserve by drying, heat, acid and cold",
+     "ideas": [
+      [
+       "Drying",
+       "Thin even slices, moving warm air, protection from insects. Judge by weight and not only by touch."
+      ],
+      [
+       "Heat in a closed pack",
+       "It kills germs and keeps new ones out. Time and temperature depend on the food, the jar and the filling, so use a tested process."
+      ],
+      [
+       "Acid",
+       "At a pH of 4.6 or below the germ that causes botulism cannot grow. Vinegar pickles and most fruit are acid. Vegetables, meat and beans are not, unless acidified by a tested recipe."
+      ],
+      [
+       "Freezing stops, but does not kill",
+       "When it thaws, the germs wake up. Freeze quickly in small packs."
+      ],
+      [
+       "Fermentation is guided growth",
+       "Salt and the right conditions help good bacteria to make acid. Too little salt or too much warmth lets the wrong ones win."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which food may not be bottled at home by a recipe of your own?",
+       "options": [
+        "Acid fruit jam from a tested recipe",
+        "Pickles from a tested recipe",
+        "Beans in water"
+       ],
+       "answer": 2,
+       "why": "Low-acid food can carry botulism."
+      },
+      {
+       "q": "What does freezing do to germs?",
+       "options": [
+        "Stops growth, and many survive",
+        "Kills them all",
+        "Feeds them"
+       ],
+       "answer": 0,
+       "why": "They grow again after thawing."
+      },
+      {
+       "q": "What is the best sign that drying is finished?",
+       "options": [
+        "The colour",
+        "The target weight has been reached",
+        "It has been one day"
+       ],
+       "answer": 1,
+       "why": "Weight shows how much water has gone."
+      }
+     ],
+     "outcome": "Choose a preserving method for a food, and say what makes it safe.",
+     "example": "A group dries 50 kg of mango pieces that are 80% water. That is 40 kg of water and 10 kg of dry matter. They want a final product with 20% water, so the 10 kg must be 80% of the final weight: 12.5 kg. They stop when a marked tray that began at 5 kg weighs 1.25 kg. Before, they stopped \"when it felt dry\", and some bags went mouldy.",
+     "task": "Dry 200 g of apple slices or herbs in a safe way. Weigh them at the start and every hour or two. Draw the curve. Note when the weight stops changing, and how the food feels then. Label the jar with the date."
+    },
+    {
+     "title": "Scale it, cost it, label it",
+     "ideas": [
+      [
+       "Weigh everything",
+       "Cups and handfuls do not scale. Write each ingredient as a percentage of the batch."
+      ],
+      [
+       "Large batches behave differently",
+       "They heat and cool more slowly. Test the safety again, not only the taste."
+      ],
+      [
+       "Count losses",
+       "Peel, steam, what sticks to the pot, rejected packs. Yield decides the cost."
+      ],
+      [
+       "The label is a promise",
+       "Name, ingredients in order of weight, allergens clearly shown, net weight, date, storage, who made it. Follow the rules where you sell."
+      ],
+      [
+       "Careful with health claims",
+       "\"Cures\", \"heals\" and \"detox\" may be illegal as well as untrue."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "75 kg go in and 54 kg come out. What is the yield?",
+       "options": [
+        "72%",
+        "54%",
+        "139%"
+       ],
+       "answer": 0,
+       "why": "54 divided by 75."
+      },
+      {
+       "q": "In which order are ingredients usually listed?",
+       "options": [
+        "By alphabet",
+        "By weight, largest first",
+        "By price"
+       ],
+       "answer": 1,
+       "why": "It shows what is mostly inside."
+      },
+      {
+       "q": "Why test safety again for a larger batch?",
+       "options": [
+        "The label changes",
+        "It tastes better",
+        "It heats and cools more slowly"
+       ],
+       "answer": 2,
+       "why": "Time in the danger zone grows."
+      }
+     ],
+     "outcome": "Turn a kitchen recipe into a repeatable product with a true cost and an honest label.",
+     "example": "A batch of sauce uses 60 kg of tomatoes at 1.00, 10 kg of onions at 0.80 and 5 kg of other ingredients at 4.00. That is 60 plus 8 plus 20, or 88, for 75 kg. After cooking, 54 kg remain, a yield of 72%. This fills 180 jars of 300 g. Ingredients cost about 0.49 a jar, not the 0.35 that the owner had calculated from raw weight. The jar and label add 0.40, and labour and energy 0.45: 1.34 in all.",
+     "task": "Take one recipe. Weigh every ingredient and the finished amount. Calculate the yield and cost per pack, including packaging and your time. Draft a label and underline every allergen. Check it against the rules of your country."
+    }
+   ],
+   "sums": 14,
+   "title": "Food processing and preservation in practice",
+   "summary": "Four working lessons for small food producers and factory staff. You will understand why food spoils, control the points that keep it safe, preserve it correctly and scale a recipe with honest costs.",
+   "seo_title": "Food processing course: safety, preservation, labels and recipe costs",
+   "seo_description": "Learn safe food processing. Understand spoilage, control critical points, preserve by drying, heat and acid, scale recipes and label honestly, with examples.",
+   "sector": "Food Processing and Preservation",
+   "group": "Food, land and materials"
+  },
+  {
    "code": "healthtech",
    "careers": [
     {
@@ -5715,6 +6671,326 @@
    "seo_description": "Learn how digital tools support care: map a patient journey, protect health records, understand test accuracy and introduce new tools safely with clinicians.",
    "sector": "Health technology",
    "group": "Large technology sectors"
+  },
+  {
+   "code": "horticulture-and-protected-cultivation",
+   "careers": [
+    {
+     "role": "Greenhouse assistant",
+     "does": "Sows, plants, trains, picks and keeps the house clean",
+     "proof": "A crop diary for one full cycle"
+    },
+    {
+     "role": "Irrigation and climate technician",
+     "does": "Keeps water, feed, heat and air within limits",
+     "proof": "A week of readings with reasons for each change"
+    },
+    {
+     "role": "Crop protection scout",
+     "does": "Finds pests early and advises on action",
+     "proof": "A scouting map that prevented one spray"
+    },
+    {
+     "role": "Grower or nursery manager",
+     "does": "Plans crops, people and sales",
+     "proof": "A crop plan compared with the real result"
+    }
+   ],
+   "market": [
+    {
+     "name": "Small greenhouse plan",
+     "kind": "project",
+     "gets": "Site, cover, vents, shade, water and a first crop, with costs from local quotes"
+    },
+    {
+     "name": "Crop scouting visit",
+     "kind": "service",
+     "gets": "Weekly walk, trap counts, a map and advice"
+    },
+    {
+     "name": "Seedling supply",
+     "kind": "product",
+     "gets": "Healthy young plants raised to order, with variety and sowing date"
+    },
+    {
+     "name": "Feed and water check",
+     "kind": "service",
+     "gets": "Meters tested, tank mix verified and a simple log set up"
+    }
+   ],
+   "work": [
+    {
+     "job": "Daily climate and feed log",
+     "result": "Readings, limits and what was done"
+    },
+    {
+     "job": "Weekly crop walk",
+     "result": "Growth, pests, diseases and next week's jobs"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I need an expensive greenhouse?",
+     "a": "No. A shade net, a low tunnel or a simple plastic house can already protect a crop. Start small, and spend after the first crop has taught you."
+    },
+    {
+     "q": "Is growing without soil better?",
+     "a": "It can save water and avoid soil disease, but mistakes show within hours and power cuts matter. Good soil is more forgiving."
+    },
+    {
+     "q": "Which spray should I use?",
+     "a": "We do not recommend products. Use only what is approved for your crop and country, follow the label, and ask a trained adviser."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Control heat, air and damp",
+     "ideas": [
+      [
+       "A greenhouse is a heat trap",
+       "Sun comes in more easily than heat gets out. Vents, shade and evaporating water are your tools, usually in that order."
+      ],
+      [
+       "Measure where the plant lives",
+       "A thermometer in the sun at head height tells you about the thermometer. Put it in the shade, among the crop."
+      ],
+      [
+       "Damp leaves invite disease",
+       "Warm air holds more water. When it cools at night, water settles on leaves and fungus follows. Let damp air out before evening."
+      ],
+      [
+       "Plants cool themselves by drinking",
+       "If the air is very dry they close down, and if it is very wet they cannot evaporate. Both extremes stop growth."
+      ],
+      [
+       "Change gently",
+       "A cold blast through one open door does more harm than an hour of slightly high heat."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Where should the thermometer hang?",
+       "options": [
+        "In full sun",
+        "In the shade among the plants",
+        "Outside the door"
+       ],
+       "answer": 1,
+       "why": "It should feel what the crop feels."
+      },
+      {
+       "q": "Why open the vents a little in the evening?",
+       "options": [
+        "To let insects in",
+        "To let damp air out before it settles on leaves",
+        "To cool the soil fully"
+       ],
+       "answer": 1,
+       "why": "Wet leaves invite disease."
+      },
+      {
+       "q": "It is too hot in the house. What is usually first?",
+       "options": [
+        "More fertiliser",
+        "Darkness",
+        "Ventilation"
+       ],
+       "answer": 2,
+       "why": "Moving the hot air out is the simplest step."
+      }
+     ],
+     "outcome": "Read temperature and humidity together and choose the right action.",
+     "example": "At 1 pm the house is 38 degrees and outside it is 31. The grower opens the roof vents, and after 20 minutes it is 34. A light shade net brings it to 32. In the evening the humidity climbs to 95%. She used to close everything at sunset to keep the warmth in. Now she leaves the vents open a little for half an hour. Grey mould is found on 3 of 100 plants, compared with 12 of 100 in the last crop.",
+     "task": "Hang a thermometer at plant height in the shade, indoors or in a small tunnel. Record the temperature four times a day for five days, along with weather and what was open. Write a rule: \"When it reaches ..., I will ...\""
+    },
+    {
+     "title": "Water and feed by measure",
+     "ideas": [
+      [
+       "Little and often",
+       "In pots and grow bags, roots have a small store. Several short waterings are safer than one flood."
+      ],
+      [
+       "Look at what drains out",
+       "Some drainage carries away salts that build up. None may mean too little water. A river means waste."
+      ],
+      [
+       "Conductivity shows strength",
+       "A simple meter measures how salty the feed is. It does not tell you which nutrients are there."
+      ],
+      [
+       "Acidity unlocks nutrients",
+       "If the pH is wrong, food is present and the plant cannot take it. Many crops in pots like slightly acid water. Check the value for your crop."
+      ],
+      [
+       "Never mix concentrates together",
+       "Calcium products can form solids with sulphates or phosphates and block the pipes. Keep separate tanks and dilute first."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "The tank holds 200 litres and the label says 1.5 g per litre. How much feed?",
+       "options": [
+        "300 g",
+        "133 g",
+        "30 g"
+       ],
+       "answer": 0,
+       "why": "Multiply the two."
+      },
+      {
+       "q": "Leaves are pale although you feed well. What should you check?",
+       "options": [
+        "The colour of the pot",
+        "The acidity of the root zone",
+        "The radio"
+       ],
+       "answer": 1,
+       "why": "At the wrong pH the food is locked up."
+      },
+      {
+       "q": "Hardly anything drains on a hot day. What does it suggest?",
+       "options": [
+        "Too much water",
+        "Perfect feeding",
+        "Too little water for today's need"
+       ],
+       "answer": 2,
+       "why": "The plants drank it all."
+      }
+     ],
+     "outcome": "Mix a feed correctly, and use drainage to judge watering.",
+     "example": "A label calls for 1.5 g of feed per litre, and the tank holds 200 litres: 300 g. The grower gives each of 100 bags 1.2 litres in the morning and collects the drainage from ten bags. It is 2.4 litres from the 12 litres given to them, 20%. The target for her system is 20 to 30%, so she changes nothing. A week later it is 5%, on a hotter day. She adds a third short watering at noon.",
+     "task": "Water five pots with a measured amount. Collect and measure what drains. Calculate the percentage for each. Note which pots differ, and look for the reason: root size, sun, blocked holes or a different mix."
+    },
+    {
+     "title": "Keep pests low with few chemicals",
+     "ideas": [
+      [
+       "Keep them out",
+       "Clean starts, insect net, a double door, no weeds inside and healthy young plants. This does more than any bottle."
+      ],
+      [
+       "Look every week",
+       "Walk the same path, turn the leaves over, count on the same number of plants. Yellow sticky traps show what is flying."
+      ],
+      [
+       "Know your friends",
+       "Ladybirds, small wasps and predatory mites eat pests. A broad spray may kill them first, and the pest then returns without enemies."
+      ],
+      [
+       "Decide by a level",
+       "A few insects are normal. Act when the count passes a level at which damage costs more than treatment."
+      ],
+      [
+       "If you must spray",
+       "Approved product, right pest, right dose, protective clothing, and the waiting days before harvest. Change the type of action, so that pests do not become resistant."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Most affected plants stand by the door. What do you do first?",
+       "options": [
+        "Repair the entrance",
+        "Spray everything",
+        "Sell the crop"
+       ],
+       "answer": 0,
+       "why": "The map shows the source."
+      },
+      {
+       "q": "Why can a broad spray make things worse?",
+       "options": [
+        "It smells",
+        "It also kills the pest's enemies",
+        "It is wet"
+       ],
+       "answer": 1,
+       "why": "The pest comes back alone."
+      },
+      {
+       "q": "What are the waiting days on a label?",
+       "options": [
+        "Days between spraying and harvest",
+        "Delivery time",
+        "Holiday"
+       ],
+       "answer": 0,
+       "why": "They protect the person who eats it."
+      }
+     ],
+     "outcome": "Scout a crop, decide by numbers and use the gentlest action that works.",
+     "example": "A scout checks 50 plants each week and finds whitefly on 4, then 6 and then 15 plants: 8%, 12% and 30%. The map shows that 11 of the 15 stand beside the door. The team repairs the torn net, removes the worst leaves and releases beneficial insects from a supplier. Two weeks later the count is 5 plants. They did not need to spray the whole house because of one door.",
+     "task": "Choose 20 plants in a garden or house. Look at the top and underside of three leaves on each. Count the plants with pests, draw a map and repeat it after a week. Decide whether the number is rising, and where it comes from."
+    },
+    {
+     "title": "Harvest, cool and count the money",
+     "ideas": [
+      [
+       "Quality is decided at picking",
+       "After that you can only slow the loss. Pick in the cool hours, handle as if it were eggs and keep out of the sun."
+      ],
+      [
+       "Cool quickly",
+       "Every hour in the heat shortens shelf life. But some crops, such as tomatoes, basil and cucumbers, are damaged by too much cold."
+      ],
+      [
+       "Sort honestly",
+       "One rotten fruit spoils a box and a customer."
+      ],
+      [
+       "Count what is sold, not grown",
+       "Yield minus waste, multiplied by the real average price."
+      ],
+      [
+       "Know the cost per kilo",
+       "Then you can say no to a bad price without guessing."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which figure gives your income?",
+       "options": [
+        "Kilos grown times the best price",
+        "Kilos sold times the average price",
+        "Number of plants"
+       ],
+       "answer": 1,
+       "why": "Waste and bad days count."
+      },
+      {
+       "q": "When is it best to pick leafy crops?",
+       "options": [
+        "In the cool hours",
+        "At noon",
+        "After a day in the sun"
+       ],
+       "answer": 0,
+       "why": "Heat takes water and life."
+      },
+      {
+       "q": "The cost per kilo is 0.71 and the offer is 0.65. What does it mean?",
+       "options": [
+        "Good profit",
+        "Nothing",
+        "A loss on every kilo"
+       ],
+       "answer": 2,
+       "why": "The price does not cover the cost."
+      }
+     ],
+     "outcome": "Pick at the right stage, protect quality and calculate what the crop really earned.",
+     "example": "A small house gives 1,200 kg of cucumbers. 10% is not sold, so 1,080 kg goes out at an average of 0.90, an income of 972. Seeds, feed, packaging, power and transport cost 410. Labour is 90 hours at 4, which is 360. In all, the costs are 770 and the profit is 202. The cost is about 0.71 for each kilo sold. If a buyer offers 0.65, the answer is now easy. Halving the waste would add about 54.",
+     "task": "For one crop, real or planned, write the expected yield, waste, price and all costs, including your own hours. Calculate the cost for each kilo sold. Then recalculate with a price 20% lower, and decide whether you would still grow it."
+    }
+   ],
+   "sums": 14,
+   "title": "Horticulture and protected growing in practice",
+   "summary": "Four working lessons for growers, greenhouse staff and new starters. You will control the climate, feed and water with measured amounts, manage pests with few chemicals and harvest for profit.",
+   "seo_title": "Greenhouse and horticulture course: climate, feeding, pests, harvest",
+   "seo_description": "Learn practical greenhouse growing. Control heat and humidity, mix feed correctly, manage pests with fewer chemicals and work out crop profit, step by step.",
+   "sector": "Horticulture and Protected Cultivation",
+   "group": "Food, land and materials"
   },
   {
    "code": "humanities",
@@ -6663,6 +7939,326 @@
    "seo_description": "Learn core life science skills. Design a fair experiment, do dilution sums, keep a proper lab record and read results honestly, with checked examples.",
    "sector": "Life sciences",
    "group": "Sciences, arts and service"
+  },
+  {
+   "code": "mining-and-mineral-resources",
+   "careers": [
+    {
+     "role": "Mine or quarry operative",
+     "does": "Works with rock and machines within strict rules",
+     "proof": "A shift record with pre-start checks"
+    },
+    {
+     "role": "Geological assistant",
+     "does": "Collects, labels and describes samples",
+     "proof": "A sample log that can be traced to its place"
+    },
+    {
+     "role": "Mine safety technician",
+     "does": "Checks ground, air, traffic and controls",
+     "proof": "An inspection with actions closed"
+    },
+    {
+     "role": "Community and environment officer",
+     "does": "Keeps promises on dust, water, land and local work",
+     "proof": "A promise register with proof"
+    }
+   ],
+   "market": [
+    {
+     "name": "Quarry safety walk",
+     "kind": "service",
+     "gets": "Traffic, edges, dust and guarding with a ranked action list"
+    },
+    {
+     "name": "Sample tracking system",
+     "kind": "product",
+     "gets": "Bag labels, log sheets and a chain of custody form"
+    },
+    {
+     "name": "Closure and land plan",
+     "kind": "project",
+     "gets": "Final use, slopes, water, soil and money set aside, planned with neighbours"
+    },
+    {
+     "name": "Community meeting support",
+     "kind": "service",
+     "gets": "Clear facts, fair facilitation and a public list of commitments"
+    }
+   ],
+   "work": [
+    {
+     "job": "Daily dust and water record",
+     "result": "Readings, limits, weather and action"
+    },
+    {
+     "job": "Weekly traffic and edge check",
+     "result": "Berms, signs, lights and visibility"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does this course qualify me to work underground or with explosives?",
+     "a": "No. Both need training, certificates and permission set by law. Never handle explosives without them."
+    },
+    {
+     "q": "Is mining always harmful?",
+     "a": "It always changes land. How much harm it does depends on planning, control, honesty and what happens afterwards. And many products we use begin in a mine."
+    },
+    {
+     "q": "I live beside a quarry. What can I do?",
+     "a": "Keep a dated record of dust, noise and blasts, ask for the monitoring results and the permit conditions, and use the official complaint route."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Follow a mineral from rock to product",
+     "ideas": [
+      [
+       "Find, prove, plan, mine, process, close",
+       "Each step costs more than the last and removes doubt. Most finds stop on the way."
+      ],
+      [
+       "Ore is an economic word",
+       "Rock is ore only if it can be mined at a profit under today's prices and rules. Tomorrow it may be waste again."
+      ],
+      [
+       "Sample with care",
+       "A result is only as good as its bag. Place, depth, number, sealed and signed."
+      ],
+      [
+       "Rock is broken and separated",
+       "Crush, grind, then separate by weight, magnetism or chemistry. Grinding usually takes the most energy."
+      ],
+      [
+       "What remains",
+       "Waste rock and tailings, the fine wet residue. Often far more than the product, and it must stay safe for generations."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "When is rock called ore?",
+       "options": [
+        "When it glitters",
+        "When it can be mined at a profit",
+        "When it is heavy"
+       ],
+       "answer": 1,
+       "why": "The word depends on economics."
+      },
+      {
+       "q": "1,000 tonnes hold 0.8% copper. How much is that?",
+       "options": [
+        "80 tonnes",
+        "0.8 tonnes",
+        "8 tonnes"
+       ],
+       "answer": 2,
+       "why": "One percent would be 10 tonnes."
+      },
+      {
+       "q": "What are tailings?",
+       "options": [
+        "Tools",
+        "Lorry tracks",
+        "Fine residue after processing"
+       ],
+       "answer": 2,
+       "why": "They need safe storage for a very long time."
+      }
+     ],
+     "outcome": "Explain the steps from exploration to product, and why most ideas never become a mine.",
+     "example": "An invented ore contains 0.8% copper. In 1,000 tonnes there are 8 tonnes of copper. The plant recovers 85%, or 6.8 tonnes. So 993.2 tonnes remain as residue. To reach the ore, 2,000 tonnes of other rock had to be moved. That makes 3,000 tonnes moved for 6.8 tonnes of copper, about 441 to 1. Now it is clear why recycled copper is worth collecting.",
+     "task": "Choose a thing near you, such as a phone, a brick or a pan. Find out which minerals it needs and where they come from. Draw the steps from rock to thing, and mark where recycled material could enter."
+    },
+    {
+     "title": "Read a grade without fooling yourself",
+     "ideas": [
+      [
+       "One rich stone is not a deposit",
+       "People show you the best piece. Ask for all the results, including the poor ones."
+      ],
+      [
+       "Weigh by length or tonnes",
+       "A thin rich layer and a thick poor one do not count equally."
+      ],
+      [
+       "Dilution",
+       "In mining, some waste rock comes along, so the grade at the plant is lower than in the drill hole."
+      ],
+      [
+       "The cut-off",
+       "The lowest grade that still pays. If the price rises, poorer rock becomes ore."
+      ],
+      [
+       "Beware of promises",
+       "Pressure, secret finds and guaranteed returns are signs of fraud. Public reporting follows codes and a qualified person signs. Ask for their name."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "2 m at 6 g and 8 m at 1 g. What is the average?",
+       "options": [
+        "3.5 g",
+        "7 g",
+        "2 g"
+       ],
+       "answer": 2,
+       "why": "Weigh each by its length."
+      },
+      {
+       "q": "Why is the plant's grade lower than the drill's?",
+       "options": [
+        "Theft, always",
+        "Waste rock is mixed in during mining",
+        "The scale is wrong"
+       ],
+       "answer": 1,
+       "why": "This is called dilution."
+      },
+      {
+       "q": "Someone guarantees high returns from a secret find. What is it?",
+       "options": [
+        "A strong warning sign of fraud",
+        "A lucky chance",
+        "Normal"
+       ],
+       "answer": 0,
+       "why": "Honest reports show data and names."
+      }
+     ],
+     "outcome": "Calculate a weighted average grade, and ask the right questions about a sample.",
+     "example": "A drill hole crosses 2 m at 6 g of gold per tonne and 8 m at 1 g. The seller says \"average 3.5 g\", because 6 plus 1 divided by 2 is 3.5. The right way is 2 times 6 plus 8 times 1, which is 20, divided by 10 m: 2 g per tonne. If mining adds 10% waste rock with no gold, about 1.8 g reach the plant. That is about half of what the seller said, and the whole business plan changes.",
+     "task": "Calculate the weighted average for 3 m at 4 g, 5 m at 2 g and 2 m at 0 g. Then write five questions that you would ask someone who offers you a share in a \"rich mine\"."
+    },
+    {
+     "title": "Control the dangers that kill",
+     "ideas": [
+      [
+       "Ground",
+       "Rock falls without a warning you can count on. Never stand under an unchecked face or go under an unsupported roof."
+      ],
+      [
+       "Traffic",
+       "A driver of a large truck cannot see a person or even a car close by. Separate people from vehicles, with barriers, and make eye contact or radio contact before you approach."
+      ],
+      [
+       "Dust",
+       "Fine silica dust scars the lungs for ever. Water at the source, closed cabins, extraction, and only then a well-fitting mask. If you see no dust, the dangerous part may still be there."
+      ],
+      [
+       "Air and gas",
+       "Underground, air must be moved and measured. Some gases burn, some choke and some give no smell."
+      ],
+      [
+       "Look, think, then start",
+       "Two minutes before each task: what can hurt me, what has changed, what is my way out?"
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What is the best protection between people and large trucks?",
+       "options": [
+        "Bright vests alone",
+        "Louder horns",
+        "Separate routes"
+       ],
+       "answer": 2,
+       "why": "They then cannot meet."
+      },
+      {
+       "q": "You see no dust in the air. Is it safe?",
+       "options": [
+        "Yes",
+        "Not necessarily, since the finest dust is invisible",
+        "Only at noon"
+       ],
+       "answer": 1,
+       "why": "Measurement is needed."
+      },
+      {
+       "q": "Which dust control should come first?",
+       "options": [
+        "A mask",
+        "A warning sign",
+        "Water or extraction at the source"
+       ],
+       "answer": 2,
+       "why": "Stop it before it spreads."
+      }
+     ],
+     "outcome": "Name the main dangers of a mine or quarry, and check the controls before work.",
+     "example": "A quarry records 30 near misses in a quarter: 14 with vehicles, 7 at edges, 5 with falling stones and 4 others. Almost half involve vehicles, and 9 of these 14 happened at one crossing near the canteen. The manager does not order brighter vests. The path to the canteen is moved, with a bank of earth between it and the road. In the next quarter there are 5 vehicle near misses and none at the old crossing.",
+     "task": "Draw a map of a site you know: a quarry, building site or yard. Mark routes for people and for vehicles in two colours. Circle each crossing. Propose for each: remove, separate or control."
+    },
+    {
+     "title": "Be a good neighbour, before and after",
+     "ideas": [
+      [
+       "Ask before you dig",
+       "People who live there have rights, knowledge and graves. Indigenous peoples may have special rights to be consulted and to give or refuse consent."
+      ],
+      [
+       "Make promises that can be measured",
+       "\"Water the road three times a day on dry days\" and not \"minimise dust\"."
+      ],
+      [
+       "Water connects everyone",
+       "Test wells and streams before the work begins. Without a baseline, every later argument ends in a shout."
+      ],
+      [
+       "Closure begins on day one",
+       "Keep the topsoil separate, shape as you go, and put money aside each year. Mines that end without money leave the bill to the village."
+      ],
+      [
+       "Share benefits visibly",
+       "Local jobs, training and buying. Publish what is paid and to whom."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which promise can be checked?",
+       "options": [
+        "We care about nature",
+        "The road is watered three times on dry days",
+        "We do our best"
+       ],
+       "answer": 1,
+       "why": "It has a number and an action."
+      },
+      {
+       "q": "Why test wells before work begins?",
+       "options": [
+        "To use up the budget",
+        "To have a baseline for comparison",
+        "To sell water"
+       ],
+       "answer": 1,
+       "why": "Otherwise nobody can show what changed."
+      },
+      {
+       "q": "When should money for closure be put aside?",
+       "options": [
+        "In the last month",
+        "From the first year",
+        "After closing"
+       ],
+       "answer": 1,
+       "why": "At the end there is no income."
+      }
+     ],
+     "outcome": "Plan promises on dust, water, work and closure that can be checked.",
+     "example": "A quarry will work for 15 years. Closing it properly is estimated at 450,000, so it sets aside 30,000 each year in a protected account. In year 6 the account should hold 180,000. The public notice board shows 180,000, along with the water readings from four wells and the number of local workers, 34 of 50, or 68%. A neighbour finds an error in one reading. It is corrected on the board, with thanks.",
+     "task": "Write five promises that a quarry could make to its neighbours. For each, write the measure, how often it is checked and where it is published. Ask someone who lives near a noisy or dusty place which promise matters most."
+    }
+   ],
+   "sums": 13,
+   "title": "Mining and minerals in practice",
+   "summary": "Four working lessons for people who work in, supply or live beside mines and quarries. You will follow a mineral from rock to product, read a grade, control the main dangers and plan for land and neighbours.",
+   "seo_title": "Mining course for beginners: ore grade, safety, land and community",
+   "seo_description": "Understand mining from rock to product. Read an ore grade, control the main dangers, manage dust and water and plan closure with neighbours, with worked sums.",
+   "sector": "Mining and Mineral Resources",
+   "group": "Food, land and materials"
   },
   {
    "code": "nature",
@@ -8547,6 +10143,326 @@
    "seo_description": "Learn practical social research. Form a good question, interview with respect, sample fairly and report findings that help a community, with clear examples.",
    "sector": "Social sciences",
    "group": "Sciences, arts and service"
+  },
+  {
+   "code": "waste-management-and-circular-economy",
+   "careers": [
+    {
+     "role": "Recycling or sorting operative",
+     "does": "Separates materials safely and to quality",
+     "proof": "A sorting record with less wrong material"
+    },
+    {
+     "role": "Waste collection planner",
+     "does": "Plans rounds, vehicles and containers",
+     "proof": "A round that saves kilometres without missing homes"
+    },
+    {
+     "role": "Circular economy adviser",
+     "does": "Finds ways to use less, longer and again",
+     "proof": "A case study with material and money saved"
+    },
+    {
+     "role": "Hazardous waste technician",
+     "does": "Identifies, stores and hands over dangerous waste by the rules",
+     "proof": "A store inspection with correct labels"
+    }
+   ],
+   "market": [
+    {
+     "name": "Waste audit",
+     "kind": "service",
+     "gets": "One week sorted and weighed, with causes and a ranked plan"
+    },
+    {
+     "name": "Event with less waste",
+     "kind": "project",
+     "gets": "Purchasing, cups, sorting points, team and final figures"
+    },
+    {
+     "name": "Repair and reuse corner",
+     "kind": "service",
+     "gets": "Set-up, safety checks, rules and records for a workplace or town"
+    },
+    {
+     "name": "Sorting signs with pictures",
+     "kind": "product",
+     "gets": "Clear signs made for your own items, with an editable file"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly bin check",
+     "result": "What is in the wrong bin, and one message to staff"
+    },
+    {
+     "job": "Monthly waste figures",
+     "result": "Kilos by type, cost and the change from the base month"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is recycling the best answer?",
+     "a": "It is good, but not first. Not producing waste, and using things again, usually save more."
+    },
+    {
+     "q": "Is there money in waste?",
+     "a": "Sometimes. Clean, sorted and regular material has a value. Mixed and dirty waste mostly costs money. Check the prices before you invest."
+    },
+    {
+     "q": "May I collect any waste?",
+     "a": "Many kinds need a licence, especially hazardous, medical and electronic waste. Ask your local authority."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Look into the bin",
+     "ideas": [
+      [
+       "You cannot manage what you have not seen",
+       "Reports from collectors give weight. Only opening the bin shows causes."
+      ],
+      [
+       "Safety before curiosity",
+       "Thick gloves, closed shoes, tongs, good air, and no reaching into bags. Needles, broken glass and chemicals are real. Medical waste is not for an audit like this."
+      ],
+      [
+       "Weigh by group",
+       "Food, paper, plastic, metal, glass, dangerous, rest. A week gives a better picture than one day."
+      ],
+      [
+       "Ask why at the source",
+       "\"Why are there 30 full water bottles in this bin?\" leads to the meeting room."
+      ],
+      [
+       "Count for each person or product",
+       "Then you can compare a large site with a small one."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What does an audit show that a collector's bill does not?",
+       "options": [
+        "What is inside and why",
+        "The weight",
+        "The price"
+       ],
+       "answer": 0,
+       "why": "Causes are found in the bin."
+      },
+      {
+       "q": "160 kg from 80 people in five days. How much per person a day?",
+       "options": [
+        "2 kg",
+        "0.5 kg",
+        "0.4 kg"
+       ],
+       "answer": 2,
+       "why": "Divide by people and by days."
+      },
+      {
+       "q": "You see a needle in the bag. What do you do?",
+       "options": [
+        "Stop, do not touch it and follow the safety rule",
+        "Pick it up quickly",
+        "Hide it"
+       ],
+       "answer": 0,
+       "why": "Injury may pass on infection."
+      }
+     ],
+     "outcome": "Carry out a safe waste audit and turn it into three priorities.",
+     "example": "An office with 80 people collects its waste for five days: food 60 kg, paper 45, plastic 25, glass 10 and rest 20. That is 160 kg, or 0.4 kg per person each day. 60 kg, the largest part, is food. Half of this comes from meetings with too much ordered. The team changes one line in the order form: \"How many people have confirmed?\" The next month food waste falls to 38 kg in the same five days.",
+     "task": "With permission, sort and weigh the waste of a home or office for three days, wearing gloves. Calculate the kilos per person each day. Choose the largest group and ask \"why?\" three times."
+    },
+    {
+     "title": "Prevent, use again, separate",
+     "ideas": [
+      [
+       "The order",
+       "Avoid, reuse, repair, recycle, recover energy, and last of all landfill. Start each discussion at the top."
+      ],
+      [
+       "Buying decides most of it",
+       "Refill, larger packs, take-back by the supplier, durable instead of cheap. Put it in the order and not on a poster."
+      ],
+      [
+       "Make the right thing the easy one",
+       "Bins together, the same colours everywhere, and pictures of your own items. A lone bin will get everything."
+      ],
+      [
+       "Clean is worth more",
+       "One bag of wet food can spoil a load of paper."
+      ],
+      [
+       "Tell people what happened",
+       "\"Your paper brought 1.2 tonnes this year\" keeps a habit alive. Doubt kills it."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which comes first?",
+       "options": [
+        "Avoid",
+        "Recycle",
+        "Burn"
+       ],
+       "answer": 0,
+       "why": "Waste that never appears costs nothing."
+      },
+      {
+       "q": "Where should bins stand?",
+       "options": [
+        "Each in a different room",
+        "Hidden",
+        "Together, with the same colours and pictures"
+       ],
+       "answer": 2,
+       "why": "Easy and clear choices work."
+      },
+      {
+       "q": "Why does wet food matter in the paper bin?",
+       "options": [
+        "It can spoil the whole load",
+        "It smells nice",
+        "It makes it lighter"
+       ],
+       "answer": 0,
+       "why": "Dirty paper is hard to recycle."
+      }
+     ],
+     "outcome": "Choose actions in the right order, and make correct sorting easy.",
+     "example": "A canteen uses 500 paper cups a day on 220 days, or 110,000 a year at 0.04: 4,400. It buys 700 mugs at 2.00, or 1,400. Washing costs 0.01 for each use, 1,100 a year. In the first year 2,500 are spent instead of 4,400, a saving of 1,900. In later years, with 100 mugs replaced for 200, they save 3,100. The bags of cups disappear as well.",
+     "task": "Choose one item that is thrown away often. Calculate its number and cost per year. Compare one way to avoid it and one way to reuse it, with all costs. Test the better one with ten people for two weeks."
+    },
+    {
+     "title": "Handle dangerous waste with respect",
+     "ideas": [
+      [
+       "Common, but not harmless",
+       "Batteries, lamps, paint, oil, solvents, pesticide packs, spray cans, electronics, medicines, needles."
+      ],
+      [
+       "Never mix",
+       "Bleach with acid cleaners gives poisonous gas. Mixed solvents can heat up. Keep each in its own container, with its label."
+      ],
+      [
+       "Lithium batteries can burn",
+       "Damaged or swollen ones are the most dangerous. Do not crush them, do not put them in the normal bin, cover the contacts and store them away from things that burn."
+      ],
+      [
+       "Do not burn waste in the open",
+       "Smoke from plastic and treated wood harms the people who breathe it, first of all your own family."
+      ],
+      [
+       "Follow it to the end",
+       "Licensed carrier, papers kept, proof of treatment. Your responsibility does not end at the gate."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What happens if bleach meets an acid cleaner?",
+       "options": [
+        "It cleans better",
+        "Nothing",
+        "Poisonous gas can form"
+       ],
+       "answer": 2,
+       "why": "Never mix cleaning products."
+      },
+      {
+       "q": "A phone battery is swollen. What do you do?",
+       "options": [
+        "Press it flat",
+        "Stop using it, keep it away from things that burn and take it to a collection point",
+        "Put it in the normal bin"
+       ],
+       "answer": 1,
+       "why": "It can catch fire."
+      },
+      {
+       "q": "When does your responsibility end?",
+       "options": [
+        "When you have proof of correct treatment",
+        "When the lorry leaves",
+        "When the bin is empty"
+       ],
+       "answer": 0,
+       "why": "You must know where it went."
+      }
+     ],
+     "outcome": "Recognise dangerous waste, store it safely and hand it to the right people.",
+     "example": "A workshop stores used oil in 25 open buckets. An inspector counts 9 without a label, and 4 standing beside the drain. One litre of oil can spoil a very large amount of water. The owner buys two closed drums with a tray beneath that can hold the content of the larger one, 200 litres, plus a tenth: 220. A licensed buyer collects every month and leaves a paper. The workshop now earns a little on its oil, and has stopped worrying about the rain.",
+     "task": "Walk through your home or workplace and list all dangerous waste. Check labels, lids and neighbours: what stands beside what? Find the official collection point, and take one item there this month."
+    },
+    {
+     "title": "Build a business from what others discard",
+     "ideas": [
+      [
+       "Start with the buyer",
+       "A mountain of old tyres is not a business. A builder who orders 200 rubber mats a month is."
+      ],
+      [
+       "Steady supply",
+       "How much, how clean, how often, and what if it stops? Put it in writing."
+      ],
+      [
+       "Many models",
+       "Repair, resale, rental, refill, take-back, parts, material. Selling the use can be better than selling the thing."
+      ],
+      [
+       "Safety and trust",
+       "Test electrical goods, clean textiles, erase data from devices, give a clear guarantee. Second-hand must not mean second-class."
+      ],
+      [
+       "Fair to the people who collect",
+       "Waste pickers often do the work without protection. Include them, with gloves, fair weights and a voice."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What does a circular business need first?",
+       "options": [
+        "Someone who will buy the result",
+        "A large hall",
+        "A logo"
+       ],
+       "answer": 0,
+       "why": "Without a buyer you are only moving waste."
+      },
+      {
+       "q": "You resell old laptops. What must you do?",
+       "options": [
+        "Erase the data and test the safety",
+        "Paint them",
+        "Hide their age"
+       ],
+       "answer": 0,
+       "why": "Trust depends on both."
+      },
+      {
+       "q": "The first supply was excellent. What should you check?",
+       "options": [
+        "Whether the next supply is as good",
+        "Nothing",
+        "The colour"
+       ],
+       "answer": 0,
+       "why": "The best material often comes first."
+      }
+     ],
+     "outcome": "Test a circular business idea with a customer, a supply and a true calculation.",
+     "example": "Two friends repair office chairs. They get 100 discarded chairs for the cost of transport, 200. 70 can be repaired, with parts at 6 and one hour's work at 8 for each: 980. Another 30 give spare parts. They sell 60 for 35, or 2,100, and 10 are still in stock. After costs of 1,180, they have 920 left, before rent. The second round is harder: the easy chairs were in the first lorry. They now test five chairs before accepting a hundred.",
+     "task": "Find one thing that is thrown away regularly near you. Talk to three people who might buy a product made from it, before you make anything. Write supply, buyer, steps, costs, price and the greatest risk on one page."
+    }
+   ],
+   "sums": 15,
+   "title": "Waste and the circular economy in practice",
+   "summary": "Four working lessons for offices, towns, factories and collectors. You will look into the bin, prevent and separate, handle dangerous waste safely and build a business from what others throw away.",
+   "seo_title": "Waste management course: waste audit, sorting, safety, reuse business",
+   "seo_description": "Learn practical waste management. Audit a bin, prevent and separate waste, handle hazardous items safely and test a reuse business, with checked sums.",
+   "sector": "Waste Management and Circular Economy",
+   "group": "Food, land and materials"
   },
   {
    "code": "water",
