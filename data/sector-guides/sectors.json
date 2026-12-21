@@ -2557,6 +2557,326 @@
    "group": "Making things"
   },
   {
+   "code": "aviation-and-airport-services",
+   "careers": [
+    {
+     "role": "Passenger service agent",
+     "does": "Helps passengers from check-in to boarding",
+     "proof": "Three difficult situations solved calmly"
+    },
+    {
+     "role": "Ramp agent",
+     "does": "Loads, guides and services aircraft on the ground",
+     "proof": "A turnaround record without damage"
+    },
+    {
+     "role": "Cargo agent",
+     "does": "Accepts, checks and documents freight",
+     "proof": "A complete acceptance check with one refusal explained"
+    },
+    {
+     "role": "Airport operations coordinator",
+     "does": "Keeps stands, times and people in step",
+     "proof": "A disruption plan with result"
+    }
+   ],
+   "market": [
+    {
+     "name": "Turnaround time study",
+     "kind": "service",
+     "gets": "Each step timed, waiting shown and three improvements"
+    },
+    {
+     "name": "Passenger assistance training",
+     "kind": "service",
+     "gets": "Practice with and by people with disabilities"
+    },
+    {
+     "name": "Job interview preparation for airports",
+     "kind": "service",
+     "gets": "Shift work, safety, service situations and languages"
+    },
+    {
+     "name": "Apron safety cards",
+     "kind": "product",
+     "gets": "Picture cards for vehicles, engines, noise and foreign objects"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly turnaround review",
+     "result": "Delays by cause and one measure"
+    },
+    {
+     "job": "Daily foreign object walk",
+     "result": "Finds, places and prevention"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does the course replace airport training?",
+     "a": "No. Airports and airlines require their own training, background checks and passes. The course prepares you for the job and the interview."
+    },
+    {
+     "q": "Can I become cabin crew or a pilot with it?",
+     "a": "Not directly. Both need approved training and medical tests. You will understand the ground side of the business."
+    },
+    {
+     "q": "Do I need English?",
+     "a": "Usually yes, along with the local language. Clear and simple counts more than perfect."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Follow an aircraft on the ground",
+     "ideas": [
+      [
+       "Many teams, one clock",
+       "Unload, clean, refuel, cater, board, load, papers. Some at the same time, some only in order."
+      ],
+      [
+       "The longest chain rules",
+       "Not every task that runs late delays the aircraft. Know those that do."
+      ],
+      [
+       "Prepare before it lands",
+       "Stairs, people, equipment and special requests stand ready."
+      ],
+      [
+       "Say early what is missing",
+       "A wheelchair requested in time costs nothing. At the last moment it costs ten minutes for 180 people."
+      ],
+      [
+       "Never save on safety",
+       "A late departure is annoying. Skipped checks are unforgivable."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Baggage is finished 15 minutes early. Does the aircraft leave sooner?",
+       "options": [
+        "Yes",
+        "Always by 15 minutes",
+        "Only if baggage is on the longest chain"
+       ],
+       "answer": 2,
+       "why": "Other steps may decide."
+      },
+      {
+       "q": "When should a wheelchair be requested?",
+       "options": [
+        "At the door",
+        "Before arrival",
+        "After take-off"
+       ],
+       "answer": 1,
+       "why": "Preparation saves time and dignity."
+      },
+      {
+       "q": "Time is short. What may never be left out?",
+       "options": [
+        "Safety checks",
+        "The greeting",
+        "The newspaper"
+       ],
+       "answer": 0,
+       "why": "No schedule is worth it."
+      }
+     ],
+     "outcome": "Explain a turnaround, and find the chain that decides the departure time.",
+     "example": "After the arrival, passengers need 8 minutes to leave, cleaning takes 10, boarding 18 and closing 4: 40 minutes. At the same time, baggage is unloaded in 12 and loaded in 16, 28 in all. Refuelling takes 15, but in this example must be finished before boarding, and begins after everyone has left. So there are 5 minutes more: 8 plus 15 plus 18 plus 4 is 45. Faster baggage teams would bring nothing. Refuelling should start sooner, if the rules and the captain allow it.",
+     "task": "Watch a bus terminal or an airport from a public place. Note the steps and minutes from arrival to departure. Draw which run at the same time. Find the longest chain, and suggest an improvement."
+    },
+    {
+     "title": "Stay alive on the apron",
+     "ideas": [
+      [
+       "Engines pull and push",
+       "In front they suck in, behind they throw over. Never approach before the engine has stopped and the all-clear is given."
+      ],
+      [
+       "Vehicles at walking pace",
+       "Aircraft have priority. Use marked roads, seat belt, a guide when reversing."
+      ],
+      [
+       "You cannot hear",
+       "Hearing protection is a must, and therefore look around, use hand signals and make eye contact."
+      ],
+      [
+       "One screw can destroy an engine",
+       "Pick up everything, count tools, close lids."
+      ],
+      [
+       "Touched is reported",
+       "Any scratch or contact with the aircraft, however small. Hidden damage can kill at altitude. Reporting must never be punished."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "The engine is still running down. What do you do?",
+       "options": [
+        "Wait for the all-clear",
+        "Go quickly to the door",
+        "Run under the wing"
+       ],
+       "answer": 0,
+       "why": "Suction and blast are deadly."
+      },
+      {
+       "q": "You touched the aircraft gently with a cart. What next?",
+       "options": [
+        "Say nothing, nothing can be seen",
+        "Wipe it",
+        "Report it at once"
+       ],
+       "answer": 2,
+       "why": "Damage may lie beneath the surface."
+      },
+      {
+       "q": "Why collect small stones and screws?",
+       "options": [
+        "Tidiness",
+        "For the statistics",
+        "They can damage engines, tyres and people"
+       ],
+       "answer": 2,
+       "why": "Small things become projectiles."
+      }
+     ],
+     "outcome": "Recognise the main dangers around aircraft, and act correctly.",
+     "example": "An airport collects 420 foreign objects in a month. 190 are pieces of baggage such as wheels and locks, 45% of all. 120 are packing material, 60 stones and 50 others. Most of the pieces lie at one belt, whose edge tears off the wheels. A rubber strip for 80 is fitted. The next month 260 are found. One ingested object could have cost an engine.",
+     "task": "Walk round a car park for ten minutes and collect small objects, wearing gloves and out of the traffic. Sort them by origin. What could be prevented at the source? Write a rule for \"touched is reported\" that takes away fear."
+    },
+    {
+     "title": "Serve people in stress",
+     "ideas": [
+      [
+       "Behind anger is often fear",
+       "A funeral, a job, a sick child. You do not know, so begin kindly."
+      ],
+      [
+       "Listen, name it, offer",
+       "\"You would miss your connection. I see two ways.\" Not \"Those are the rules.\""
+      ],
+      [
+       "Ask before you help",
+       "\"How may I help you?\" Speak to the person and not to their companion. Do not grab the wheelchair."
+      ],
+      [
+       "Information every 20 minutes",
+       "Even \"We still do not know, and I will come back at 14:20\" calms people."
+      ],
+      [
+       "Know the rights and rules",
+       "Documents, rebooking, meals, dangerous things in baggage. Give correct information, and get help when you are unsure."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "There is no news. What do you tell the passengers?",
+       "options": [
+        "That you do not know yet and when you will speak again",
+        "Nothing",
+        "An invented time"
+       ],
+       "answer": 0,
+       "why": "Reliability calms people."
+      },
+      {
+       "q": "A passenger in a wheelchair is with a companion. Whom do you address?",
+       "options": [
+        "The passenger",
+        "The companion",
+        "Nobody"
+       ],
+       "answer": 0,
+       "why": "It is their journey."
+      },
+      {
+       "q": "Which sentence opens a solution?",
+       "options": [
+        "Those are the rules",
+        "Calm down",
+        "I see two ways"
+       ],
+       "answer": 2,
+       "why": "It gives a choice."
+      }
+     ],
+     "outcome": "Lead a difficult conversation, assist with dignity and inform during a delay.",
+     "example": "A flight with 160 people is 3 hours late. In the first hour nobody says anything: 55 people come to the counter, 34 of them with the same question. Then the agent begins to speak every 20 minutes, and puts the text on the screen. In the second hour 19 come. The delay is the same. The difference is that people know what they know. She gives the 6 with a tight connection her attention first.",
+     "task": "Write three announcements for a delay: at once, after 20 minutes without news, and with a solution. Under 40 words each. Read them aloud. Practise with a friend the conversation with someone who will miss a wedding."
+    },
+    {
+     "title": "Handle cargo and baggage correctly",
+     "ideas": [
+      [
+       "Weight is safety",
+       "Wrong weights change balance, speed and distance on take-off. Weigh, do not guess."
+      ],
+      [
+       "Balance matters too",
+       "Not only how much, but where. The load plan is binding."
+      ],
+      [
+       "Hidden danger",
+       "Lithium batteries, sprays, paint, dry ice, gas. Ask, look at labels, and refuse what is not declared correctly. This needs trained staff."
+      ],
+      [
+       "Living and cold",
+       "Animals, vaccines, food, human organs: time, temperature and handover count to the minute."
+      ],
+      [
+       "If the volume is large",
+       "Chargeable weight is often calculated from the size: length times width times height in cm, divided by 6,000, is one usual rule."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Why must freight be weighed exactly?",
+       "options": [
+        "For the price only",
+        "Weight and balance decide whether it flies safely",
+        "For the postage stamp"
+       ],
+       "answer": 1,
+       "why": "The pilots calculate with it."
+      },
+      {
+       "q": "\"Spare parts\", but with a battery sign. What do you do?",
+       "options": [
+        "Load it",
+        "Remove the sign",
+        "Ask, check, and refuse it without correct papers"
+       ],
+       "answer": 2,
+       "why": "Undeclared batteries are a fire risk."
+      },
+      {
+       "q": "60 by 50 by 40 cm, divided by 6,000. What is the volume weight?",
+       "options": [
+        "12 kg",
+        "20 kg",
+        "200 kg"
+       ],
+       "answer": 1,
+       "why": "120,000 divided by 6,000."
+      }
+     ],
+     "outcome": "Check a shipment for weight, papers, packing and danger before it flies.",
+     "example": "A box measures 80 by 60 by 50 cm and weighs 28 kg. By the rule it counts as 40 kg, so 40 are charged. The customer declares \"spare parts\". The label shows a small battery sign. The agent asks. There are four lithium batteries inside, with no declaration. She refuses it kindly, explains which papers are missing and who can help. The customer is annoyed for ten minutes. A fire in the hold would have been something else.",
+     "task": "Measure and weigh three parcels. Calculate the volume weight. Look up on an airline's official website which things may not go in baggage, and find five in your home. Explain one of these rules to someone."
+    }
+   ],
+   "sums": 10,
+   "title": "Aviation and airport services in practice",
+   "summary": "Four working lessons for people who want to work at an airport or already do. You will understand a turnaround, work safely on the apron, serve passengers with dignity and handle cargo correctly.",
+   "seo_title": "Airport services course: turnaround, apron safety, passengers, cargo",
+   "seo_description": "Learn how an airport really works. Follow a turnaround, stay safe on the apron, help passengers with dignity and handle cargo correctly, with examples.",
+   "sector": "Aviation and Airport Services",
+   "group": "Moving people and goods"
+  },
+  {
    "code": "building-services-and-facility-managemen",
    "careers": [
     {
@@ -11153,6 +11473,326 @@
    "group": "Food, land and materials"
   },
   {
+   "code": "hospitality-tourism-and-travel",
+   "careers": [
+    {
+     "role": "Guest service agent",
+     "does": "Welcomes, informs and solves problems",
+     "proof": "Five guest situations with outcome"
+    },
+    {
+     "role": "Tour guide",
+     "does": "Brings places to life, safely and truthfully",
+     "proof": "A two-hour walk with sources and safety plan"
+    },
+    {
+     "role": "Restaurant or housekeeping supervisor",
+     "does": "Leads a team and its standards each day",
+     "proof": "A shift plan with quality checks"
+    },
+    {
+     "role": "Hospitality manager",
+     "does": "Balances guests, team, quality and money",
+     "proof": "A monthly result with explained changes"
+    }
+   ],
+   "market": [
+    {
+     "name": "Mystery guest visit",
+     "kind": "service",
+     "gets": "An honest report from booking to farewell, with five improvements"
+    },
+    {
+     "name": "Menu calculation",
+     "kind": "service",
+     "gets": "Recipes, food cost, prices and a better balanced menu"
+    },
+    {
+     "name": "Local experience design",
+     "kind": "project",
+     "gets": "A walk, workshop or meal created with residents, tested and priced"
+    },
+    {
+     "name": "Homestay starter pack",
+     "kind": "product",
+     "gets": "Safety, hygiene, welcome, rules, prices and texts to adapt"
+    }
+   ],
+   "work": [
+    {
+     "job": "Daily team briefing",
+     "result": "Arrivals, special wishes, problems and praise"
+    },
+    {
+     "job": "Weekly review of guest comments",
+     "result": "Themes, answer and one change"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I need a licence to rent out rooms or guide tours?",
+     "a": "In many places, yes. Check registration, fire safety, food, tax and insurance locally before you begin."
+    },
+    {
+     "q": "Is friendliness enough?",
+     "a": "It is half of it. The other half is cleanliness, reliability and correct numbers."
+    },
+    {
+     "q": "Can small places compete with large hotels?",
+     "a": "Yes, with character, attention and local knowledge. Not with the longest breakfast buffet."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Welcome so that people feel expected",
+     "ideas": [
+      [
+       "The first ten minutes",
+       "Eye contact, name, a glass of water, a clear way to the toilet. Papers can wait two minutes."
+      ],
+      [
+       "Notice and act",
+       "Wet shoes, a tired child, a birthday. Small gestures cost little, and are talked about for years."
+      ],
+      [
+       "Standards give freedom",
+       "Whoever does not need to think about the bed can think about the guest."
+      ],
+      [
+       "Ask, do not assume",
+       "Food rules, allergies, access, names, family forms. \"What do you need so that you feel well?\""
+      ],
+      [
+       "Privacy is part of hospitality",
+       "Room number quietly, no information to strangers, knock and wait."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What comes first on arrival?",
+       "options": [
+        "A welcome and what the person needs now",
+        "The form",
+        "The payment"
+       ],
+       "answer": 0,
+       "why": "First the human being and then the paper."
+      },
+      {
+       "q": "A caller asks for a guest's room number. What do you do?",
+       "options": [
+        "Do not give it, but offer to pass on a message",
+        "Give it",
+        "Hang up"
+       ],
+       "answer": 0,
+       "why": "Privacy protects guests."
+      },
+      {
+       "q": "What do standards bring?",
+       "options": [
+        "Coldness",
+        "Reliability, and a free head for people",
+        "More paper only"
+       ],
+       "answer": 1,
+       "why": "What runs by itself does not disturb."
+      }
+     ],
+     "outcome": "Shape arrival, stay and farewell, including guests with special needs.",
+     "example": "A guest house with 12 rooms looks at 50 comments. 21 praise the welcome and 16 mention noise at night. In 14 of the 16, it is the same door at the end of the corridor. A new closer costs 45. The team also begins to ask on arrival, \"Do you sleep lightly?\" and gives those guests the garden side. In the next 50 comments, 3 mention noise.",
+     "task": "Arrive at your own house or workplace as a stranger. Write down each step from the street to a seat: what do you see, hear, smell, what is unclear? Improve three things that cost less than 10."
+    },
+    {
+     "title": "Turn a complaint into trust",
+     "ideas": [
+      [
+       "Listen to the end",
+       "Without \"but\". Take notes, as it shows respect."
+      ],
+      [
+       "Say sorry for the experience",
+       "\"I'm sorry you had to wait so long.\" This is not an admission of every detail."
+      ],
+      [
+       "Solve or promise",
+       "At once, or with a name and time. Then keep to it."
+      ],
+      [
+       "Power at the front",
+       "If every employee may decide up to a certain amount, small things stay small."
+      ],
+      [
+       "Record without blame",
+       "The third complaint about the same thing is a process fault."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What do you do first?",
+       "options": [
+        "Explain why it is not your fault",
+        "Call the manager",
+        "Listen until they have finished"
+       ],
+       "answer": 2,
+       "why": "Nobody hears a solution before being heard."
+      },
+      {
+       "q": "Which promise is good?",
+       "options": [
+        "We'll see",
+        "I will be back by 7:15 with an answer",
+        "Someone will take care of it"
+       ],
+       "answer": 1,
+       "why": "It has a person and a time."
+      },
+      {
+       "q": "The same complaint comes for the third time. What is it?",
+       "options": [
+        "A difficult guest",
+        "A fault in the process",
+        "Coincidence"
+       ],
+       "answer": 1,
+       "why": "Repair the cause."
+      }
+     ],
+     "outcome": "Lead a complaint in five steps, and learn from it.",
+     "example": "A family waits 50 minutes for its food. The waiter has permission to decide up to 25. He comes before they call, says how long it will still take, brings bread at once for the children and leaves the desserts off the bill: 14. The family comes back in the following month and spends 86. Another table on the same evening waited just as long and heard nothing. Its review was read by 2,300 people.",
+     "task": "Practise with a colleague: one complains, the other uses the five steps. Swap over. Then write three real complaints from memory, and look for the process behind each. Decide what staff may give without asking."
+    },
+    {
+     "title": "Know the numbers of rooms and menus",
+     "ideas": [
+      [
+       "An empty room is gone for ever",
+       "Nobody can sell last night any more."
+      ],
+      [
+       "Full is not always good",
+       "Revenue per available room connects price and occupancy. And each stay causes costs."
+      ],
+      [
+       "Food cost",
+       "Ingredients divided by the price without tax. Many kitchens aim at about 30%, but the money that remains counts more than the percentage."
+      ],
+      [
+       "Weigh and write recipes",
+       "Two spoons more on each plate are a holiday at the end of the year. For the plate."
+      ],
+      [
+       "Waste is information",
+       "What comes back on the plates? Too much, too dry, not liked?"
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "70% occupied at an average of 80. What is the revenue per available room?",
+       "options": [
+        "80",
+        "114",
+        "56"
+       ],
+       "answer": 2,
+       "why": "80 times 0.7."
+      },
+      {
+       "q": "Ingredients cost 4 and the price is 16. What is the food cost?",
+       "options": [
+        "4%",
+        "40%",
+        "25%"
+       ],
+       "answer": 2,
+       "why": "4 divided by 16."
+      },
+      {
+       "q": "Dish A leaves 7 and dish B 10. Which do you recommend if both are good?",
+       "options": [
+        "A",
+        "B",
+        "Neither"
+       ],
+       "answer": 1,
+       "why": "It leaves more for wages, rent and profit."
+      }
+     ],
+     "outcome": "Calculate occupancy, revenue per room, food cost and a price.",
+     "example": "20 rooms. Week A: 90% occupied at 60, or 54 per available room. Week B: 75% at 76, or 57. B earns more with less laundry. In the kitchen: dish 1 costs 3.00 and sells for 10.00, 30%, and leaves 7.00. Dish 2 costs 6.00, sells for 16.00, 37.5%, and leaves 10.00. By percentage the first is better, but the second brings 3.00 more with every plate.",
+     "task": "Calculate a dish exactly: weigh the ingredients, include loss, spices and oil. Work out food cost and what is left. Then weigh what comes back on ten plates. What would you change about the portion?"
+    },
+    {
+     "title": "Make tourism that the place can bear",
+     "ideas": [
+      [
+       "Would the neighbours applaud?",
+       "Noise, water, rubbish, rents, crowds. Ask before you advertise."
+      ],
+      [
+       "Where does the money stay?",
+       "Local guides, farmers, craftspeople, drivers. Work it out and show it."
+      ],
+      [
+       "Culture is not a costume",
+       "People decide for themselves what they show, and are paid fairly. No visits to children's homes as an attraction."
+      ],
+      [
+       "Fewer, longer, better",
+       "Small groups at quiet times often bring more than crowds at noon."
+      ],
+      [
+       "Be ready",
+       "First aid, weather, heat, transport, insurance, contacts. And honest texts: do not write \"secret\" when 40 buses stand there."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Who should be asked first about a new tour?",
+       "options": [
+        "The people who live there",
+        "The advertising agency",
+        "The competition"
+       ],
+       "answer": 0,
+       "why": "It is their home."
+      },
+      {
+       "q": "Which figure shows local benefit?",
+       "options": [
+        "The number of photographs",
+        "The share of income that stays in the place",
+        "The number of buses"
+       ],
+       "answer": 1,
+       "why": "It shows who profits."
+      },
+      {
+       "q": "What belongs in an honest text?",
+       "options": [
+        "Superlatives",
+        "\"Secret tip\" for everyone",
+        "What people will really experience"
+       ],
+       "answer": 2,
+       "why": "Disappointed guests write too."
+      }
+     ],
+     "outcome": "Plan an offer that benefits guests, residents and nature.",
+     "example": "A village has 300 visitors on Saturday, each spending 4. That is 1,200, along with full bins. The residents design a walk for groups of ten, with bread baking and lunch, for 45. Three groups are 30 people and 1,350. Of this, 1,020 stays in the village, about 76%: guides, bakery, farm and a share for the path. On Saturday there are now 30 guests who stay for four hours. The other visitors get a car park further out.",
+     "task": "Design an experience of three hours in your area. For whom, with whom, what happens, what does it cost, who earns how much, what could go wrong? Show it to two residents before you show it to a guest."
+    }
+   ],
+   "sums": 12,
+   "title": "Hospitality and tourism in practice",
+   "summary": "Four working lessons for hosts, guides, hotel and restaurant staff and founders. You will welcome well, handle complaints, calculate rooms and menus and care for places and people.",
+   "seo_title": "Hospitality and tourism course: service, complaints, prices, care",
+   "seo_description": "Learn practical hospitality. Welcome guests, turn complaints around, work out room and menu prices and run tourism that locals also like, with worked sums.",
+   "sector": "Hospitality, Tourism and Travel",
+   "group": "Moving people and goods"
+  },
+  {
    "code": "humanities",
    "careers": [
     {
@@ -12419,6 +13059,646 @@
    "seo_description": "Learn core life science skills. Design a fair experiment, do dilution sums, keep a proper lab record and read results honestly, with checked examples.",
    "sector": "Life sciences",
    "group": "Sciences, arts and service"
+  },
+  {
+   "code": "logistics-and-supply-chain-management",
+   "careers": [
+    {
+     "role": "Logistics coordinator",
+     "does": "Books, tracks and solves problems with shipments",
+     "proof": "Ten shipments followed from order to proof of delivery"
+    },
+    {
+     "role": "Demand planner",
+     "does": "Estimates what will be needed, and learns from the error",
+     "proof": "A forecast with its error over six months"
+    },
+    {
+     "role": "Import and export assistant",
+     "does": "Prepares papers and speaks with agents and customs",
+     "proof": "A complete set of papers without corrections"
+    },
+    {
+     "role": "Supply chain manager",
+     "does": "Aligns purchasing, production, stock and transport",
+     "proof": "A plan that improved service and cost"
+    }
+   ],
+   "market": [
+    {
+     "name": "Supply chain map",
+     "kind": "service",
+     "gets": "Suppliers, times, stocks, weak points and three measures"
+    },
+    {
+     "name": "Transport comparison",
+     "kind": "service",
+     "gets": "Offers compared with time, risk, handling and total cost"
+    },
+    {
+     "name": "Delivery performance board",
+     "kind": "product",
+     "gets": "Simple sheet for on time, in full and causes"
+    },
+    {
+     "name": "Packing improvement",
+     "kind": "project",
+     "gets": "Size, filling, protection and test, with less air and damage"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly shortage meeting",
+     "result": "What will be missing, when and what is being done"
+    },
+    {
+     "job": "Monthly delivery report",
+     "result": "On time and in full, with causes"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which rule decides who pays for freight and risk?",
+     "a": "The contract. Trade terms such as Incoterms help, if you name the exact term, place and edition. Have important contracts checked."
+    },
+    {
+     "q": "Do I need software?",
+     "a": "A table will do for the beginning. Clear data comes before every program."
+    },
+    {
+     "q": "Is air freight always the wrong choice?",
+     "a": "No. For small, valuable or urgent goods it can make sense. The second lesson shows how to calculate it."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Estimate demand and admit the error",
+     "ideas": [
+      [
+       "Every forecast is wrong",
+       "The question is how wrong, and in which direction."
+      ],
+      [
+       "Begin simply",
+       "The average of the last months. Then allow for season and known events."
+      ],
+      [
+       "Sales are not demand",
+       "If the shelf was empty, people wanted more than you sold."
+      ],
+      [
+       "Measure the error",
+       "Average of the absolute differences. And look whether you are always too high or always too low."
+      ],
+      [
+       "Talk to people",
+       "Sales knows about the new customer, and purchasing about the delay. Put both at one table."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Last month you sold 50, but were out of stock for half the time. What was the demand?",
+       "options": [
+        "Probably more than 50",
+        "Exactly 50",
+        "25"
+       ],
+       "answer": 0,
+       "why": "Empty shelves hide demand."
+      },
+      {
+       "q": "Your forecasts are always 15% too high. What is this?",
+       "options": [
+        "Bad luck",
+        "Good caution",
+        "A bias you can correct"
+       ],
+       "answer": 2,
+       "why": "The direction is constant."
+      },
+      {
+       "q": "Which start is sensible?",
+       "options": [
+        "A simple average with known events",
+        "The most complicated model",
+        "Guessing"
+       ],
+       "answer": 0,
+       "why": "It is a base to compare with."
+      }
+     ],
+     "outcome": "Make a simple forecast, measure its error and plan safety for it.",
+     "example": "Sales of a filter were 100, 120, 110 and 130 a month. The average of the last three gives 120 for May. 150 are sold. The error is 30, or 20% of real sales. Then somebody notices that April's 130 were sold in 20 days, and after that the shelf was empty. At this pace it would have been 195 in 30 days. The number in the system was not demand, but what they had.",
+     "task": "Take six months of figures for something you use or sell. Forecast each month from the three before. Calculate the errors and their average. Is there a direction? Which event could you have known about?"
+    },
+    {
+     "title": "Compare transport by total cost",
+     "ideas": [
+      [
+       "Freight is only one line",
+       "Add packing, handling, insurance, customs, capital in transit, damage and storage."
+      ],
+      [
+       "Air is expensive cargo",
+       "Space or weight: whichever is greater is charged. Half-empty boxes are paid for in full."
+      ],
+      [
+       "Time ties up money",
+       "Goods on the ship for 35 days have already been paid for."
+      ],
+      [
+       "Unreliable is worse than slow",
+       "Four weeks sharp is easier to plan than two to five weeks."
+      ],
+      [
+       "Papers travel first",
+       "One wrong description can hold a container for days, and each day costs."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A large light box is sent by air. What is charged?",
+       "options": [
+        "Always its weight",
+        "Weight or volume, whichever counts more",
+        "Only the distance"
+       ],
+       "answer": 1,
+       "why": "Space is also sold."
+      },
+      {
+       "q": "Which carrier is easier to plan with?",
+       "options": [
+        "10 to 30 days",
+        "5 to 40 days",
+        "20 days, nearly always"
+       ],
+       "answer": 2,
+       "why": "Reliability needs less safety stock."
+      },
+      {
+       "q": "Why does time in transit cost money?",
+       "options": [
+        "Fuel",
+        "The goods are paid for and not yet sold",
+        "Boxes grow"
+       ],
+       "answer": 1,
+       "why": "Capital is tied up."
+      }
+     ],
+     "outcome": "Choose sea, road, rail or air by cost, time, risk and stock.",
+     "example": "500 kg of parts worth 40,000. Air: 2,250, 5 days. Sea: 600, 40 days. For the extra 35 days, capital at 10% a year costs about 384, and extra safety stock 250. Sea therefore costs 1,234 and air 2,250. Sea saves about 1,016. But if a missing part stops the line for a day, that costs 3,000. The planner sends 450 kg by sea and 50 kg by air as a bridge.",
+     "task": "Compare two ways for a real shipment: price, days, handling, insurance, capital, risk of delay. Calculate the total. Then change the value of the goods to ten times as much. Does your decision change?"
+    },
+    {
+     "title": "Measure what the customer feels",
+     "ideas": [
+      [
+       "Both together",
+       "On time but incomplete is not good. Complete but late is not good either."
+      ],
+      [
+       "By the customer's date",
+       "Not by the one you postponed yourself."
+      ],
+      [
+       "Causes in groups",
+       "Order, stock, picking, papers, transport, customer not there. Then look at the largest."
+      ],
+      [
+       "Fill the vehicle, plan the round",
+       "Air is the commonest cargo in the world."
+      ],
+      [
+       "Tell people before they ask",
+       "A delay announced in time is half forgiven."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "95% on time and 95% complete. Is the share of both 95%?",
+       "options": [
+        "Yes, certainly",
+        "It is 190%",
+        "No, it can be lower"
+       ],
+       "answer": 2,
+       "why": "Different deliveries may fail."
+      },
+      {
+       "q": "By which date do you measure?",
+       "options": [
+        "By the date promised to the customer",
+        "By the new date",
+        "By the invoice date"
+       ],
+       "answer": 0,
+       "why": "That is what they expected."
+      },
+      {
+       "q": "A delivery will be late. When do you say so?",
+       "options": [
+        "When they ask",
+        "Never",
+        "As soon as you know"
+       ],
+       "answer": 2,
+       "why": "Then they can still plan."
+      }
+     ],
+     "outcome": "Calculate on time and in full, find the causes and fix one.",
+     "example": "In a month there are 250 deliveries: 225 on time, 230 complete and 212 both. So the real value is 84.8%, although 90% and 92% are on the wall. Of the 38 bad ones, 17 are due to stock, 9 to picking, 8 to transport and 4 to addresses. In 14 of the 17, the stock was there, but in the wrong place. Counting ten places a day costs 30 minutes. In the third month they are at 91%.",
+     "task": "Rate 20 deliveries that you sent or received: on time, complete, undamaged, right papers. Calculate the share with everything right. Sort the causes, and propose one measure for the largest."
+    },
+    {
+     "title": "Prepare for the day it breaks",
+     "ideas": [
+      [
+       "Look two steps back",
+       "Your three suppliers may all buy from the same factory."
+      ],
+      [
+       "Value is not importance",
+       "A seal for 0.20 can stop a machine worth a million."
+      ],
+      [
+       "How long can you last?",
+       "Compare days of stock with days until a replacement arrives."
+      ],
+      [
+       "Four protections",
+       "More stock, a second source, a changed product, a faster way. Each has its price."
+      ],
+      [
+       "Decide before the storm",
+       "Who may spend how much, and which customers come first? Ethics belongs in it as well: do not hoard medicines that others need."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which part deserves most attention?",
+       "options": [
+        "The most expensive",
+        "The one whose absence stops everything and is slow to replace",
+        "The heaviest"
+       ],
+       "answer": 1,
+       "why": "The gap decides."
+      },
+      {
+       "q": "You have three suppliers. Are you safe?",
+       "options": [
+        "Yes",
+        "Only if they do not depend on the same source",
+        "Only with four"
+       ],
+       "answer": 1,
+       "why": "Look a step further back."
+      },
+      {
+       "q": "Stock lasts 10 days and replacement takes 30. How many days are missing?",
+       "options": [
+        "20",
+        "40",
+        "3"
+       ],
+       "answer": 0,
+       "why": "30 minus 10."
+      }
+     ],
+     "outcome": "Find weak points, choose protection and practise a response.",
+     "example": "A maker of pumps buys 220 parts. For 14 there is only one source. For 5 of these, the stock would last a shorter time than a replacement takes. The most critical is a seal: stock for 12 days, replacement in 45. So 33 days would be missing. At 40 seals a day and 0.20 each, a bridge costs 264. A standstill would cost 5,000 a day. Nobody had noticed, because the seal was too cheap to appear on the list.",
+     "task": "List ten things that your work or household depends on. For each: number of sources, days of stock, days to replace. Mark every gap. Choose protection for the largest one and calculate its price."
+    }
+   ],
+   "sums": 15,
+   "title": "Logistics and supply chains in practice",
+   "summary": "Four working lessons for planners, dispatchers, buyers and small manufacturers. You will plan demand, choose transport, measure service and prepare for disruption.",
+   "seo_title": "Logistics and supply chain course: forecast, transport, service, risk",
+   "seo_description": "Learn practical logistics. Forecast demand, compare transport by total cost, measure on-time delivery and prepare for disruption, with clear, checked examples.",
+   "sector": "Logistics and Supply Chain Management",
+   "group": "Moving people and goods"
+  },
+  {
+   "code": "maritime-and-port-services",
+   "careers": [
+    {
+     "role": "Port operative",
+     "does": "Lashes, signals and moves cargo safely",
+     "proof": "A shift record with checks before work"
+    },
+    {
+     "role": "Ship agent's assistant",
+     "does": "Organises papers, services and people for a ship's call",
+     "proof": "A port call file with times and costs"
+    },
+    {
+     "role": "Container terminal planner",
+     "does": "Places and moves containers with few extra moves",
+     "proof": "A yard plan with fewer re-handles"
+    },
+    {
+     "role": "Marine environment officer",
+     "does": "Prevents pollution and checks waste handling",
+     "proof": "An inspection with improvement"
+    }
+   ],
+   "market": [
+    {
+     "name": "Port call time study",
+     "kind": "service",
+     "gets": "Arrival to departure, waiting hours and causes"
+    },
+    {
+     "name": "Shipping paper check",
+     "kind": "service",
+     "gets": "Names, numbers, weights and terms compared before you send"
+    },
+    {
+     "name": "Container loading training",
+     "kind": "service",
+     "gets": "Weight, securing, damp and closing check"
+    },
+    {
+     "name": "Fishing harbour safety plan",
+     "kind": "project",
+     "gets": "Ladders, lights, rescue, fuel and waste with users"
+    }
+   ],
+   "work": [
+    {
+     "job": "Daily berth plan",
+     "result": "Ships, tides, cranes, conflicts and changes"
+    },
+    {
+     "job": "Weekly safety walk at the quay",
+     "result": "Edges, lashings, lights and rescue equipment"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I go to sea after this course?",
+     "a": "Not with this alone. Seafarers need approved basic safety training, a medical certificate and documents under international rules."
+    },
+    {
+     "q": "I export only small amounts. Is it useful?",
+     "a": "Yes. Papers, terms and packing decide whether your goods arrive, whether it is one pallet or a hundred."
+    },
+    {
+     "q": "Is the course about a particular port?",
+     "a": "No. Each port has its own rules, which apply first."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Understand ships and time in port",
+     "ideas": [
+      [
+       "What does she carry?",
+       "Containers, loose goods such as grain, liquids, vehicles, passengers. Each needs its own berth and equipment."
+      ],
+      [
+       "Deep enough?",
+       "Draught is how far the ship reaches below the water. Under the keel some water must always remain."
+      ],
+      [
+       "A ship earns at sea",
+       "Each hour in port costs charter, fuel and crew."
+      ],
+      [
+       "Just in time",
+       "Arriving slowly and on time saves fuel, compared with hurrying and then waiting at anchor."
+      ],
+      [
+       "People live on board",
+       "Shore leave, medical help, internet, contact with home. Seafarers keep trade moving and are easily forgotten."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What is draught?",
+       "options": [
+        "Wind on deck",
+        "Length of the ship",
+        "Depth of the ship below the water line"
+       ],
+       "answer": 2,
+       "why": "It decides where she can sail."
+      },
+      {
+       "q": "Water is 12 m and the draught is 11 m. 10% reserve is required. Is it enough?",
+       "options": [
+        "No, 12.1 m are needed",
+        "Yes",
+        "Only at night"
+       ],
+       "answer": 0,
+       "why": "11 plus 1.1."
+      },
+      {
+       "q": "Why can slower sailing save money?",
+       "options": [
+        "It is quieter",
+        "Ships like it",
+        "It uses less fuel and avoids waiting at anchor"
+       ],
+       "answer": 2,
+       "why": "Consumption rises steeply with speed."
+      }
+     ],
+     "outcome": "Explain ship types and basic terms, and calculate the cost of waiting.",
+     "example": "A ship draws 11.5 m. The channel has 10.8 m at low water, and the tide adds 2.4 m: 13.2 m. The port requires 10% of the draught below the keel, 1.15 m, so at least 12.65 m. At high tide it is enough, with 0.55 m to spare, and at low tide not. The window lasts about three hours. If the pilot comes late, she waits for the next tide, some 12 hours, at 900 an hour: 10,800.",
+     "task": "Choose a port and find its largest permitted draught and tide on the official site. Calculate whether a ship with 9 m could enter at low water, with 10% reserve. Find an organisation that supports seafarers there."
+    },
+    {
+     "title": "Plan the berth and the yard",
+     "ideas": [
+      [
+       "Moves, cranes, hours",
+       "Time at the berth = number of moves divided by cranes and their output, plus mooring and papers."
+      ],
+      [
+       "More cranes are not always faster",
+       "They get in each other's way, and the yard must keep up."
+      ],
+      [
+       "First out, on top",
+       "A container that leaves tomorrow should not stand beneath four others."
+      ],
+      [
+       "Weight and position",
+       "Heavy ones low in the ship, in the order of the ports, within the limits of stability."
+      ],
+      [
+       "Gate, yard, quay",
+       "The slowest of the three decides, as in every chain."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A new crane hardly helps. What is a possible reason?",
+       "options": [
+        "The colour",
+        "The trucks or the yard cannot keep up",
+        "The sea"
+       ],
+       "answer": 1,
+       "why": "The slowest link decides."
+      },
+      {
+       "q": "600 moves, 2 cranes with 30 an hour each. How long?",
+       "options": [
+        "20 hours",
+        "5 hours",
+        "10 hours"
+       ],
+       "answer": 2,
+       "why": "600 divided by 60."
+      },
+      {
+       "q": "Which information reduces extra moves?",
+       "options": [
+        "The price of the goods",
+        "When each container will be collected",
+        "The captain's name"
+       ],
+       "answer": 1,
+       "why": "It shows which should be on top."
+      }
+     ],
+     "outcome": "Plan crane hours, and reduce extra moves of containers.",
+     "example": "900 moves are planned. Three cranes make 25 an hour each: 75, so 12 hours. A fourth would make it 9 hours. But only enough trucks for 80 moves an hour are there. So 900 divided by 80 is 11.25 hours, and the fourth crane brings just 45 minutes. In the yard 28% of moves are extra ones, because nobody knows when customers will come. Booking a time by telephone reduces this to 17%, and that frees more trucks than the crane.",
+     "task": "Stack 12 books with numbers 1 to 12, at most four high. A friend draws the order in which they are collected. Count the extra moves. Do it again with knowledge of the order. What does this teach you about information?"
+    },
+    {
+     "title": "Work safely at the water's edge",
+     "ideas": [
+      [
+       "Never under a load",
+       "And never between container and wall. The crane driver may not see you."
+      ],
+      [
+       "Ropes kill",
+       "A mooring line under tension can snap back like a whip. Stay out of its path."
+      ],
+      [
+       "Holds without air",
+       "Grain, timber, coal, scrap metal and rust can use up oxygen. Test, ventilate, permit, guard. Never go in to rescue without breathing equipment."
+      ],
+      [
+       "Gas in containers",
+       "Some have been fumigated. Look for warning signs, ventilate and measure before entering. Open doors carefully, as the cargo may have shifted."
+      ],
+      [
+       "Man overboard",
+       "Call, point, throw a ring, do not jump. Life jackets at the edge, and ladders that work."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Someone lies unconscious in a hold. What do you do?",
+       "options": [
+        "Raise the alarm and wait for rescuers with breathing equipment",
+        "Climb down quickly",
+        "Call their name from inside"
+       ],
+       "answer": 0,
+       "why": "The air can kill you as well."
+      },
+      {
+       "q": "Where is it dangerous near a mooring line?",
+       "options": [
+        "Nowhere",
+        "In the path it would whip through if it broke",
+        "Only in the water"
+       ],
+       "answer": 1,
+       "why": "The energy is enormous."
+      },
+      {
+       "q": "A container is heavier than declared. Why is this serious?",
+       "options": [
+        "It endangers crane, stack and ship",
+        "The tax",
+        "The door sticks"
+       ],
+       "answer": 0,
+       "why": "The plan was made with wrong weights."
+      }
+     ],
+     "outcome": "Name the deadly dangers at the quay, in holds and with containers, and act correctly.",
+     "example": "A check of 30 containers shows: 4 heavier than declared, 3 with badly secured cargo, 1 with a fumigation sign that nobody had mentioned. So 8 of 30, about 27%. The worst was declared at 18 tonnes and weighed 24.3, 35% more. On the plan it stood on top. The terminal now weighs each one before it goes on the ship, as international rules require a verified weight.",
+     "task": "Draw a quay with ship, crane, trucks and people. Mark the zones where nobody may stand. Write the five steps before entering a closed hold. Find out where the nearest lifebuoy is at a harbour or lake you know."
+    },
+    {
+     "title": "Get papers right the first time",
+     "ideas": [
+      [
+       "The bill of lading",
+       "Receipt, evidence of the contract and, in its classic form, title to the goods. Whoever holds the original can claim them."
+      ],
+      [
+       "Everything must agree",
+       "Name, number, weight, seal, description, on every paper. One digit can cost a week."
+      ],
+      [
+       "Free time runs out",
+       "After it, storage and container hire are charged daily. Begin customs before arrival, where possible."
+      ],
+      [
+       "Insure what you cannot lose",
+       "A carrier's liability is limited, and often far below the value."
+      ],
+      [
+       "Honest description",
+       "Wrong declaration endangers people and ends in fines or worse. Check sanctions and prohibited goods too."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What is special about an original bill of lading?",
+       "options": [
+        "It is blue",
+        "It replaces insurance",
+        "Its holder can claim the goods"
+       ],
+       "answer": 2,
+       "why": "Handle it like money."
+      },
+      {
+       "q": "The invoice says 1,200 cartons and the packing list 1,020. What do you do?",
+       "options": [
+        "Clear it up and correct it before sailing",
+        "Send it, they will understand",
+        "Take the average"
+       ],
+       "answer": 0,
+       "why": "Contradictions stop cargo."
+      },
+      {
+       "q": "Is the carrier liable for the full value?",
+       "options": [
+        "Always",
+        "Never",
+        "Usually only up to a limit"
+       ],
+       "answer": 2,
+       "why": "That is why cargo insurance exists."
+      }
+     ],
+     "outcome": "Prepare a shipment's main papers, and find contradictions before the ship sails.",
+     "example": "An exporter sends 1,200 cartons. On the invoice there are 1,200, on the packing list 1,020 and on the bill 1,200. Two digits have changed places. Customs stops the container for 6 days. 4 days were free, so 2 days at 120 are charged, plus an inspection for 350 and a correction for 75: 665. The profit on the shipment was 900. Now two people read the three papers aloud to each other. It takes four minutes.",
+     "task": "Write an invoice, packing list and bill for an invented shipment. Hide three contradictions. Swap with a friend, and see how long it takes to find them. Then make a check list with ten fields."
+    }
+   ],
+   "sums": 15,
+   "title": "Shipping and port services in practice",
+   "summary": "Four working lessons for port staff, seafarers in training, agents and shippers. You will understand ships and terms, work a berth, handle containers safely and get papers right.",
+   "seo_title": "Maritime and port course: berth planning, containers, papers, safety",
+   "seo_description": "Learn how ships and ports work together. Plan a berth, handle containers safely, prepare correct papers and protect crews and the sea, with worked examples.",
+   "sector": "Maritime and Port Services",
+   "group": "Moving people and goods"
   },
   {
    "code": "mining-and-mineral-resources",
@@ -14015,6 +15295,330 @@
    "seo_description": "Learn retail skills you can use this week. Work out margin and markup, set reorder points, improve a product page and handle returns, with worked examples.",
    "sector": "Retail trade",
    "group": "Investment, enterprise, development and management"
+  },
+  {
+   "code": "road-and-rail-transportation",
+   "careers": [
+    {
+     "role": "Professional driver",
+     "does": "Moves people or goods safely, with the right licence",
+     "proof": "A trip record with checks and rest times"
+    },
+    {
+     "role": "Dispatcher",
+     "does": "Plans rounds, times and people",
+     "proof": "A round plan with fewer empty kilometres"
+    },
+    {
+     "role": "Fleet coordinator",
+     "does": "Keeps vehicles legal, safe and economical",
+     "proof": "A cost and maintenance overview for ten vehicles"
+    },
+    {
+     "role": "Rail operations assistant",
+     "does": "Supports safe, punctual train services",
+     "proof": "A shift report with a delay analysed"
+    }
+   ],
+   "market": [
+    {
+     "name": "Fleet cost check",
+     "kind": "service",
+     "gets": "Cost per kilometre for each vehicle, with three savings"
+    },
+    {
+     "name": "Driver safety day",
+     "kind": "service",
+     "gets": "Tiredness, speed, load, blind spots and a practical check"
+    },
+    {
+     "name": "Round planning trial",
+     "kind": "project",
+     "gets": "Two weeks of rounds re-planned and measured"
+    },
+    {
+     "name": "Daily vehicle check cards",
+     "kind": "product",
+     "gets": "Picture cards for vans, trucks and buses"
+    }
+   ],
+   "work": [
+    {
+     "job": "Daily departure check",
+     "result": "Faults found, repaired or vehicle stopped"
+    },
+    {
+     "job": "Weekly fuel and empty kilometre report",
+     "result": "Values, unusual points and action"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I get a driving licence through this course?",
+     "a": "No. Licences, driver cards and rail permits come from the authorities after training and tests."
+    },
+    {
+     "q": "Are the driving time rules the same everywhere?",
+     "a": "No. Learn those of each country on your route. When you are tired, stop, even if the law would allow more."
+    },
+    {
+     "q": "Is rail always greener than road?",
+     "a": "For heavy goods over long distances usually, if trains are well filled. The way to and from the station must be counted too."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Plan a trip that ends well",
+     "ideas": [
+      [
+       "Count honestly",
+       "Driving, loading, waiting, checks, refuelling, breaks. Average speed is well below the limit."
+      ],
+      [
+       "Sleep cannot be replaced",
+       "Coffee helps for a short time, music and open windows hardly at all. Yawning, drifting, missing signs: stop."
+      ],
+      [
+       "Look at the route for your vehicle",
+       "Height, weight, bends, dangerous goods, weather, safe parking."
+      ],
+      [
+       "The telephone waits",
+       "Two seconds of looking away at 80 km/h are 44 metres driven blind."
+      ],
+      [
+       "Nobody may be forced",
+       "A dispatcher who demands the impossible shares the blame."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "You are yawning and missing signs. What helps?",
+       "options": [
+        "Loud music",
+        "Stop and sleep",
+        "Drive faster"
+       ],
+       "answer": 1,
+       "why": "Only sleep removes tiredness."
+      },
+      {
+       "q": "300 km at an average of 60 km/h. How long is the driving time?",
+       "options": [
+        "3 hours",
+        "6 hours",
+        "5 hours"
+       ],
+       "answer": 2,
+       "why": "Distance divided by speed."
+      },
+      {
+       "q": "The plan is impossible. What does a good dispatcher do?",
+       "options": [
+        "Put on pressure",
+        "Talk to the customer and change the plan",
+        "Say nothing"
+       ],
+       "answer": 1,
+       "why": "The danger would be passed to the driver."
+      }
+     ],
+     "outcome": "Plan time, rest and route, and recognise tiredness in good time.",
+     "example": "480 km at an average of 60 km/h is 8 hours of driving. There is 1 hour of loading, 45 minutes of break, 15 minutes for checks and 1 hour of unloading: 11 hours in all. The customer wants the goods 9 hours after the start. The dispatcher does not say \"try it\". She calls and offers: arrival in the evening, or a change of driver on the way. The customer had simply not calculated.",
+     "task": "Plan a real journey of over 300 km with a van or bus: all times, breaks, fuel, parking, weather, plan B. Look up the driving and rest time rules of the country. Compare your average speed with your last real journey."
+    },
+    {
+     "title": "Know the cost of a kilometre",
+     "ideas": [
+      [
+       "Fixed and variable",
+       "Lease, insurance, tax and wages run on when the vehicle stands still. Fuel, tyres and wear come with each kilometre."
+      ],
+      [
+       "More kilometres share the fixed costs",
+       "But only if they are paid for."
+      ],
+      [
+       "Empty is not free",
+       "The way back counts too. Ask first about a return load."
+      ],
+      [
+       "Waiting costs",
+       "An hour at the ramp is an hour without income. Write it into the contract."
+      ],
+      [
+       "Drive calmly",
+       "Look ahead, right tyre pressure, no idling. It saves fuel and nerves."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Fixed costs are 3,000 at 6,000 km. How much is that for each kilometre?",
+       "options": [
+        "0.50",
+        "2.00",
+        "0.05"
+       ],
+       "answer": 0,
+       "why": "3,000 divided by 6,000."
+      },
+      {
+       "q": "A job pays well for one direction. What do you check?",
+       "options": [
+        "The colour of the load",
+        "The way back",
+        "The weather only"
+       ],
+       "answer": 1,
+       "why": "Empty kilometres cost as well."
+      },
+      {
+       "q": "What saves fuel without new equipment?",
+       "options": [
+        "Heavier tyres",
+        "Leaving the engine running",
+        "Driving with foresight and correct tyre pressure"
+       ],
+       "answer": 2,
+       "why": "Every braking wastes energy."
+      }
+     ],
+     "outcome": "Calculate cost per kilometre, and decide whether to accept a job.",
+     "example": "A truck costs 4,500 fixed a month and 0.55 for each kilometre. At 9,000 km that is 0.50 plus 0.55, so 1.05. A job pays 600 for 400 km, or 1.50 a kilometre. It sounds good. But the way back of 400 km is empty: 800 km cost 840. The job loses 240. With a return load for 350, it earns 110. The question \"Have you got something for the way back?\" is worth 350.",
+     "task": "Calculate the cost per kilometre for a vehicle you know, with all the fixed costs. Then test three jobs, including the empty way. From what price would you accept each one?"
+    },
+    {
+     "title": "Secure the load, protect the road",
+     "ideas": [
+      [
+       "The load wants to go straight on",
+       "When braking it slides forward, in a curve outwards. Its weight alone does not hold it."
+      ],
+      [
+       "Fill the gaps",
+       "Contact with the front wall, no gaps, heavy below, weight spread over the axles."
+      ],
+      [
+       "Friction helps",
+       "A clean floor and anti-slip mats often save half of the straps."
+      ],
+      [
+       "Straps have limits",
+       "Look at the label, tears, edges. Pressing down is weaker than pulling directly. Follow the rules for your country."
+      ],
+      [
+       "Check again on the way",
+       "After the first few kilometres and at every stop. Loads settle."
+      ],
+      [
+       "Look around you",
+       "Large vehicles have blind spots. Especially when turning, look for cyclists and children."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Does heavy cargo hold itself?",
+       "options": [
+        "Yes",
+        "Only if it is square",
+        "No, when braking it also slides forward"
+       ],
+       "answer": 2,
+       "why": "The force grows with its weight."
+      },
+      {
+       "q": "What does an anti-slip mat do?",
+       "options": [
+        "Increases friction and so reduces the missing force",
+        "Protects the paint",
+        "Replaces the driver"
+       ],
+       "answer": 0,
+       "why": "More grip, fewer straps."
+      },
+      {
+       "q": "When do you check the straps again?",
+       "options": [
+        "Never",
+        "After the first few kilometres and at stops",
+        "At the destination"
+       ],
+       "answer": 1,
+       "why": "The load may have settled."
+      }
+     ],
+     "outcome": "Explain why loads move, and check the securing before departure.",
+     "example": "A crate weighs 1,000 kg. By a usual rule, it must be secured forwards against 80% of its weight, 800 kg. On a smooth floor, friction holds about 20%, 200 kg, and 600 are missing. With an anti-slip mat, friction holds about 60%, 600 kg, and only 200 are missing. The mat costs 6. The driver uses the mat and two straps, and moves the crate up to the front wall.",
+     "task": "Put a box on a tray and move it forwards, brake, turn. Then put a non-slip mat underneath. Note the difference. Write a check list for loading a van with eight points."
+    },
+    {
+     "title": "Maintain, and learn from delays",
+     "ideas": [
+      [
+       "Walk round once",
+       "Tyres, lights, brakes, leaks, load, documents. Five minutes before every departure."
+      ],
+      [
+       "Small signs",
+       "A strange noise, a warm wheel, longer braking. Report it on the same day."
+      ],
+      [
+       "Safety items are not postponed",
+       "Brakes, steering, tyres, couplings, doors. The vehicle stays put."
+      ],
+      [
+       "One delay makes the next",
+       "On rail and on bus lines a late one blocks those behind. A little reserve in the timetable keeps the whole network calm."
+      ],
+      [
+       "Railways are unforgiving",
+       "Trains need a very long way to stop. Never go on or near the track without permission and protection."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "The brakes feel different. What do you do?",
+       "options": [
+        "Do not drive, and have it checked",
+        "Wait for the service",
+        "Brake earlier"
+       ],
+       "answer": 0,
+       "why": "Safety cannot be postponed."
+      },
+      {
+       "q": "Why put a small reserve in the timetable?",
+       "options": [
+        "For coffee",
+        "To drive more slowly",
+        "So that one delay does not spread through the network"
+       ],
+       "answer": 2,
+       "why": "It absorbs disturbances."
+      },
+      {
+       "q": "May you cross the track where there is no crossing?",
+       "options": [
+        "If no train can be seen",
+        "Only by day",
+        "No, never"
+       ],
+       "answer": 2,
+       "why": "Trains come faster and more quietly than you think."
+      }
+     ],
+     "outcome": "Plan maintenance for vehicles or trains, and find the root of delays.",
+     "example": "A bus line has 600 trips a month and 72 were late, 12%. The causes: 30 boarding with cash, 18 traffic lights, 14 breakdowns, 10 others. The 14 breakdowns cost most time, but the cash comes first in number. Selling tickets at the stop removes 22 of the 30. Of the breakdowns, 9 were doors. They are now checked each week. In the next month 38 are late, 6.3%.",
+     "task": "Travel on one line for a week, or follow it online. Note planned and real time and the likely cause. Sort the causes. Propose one measure that costs less than a new vehicle."
+    }
+   ],
+   "sums": 13,
+   "title": "Road and rail transport in practice",
+   "summary": "Four working lessons for drivers, dispatchers, fleet owners and rail staff. You will plan a safe trip, know your cost per kilometre, secure a load and maintain before it breaks.",
+   "seo_title": "Road and rail transport course: trip plan, cost per km, load safety",
+   "seo_description": "Learn practical transport skills. Plan a safe trip, calculate cost per kilometre, secure loads, manage tiredness and maintain vehicles, with worked examples.",
+   "sector": "Road and Rail Transportation",
+   "group": "Moving people and goods"
   },
   {
    "code": "smart-cities",
@@ -16543,6 +18147,326 @@
    "seo_description": "Learn practical water care. Measure use, find leaks, store and treat drinking water safely and look after rivers and wells, with clear worked examples.",
    "sector": "Water",
    "group": "Sustainability"
+  },
+  {
+   "code": "wholesale-trade-and-distribution",
+   "careers": [
+    {
+     "role": "Warehouse operative",
+     "does": "Receives, stores, picks and ships correctly",
+     "proof": "A week of picks with the error rate"
+    },
+    {
+     "role": "Purchasing assistant",
+     "does": "Compares offers, orders and follows up",
+     "proof": "A comparison by full cost of three suppliers"
+    },
+    {
+     "role": "Wholesale sales representative",
+     "does": "Serves business customers with honest advice",
+     "proof": "A customer plan with regular orders"
+    },
+    {
+     "role": "Distribution manager",
+     "does": "Balances service, stock, cost and cash",
+     "proof": "A stock plan with fewer shortages and less money tied up"
+    }
+   ],
+   "market": [
+    {
+     "name": "Supplier check",
+     "kind": "service",
+     "gets": "Identity, papers, samples, terms and risks before the first order"
+    },
+    {
+     "name": "Landed cost calculator",
+     "kind": "product",
+     "gets": "A sheet for price, freight, insurance, duty, handling and margin"
+    },
+    {
+     "name": "Slow stock clearance",
+     "kind": "project",
+     "gets": "Items ranked, reasons found and a plan to sell, return or donate"
+    },
+    {
+     "name": "Trade catalogue writing",
+     "kind": "service",
+     "gets": "Clear product texts, units, pack sizes and safety notes from verified data"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly reorder list",
+     "result": "What to buy, how much and why"
+    },
+    {
+     "job": "Monthly overdue payment review",
+     "result": "By age, with the next step for each"
+    }
+   ],
+   "faq": [
+    {
+     "q": "May I resell any product?",
+     "a": "No. Some need permission, certificates or special labels, and brands have rights. Check the law and the supplier's terms first."
+    },
+    {
+     "q": "Do I need a warehouse to begin?",
+     "a": "Not always. You can start small, or let the supplier ship. But you remain responsible to your customer."
+    },
+    {
+     "q": "Is a cheap supplier a good one?",
+     "a": "Only if quality, delivery and papers are right. The first lesson shows how to compare."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Choose products and suppliers with open eyes",
+     "ideas": [
+      [
+       "Begin with the buyer",
+       "Which customer buys this every month, from whom do they buy now, and what annoys them about it?"
+      ],
+      [
+       "Who are they really?",
+       "Registration, address, bank account in the company's name, references that you call yourself."
+      ],
+      [
+       "Sample, then small order, then more",
+       "Compare the delivery with the sealed sample."
+      ],
+      [
+       "Papers belong to the product",
+       "Test reports, safety labels, origin. A certificate can be forged, so ask the body that issued it."
+      ],
+      [
+       "Do not depend on one",
+       "A second supplier costs effort, and saves you in the worst month."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Supplier A is cheaper but has more faults. How do you compare?",
+       "options": [
+        "By price",
+        "By the brochure",
+        "By the full cost of each good item"
+       ],
+       "answer": 2,
+       "why": "Faults cost money too."
+      },
+      {
+       "q": "The bank account is in a private person's name. What do you do?",
+       "options": [
+        "Pay quickly",
+        "Pay half",
+        "Stop and check through another route"
+       ],
+       "answer": 2,
+       "why": "It is a common sign of fraud."
+      },
+      {
+       "q": "What comes after a good sample?",
+       "options": [
+        "A small order",
+        "A container",
+        "A contract for ten years"
+       ],
+       "answer": 0,
+       "why": "One sample shows only the best day."
+      }
+     ],
+     "outcome": "Check a supplier and compare offers by full value, not only by price.",
+     "example": "Supplier A asks 4.00 a lamp and B 4.60. In sample orders of 200, A has 18 faulty and B 2. Each fault costs 9 for replacement, transport and apology. A costs 800 plus 162, or 962 for 200, that is 4.81 each. B costs 920 plus 18, or 938, that is 4.69. In addition A delivered 11 days late. The cheaper lamp was the more expensive one.",
+     "task": "Compare two suppliers for one product. Make a table with price, minimum order, delivery time, faults, papers, payment terms and return. Call one reference. Calculate the full cost for each good item."
+    },
+    {
+     "title": "Price with every cost inside",
+     "ideas": [
+      [
+       "Landed cost",
+       "Goods, freight, insurance, duty, fees, handling and loss, up to your shelf."
+      ],
+      [
+       "Margin is not markup",
+       "From 80 to 100 is a markup of 25% and a margin of 20%. Mixing them up costs money."
+      ],
+      [
+       "Discounts bite",
+       "With a margin of 20%, a 10% discount takes away half your gross profit."
+      ],
+      [
+       "Pay for the rest",
+       "Rent, wages, vehicles and bad debts come out of the margin."
+      ],
+      [
+       "Service has a price",
+       "Fast delivery, small packs, credit, advice. Show these separately if customers do not need them all."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Bought for 60, sold for 80. What is the margin?",
+       "options": [
+        "33%",
+        "25%",
+        "20%"
+       ],
+       "answer": 1,
+       "why": "20 divided by 80."
+      },
+      {
+       "q": "What belongs in landed cost?",
+       "options": [
+        "All costs until it is on your shelf",
+        "Only the invoice",
+        "Your lunch"
+       ],
+       "answer": 0,
+       "why": "Freight, duty and handling count."
+      },
+      {
+       "q": "Your margin is 20%. You give 10% off. What happens to gross profit per piece?",
+       "options": [
+        "It falls by 10%",
+        "Nothing",
+        "It falls by half"
+       ],
+       "answer": 2,
+       "why": "From 20 to 10."
+      }
+     ],
+     "outcome": "Calculate landed cost, margin and break-even, and choose a fair price.",
+     "example": "1,000 pans cost 6.00 each. Freight and insurance are 900, duty 5% of 6,900, or 345, and handling 255. In all 7,500, so 7.50 each. Sold at 10.00, that is a margin of 25%. A customer wants 10% off: at 9.00 the profit falls from 2.50 to 1.50, 40% less. To earn the same, he would have to buy 67% more. \"For 300 pans at once I can do 9.50\" is the better answer.",
+     "task": "Take one product. List all the costs to your shelf. Calculate landed cost, price with a margin of 25% and the effect of a discount of 5%. How many pieces must you sell each month to cover fixed costs of 2,000?"
+    },
+    {
+     "title": "Keep stock moving",
+     "ideas": [
+      [
+       "Few items bring most sales",
+       "Watch these daily, and the others weekly or monthly."
+      ],
+      [
+       "Standing stock costs",
+       "Capital, space, ageing, theft. Each month on the shelf eats some of the margin."
+      ],
+      [
+       "Fast near the door",
+       "Walking is the largest part of picking. Place by movement and not by alphabet."
+      ],
+      [
+       "Count a little every day",
+       "Ten places a day find errors sooner than one large count a year."
+      ],
+      [
+       "Scan or check twice",
+       "A wrong delivery costs more than the profit of ten right ones."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which items do you check most often?",
+       "options": [
+        "All equally",
+        "The oldest",
+        "Those that bring most of the sales"
+       ],
+       "answer": 2,
+       "why": "A shortage there hurts most."
+      },
+      {
+       "q": "Why count a few places each day?",
+       "options": [
+        "For exercise",
+        "Because of the law everywhere",
+        "Errors are found while you can still explain them"
+       ],
+       "answer": 2,
+       "why": "After a year nobody remembers."
+      },
+      {
+       "q": "Where should fast items be?",
+       "options": [
+        "Near packing",
+        "At the back",
+        "On the top shelf"
+       ],
+       "answer": 0,
+       "why": "It saves walking."
+      }
+     ],
+     "outcome": "Sort stock by importance, set reorder points and pick without errors.",
+     "example": "A dealer has 600 items. 90 of them, 15%, bring 78% of sales. At the other end, 140 have not sold for a year. Together they cost 21,000. He sells them for 9,000, and with this buys fast items with a margin of 25%, turned over six times a year. That brings sales of 12,000 each time and 18,000 gross profit in a year. The loss of 12,000 hurt once. The dead shelf would have hurt every month.",
+     "task": "List 20 items with monthly sales and stock. Calculate for how many months each will last. Mark those under two weeks and over six months. Decide for each: order, wait, reduce, return."
+    },
+    {
+     "title": "Give credit without losing sleep",
+     "ideas": [
+      [
+       "A sale is finished when it is paid",
+       "Until then you are a bank, without interest."
+      ],
+      [
+       "Begin small",
+       "Cash or deposit at first, then a limit that grows with good behaviour."
+      ],
+      [
+       "Clear papers",
+       "Order, delivery note signed, correct invoice on the same day. Many late payments begin with a wrong invoice."
+      ],
+      [
+       "Call before it is due",
+       "\"Is everything all right with the invoice?\" is friendly and finds problems in time."
+      ],
+      [
+       "Stop in time",
+       "Deliver no more when the limit is reached. Offer instalments in writing. Hard, but it saves both."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "The margin is 25% and a debt of 4,000 is lost. How much must you sell to recover the goods' cost of 3,000?",
+       "options": [
+        "12,000",
+        "3,000",
+        "4,000"
+       ],
+       "answer": 0,
+       "why": "3,000 divided by 0.25."
+      },
+      {
+       "q": "What is a warning sign?",
+       "options": [
+        "Regular small orders",
+        "A sudden order far above normal",
+        "Polite questions"
+       ],
+       "answer": 1,
+       "why": "Ask before you deliver."
+      },
+      {
+       "q": "What often causes late payment?",
+       "options": [
+        "A wrong or late invoice",
+        "The weather",
+        "Too much service"
+       ],
+       "answer": 0,
+       "why": "It gives a reason to wait."
+      }
+     ],
+     "outcome": "Set a credit limit, follow up kindly and calculate what a bad debt costs.",
+     "example": "A customer owes 5,000 and does not pay. With a margin of 20%, the wholesaler has lost not only 1,000 profit but goods worth 4,000. To earn back 4,000 he must sell another 20,000. The customer had bought for 700 a month, then suddenly for 5,000. Nobody had asked. Now there is a rule: orders over twice the usual amount are discussed first, by telephone, kindly.",
+     "task": "Write a one-page credit rule: who gets how much, which papers, when you call, when you stop. Draft three messages: before the due date, one week after and four weeks after. Firm, and polite in all three."
+    }
+   ],
+   "sums": 16,
+   "title": "Wholesale and distribution in practice",
+   "summary": "Four working lessons for traders, distributors and people starting to resell. You will choose products and suppliers, price with all costs, run a warehouse and give credit with care.",
+   "seo_title": "Wholesale and distribution course: suppliers, margin, stock, credit",
+   "seo_description": "Learn practical wholesale trade. Check suppliers, work out landed cost and margin, keep stock moving and give credit safely, with clear worked calculations.",
+   "sector": "Wholesale Trade and Distribution",
+   "group": "Moving people and goods"
   },
   {
    "code": "wildlife",
