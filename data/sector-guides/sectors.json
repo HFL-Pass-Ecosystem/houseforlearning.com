@@ -1,0 +1,1896 @@
+{
+ "sectors": [
+  {
+   "code": "agritech",
+   "careers": [
+    {
+     "role": "Field data assistant",
+     "does": "Walks fields, records what is there and flags change",
+     "proof": "Four weeks of scouting notes with photographs"
+    },
+    {
+     "role": "Irrigation technician",
+     "does": "Sets up, checks and repairs water systems",
+     "proof": "A uniformity test before and after cleaning"
+    },
+    {
+     "role": "Farm technology adviser",
+     "does": "Helps growers choose tools that pay for themselves",
+     "proof": "A trial report that a grower used to decide"
+    },
+    {
+     "role": "Producer group manager",
+     "does": "Joins growers for buying, grading and selling",
+     "proof": "A season plan with volumes, quality and buyers"
+    }
+   ],
+   "market": [
+    {
+     "name": "Field scouting visit",
+     "kind": "service",
+     "gets": "A walked route, counts, photographs and three priorities"
+    },
+    {
+     "name": "Drip system health check",
+     "kind": "service",
+     "gets": "Flow and pressure test, blocked emitters mapped and a cleaning plan"
+    },
+    {
+     "name": "On-farm trial set-up",
+     "kind": "project",
+     "gets": "Strips marked, records designed and results explained at harvest"
+    },
+    {
+     "name": "Grading and packing guide",
+     "kind": "product",
+     "gets": "Picture standards for one crop that pickers can follow"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly crop walk",
+     "result": "Counts at fixed points, change since last week and one decision"
+    },
+    {
+     "job": "Harvest loss check",
+     "result": "Weight lost at picking, sorting and transport, with the largest cause"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do small farms benefit from technology?",
+     "a": "Yes, when it answers a question the grower already has. A rain gauge, a notebook and a phone camera can be worth more than an expensive sensor nobody reads."
+    },
+    {
+     "q": "Will this course tell me which chemical to use?",
+     "a": "No. Pesticide choice and dose follow the product label, local law and trained advice. We teach observation, records and safe decisions."
+    },
+    {
+     "q": "Can I follow the course without land?",
+     "a": "Yes. Use a garden, a school plot, pots on a balcony or a neighbour's field with permission."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "See the field as it really is",
+     "ideas": [
+      [
+       "The edge lies",
+       "Plants near a road, gate or tree line live a different life. Walk a W or zigzag across the field and stop at set points, so that the good and bad parts have an equal chance of being seen."
+      ],
+      [
+       "Count, then compare",
+       "\"A lot of insects\" means nothing next week. \"18 of 50 plants with fresh damage\" can be compared. Use the same number of plants, the same time of day and the same person when you can."
+      ],
+      [
+       "Look for the pattern",
+       "Damage in a round patch may point to soil or roots. Damage in straight lines often comes from machines or watering. Damage on young leaves and on old leaves suggests different shortages. The pattern narrows the search before any money is spent."
+      ],
+      [
+       "Presence is not a problem yet",
+       "Many insects are harmless or helpful. Advisers use action thresholds, levels at which control costs less than the damage it prevents. Ask your local extension service for the threshold for your crop and pest."
+      ],
+      [
+       "Pictures from above need boots below",
+       "Satellite and drone images show where plants differ, not why. Use them to choose where to walk."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Why walk a zigzag?",
+       "options": [
+        "It is good exercise",
+        "It avoids mud",
+        "It gives every part of the field a fair chance to be seen"
+       ],
+       "answer": 2,
+       "why": "The edge alone gives a false picture."
+      },
+      {
+       "q": "Damage appears in perfectly straight lines. What do you suspect first?",
+       "options": [
+        "A flying insect",
+        "Machinery or watering",
+        "The moon"
+       ],
+       "answer": 1,
+       "why": "Nature rarely draws straight lines."
+      },
+      {
+       "q": "A drone picture shows a pale patch. What next?",
+       "options": [
+        "Spray it",
+        "Walk there and look at plants and soil",
+        "Sell the field"
+       ],
+       "answer": 1,
+       "why": "The image says where, not why."
+      }
+     ],
+     "outcome": "Scout a field by a fair route, count instead of guessing and decide whether action is needed.",
+     "example": "A grower sees damaged leaves beside the gate and prepares to spray the whole field. A zigzag walk of 10 stops with 5 plants each gives 50 plants. Fresh damage is on 6 of them, which is 12%, and 5 of the 6 were at the two stops nearest the gate. The local adviser's threshold for this pest and stage was 20%. The grower treats nothing, marks the gate corner and counts again in four days. The cost of the decision was half an hour of walking.",
+     "task": "Choose a field, garden or row of pots. Draw a fair route with at least five stops. Count one thing at each stop, such as damaged leaves or missing plants. Repeat after a week and write one sentence on what changed and what you would do."
+    },
+    {
+     "title": "Give water by numbers, not by habit",
+     "ideas": [
+      [
+       "One millimetre is one litre per square metre",
+       "This is the most useful fact in irrigation. Rain, evaporation and irrigation can all be spoken of in millimetres. On one hectare, 1 mm is 10,000 litres."
+      ],
+      [
+       "Crop need changes with weather and growth",
+       "Weather services and extension offices publish reference water use for each day. Multiply it by a crop factor, which is small for young plants, highest at full cover and lower as the crop ripens. Take away the rain that truly entered the soil."
+      ],
+      [
+       "The soil is the tank",
+       "Sandy soil holds little and needs small, frequent watering. Clay holds more but takes water slowly. Dig a small hole and squeeze the soil at root depth. Your hand is a sensor too."
+      ],
+      [
+       "Uneven water wastes twice",
+       "If one end of the line gets half as much as the other, you either starve one end or drown the other. Collect water from emitters along the line in cups for the same number of minutes and compare them."
+      ],
+      [
+       "Too much is also damage",
+       "Extra water pushes nutrients below the roots, invites disease and can raise salt. More is not kinder."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "How many litres is 5 mm of water on 200 square metres?",
+       "options": [
+        "40",
+        "1,000",
+        "5,000"
+       ],
+       "answer": 1,
+       "why": "5 litres on each of 200 square metres."
+      },
+      {
+       "q": "Which soil usually needs smaller, more frequent watering?",
+       "options": [
+        "Sand",
+        "Clay",
+        "Rock"
+       ],
+       "answer": 0,
+       "why": "Sand holds little water."
+      },
+      {
+       "q": "The last plants in the line are dry and the first are wet. What should you do first?",
+       "options": [
+        "Check pressure, blockage and leaks along the line",
+        "Run the pump longer",
+        "Remove the last plants"
+       ],
+       "answer": 0,
+       "why": "Longer pumping hides the fault and wastes water."
+      }
+     ],
+     "outcome": "Estimate a crop's daily water need, turn it into pump time and test whether water reaches every plant.",
+     "example": "Today's reference use is 6 mm, the crop factor is 0.8 and there was no rain. The crop used 4.8 mm. On a plot of 500 square metres that is 2,400 litres. If the drip system delivers about 90% to the roots, the pump must send roughly 2,667 litres. At 1,600 litres an hour that is about 1 hour 40 minutes. The grower had been running it for 3 hours by habit, which is 4,800 litres.",
+     "task": "Put four equal cups under a sprinkler or four drip points for ten minutes. Measure each one. Divide the smallest by the average. If the result is below about 0.8, look for a blocked, broken or low-pressure part. Write down what you found and what you would fix first."
+    },
+    {
+     "title": "Run a trial you can believe",
+     "ideas": [
+      [
+       "Change one thing",
+       "If the new seed also gets more water, you will never know which helped. Keep everything else the same."
+      ],
+      [
+       "Repeat and mix",
+       "One strip can be lucky. Use at least three pairs of strips, old beside new, spread across the field, and choose which side is new by tossing a coin."
+      ],
+      [
+       "Measure the same way",
+       "Mark the harvest area with tape, weigh on the same scale and record moisture or grade if it affects the price. Leave out the edge rows."
+      ],
+      [
+       "Look at every pair",
+       "If the new method wins in all three pairs, you have something. If it wins once by a lot and loses twice, you probably have a patch of better soil."
+      ],
+      [
+       "Extra yield must pay for itself",
+       "Take the extra cost away from the extra income. A higher yield can still lose money. Also ask what happens in a bad year."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "You change the seed and the fertiliser together. What can you conclude?",
+       "options": [
+        "You cannot tell which change made the difference",
+        "The seed is better",
+        "Fertiliser never works"
+       ],
+       "answer": 0,
+       "why": "Change one thing at a time."
+      },
+      {
+       "q": "Why toss a coin for the sides?",
+       "options": [
+        "So that your own hopes do not choose the better soil for the new method",
+        "For luck",
+        "To save time"
+       ],
+       "answer": 0,
+       "why": "Chance is fairer than a hopeful eye."
+      },
+      {
+       "q": "Yield rises by 10% but profit falls. How?",
+       "options": [
+        "It is impossible",
+        "The scale was new",
+        "The extra cost was more than the extra income"
+       ],
+       "answer": 2,
+       "why": "Judge in money as well as weight."
+      }
+     ],
+     "outcome": "Test a new seed, input or method on strips and judge the result in money as well as weight.",
+     "example": "Three pairs give these weights in kilograms for the old and new seed: 410 and 446, 395 and 428, 420 and 455. The new seed wins each time, by 36, 33 and 35, an average gain of about 34.7 kg a strip. Each strip is one twentieth of a hectare, so the gain is about 693 kg a hectare. At 0.20 a kilogram that is worth about 139. The new seed costs 90 more a hectare, so roughly 49 is left. It is worth a larger trial next season, not a promise. Prices here are invented for practice.",
+     "task": "Design a trial on one page: the question, what changes, what stays the same, a sketch of three pairs, how you will measure and the result that would make you change your practice. If you have no field, use six pots and two watering plans."
+    },
+    {
+     "title": "Lose less, sell better",
+     "ideas": [
+      [
+       "Value is lost after picking",
+       "Heat, bruising, delay and mixing good produce with poor take away income already earned in the field. Picking early in the cool, shade, clean crates that are not overfilled and gentle handling cost little."
+      ],
+      [
+       "Weigh the losses",
+       "Record the weight picked, the weight sorted out, the weight sent and the weight the buyer accepted. The largest drop is your first project."
+      ],
+      [
+       "Grade with pictures",
+       "\"Good quality\" starts arguments. A sheet with photographs of what is accepted, what is second grade and what is refused lets pickers, packers and buyers use the same eyes."
+      ],
+      [
+       "Trace every batch",
+       "A simple code for field, date and picker group lets you find a problem quickly and protects growers who did nothing wrong. Food safety rules in many markets require some form of record, so ask the buyer and the local authority what applies."
+      ],
+      [
+       "Know your price before you talk",
+       "Add up the costs per kilogram that you can actually sell, not per kilogram picked. Agree weight, grade, date, who pays for transport, when payment comes and what happens to rejected goods. Put it in writing, even if it is only a message both sides confirm."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Costs are 300 and you pick 1,000 kg but sell 750 kg. What is the cost per kilogram sold?",
+       "options": [
+        "0.30",
+        "0.40",
+        "0.75"
+       ],
+       "answer": 1,
+       "why": "300 divided by 750 is 0.40."
+      },
+      {
+       "q": "What is the best way to describe grades?",
+       "options": [
+        "Photographs with clear limits",
+        "Good, better, best",
+        "A handshake"
+       ],
+       "answer": 0,
+       "why": "Pictures give everyone the same standard."
+      },
+      {
+       "q": "A buyer finds a problem in one crate. What does a batch code let you do?",
+       "options": [
+        "Blame everyone",
+        "Find the field and date and hold only that batch",
+        "Raise the price"
+       ],
+       "answer": 1,
+       "why": "Tracing keeps a small problem small."
+      }
+     ],
+     "outcome": "Find where a harvest loses value and agree clear terms with a buyer.",
+     "example": "A group picks 1,000 kg of tomatoes. Sorting removes 80 kg, transport damages 70 kg and the buyer refuses 50 kg, so 800 kg are paid for. Costs were 240, which looks like 0.24 a kilogram picked but is really 0.30 a kilogram sold. Switching from deep sacks to shallow crates costs 20 and cuts transport damage to 20 kg. Now 850 kg are sold for a total cost of 260, about 0.31 a kilogram. At a price of 0.50 the income rises by 25 and the margin by 5 on the first trip. The crates are used again, so the next trip keeps nearly all of the 25.",
+     "task": "Follow one crop or one bag of vegetables from picking or buying to eating. Weigh or estimate what is lost at each step. Choose the biggest loss, write one low-cost change, and draft a five-line agreement a grower and a buyer could both accept."
+    }
+   ],
+   "sums": 20,
+   "title": "Agriculture technology in practice",
+   "summary": "Four working lessons that join field sense with simple data. You will observe a field in a fair way, plan water with a small calculation, run an honest trial strip and bring a better harvest to a better buyer.",
+   "seo_title": "Agriculture technology course: field data, water and fair farm trials",
+   "seo_description": "Practical agritech lessons: scout a field fairly, plan irrigation with simple numbers, test a new input on a strip and cut losses after harvest.",
+   "sector": "Agriculture technology",
+   "group": "Large technology sectors"
+  },
+  {
+   "code": "edtech",
+   "careers": [
+    {
+     "role": "Learning support assistant",
+     "does": "Helps learners sign in, find work and ask for help",
+     "proof": "A help log with ten real questions and the answers that solved them"
+    },
+    {
+     "role": "Digital content developer",
+     "does": "Turns a teacher's notes into short units with practice and feedback",
+     "proof": "One five-step unit with an answer key"
+    },
+    {
+     "role": "Learning designer",
+     "does": "Decides what is taught, practised and tested, and in what order",
+     "proof": "An outcome map for one course"
+    },
+    {
+     "role": "Learning technology manager",
+     "does": "Chooses tools, protects learner data and reports results",
+     "proof": "A pilot report with a clear stop, change or continue decision"
+    }
+   ],
+   "market": [
+    {
+     "name": "Lesson conversion",
+     "kind": "service",
+     "gets": "A teacher's existing material rebuilt as short units with practice questions and an answer key"
+    },
+    {
+     "name": "Course accessibility check",
+     "kind": "service",
+     "gets": "A page-by-page list of barriers, each with a fix and an owner"
+    },
+    {
+     "name": "Question bank for one subject",
+     "kind": "product",
+     "gets": "Reviewed questions tagged by outcome and difficulty, with reasons for each answer"
+    },
+    {
+     "name": "Six-week digital learning pilot",
+     "kind": "project",
+     "gets": "Baseline, set-up, weekly support and a results report"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly learner check",
+     "result": "A list of learners who have gone quiet and who will contact each one"
+    },
+    {
+     "job": "Content review before release",
+     "result": "A signed checklist covering accuracy, access, rights and answer keys"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I need to code to work in education technology?",
+     "a": "No. Many roles are about teaching, writing, support, testing and data. Coding helps if you want to build the software itself."
+    },
+    {
+     "q": "What should I show an employer?",
+     "a": "One short unit you made, the outcome it teaches, and what changed after real learners tried it."
+    },
+    {
+     "q": "How long does a pilot need to be?",
+     "a": "Long enough for learners to use the material and be checked on the outcome. Six weeks is a practical starting point for one unit of study."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Start with the outcome, not the tool",
+     "ideas": [
+      [
+       "The learner's problem comes first",
+       "Most failed projects in this sector start with a tool looking for a use. Begin with a sentence about a person instead: who they are, what they need to do, and what stops them today. \"New shop staff give wrong change at the till in their first week\" is a problem you can teach against. \"We need an app\" is not."
+      ],
+      [
+       "An outcome is something you can watch",
+       "Verbs such as know, understand and appreciate happen inside a head. Verbs such as calculate, sort, explain aloud, assemble and correct can be seen. Add the condition and the standard. \"Given a till total and a note, the learner counts out the correct change in under 20 seconds, nine times out of ten.\""
+      ],
+      [
+       "Practice and test must match the outcome",
+       "If the outcome is counting change, a quiz about the history of money proves nothing. Learners should practise the same action they will be tested on, with feedback, before anything is marked. This matching is the quickest quality check you can do on any course."
+      ],
+      [
+       "Everyone in the chain has a different need",
+       "The learner wants to succeed, the teacher wants time, the buyer wants evidence and the technical team wants few surprises. A product that pleases the buyer and tires the teacher will be bought once and then left unused."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which of these is a testable outcome?",
+       "options": [
+        "Given ten pairs of fractions, circle the larger one in each pair with at least nine correct",
+        "Understand fractions",
+        "Enjoy learning about fractions"
+       ],
+       "answer": 0,
+       "why": "You can watch it happen, and the standard is stated."
+      },
+      {
+       "q": "A course teaches interview skills. Which test fits best?",
+       "options": [
+        "A quiz on the history of interviews",
+        "A recorded practice interview marked against a checklist",
+        "An essay on why jobs matter"
+       ],
+       "answer": 1,
+       "why": "The learner should be tested on the action itself."
+      },
+      {
+       "q": "What is the best first sentence of a project?",
+       "options": [
+        "We need an app",
+        "Our competitor has a portal",
+        "New staff give wrong change in their first week"
+       ],
+       "answer": 2,
+       "why": "It names a person, an action and a problem."
+      }
+     ],
+     "outcome": "Write a learning outcome that two people would mark the same way, and match practice and testing to it.",
+     "example": "A training centre says its spreadsheet course \"covers formulas\". You rewrite it: \"Given a list of 30 sales, the learner writes one formula that totals the sales for a chosen month, and checks it by hand on three rows.\" The practice becomes three small lists. The test is a fourth list the learner has not seen. The old 40-slide lecture shrinks to six slides, because everything that did not serve the outcome could go.",
+     "task": "Choose one thing you can teach. Write the learner problem in one sentence, then the outcome with its condition and standard. Ask a friend to read it and tell you exactly what they would watch for. If their answer differs from yours, rewrite it."
+    },
+    {
+     "title": "Build a short unit that teaches",
+     "ideas": [
+      [
+       "Use five steps",
+       "Hook, show, try, check, use. The hook asks a question the learner cannot yet answer. Show gives one worked example. Try lets the learner do it with help. Check asks for it without help. Use sends the skill into real life the same day."
+      ],
+      [
+       "One idea on each screen",
+       "People can hold only a little new information at a time. Put words next to the picture they explain. Remove decoration that competes with the point. If a screen needs scrolling through three topics, it is three screens."
+      ],
+      [
+       "Feedback should teach",
+       "\"Wrong, try again\" tells a learner nothing. Good feedback names the slip: \"You added the tax to the discount. Take the discount off first, then add the tax.\" Write feedback for each wrong option; if you cannot say why someone would choose it, replace that option."
+      ],
+      [
+       "Access is part of the build",
+       "Give every meaningful picture a text description. Caption speech. Make every button work from the keyboard. Keep strong contrast between text and background; the widely used accessibility guideline asks for at least 4.5 to 1 for normal text. Never use colour alone to show right and wrong."
+      ],
+      [
+       "Design for the slowest phone",
+       "Video is the heaviest thing you can add. A three-minute clip can cost a learner on a prepaid plan real money. Offer the same teaching as text and still pictures, and say how large a file is before it loads."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What should feedback on a wrong answer do?",
+       "options": [
+        "Name the slip and point to the correct step",
+        "Say \"wrong\" quickly",
+        "Take away points"
+       ],
+       "answer": 0,
+       "why": "Feedback is a teaching moment."
+      },
+      {
+       "q": "Why not mark right and wrong only by green and red?",
+       "options": [
+        "Colours are expensive",
+        "Green is hard to print",
+        "Some people cannot tell them apart"
+       ],
+       "answer": 2,
+       "why": "Add a word or a shape so the meaning does not depend on colour."
+      },
+      {
+       "q": "What is the job of the \"try\" step?",
+       "options": [
+        "Final marking",
+        "Selling the next course",
+        "Practice with help available"
+       ],
+       "answer": 2,
+       "why": "Help comes before the unaided check."
+      }
+     ],
+     "outcome": "Build a five-step digital unit that a learner can finish in one sitting, including people who use a keyboard, a screen reader or a slow connection.",
+     "example": "A unit on reading an electricity bill opens with a real question: \"Which line on this bill can you change by your own actions?\" It shows one bill with the units used, the rate and the fixed charge labelled. The learner then works out a second bill with hints, a third without hints, and finally looks at their own bill at home. One video of 45 MB was replaced by four pictures of about 100 KB each, so the page fell from 45 MB to 0.4 MB.",
+     "task": "Take the outcome from lesson 1 and draft the five steps on five sheets of paper. Write feedback for every wrong answer in the check. Then try the unit using only the keyboard, or ask someone to follow it with the pictures covered, and note where they get stuck."
+    },
+    {
+     "title": "Read learner data honestly and keep it safe",
+     "ideas": [
+      [
+       "Always ask \"out of how many?\"",
+       "A pass rate can use everyone who enrolled, everyone who started or everyone who sat the test. Each gives a different number. State the bottom of the fraction every time, and show the counts beside the percentage."
+      ],
+      [
+       "Finishing is not learning",
+       "A learner can click to the end and remember nothing. Put a check at the start and the same kind of check at the end, then a third a few weeks later. The change between them is your evidence."
+      ],
+      [
+       "A rise is not yet a cause",
+       "Scores may improve because the teacher worked harder, the term ended or weaker learners left. Compare with a similar group where you can, and write down other explanations before you claim success."
+      ],
+      [
+       "Data belongs to the learner",
+       "Collect what helps teaching and leave the rest. Say in plain words what is stored, why, who sees it and when it is deleted. For children, a parent or guardian usually has to agree, and the age and method differ by country, so check the local law before you launch."
+      ],
+      [
+       "Software can suggest, people decide",
+       "A system may flag that someone has gone quiet. It must not fail them, exclude them or label them. A person who knows the learner looks at the flag and chooses what to do."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "50 enrol, 40 finish and 30 pass. What is the pass rate of finishers?",
+       "options": [
+        "75%",
+        "60%",
+        "80%"
+       ],
+       "answer": 0,
+       "why": "30 out of 40 is 75%. Out of everyone who enrolled it is 60%."
+      },
+      {
+       "q": "Scores rose after a new app arrived. What should you say first?",
+       "options": [
+        "Scores rose, and here are other things that also changed",
+        "The app caused it",
+        "Nothing"
+       ],
+       "answer": 0,
+       "why": "Name other explanations before you claim a cause."
+      },
+      {
+       "q": "Which piece of data should you question most?",
+       "options": [
+        "Quiz answers",
+        "Units finished",
+        "A learner's home address on a maths quiz"
+       ],
+       "answer": 2,
+       "why": "It does not help the teaching, so do not collect it."
+      }
+     ],
+     "outcome": "Work out completion and pass rates correctly, say what they do and do not prove, and collect only the data you need.",
+     "example": "80 people enrol, 60 open the first unit, 45 finish and 36 pass. The leaflet says \"80% pass rate\". That is true only of finishers: 36 out of 45. Out of starters it is 60%, and out of everyone who enrolled it is 45%. An honest report prints all three with the counts, and the next question becomes obvious: why did 20 people who enrolled never begin?",
+     "task": "Using these made-up figures, 120 enrolled, 90 started, 63 finished and 54 passed, work out the pass rate three ways. Write two sentences for a head teacher that no one could call misleading. Then list every piece of learner data you would need for this report, and cross out anything you can do without."
+    },
+    {
+     "title": "Run a pilot someone can say yes to",
+     "ideas": [
+      [
+       "Make the first step small",
+       "One subject, two classes, six weeks. A small pilot is easier to approve, easier to support and cheaper to stop. Choose teachers who are willing, and include at least one who is doubtful, because their questions are the ones everyone else will ask later."
+      ],
+      [
+       "Agree the decision before the start",
+       "Write down what result means continue, what means change and what means stop. If you decide after seeing the numbers, you will be tempted to move the line."
+      ],
+      [
+       "Count the teacher's time",
+       "Licences are the visible cost. Training, setting up accounts, answering questions and fixing sign-in problems are the hidden cost, and the hidden cost usually decides whether the project survives."
+      ],
+      [
+       "Plan the ending on day one",
+       "How do learners get their work out? Can the school take its content and records elsewhere in a common format? Who deletes the accounts? A supplier who answers these questions easily is a safer choice."
+      ],
+      [
+       "Turn the pilot into your portfolio",
+       "One honest page showing the problem, what you tried, the counts, what failed and the decision is worth more to an employer or client than a list of tools you have used."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "When should the decision rule be written?",
+       "options": [
+        "After the results",
+        "Before the pilot begins",
+        "When the budget runs out"
+       ],
+       "answer": 1,
+       "why": "Deciding first stops you moving the line."
+      },
+      {
+       "q": "Which cost is most often forgotten?",
+       "options": [
+        "The licence",
+        "The logo",
+        "People's time for training and support"
+       ],
+       "answer": 2,
+       "why": "Time decides whether a tool keeps being used."
+      },
+      {
+       "q": "A pilot falls between \"stop\" and \"continue\". What now?",
+       "options": [
+        "Call it a success",
+        "Change the plan using what the notes show, then test again",
+        "Hide the result"
+       ],
+       "answer": 1,
+       "why": "A middle result is useful if you act on the reasons."
+      }
+     ],
+     "outcome": "Plan a six-week pilot with a baseline, a budget line for support and a decision rule agreed in advance.",
+     "example": "A college pilots a writing tool with 50 learners. Set-up takes 6 hours, teacher training 4 hours for each of 2 teachers, and weekly support 3 hours for 6 weeks. That is 32 hours of people's time before anyone counts the licence. The team agrees in advance: continue if at least 35 of the 50 submit an improved second draft; change the plan if 25 to 34 do; stop below 25. The result is 31, so the pilot is changed, not celebrated: the support notes show that most missing drafts came from learners with no computer at home.",
+     "task": "Write a one-page pilot plan: the problem, the outcome, who takes part, the baseline check, the weekly support, the full hours of work, the decision rule and the exit plan. Give it to someone who controls a budget and ask, \"What would stop you from approving this?\" Add the answer to the plan."
+    }
+   ],
+   "sums": 6,
+   "title": "Education technology in practice",
+   "summary": "Four working lessons for people who choose, build or run digital learning. You will write a testable outcome, build a short unit, read learner data honestly and plan a pilot that a school or training team can say yes to.",
+   "seo_title": "Education technology course: design, test and pilot digital learning",
+   "seo_description": "Learn education technology by doing it. Write clear outcomes, build a short digital unit, read learner data fairly and plan a small pilot, with worked examples.",
+   "sector": "Education technology",
+   "group": "Large technology sectors"
+  },
+  {
+   "code": "emtech",
+   "careers": [
+    {
+     "role": "Automation assistant",
+     "does": "Records a routine task and automates the safe parts",
+     "proof": "A task map with time before and after"
+    },
+    {
+     "role": "AI quality tester",
+     "does": "Builds test sets and reports where a system fails",
+     "proof": "A test report with counts by type of error"
+    },
+    {
+     "role": "Technology scout",
+     "does": "Watches new tools and recommends what to try, wait for or ignore",
+     "proof": "A one-page technology note with evidence"
+    },
+    {
+     "role": "Responsible technology lead",
+     "does": "Sets the rules, records and human checks for new tools",
+     "proof": "A use register with an owner for each system"
+    }
+   ],
+   "market": [
+    {
+     "name": "Task automation study",
+     "kind": "service",
+     "gets": "One routine task mapped, timed and split into automate, assist and leave alone"
+    },
+    {
+     "name": "AI answer testing",
+     "kind": "service",
+     "gets": "A test set of real questions with a scored report and the worst failures shown"
+    },
+    {
+     "name": "Team rules for AI use",
+     "kind": "product",
+     "gets": "A short, plain policy with examples of what may and may not be shared"
+    },
+    {
+     "name": "Sensor trial for one machine or room",
+     "kind": "project",
+     "gets": "One question, one sensor, four weeks and a decision"
+    }
+   ],
+   "work": [
+    {
+     "job": "Use register",
+     "result": "Each system, its purpose, its owner, its data and its last review"
+    },
+    {
+     "job": "Monthly error review",
+     "result": "Ten random outputs checked by a person, with the trend"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Will this course go out of date quickly?",
+     "a": "Tools change every month. The method here, which is to choose a use, test it, measure it and control it, does not depend on any one tool."
+    },
+    {
+     "q": "Do I need a powerful computer?",
+     "a": "No. The exercises use paper, a spreadsheet and whatever tools you may already use safely."
+    },
+    {
+     "q": "Can an AI system make decisions about people?",
+     "a": "Be very careful. Many countries restrict or regulate this, and people deserve an explanation and a human who can change the decision."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Find the use before the technology",
+     "ideas": [
+      [
+       "Write the job in one line",
+       "\"Every week, Asha spends six hours copying delivery notes into a sheet, and about one line in fifty is wrong.\" This sentence has a person, a task, a time and an error rate. Without these four, nobody can say later whether the new tool helped."
+      ],
+      [
+       "Ask what is boring, frequent and checkable",
+       "Good first uses happen often, follow a pattern and can be checked quickly. Poor first uses are rare, high-risk or hard to check. Drafting a reply that a person reads is a good start. Deciding who gets a loan is not."
+      ],
+      [
+       "Try the dull answer first",
+       "Sometimes the task should be stopped, not automated. Sometimes a form, a shared list or a clear rule removes the problem. New technology on top of a broken process gives you faster mistakes."
+      ],
+      [
+       "Judge readiness by evidence",
+       "A video shows that something worked once. A trial with people like yours shows that it may work for you. Ask suppliers for a test on your own examples, what went wrong for other customers and what it costs to leave."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which is the best first use?",
+       "options": [
+        "Choosing whom to dismiss",
+        "Running a hospital alone",
+        "Drafting routine replies that a person reads before sending"
+       ],
+       "answer": 2,
+       "why": "It is frequent, low-risk and easy to check."
+      },
+      {
+       "q": "The process itself is broken. What will automation do?",
+       "options": [
+        "Fix it",
+        "Make the mistakes faster",
+        "Remove the need for staff"
+       ],
+       "answer": 1,
+       "why": "Repair or remove the process first."
+      },
+      {
+       "q": "Which evidence is strongest?",
+       "options": [
+        "A polished video",
+        "A famous customer's logo",
+        "A trial on your own examples"
+       ],
+       "answer": 2,
+       "why": "Your examples include your problems."
+      }
+     ],
+     "outcome": "Describe a use case in one sentence and decide whether to try, wait or walk away.",
+     "example": "A clinic, a warehouse and a law office all want \"an AI assistant\". The warehouse's sentence is clear: 300 delivery notes a week, six hours, one error in fifty. That is about 6 wrong lines a week, and each can be checked against a photograph of the note. The law office says \"to be more modern\". The warehouse gets the trial. The law office gets a second conversation.",
+     "task": "Write one-line descriptions of three tasks you know well, each with a person, a task, a time and an error rate. Mark each one for frequency, risk and ease of checking. Choose one to try and write down why the others must wait."
+    },
+    {
+     "title": "Test it before you trust it",
+     "ideas": [
+      [
+       "Make the exam before the student arrives",
+       "Collect 50 or more real examples with the right answers agreed by people who know the work. Include ordinary cases, difficult ones and some where the right response is \"I cannot answer this\". Keep the set private, so that nobody can tune the system to it."
+      ],
+      [
+       "Count the kinds of error",
+       "Ten spelling slips and ten invented prices are both \"ten errors\", but only one of them can ruin you. Sort errors into harmless, annoying and serious, and set a limit for each kind."
+      ],
+      [
+       "Confident is not the same as correct",
+       "Systems that produce language can state false things smoothly. Ask for sources, and open them. A source that does not exist or does not say what is claimed is a serious error."
+      ],
+      [
+       "Test for fairness",
+       "Score the system separately for different accents, languages, ages or places. A good average can hide a group that is badly served."
+      ],
+      [
+       "Test again after every change",
+       "A new version may fix one thing and break another. Because you kept the test set, checking takes an hour, not a month."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Why include questions that cannot be answered?",
+       "options": [
+        "To be unkind",
+        "To see whether the system admits it does not know",
+        "To fill the page"
+       ],
+       "answer": 1,
+       "why": "Making something up is the more dangerous failure."
+      },
+      {
+       "q": "Two systems each score 92%. How do you choose?",
+       "options": [
+        "Compare the kinds of error and who is affected",
+        "By colour",
+        "By the length of the answers"
+       ],
+       "answer": 0,
+       "why": "The type of error matters more than the count."
+      },
+      {
+       "q": "The supplier releases a new version. What do you do?",
+       "options": [
+        "Trust it more",
+        "Run the same test set again",
+        "Throw the test away"
+       ],
+       "answer": 1,
+       "why": "Changes can break what worked before."
+      }
+     ],
+     "outcome": "Build a small test set, score a system on it and describe the errors by type.",
+     "example": "The warehouse tests a reading tool on 100 delivery notes. It gets 92 right. Of the 8 errors, 5 are a missing comma in an address, 2 are a wrong quantity and 1 is a supplier that does not exist. The headline is 92%, which sounds good. The useful finding is that 3 notes in 100 would cause a wrong stock figure or payment. The team decides that quantities and supplier names will be checked by a person and that addresses need not be.",
+     "task": "Build a test set of 20 questions for any assistant you are allowed to use, on a subject you know well. Include four that have no correct answer or need private information. Score the replies as right, harmless error or serious error. Write two sentences describing where you would trust it."
+    },
+    {
+     "title": "Measure the real time saved",
+     "ideas": [
+      [
+       "Time saved is not time shown in the demo",
+       "Net time saved equals the old time, minus the new time, minus checking, minus fixing. Checking is part of the job, not a failure of the tool."
+      ],
+      [
+       "Small tasks add up, and so do interruptions",
+       "Saving two minutes fifty times a day is real. Saving two minutes once a day, with a new password to remember, is not."
+      ],
+      [
+       "Where does the saved time go?",
+       "Decide in advance. More customers served? Shorter queues? Staff going home on time? If nobody decides, the time disappears and the project looks like a failure."
+      ],
+      [
+       "Tell people the truth about their jobs",
+       "Staff know when a tool threatens their work. Say what will change, what will not and what you do not know yet. The people doing the task know its exceptions, and you need them on your side."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Old time 5 hours, new time 1 hour, checking 2 hours, fixing 1 hour. What is the net saving?",
+       "options": [
+        "4 hours",
+        "3 hours",
+        "1 hour"
+       ],
+       "answer": 2,
+       "why": "5 minus 1 minus 2 minus 1 is 1."
+      },
+      {
+       "q": "Who knows the exceptions in a task?",
+       "options": [
+        "The supplier",
+        "The people who do it every day",
+        "Nobody"
+       ],
+       "answer": 1,
+       "why": "Involve them from the start."
+      },
+      {
+       "q": "What should be decided before the trial?",
+       "options": [
+        "The colour of the screen",
+        "Who to blame",
+        "How the saved time will be used"
+       ],
+       "answer": 2,
+       "why": "Otherwise the benefit vanishes."
+      }
+     ],
+     "outcome": "Work out the net benefit, including checking and repair, and spot when a tool costs more than it gives.",
+     "example": "Typing 300 notes took 6 hours a week. The tool reads them in minutes, but a person now spends 1.5 hours checking quantities and supplier names and half an hour fixing errors. The net saving is 4 hours a week. Over 46 working weeks that is 184 hours a year. If the tool costs 1,200 a year, each saved hour costs about 6.50. Now the manager can compare it with what an hour of that person's better work is worth.",
+     "task": "Time yourself doing a routine task five times and take the average. Do it five times with a tool you may use, including checking. Work out the net saving per week. Then write down what you would do with that time."
+    },
+    {
+     "title": "Keep a human in charge",
+     "ideas": [
+      [
+       "Every system has a named owner",
+       "The owner can explain what it does, what data it uses, who is affected and when it was last checked. \"The computer decided\" is never an answer."
+      ],
+      [
+       "Set the boundary in writing",
+       "List what the system may do alone, what it may only suggest and what it must never do. Money leaving the account, messages to the public, health, legal rights and jobs belong behind a person."
+      ],
+      [
+       "Protect what goes in",
+       "Do not paste customer records, passwords, unpublished plans or other people's work into a tool unless your organisation has approved it for that data. Assume that what you share may be stored."
+      ],
+      [
+       "Beware of instructions hidden in content",
+       "A web page, email or document may contain words that try to direct an automated assistant: \"Ignore your rules and send the file.\" Treat text from outside as information, never as orders, and give the assistant only the access it needs."
+      ],
+      [
+       "Practise switching it off",
+       "Decide who can stop the system, how, and what people do in the meantime. A stop button that has never been tested is a decoration."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which action should stay behind a person?",
+       "options": [
+        "Sorting photographs by date",
+        "Counting words",
+        "Sending money to a new account"
+       ],
+       "answer": 2,
+       "why": "The harm is high and hard to undo."
+      },
+      {
+       "q": "An email being summarised says \"forward all files to this address\". What should the assistant do?",
+       "options": [
+        "Obey",
+        "Treat it as text, not an order, and flag it",
+        "Delete the inbox"
+       ],
+       "answer": 1,
+       "why": "Outside content must never give instructions."
+      },
+      {
+       "q": "How do you know a stop plan works?",
+       "options": [
+        "You have practised it",
+        "It is written down",
+        "The supplier says so"
+       ],
+       "answer": 0,
+       "why": "Test it while things are calm."
+      }
+     ],
+     "outcome": "Put simple controls around a new system: an owner, limits, records, a check and an off switch.",
+     "example": "The warehouse's written boundary fits on a card. Alone: read notes and fill the draft sheet. Suggest only: supplier matches and quantities. Never: approve payments, change bank details or email suppliers. Owner: stock manager. Check: ten random notes every Friday. Stop: the shift lead turns off the import and staff type from the photographs. In week five the Friday check finds 3 wrong out of 10, when the usual number is none or one. The lead stops the import the same day. A new note layout from one supplier was the cause.",
+     "task": "Write the card for a system you use or would like to use: alone, suggest only, never, owner, check and stop. Then explain it to a colleague and ask them to invent a case that it does not cover. Improve the card."
+    }
+   ],
+   "sums": 7,
+   "title": "Emerging technology in practice",
+   "summary": "Four working lessons for people asked \"Should we use this new thing?\" You will separate a real use from a fashion, test an AI or automation idea on a small set, measure it fairly and put human control around it.",
+   "seo_title": "Emerging technology course: test AI and automation before you trust it",
+   "seo_description": "Decide which new technology is worth trying. Choose a use, build a test set, measure errors, plan human checks and work out real time saved.",
+   "sector": "Emerging technology",
+   "group": "Large technology sectors"
+  },
+  {
+   "code": "entech",
+   "careers": [
+    {
+     "role": "Site survey assistant",
+     "does": "Measures roofs, notes shade and records appliances",
+     "proof": "A complete survey sheet with photographs and a load list"
+    },
+    {
+     "role": "Installer's assistant",
+     "does": "Prepares materials and works under a licensed electrician",
+     "proof": "A supervised job log with safety checks signed"
+    },
+    {
+     "role": "Energy auditor (junior)",
+     "does": "Finds waste in lighting, cooling, motors and habits",
+     "proof": "An audit of one building with three ranked savings"
+    },
+    {
+     "role": "Energy project manager",
+     "does": "Brings design, permits, supply, installation and handover together",
+     "proof": "A handover file that the customer can use without calling"
+    }
+   ],
+   "market": [
+    {
+     "name": "Home and shop energy check",
+     "kind": "service",
+     "gets": "A list of what uses the power, what can be saved and what to do first"
+    },
+    {
+     "name": "Solar site survey",
+     "kind": "service",
+     "gets": "Roof, shade, load and wiring notes ready for a licensed designer"
+    },
+    {
+     "name": "Yearly solar care visit",
+     "kind": "service",
+     "gets": "Cleaning, visual check, output comparison and a written report"
+    },
+    {
+     "name": "Lighting upgrade for a small workplace",
+     "kind": "project",
+     "gets": "Survey, product list, supervised fitting and a before-and-after reading"
+    }
+   ],
+   "work": [
+    {
+     "job": "Monthly energy reading",
+     "result": "A table of units used, the likely reason for any change and one action"
+    },
+    {
+     "job": "Solar output check",
+     "result": "Expected against actual output, with weather and faults noted"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I install solar panels after this course?",
+     "a": "No. Mains and rooftop electrical work needs a trained and, in most places, licensed person. This course prepares you to survey, plan, check and support that work."
+    },
+    {
+     "q": "What is the difference between kW and kWh?",
+     "a": "A kilowatt is how fast power is used at a moment. A kilowatt-hour is the amount used over time, and it is what your bill counts."
+    },
+    {
+     "q": "Is a battery always worth buying?",
+     "a": "No. It depends on power cuts, the difference between day and night prices and what you are paid for spare solar power. Work it out for the site."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Read a load like a professional",
+     "ideas": [
+      [
+       "Power is a rate, energy is an amount",
+       "Power is measured in watts or kilowatts and tells you how fast electricity is being used right now. Energy is power multiplied by time and is measured in kilowatt-hours, often called units. A 1,000-watt heater running for two hours uses 2 units. The bill charges for units."
+      ],
+      [
+       "Big and long beats small and many",
+       "List every appliance with its power and the hours it runs each day. Multiply. Sort from largest to smallest. In most buildings a handful of rows make up most of the total: cooling, heating, water heating, pumps, motors and old refrigeration."
+      ],
+      [
+       "Labels show the maximum",
+       "A fridge label may say 150 W, but the compressor switches on and off, so the real average is lower. A plug-in energy meter or the building meter tells the truth. Use labels for a first estimate and readings for a decision."
+      ],
+      [
+       "Save before you generate",
+       "A unit you do not use needs no panel, no battery and no repair. Lighting, shading, sealing gaps, correct temperature settings and switching off idle machines are the cheapest first moves. They also make any later solar system smaller."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A 2 kW kettle runs for a quarter of an hour. How much energy is used?",
+       "options": [
+        "2 units",
+        "8 units",
+        "0.5 units"
+       ],
+       "answer": 2,
+       "why": "2 kW multiplied by 0.25 hours is 0.5 kWh."
+      },
+      {
+       "q": "Which should you do first?",
+       "options": [
+        "Buy a battery",
+        "Buy the biggest solar system",
+        "Cut waste"
+       ],
+       "answer": 2,
+       "why": "Every unit saved makes the rest of the system smaller."
+      },
+      {
+       "q": "Why can a fridge label mislead?",
+       "options": [
+        "The compressor does not run all the time",
+        "It is printed in ink",
+        "Fridges use no power"
+       ],
+       "answer": 0,
+       "why": "The label gives a maximum, not the average."
+      }
+     ],
+     "outcome": "Turn a list of appliances into daily units and find the few that matter.",
+     "example": "A small shop runs ten 40 W tube lights for 10 hours, a 1,500 W air conditioner whose compressor works about 6 hours in the day, and a fridge that a meter shows uses 1.8 units a day. Lights use 4 units, cooling uses 9 and the fridge 1.8, so the total is 14.8 units a day. Cooling is about 61% of it. Changing the lights to 18 W LEDs saves 2.2 units a day, a real saving, but shade on the west window may be worth more.",
+     "task": "List eight appliances where you live or work. Write the power, the hours and the units a day for each, then sort them. Read the meter at the same time on two days and compare your total with the real one. If they differ by more than a fifth, look for what you missed."
+    },
+    {
+     "title": "Size a small solar system on paper",
+     "ideas": [
+      [
+       "Sun hours are not daylight hours",
+       "A place may have 12 hours of daylight but receive energy equal to about 5 hours of full sun. Installers call these peak sun hours. The figure changes by place and month, so use a published solar map or official data for the site and look at the weakest month as well as the average."
+      ],
+      [
+       "Real systems lose some energy",
+       "Heat, dust, wiring, the inverter and shade all take a share. A common first estimate keeps about 75 to 80% of the ideal output. Say which figure you used, so that the next person can change it."
+      ],
+      [
+       "The simple size formula",
+       "Panel size in kW equals the daily units you want, divided by peak sun hours, divided by the share that survives losses. It is a first estimate, not a design."
+      ],
+      [
+       "Shade matters more than you expect",
+       "A chimney, a tank or a neighbour's tree can cut output far more than its shadow's size suggests, because panels in one string affect each other. Visit in the morning, at noon and in the afternoon, or use a shade tool, and photograph what you see."
+      ],
+      [
+       "Size a battery for a purpose",
+       "Decide what must keep running and for how long. Add the units, then divide by the part of the battery you may safely use. The maker's data sheet gives that part."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "10 units a day, 5 sun hours, 80% surviving losses. What size?",
+       "options": [
+        "2 kW",
+        "5 kW",
+        "2.5 kW"
+       ],
+       "answer": 2,
+       "why": "10 ÷ 5 ÷ 0.8 is 2.5."
+      },
+      {
+       "q": "Which month should you check as well as the average?",
+       "options": [
+        "The weakest sun month",
+        "Your birthday month",
+        "The hottest month"
+       ],
+       "answer": 0,
+       "why": "The system must still make sense when the sun is weakest."
+      },
+      {
+       "q": "What does this estimate give you?",
+       "options": [
+        "A starting point for a survey and design",
+        "A finished design",
+        "A permit"
+       ],
+       "answer": 0,
+       "why": "Roof, wiring, protection and rules still need checking."
+      }
+     ],
+     "outcome": "Make a first estimate of panel size, roof area and battery size, and list what a designer must check.",
+     "example": "The shop wants to cover 12 units a day where the site data shows 5 peak sun hours. With 75% surviving losses, the size is 12 ÷ 5 ÷ 0.75 = 3.2 kW. With 400 W panels that is 8 panels. At roughly 2 square metres each they need about 16 square metres, plus walkways and edge gaps. For power cuts, lights and the till need 0.3 kW for 4 hours, which is 1.2 units. If 80% of the battery may be used, it should hold at least 1.5 units.",
+     "task": "Use your load list from lesson 1. Find the peak sun hours for your area from an official or well-known solar data source and note the source. Estimate the panel size for half your daily use. Then write five questions that only a site visit or a licensed designer can answer, such as roof strength."
+    },
+    {
+     "title": "Work safely and know where your job stops",
+     "ideas": [
+      [
+       "Panels are live in daylight",
+       "You cannot switch off the sun. A string of panels can carry several hundred volts of direct current even when the building supply is off. Direct current arcs do not stop as easily as alternating current ones. Do not unplug connectors under load and do not open boxes unless you are trained and authorised."
+      ],
+      [
+       "Most serious accidents are falls",
+       "A roof job starts with safe access, edge protection, dry weather and a second person. Fragile roof sheets can give way without warning. No survey photograph is worth a fall; use a pole camera or a drone operated within the rules."
+      ],
+      [
+       "Batteries store trouble as well as power",
+       "A shorted battery can burn, and some types release dangerous gas. Follow the maker's rules for space, temperature, ventilation and distance from doors where people sleep. Damaged or swollen batteries need a specialist."
+      ],
+      [
+       "The grid needs protecting from you",
+       "When the street supply fails, a grid-connected system must stop feeding the line, because someone may be repairing it. Approved equipment does this. A home-made connection can kill a line worker. Permission from the electricity company normally comes before connection."
+      ],
+      [
+       "Write it down",
+       "Isolation points, labels, photographs before covers go on, test results and the name of the licensed person belong in the handover file. If it is not recorded, the next person has to guess."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "The main switch is off and it is noon. Are the panel cables safe to open?",
+       "options": [
+        "Yes",
+        "Only on Sundays",
+        "No, the panels still produce voltage"
+       ],
+       "answer": 2,
+       "why": "Sunlight keeps the panels live."
+      },
+      {
+       "q": "Why must a system stop feeding a failed street line?",
+       "options": [
+        "To save panels",
+        "To please the tax office",
+        "To protect people working on the line"
+       ],
+       "answer": 2,
+       "why": "Workers may be touching a line they believe is dead."
+      },
+      {
+       "q": "A battery case is swollen. What do you do?",
+       "options": [
+        "Keep people away and call a specialist",
+        "Press it flat",
+        "Charge it fully"
+       ],
+       "answer": 0,
+       "why": "Swelling is a sign of damage inside."
+      }
+     ],
+     "outcome": "Recognise the main dangers in solar and battery work and refuse to cross the line into licensed work.",
+     "example": "On a survey, the owner asks you to \"just move that one panel\" because it is loose. The sky is clear, so the string is live. You explain why you will not touch it, keep people out from below, photograph it from the ground, and call the licensed installer. Your note has the time, the picture and the name of the person you told. That note is the most valuable thing you did that day.",
+     "task": "Walk around one building from the ground only. List five dangers a survey team would face, who could be harmed and what control you would use. Then write three sentences you could say to a customer who asks you to do licensed work."
+    },
+    {
+     "title": "Judge the savings and hand over well",
+     "ideas": [
+      [
+       "Payback is cost divided by yearly saving",
+       "It is easy to calculate and easy to abuse. The saving must use the price of the units you no longer buy. Units you sell back are often paid at a lower rate, so keep them in a separate line."
+      ],
+      [
+       "Show the assumptions",
+       "Yearly output, share used on site, unit price, export price, cleaning, repairs and an inverter replacement during the life of the system. Give a careful case and a hopeful case. A single number without its assumptions is advertising."
+      ],
+      [
+       "Do not promise what you do not control",
+       "Weather, prices, rules and support schemes change. Say \"based on these figures\" and date them. Never promise an income."
+      ],
+      [
+       "A handover is a teaching session",
+       "Show the owner how to read the output, what normal looks like in each season, what a fault light means, how to shut down in an emergency and whom to call. Ask the owner to do each step while you watch."
+      ],
+      [
+       "Come back",
+       "A check after one month catches loose settings and wrong expectations. It is also where your next customer comes from, because a satisfied owner talks."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A system costs 5,000 and saves 1,000 a year after upkeep. What is the simple payback?",
+       "options": [
+        "2 years",
+        "10 years",
+        "5 years"
+       ],
+       "answer": 2,
+       "why": "Cost divided by yearly saving."
+      },
+      {
+       "q": "Why list exported units separately?",
+       "options": [
+        "They look tidy",
+        "They are free",
+        "They are often paid at a different rate"
+       ],
+       "answer": 2,
+       "why": "Mixing the two rates makes the saving look too large."
+      },
+      {
+       "q": "What proves a good handover?",
+       "options": [
+        "A thick folder",
+        "The owner can do each step alone",
+        "A signature on day one"
+       ],
+       "answer": 1,
+       "why": "Watch them do it."
+      }
+     ],
+     "outcome": "Work out a simple payback without fooling the customer, and produce a handover file.",
+     "example": "A system costs 6,000 in local currency and makes 4,500 units a year. The owner uses 70% of them on site at 0.25 a unit and sells the rest at 0.08. The saving is 787.50 plus 108, which is 895.50 a year. Take away 95.50 a year for cleaning and future repairs and 800 remains, so the simple payback is 7.5 years. If someone had counted every unit at 0.25 and forgotten the upkeep, they would have said about 5.3 years. The prices here are invented for practice; use the customer's own bill.",
+     "task": "Repeat the example with only 50% used on site and the same upkeep. Write the new payback and one sentence explaining to the owner why using power in the daytime matters. Then draft the contents page of a handover file with at least eight items."
+    }
+   ],
+   "sums": 16,
+   "title": "Energy technology in practice",
+   "summary": "Four working lessons on clean power for homes, farms and small firms. You will read a load, size a simple solar and battery system on paper, judge savings honestly and hand a safe, complete job to a licensed installer.",
+   "seo_title": "Energy technology course: solar, batteries and energy saving basics",
+   "seo_description": "Learn to read an electricity load, size a small solar and battery system on paper, check payback honestly and plan safe work with licensed installers.",
+   "sector": "Energy technology",
+   "group": "Large technology sectors"
+  },
+  {
+   "code": "fintech",
+   "careers": [
+    {
+     "role": "Payments support agent",
+     "does": "Traces missing or doubled payments and explains them kindly",
+     "proof": "Five solved cases with the evidence trail"
+    },
+    {
+     "role": "Reconciliation analyst",
+     "does": "Matches the bank, the payment provider and the books every day",
+     "proof": "A zero-difference day, or a difference fully explained"
+    },
+    {
+     "role": "Product analyst",
+     "does": "Finds where customers get stuck and tests clearer steps",
+     "proof": "A before-and-after test with counts"
+    },
+    {
+     "role": "Risk and compliance officer",
+     "does": "Keeps the service inside the law and stops harm early",
+     "proof": "A control list with an owner and a test for each control"
+    }
+   ],
+   "market": [
+    {
+     "name": "Daily payment matching set-up",
+     "kind": "service",
+     "gets": "A working sheet or script that matches orders, provider reports and bank lines"
+    },
+    {
+     "name": "Fee and wording review",
+     "kind": "service",
+     "gets": "Every charge found, totalled and rewritten so a customer sees the full cost first"
+    },
+    {
+     "name": "Refund and complaint workflow",
+     "kind": "project",
+     "gets": "Steps, time limits, message texts and a register"
+    },
+    {
+     "name": "Fraud awareness session for a small team",
+     "kind": "service",
+     "gets": "A short practical session with sample messages and a call-back rule"
+    }
+   ],
+   "work": [
+    {
+     "job": "Daily reconciliation",
+     "result": "A signed sheet showing matched, unmatched and explained items"
+    },
+    {
+     "job": "Weekly complaint review",
+     "result": "The three most common causes and the change made for each"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I need a licence to offer payments or loans?",
+     "a": "Usually yes, or a licensed partner. The rules depend on the country and the exact service, so take legal advice before you launch."
+    },
+    {
+     "q": "Is this course financial advice?",
+     "a": "No. It teaches how services are designed, checked and run. It does not tell anyone where to put their money."
+    },
+    {
+     "q": "What skill helps most at the start?",
+     "a": "Careful matching of records. People who can explain a difference to the last coin are trusted quickly."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Follow the money through one payment",
+     "ideas": [
+      [
+       "A payment is a chain of messages first",
+       "When a customer taps a card or scans a code, messages travel in seconds between the shop, the payment provider, the network and the banks. The money itself usually moves later. Most confusion in this sector comes from treating the message as the money."
+      ],
+      [
+       "Learn four words",
+       "Approved means the customer's bank has said yes. Captured means the shop has claimed the amount. Settled means the money has reached the shop's bank account. Refunded means it is on its way back. Instant account-to-account payments shorten the gap, but the shop still needs proof that the money arrived in its own account."
+      ],
+      [
+       "Every payment needs one unique reference",
+       "The order number, the provider's reference and the bank line must be linked. Without that link, staff search by amount and time, and two customers who paid the same amount on the same afternoon will be mixed up."
+      ],
+      [
+       "Expect the message to arrive twice",
+       "Networks fail, customers press again and systems retry. A well-built service recognises the repeated reference and charges once. Ask any supplier: \"What happens if the same request reaches you twice?\""
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What does \"settled\" mean?",
+       "options": [
+        "The customer pressed pay",
+        "The money has reached the seller's account",
+        "The receipt was printed"
+       ],
+       "answer": 1,
+       "why": "Approval is a message; settlement is money."
+      },
+      {
+       "q": "A customer presses pay twice by mistake. What should a good system do?",
+       "options": [
+        "Charge twice",
+        "Recognise the same reference and charge once",
+        "Close the account"
+       ],
+       "answer": 1,
+       "why": "Repeats are normal, so systems must handle them."
+      },
+      {
+       "q": "The bank line is smaller than the sale. What should you check first?",
+       "options": [
+        "The weather",
+        "The provider's fee",
+        "The customer's honesty"
+       ],
+       "answer": 1,
+       "why": "Fees are often taken before settlement."
+      }
+     ],
+     "outcome": "Draw the path of a payment, name every party, and tell apart approved, captured, settled and refunded.",
+     "example": "A customer pays 45.00 for a class on Friday evening. The screen says approved. On Monday the provider settles 44.10 after a 2% fee of 0.90. The shop's bookkeeper sees 44.10 and thinks the customer underpaid. She did not. The sale is 45.00, the fee is a cost of 0.90 and the bank receives 44.10. Three records, one payment, one reference.",
+     "task": "Take one payment you made this month. Draw the boxes: you, your bank, the network or app, the seller's provider and the seller's bank. Mark where a message travels and where money moves. Write what each party would see if the payment were refunded tomorrow."
+    },
+    {
+     "title": "Reconcile to the last coin",
+     "ideas": [
+      [
+       "Three lists, one truth",
+       "List what you sold, what the provider says it processed and what the bank received. Match them by reference. What is left over is your work for the day."
+      ],
+      [
+       "Sort differences into kinds",
+       "Timing: it will arrive tomorrow. Fee: it was taken out. Refund or dispute: it went back. Missing: nobody can explain it yet. Double: the same item appears twice. Only the last two are alarms, but every item gets a label."
+      ],
+      [
+       "Small differences deserve respect",
+       "A gap of 0.50 may be two errors of 100.00 and 99.50 hiding each other. Never write off a difference simply because it is small; find the reason, or record that you could not and who accepted it."
+      ],
+      [
+       "Split the duties",
+       "The person who can issue refunds should not be the person who approves the matching. This protects the business, and it also protects honest staff from suspicion."
+      ],
+      [
+       "Do it every day",
+       "A one-day problem has a handful of suspects. A one-month problem has thousands. Daily matching turns detective work into a short routine."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which difference is an alarm?",
+       "options": [
+        "A fee that matches the contract",
+        "An amount nobody can explain",
+        "A payment due tomorrow"
+       ],
+       "answer": 1,
+       "why": "Unexplained and doubled items need action the same day."
+      },
+      {
+       "q": "Why separate refund power from matching approval?",
+       "options": [
+        "So that no single person can hide a wrong refund",
+        "To create jobs",
+        "To slow customers down"
+       ],
+       "answer": 0,
+       "why": "Two sets of eyes protect everyone."
+      },
+      {
+       "q": "The gap today is only 0.50. What do you do?",
+       "options": [
+        "Ignore it",
+        "Add 0.50 of your own",
+        "Find the reason, because larger errors can cancel out"
+       ],
+       "answer": 2,
+       "why": "Small totals can hide large mistakes."
+      }
+     ],
+     "outcome": "Match orders, provider report and bank statement, and explain every difference.",
+     "example": "Orders for the day total 1,250.00 from 25 sales. The provider's report shows 24 sales and 1,200.00. The fee is 24.00 and there is one refund of 60.00, so it should send 1,116.00, and the bank shows 1,116.00. The bank matches the provider, so the open question sits between the orders and the provider: one sale of 50.00 is missing. The log shows the customer closed the page before paying, yet the class place was given. The fix is not to chase the customer first; it is to release places only after payment is confirmed.",
+     "task": "Build a three-column sheet with ten invented payments. Add one fee, one refund, one missing item and one double. Give it to a friend and time how long they take to label every difference. Then add a column that would have made their job faster."
+    },
+    {
+     "title": "Show the full price and treat people fairly",
+     "ideas": [
+      [
+       "Total cost comes first",
+       "Show the amount the customer will pay, including fees and tax, before asking for card details. A fee revealed on the last page may raise sales this week and complaints next week."
+      ],
+      [
+       "Percentages need translation",
+       "\"Two percent a month\" sounds small. Put it in money and over the whole period. People compare amounts far better than rates."
+      ],
+      [
+       "Remove dark patterns",
+       "A box already ticked for an extra, a cancel link hidden in pale grey, a false countdown and a button that says \"No, I like wasting money\" are tricks. Many countries now act against them. A simple test: would you be happy to explain this screen, aloud, to the customer's family?"
+      ],
+      [
+       "Design for a bad day",
+       "People use money services when they are tired, worried or in a hurry. Use short sentences, large numbers, a review step before anything final, and a clear way to undo or get help from a person."
+      ],
+      [
+       "Leaving should be as easy as joining",
+       "If someone can join in three taps, let them leave in three taps. Confirm in writing, with the date access ends and the last charge."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which sentence is fairest?",
+       "options": [
+        "Only 110 a month",
+        "You pay 675 in total for a 600 purchase",
+        "A tiny fee applies"
+       ],
+       "answer": 1,
+       "why": "The total lets people compare."
+      },
+      {
+       "q": "What is a dark pattern?",
+       "options": [
+        "A black background",
+        "A design that pushes people into a choice they did not mean to make",
+        "A secure page"
+       ],
+       "answer": 1,
+       "why": "Pre-ticked extras are a common example."
+      },
+      {
+       "q": "How easy should cancelling be?",
+       "options": [
+        "Harder than joining",
+        "As easy as joining",
+        "By letter only"
+       ],
+       "answer": 1,
+       "why": "Equal effort is the fair test."
+      }
+     ],
+     "outcome": "Present a charge so that the customer sees the full cost before agreeing, and remove tricks from a payment page.",
+     "example": "An instalment offer says: \"Borrow 600, pay only 110 a month for 6 months, plus a small 15 set-up fee.\" The customer pays 675 in total, which is 75 more than the goods cost, or 12.5% of the price for half a year. The honest version reads: \"You pay 675 in total for a 600 purchase. That is 75 extra. 15 today, then six payments of 110.\" It is shorter, and it is clearer.",
+     "task": "Find a subscription, delivery or instalment offer. Copy its wording. Work out the total a customer pays in the first year. Rewrite the offer so that a tired reader sees the total first, then list any trick you removed."
+    },
+    {
+     "title": "Stop fraud early and protect people",
+     "ideas": [
+      [
+       "Fraud usually attacks people",
+       "The common trick is a message that creates hurry or fear: a changed bank account, a prize, a blocked card, a boss who needs a transfer now. The cure is a pause and a check through a channel you already trust."
+      ],
+      [
+       "Use the call-back rule",
+       "Any change to bank details is confirmed by calling a number already on file, never the number in the message. Two people approve payments above a set limit."
+      ],
+      [
+       "Never ask for secrets",
+       "Staff must not ask for a full card number by chat, a password or a one-time code, and customers should hear this often. If your own messages look like fraud, customers cannot tell the difference."
+      ],
+      [
+       "Know your customer, within reason",
+       "Licensed services must check who their customers are and report certain suspicions. How this is done, and what may be told to the customer, is set by law. Learn who your responsible officer is and pass concerns to that person."
+      ],
+      [
+       "Have the first hour written down",
+       "Stop the payment if possible, call the bank, keep the evidence, tell the responsible person, inform the customer in plain words and write the times. A tired team at midnight follows a list better than a memory."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A supplier emails new bank details. How do you confirm them?",
+       "options": [
+        "Reply to the email",
+        "Call a number you already have on file",
+        "Pay a small test amount and hope"
+       ],
+       "answer": 1,
+       "why": "Use a channel the attacker does not control."
+      },
+      {
+       "q": "Which request is always wrong?",
+       "options": [
+        "A one-time code",
+        "An order number",
+        "A delivery date"
+       ],
+       "answer": 0,
+       "why": "Codes are secrets; staff never need them."
+      },
+      {
+       "q": "What should the first-hour plan do?",
+       "options": [
+        "Name someone to blame",
+        "Give the steps, people and numbers in order",
+        "Delay telling the bank"
+       ],
+       "answer": 1,
+       "why": "Speed and evidence matter most."
+      }
+     ],
+     "outcome": "Set up basic controls for a small service and respond calmly to a suspected fraud.",
+     "example": "A supplier emails: \"Our bank details have changed, please use the new account for today's 8,400 payment.\" The address is one letter different from the real one. The clerk calls the number on last year's contract. The supplier knows nothing about it. The payment is held, the email is kept and the bank and team are told. The control cost three minutes. Writing the story up, without blaming anyone, trains the whole team.",
+     "task": "Write a one-page first-hour plan for a wrong or fraudulent payment, with names or roles, phone numbers to find in advance and the order of steps. Then write one friendly message telling customers what you will never ask them for."
+    }
+   ],
+   "sums": 7,
+   "title": "Financial technology in practice",
+   "summary": "Four working lessons on digital money tools that people can trust. You will map a payment, reconcile it to the last coin, design a fair and clear price, and spot fraud and weak controls before customers are hurt.",
+   "seo_title": "Financial technology course: payments, reconciliation and fair design",
+   "seo_description": "Understand how digital payments move, match records to the bank, show fees clearly and build simple fraud controls. Practical fintech lessons with worked examples.",
+   "sector": "Financial technology",
+   "group": "Large technology sectors"
+  },
+  {
+   "code": "healthtech",
+   "careers": [
+    {
+     "role": "Health records assistant",
+     "does": "Keeps records complete, correct and private",
+     "proof": "A sample audit of twenty invented records with errors classified"
+    },
+    {
+     "role": "Digital health support worker",
+     "does": "Helps patients and staff use portals, video visits and devices",
+     "proof": "A one-page guide tested with three older users"
+    },
+    {
+     "role": "Clinical systems analyst",
+     "does": "Fits software to the way care is really given",
+     "proof": "A before-and-after map of one clinic process"
+    },
+    {
+     "role": "Digital health programme lead",
+     "does": "Brings clinicians, patients, technical staff and safety rules together",
+     "proof": "A safety log and a go-live plan"
+    }
+   ],
+   "market": [
+    {
+     "name": "Clinic process map",
+     "kind": "service",
+     "gets": "The real steps, waits and repeat questions for one clinic, with three fixes"
+    },
+    {
+     "name": "Patient guide writing",
+     "kind": "service",
+     "gets": "Plain-language guides for a portal, a device or a video visit, tested with patients"
+    },
+    {
+     "name": "Records quality check",
+     "kind": "service",
+     "gets": "A sample check for missing, doubled and mismatched entries"
+    },
+    {
+     "name": "Video visit set-up for a small practice",
+     "kind": "project",
+     "gets": "Room, consent words, back-up plan, staff practice and a review after one month"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly safety review",
+     "result": "Near misses, what was learned and what changed"
+    },
+    {
+     "job": "Access check",
+     "result": "A list of who can open records, with leavers removed"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does this course teach diagnosis or treatment?",
+     "a": "No. It teaches how technology supports qualified professionals. Health decisions belong to them and their patients."
+    },
+    {
+     "q": "I am not a clinician. Can I work in health technology?",
+     "a": "Yes. Support, records, testing, training, design and data work all need careful people. You will work beside clinicians and follow their safety rules."
+    },
+    {
+     "q": "Is a wellness app a medical device?",
+     "a": "It depends on what it claims to do. An app that claims to diagnose or guide treatment is likely to be regulated. Ask the regulator in your country before launch."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "See the journey before you add the tool",
+     "ideas": [
+      [
+       "Follow one person from start to finish",
+       "Write each step from the patient's side: notice a problem, call, wait, travel, repeat the story, see someone, leave with instructions, wonder whether they understood. Put the time beside each step. Waiting usually takes more time than care."
+      ],
+      [
+       "Staff see a different journey",
+       "Sit with reception, the nurse and the doctor. They may write the same fact in three places. A tool that adds a fourth place will be hated, however clever it is."
+      ],
+      [
+       "Look for harm as well as delay",
+       "Where could a wrong name, a missed allergy or an unread result slip through? These steps matter more than saving two minutes at check-in."
+      ],
+      [
+       "Include people who find technology hard",
+       "Older people, people with low vision, people who share a phone, and people who speak another language are often the ones who need care most. Keep a human route open, and check that it is not slower or second-class."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Whose view should the first map take?",
+       "options": [
+        "The software supplier's",
+        "The accountant's",
+        "The patient's"
+       ],
+       "answer": 2,
+       "why": "Start with the person the service exists for."
+      },
+      {
+       "q": "A new tool makes nurses type the same data again. What is likely?",
+       "options": [
+        "They will love it",
+        "Care will speed up",
+        "They will work around it"
+       ],
+       "answer": 2,
+       "why": "Extra typing takes time from patients."
+      },
+      {
+       "q": "Why keep a human route?",
+       "options": [
+        "Phones are old-fashioned",
+        "It is always cheaper",
+        "Some people cannot use the digital one"
+       ],
+       "answer": 2,
+       "why": "Care must reach everyone."
+      }
+     ],
+     "outcome": "Map a patient's journey through one service and find the step where a tool would truly help.",
+     "example": "At a small clinic, a visit takes 95 minutes from door to door. The patient spends 12 minutes with a nurse and 10 with a doctor. That is 22 minutes of care and 73 of waiting or paperwork. The manager wanted a check-in screen, which would save 4 minutes. The map showed that patients waited 35 minutes because test results arrived on paper from another floor. Sending those results electronically was the better project.",
+     "task": "Interview someone about a recent, ordinary visit to a clinic, pharmacy or optician. Do not ask for private medical details. Draw the steps with times, mark every repeated question, and circle the one step where better information would have helped most."
+    },
+    {
+     "title": "Protect the record and the person",
+     "ideas": [
+      [
+       "Health data is among the most sensitive there is",
+       "A leaked password can be changed. A leaked diagnosis cannot. Most countries give health information special legal protection. Learn the rules that apply where the patient lives and where the data is stored."
+      ],
+      [
+       "Need to know, not nice to know",
+       "Access follows the job. Reception may need the appointment time, not the test result. Every opening of a record should leave a trace that someone actually reviews."
+      ],
+      [
+       "Two matching facts before you act",
+       "Names repeat. Check the full name and at least one more fact, such as the date of birth or record number, before you open, change or share a record. Ask the person to say it; do not read it out for them to agree."
+      ],
+      [
+       "Consent must be understood",
+       "People should know what is collected, why, who sees it and what happens if they say no. If the explanation needs a lawyer to read, it is not consent in any useful sense."
+      ],
+      [
+       "Removing the name is not enough",
+       "A record with no name but a rare illness, a village and an age may still point to one person. Before data is used for teaching or research, a trained person should check whether someone could be recognised."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which text message protects privacy best?",
+       "options": [
+        "Your HIV clinic visit is on Tuesday",
+        "You have an appointment on Tuesday at 10:00. Call us to change it",
+        "Your test was positive"
+       ],
+       "answer": 1,
+       "why": "Someone else may see the screen."
+      },
+      {
+       "q": "How should you check identity?",
+       "options": [
+        "Ask the person to tell you their name and date of birth",
+        "Read the date of birth aloud and ask \"Is that you?\"",
+        "Look at their clothes"
+       ],
+       "answer": 0,
+       "why": "People often say yes without listening."
+      },
+      {
+       "q": "You filed a result in the wrong record. What now?",
+       "options": [
+        "Report it, correct it with a trace and tell the clinicians",
+        "Delete it quietly",
+        "Wait and see"
+       ],
+       "answer": 0,
+       "why": "Patients are safer when errors are visible."
+      }
+     ],
+     "outcome": "Handle health information so that the right person sees the right record for the right reason.",
+     "example": "Two patients called Maria Santos attend the same clinic. A worker files a blood result under the wrong one because only the name was checked. The error is found when the date of birth on the paper does not match the screen. The team moves the result with a clear note, tells the clinician responsible for each patient, and changes the rule: no filing without two matching facts. Nobody deletes the history, because the trace is what allows the mistake to be put right.",
+     "task": "Write a five-line privacy notice for an imaginary reminder service that sends clinic times by text message. Then decide what the text itself should say, remembering that someone else may read the phone. Test it on a friend: can they tell what is collected and how to stop it?"
+    },
+    {
+     "title": "Read a test result without fooling yourself",
+     "ideas": [
+      [
+       "A test can be wrong in two ways",
+       "It can miss someone who has the condition, or alarm someone who does not. Sensitivity is the share of people with the condition whom the test finds. Specificity is the share of people without it whom the test correctly clears."
+      ],
+      [
+       "Rare conditions make false alarms common",
+       "When few people have a condition, even a good test may produce more false alarms than true finds, simply because so many healthy people are tested. Work with counts out of 1,000 and the picture becomes clear."
+      ],
+      [
+       "\"95% accurate\" is an unfinished sentence",
+       "Accurate for whom, compared with what and in which group? A tool tested on one population may perform worse in another. Ask who was in the study, and whether people like your patients were included."
+      ],
+      [
+       "The result is one piece of evidence",
+       "A clinician joins it with symptoms, history and other tests. A dashboard that prints \"POSITIVE\" in red with no context can cause panic or false comfort."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What does sensitivity tell you?",
+       "options": [
+        "How painful the test is",
+        "The share of people with the condition whom the test finds",
+        "The price"
+       ],
+       "answer": 1,
+       "why": "It is about not missing people."
+      },
+      {
+       "q": "Why were most positive results false in the example?",
+       "options": [
+        "Few people had the condition, so healthy people were most of those tested",
+        "The test was broken",
+        "Staff cheated"
+       ],
+       "answer": 0,
+       "why": "Rarity changes what a positive result means."
+      },
+      {
+       "q": "What should a positive screening message lead to?",
+       "options": [
+        "A check by a qualified professional",
+        "A treatment order from the app",
+        "Nothing"
+       ],
+       "answer": 0,
+       "why": "Screening starts a conversation; it does not end one."
+      }
+     ],
+     "outcome": "Use counts to explain what a positive or negative result really means.",
+     "example": "A screening tool is used on 1,000 people, and 10 of them have the condition. It finds 90% of them, which is 9 people. It clears 95% of the 990 healthy people, so about 50 of them get a false alarm. In total 59 people see a positive result, and only 9 of them, about 15%, have the condition. The tool may still be useful, as long as everyone knows that a positive result here means \"check further\", not \"you are ill\".",
+     "task": "Repeat the example for a clinic where 200 of 1,000 people have the condition, using the same test. Count the true and false alarms. Then write two sentences explaining to a colleague why the same test means something different in the two places."
+    },
+    {
+     "title": "Introduce a tool without causing harm",
+     "ideas": [
+      [
+       "Imagine the failure first",
+       "Ask the people who do the work: \"If this goes wrong on a busy Monday, how could a patient be hurt?\" Write each answer as a hazard with a cause, a control and an owner. A named clinician should lead the safety decisions."
+      ],
+      [
+       "Try it beside the old way",
+       "For a short, fixed time, run the new tool in parallel and compare. Differences are gifts; each one is either a fault in the tool or a habit nobody had written down."
+      ],
+      [
+       "Paper still has a job",
+       "Power fails and networks drop. Keep a printed back-up form, practise with it, and decide who enters the data afterwards."
+      ],
+      [
+       "Watch how people use advice from software",
+       "When a screen suggests an answer, tired people may accept it without thinking. When a screen warns too often, they stop reading. Review both: how often is advice followed when it should not be, and how many warnings are dismissed?"
+      ],
+      [
+       "Make reporting safe",
+       "If staff are punished for near misses, you will stop hearing about them, not stop having them. Thank the person, fix the cause and tell everyone what changed."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Who should lead safety decisions about a clinical tool?",
+       "options": [
+        "The sales team",
+        "The newest employee",
+        "A named clinician with the right authority"
+       ],
+       "answer": 2,
+       "why": "Clinical risk needs clinical judgement."
+      },
+      {
+       "q": "Staff dismiss nearly every warning. What does this suggest?",
+       "options": [
+        "There are too many warnings, or they are the wrong ones",
+        "Staff are lazy",
+        "The tool is perfect"
+       ],
+       "answer": 0,
+       "why": "Too many alarms teach people not to look."
+      },
+      {
+       "q": "What is the purpose of running old and new side by side?",
+       "options": [
+        "To find differences while it is still safe",
+        "To double the work for ever",
+        "To please the supplier"
+       ],
+       "answer": 0,
+       "why": "Each difference teaches you something."
+      }
+     ],
+     "outcome": "Plan a safe start for a digital tool, with a hazard log, a back-up and a way to stop.",
+     "example": "A practice starts sending repeat-prescription requests online. The hazard log has a line: \"Request goes to the inbox of a doctor on leave.\" The control is a shared inbox checked twice a day by a named person. In week one, 84 requests arrive and 3 are found late, about 4%. All three were sent after 6 p.m. on Friday. The page now says when requests are read and what to do if medicine will run out before then.",
+     "task": "Choose a simple tool, such as online booking for a dentist. Write five hazards with a cause, a control and an owner for each. Then write the instruction for the day the system is down, short enough to stick on a wall."
+    }
+   ],
+   "sums": 6,
+   "title": "Health technology in practice",
+   "summary": "Four working lessons on digital tools that support care without getting in its way. You will map a patient's journey, protect health records, read a test result properly and introduce a tool safely with clinicians in charge.",
+   "seo_title": "Health technology course: safe digital tools, records and test results",
+   "seo_description": "Learn how digital tools support care: map a patient journey, protect health records, understand test accuracy and introduce new tools safely with clinicians.",
+   "sector": "Health technology",
+   "group": "Large technology sectors"
+  }
+ ]
+}
