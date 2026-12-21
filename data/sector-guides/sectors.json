@@ -321,6 +321,634 @@
    "group": "Large technology sectors"
   },
   {
+   "code": "commercial",
+   "careers": [
+    {
+     "role": "Front desk coordinator",
+     "does": "Welcomes people, bookings and deliveries and solves small problems early",
+     "proof": "A week of smooth bookings with issues logged"
+    },
+    {
+     "role": "Events assistant",
+     "does": "Prepares rooms, suppliers, lists and timings",
+     "proof": "A run sheet used at a real event"
+    },
+    {
+     "role": "Account coordinator",
+     "does": "Keeps client promises visible and on time",
+     "proof": "A monthly service report a client found useful"
+    },
+    {
+     "role": "Workspace manager",
+     "does": "Balances members, space, costs and safety",
+     "proof": "An occupancy and income plan for one site"
+    }
+   ],
+   "market": [
+    {
+     "name": "Virtual office support",
+     "kind": "service",
+     "gets": "Call answering, post handling and meeting bookings to agreed times"
+    },
+    {
+     "name": "Small event management",
+     "kind": "project",
+     "gets": "Plan, suppliers, run sheet, on-the-day support and a closing report"
+    },
+    {
+     "name": "Meeting room and desk hire",
+     "kind": "service",
+     "gets": "Clear prices, access, equipment and rules in one place"
+    },
+    {
+     "name": "Service agreement templates",
+     "kind": "product",
+     "gets": "Plain scope, change and service level forms to adapt with legal advice"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly service review",
+     "result": "Promises made, promises kept and the one to fix"
+    },
+    {
+     "job": "Monthly space check",
+     "result": "Occupancy, income, faults and member requests"
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is a service level?",
+     "a": "A promise you can measure, such as \"messages answered within two working hours\". It says what will be done, how fast and how it is checked."
+    },
+    {
+     "q": "Do I need a contract for small jobs?",
+     "a": "Put the scope, price, dates and payment terms in writing every time, even in a short message. For larger or riskier work, take legal advice."
+    },
+    {
+     "q": "Can I run a workspace from any building?",
+     "a": "No. Use, fire safety, access, insurance and licences must be checked with the landlord and local authority."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Agree the scope before the work",
+     "ideas": [
+      [
+       "Most disputes begin as assumptions",
+       "The client imagines ten things and you imagine seven. The three in the middle become an argument in week four."
+      ],
+      [
+       "Include a \"not included\" list",
+       "It feels awkward and saves friendships. \"Printing, travel and translation are not included\" is a kindness to both sides."
+      ],
+      [
+       "Define finished",
+       "\"Website support\" never ends. \"Three pages updated, checked on phone and computer, and approved by email\" does."
+      ],
+      [
+       "Make changes easy and visible",
+       "New request, effect on price and date, yes or no in writing. Clients do not mind paying for changes; they mind surprises."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which line protects both sides?",
+       "options": [
+        "We will do our best",
+        "Trust us",
+        "Travel and printing are not included"
+       ],
+       "answer": 2,
+       "why": "Clear limits prevent quarrels."
+      },
+      {
+       "q": "A client asks for something extra. What is the first step?",
+       "options": [
+        "Confirm the effect on price and date in writing",
+        "Do it free",
+        "Refuse"
+       ],
+       "answer": 0,
+       "why": "A visible change is a fair change."
+      },
+      {
+       "q": "You planned 20 hours at 40 and worked 32 for the same fee. What was your real hourly rate?",
+       "options": [
+        "40",
+        "32",
+        "25"
+       ],
+       "answer": 2,
+       "why": "800 divided by 32 is 25."
+      }
+     ],
+     "outcome": "Write a scope that says what is included, what is not, when it is finished and how changes are handled.",
+     "example": "A client orders \"help with our conference\" for 2,000. By the end you have done 62 hours, though you planned 40 at 50 an hour. Your real rate fell to about 32. The next proposal lists five deliverables, two rounds of changes and an hourly rate for extras. The client asks for a speaker dinner. It takes 6 hours, is agreed in one message and adds 300.",
+     "task": "Write a one-page scope for organising a friend's celebration as if it were paid work. Include deliverables, exclusions, dates, rounds of changes and what finished means. Ask your friend to find three things you both assumed."
+    },
+    {
+     "title": "Price space and time",
+     "ideas": [
+      [
+       "Empty hours are part of the cost",
+       "A room that could be booked 200 hours a month will not be. Divide the cost by the hours you realistically sell, not the hours on the clock."
+      ],
+      [
+       "Count everything",
+       "Rent, power, internet, cleaning, insurance, staff, repairs, coffee and software. Then add your own pay and something for next year's worn carpet."
+      ],
+      [
+       "Know your break-even occupancy",
+       "It is the share of space you must sell to cover the costs. If it is above what similar places achieve, change the plan, not the hope."
+      ],
+      [
+       "Offer few choices",
+       "A day pass, a monthly desk and a room by the hour are easy to understand. Twelve plans confuse customers and staff."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Monthly cost is 6,000 and you expect to sell 20 of 30 desks. What must each earn to break even?",
+       "options": [
+        "300",
+        "200",
+        "600"
+       ],
+       "answer": 0,
+       "why": "6,000 divided by the 20 desks sold."
+      },
+      {
+       "q": "Why not divide by every available hour?",
+       "options": [
+        "It is hard to count",
+        "Hours are free",
+        "Some hours will never be sold"
+       ],
+       "answer": 2,
+       "why": "Empty time still costs money."
+      },
+      {
+       "q": "Break-even needs 95% occupancy. What do you do?",
+       "options": [
+        "Hope",
+        "Open sooner",
+        "Change the costs, the price or the plan"
+       ],
+       "answer": 2,
+       "why": "There is no room for a normal bad month."
+      }
+     ],
+     "outcome": "Work out the true cost of a desk or an hour and set prices that survive empty days.",
+     "example": "A workspace costs 9,000 a month to run and has 40 desks. If every desk were sold, each would need to earn 225. The owner expects 75% to be sold, which is 30 desks, so each must earn 300 just to break even. At a price of 360, thirty desks bring 10,800, leaving 1,800. Break-even is 25 desks, or 62.5% occupancy.",
+     "task": "Take a room you know. Estimate its monthly cost and the hours it could sensibly be hired. Work out the break-even hourly price at 30%, 50% and 70% use. Decide which you would plan on, and why."
+    },
+    {
+     "title": "Run an event without surprises",
+     "ideas": [
+      [
+       "Begin with why",
+       "\"People leave with two new contacts and know how to apply\" gives you a room layout, a timetable and a way to tell whether it worked."
+      ],
+      [
+       "Work backwards",
+       "Start at the last guest leaving and plan back to today. Mark the dates when decisions become expensive, such as the final number for catering."
+      ],
+      [
+       "The run sheet is the event",
+       "Time, what happens, who does it, what they need. Print it. On the day nobody has time to search an inbox."
+      ],
+      [
+       "Think of people first",
+       "Ways in and out, crowd limits, first aid, food allergies, hearing and mobility needs, prayer or quiet space, and how people get home. Check the venue's safe capacity and never exceed it."
+      ],
+      [
+       "Keep a reserve",
+       "Something will cost more. Put money and minutes aside, and decide who may spend them."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What is a run sheet?",
+       "options": [
+        "A timed list of what happens and who does it",
+        "A guest list",
+        "An invoice"
+       ],
+       "answer": 0,
+       "why": "It lets a team act together."
+      },
+      {
+       "q": "130 people want to enter a room with a safe limit of 100. What do you do?",
+       "options": [
+        "Let everyone in",
+        "Stop at 100",
+        "Remove the chairs"
+       ],
+       "answer": 1,
+       "why": "The limit protects lives."
+      },
+      {
+       "q": "Where do you start planning from?",
+       "options": [
+        "Today",
+        "The end of the event, working backwards",
+        "The logo"
+       ],
+       "answer": 1,
+       "why": "You then see each deadline in time."
+      }
+     ],
+     "outcome": "Prepare a run sheet, a risk list and a budget with a reserve for one event.",
+     "example": "A seminar for 80 has a budget of 4,000: room 1,200, food 1,600, speaker travel 500 and printing 300. That adds up to 3,600, leaving 400, a 10% reserve. On the day the projector fails. The risk list says \"spare projector on site, technician's number on the run sheet, speaker can talk for ten minutes without slides\". The audience notices nothing.",
+     "task": "Plan a two-hour event for 30 people. Write the purpose, a budget with a reserve, a run sheet in steps of 15 minutes or less and five risks with your answer to each. Give it to someone and ask them to run it in their head."
+    },
+    {
+     "title": "Keep clients through service levels",
+     "ideas": [
+      [
+       "Promise what you can measure",
+       "\"Fast\" is an opinion. \"Answered within two working hours, nine times out of ten\" is a promise. Choose three or four that the client truly cares about."
+      ],
+      [
+       "Start and stop the clock clearly",
+       "Do weekends count? Does an automatic reply count? Decide before the first report, not after the first argument."
+      ],
+      [
+       "Report the bad with the good",
+       "A report with no problems is not believed. Show the result, the reason and what will change."
+      ],
+      [
+       "Recover quickly",
+       "Tell the client before they find out, say what happened without excuses, fix it, and prevent it. Trust often grows after a mistake handled well."
+      ],
+      [
+       "Meet when nothing is wrong",
+       "A short quarterly talk about the client's plans finds new work and hidden worries long before a renewal date."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which is a real service level?",
+       "options": [
+        "We care",
+        "95% of calls answered within 30 seconds",
+        "Quick replies"
+       ],
+       "answer": 1,
+       "why": "It can be measured."
+      },
+      {
+       "q": "You missed a target. How do you report it?",
+       "options": [
+        "Leave it out",
+        "State it, give the reason and the change",
+        "Change the target quietly"
+       ],
+       "answer": 1,
+       "why": "Honest reports are believed."
+      },
+      {
+       "q": "180 of 200 jobs were on time. What is the rate?",
+       "options": [
+        "80%",
+        "95%",
+        "90%"
+       ],
+       "answer": 2,
+       "why": "180 divided by 200 is 90%."
+      }
+     ],
+     "outcome": "Set measurable service promises, report them honestly and recover well after a mistake.",
+     "example": "The promise is 90% of messages answered within two hours. In March there were 250 messages, and 220 were answered in time, which is 88%. The report says so on the first line. Of the 30 late ones, 21 arrived between noon and one o'clock, when one person covered the desk. Lunch is now staggered, and in April the figure is 94%. The client renews and mentions the honesty.",
+     "task": "Write three service promises for a business you use. For each, say how it is measured and when the clock starts and stops. Then draft the message you would send a client an hour after a serious mistake."
+    }
+   ],
+   "sums": 14,
+   "title": "Business services and shared workplaces",
+   "summary": "Four working lessons for people who run offices, events, workspaces and business services. You will scope work clearly, price space and time, run an event without surprises and keep clients through good service levels.",
+   "seo_title": "Business services course: scope, pricing, events and shared offices",
+   "seo_description": "Learn to run business services well. Write a clear scope, price desks and hours, plan events and set service levels that clients trust, with worked examples.",
+   "sector": "Commercial enterprise",
+   "group": "Investment, enterprise, development and management"
+  },
+  {
+   "code": "data",
+   "careers": [
+    {
+     "role": "Customer support agent",
+     "does": "Solves problems and records the real cause",
+     "proof": "Twenty tickets sorted by cause, not by mood"
+    },
+    {
+     "role": "Data quality assistant",
+     "does": "Finds and fixes missing, doubled and wrong records",
+     "proof": "A before-and-after quality check"
+    },
+    {
+     "role": "Customer insight analyst",
+     "does": "Turns feedback and numbers into decisions",
+     "proof": "One question answered, with limits stated"
+    },
+    {
+     "role": "Customer experience manager",
+     "does": "Joins teams around the customer's journey",
+     "proof": "A journey map with two fixes and results"
+    }
+   ],
+   "market": [
+    {
+     "name": "Customer journey map",
+     "kind": "service",
+     "gets": "Real steps, waits and worries, with the three moments to fix first"
+    },
+    {
+     "name": "Survey design and reading",
+     "kind": "service",
+     "gets": "A short fair survey, a plan for who is asked and a plain report"
+    },
+    {
+     "name": "Customer list clean-up",
+     "kind": "project",
+     "gets": "Doubles merged, gaps marked, consent checked and rules for new records"
+    },
+    {
+     "name": "Support reply library",
+     "kind": "product",
+     "gets": "Clear, kind answers to common questions, ready to adapt"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly cause review",
+     "result": "Top reasons people contacted us and one removed at the source"
+    },
+    {
+     "job": "Monthly data check",
+     "result": "Missing, doubled and out-of-date records, with the trend"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I need to know programming?",
+     "a": "Not to begin. A spreadsheet, clear questions and careful checking go a long way. Database and programming skills open more roles later."
+    },
+    {
+     "q": "Can I email everyone on our customer list?",
+     "a": "Only where the law and their choices allow it. Many countries require consent or an easy way to stop, so check before sending."
+    },
+    {
+     "q": "How many survey replies are enough?",
+     "a": "It depends on the decision and on who replied. Fifty replies from the right mix of people can teach more than a thousand from only your fans."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Map what the customer lives through",
+     "ideas": [
+      [
+       "Follow the customer, not the department",
+       "Hearing about you, asking, buying, waiting, using, needing help, paying, leaving. The gaps between departments are where people fall."
+      ],
+      [
+       "Use evidence at every step",
+       "Messages, calls, waiting times, returns, comments and your own test purchase. A map drawn from opinions in a meeting room is decoration."
+      ],
+      [
+       "Find the moments that matter",
+       "A few moments decide how the whole is remembered: the first use, the first problem and the ending. A smooth checkout does not make up for a broken promise."
+      ],
+      [
+       "Remove effort before adding delight",
+       "Few people want to be amazed by an electricity company. They want it to work, and to explain once, not three times."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What makes a journey map trustworthy?",
+       "options": [
+        "Good colours",
+        "A senior author",
+        "Evidence at every step"
+       ],
+       "answer": 2,
+       "why": "Evidence keeps opinion honest."
+      },
+      {
+       "q": "Half your contacts ask where the order is. What is the best fix?",
+       "options": [
+        "Tell people before they have to ask",
+        "More staff to answer",
+        "A longer menu"
+       ],
+       "answer": 0,
+       "why": "Remove the cause of the contact."
+      },
+      {
+       "q": "What do most people want from a routine service?",
+       "options": [
+        "Surprise gifts",
+        "A slogan",
+        "Little effort and kept promises"
+       ],
+       "answer": 2,
+       "why": "Ease beats sparkle."
+      }
+     ],
+     "outcome": "Draw a customer journey from evidence and choose the moment that most needs work.",
+     "example": "A repair service believed its problem was price. Its map, built from 60 contacts, showed 33 asking \"Where is my repair?\", 15 about price and 12 about other matters. More than half the contacts existed only because nobody sent news. One message at each stage cut those 33 to 9 the next month. The price stayed the same.",
+     "task": "Buy or ask for something small as an ordinary customer. Write every step with the time, what you had to do and how you felt. Mark the step with the most effort, and suggest how to remove it, not decorate it."
+    },
+    {
+     "title": "Ask questions that can be answered honestly",
+     "ideas": [
+      [
+       "Know the decision first",
+       "If no answer could change what you do, do not ask. Every extra question costs you replies."
+      ],
+      [
+       "Do not lead",
+       "\"How much did you enjoy our friendly service?\" is not a question. \"How would you describe the service?\" is."
+      ],
+      [
+       "One thing at a time",
+       "\"Was it quick and polite?\" cannot be answered by someone who met slow kindness. Split it."
+      ],
+      [
+       "Look at who is silent",
+       "People who are delighted or furious reply most. Compare those who replied with those you asked, by age, area or type of customer, and say what is missing."
+      ],
+      [
+       "Ask what happened, not what might",
+       "\"Would you buy this?\" invites politeness. \"When did you last pay for something like this?\" invites facts."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which question is fair?",
+       "options": [
+        "How great was our team?",
+        "You liked it, right?",
+        "How would you describe the help you received?"
+       ],
+       "answer": 2,
+       "why": "It allows any honest answer."
+      },
+      {
+       "q": "What is wrong with \"Was it cheap and fast?\"",
+       "options": [
+        "Too short",
+        "It is rude",
+        "It asks two things at once"
+       ],
+       "answer": 2,
+       "why": "The answers may differ."
+      },
+      {
+       "q": "Only regular customers replied. What can you say?",
+       "options": [
+        "What regular customers think",
+        "Everyone is happy",
+        "Nothing at all"
+       ],
+       "answer": 0,
+       "why": "State whom the answers represent."
+      }
+     ],
+     "outcome": "Write a short, fair survey and say who the answers do and do not represent.",
+     "example": "A gym asks 500 members and 60 reply, which is 12%. Of these, 48 say they are satisfied, so the poster says \"80% satisfied\". But 54 of the 60 visit weekly, while most members do not. A fair sentence is: \"Among the 60 who replied, mostly regular visitors, 48 were satisfied. We do not yet know what occasional visitors think.\" The gym then phones 20 who have stopped coming, and learns about the changing rooms.",
+     "task": "Write a five-question survey for a real decision. Test it by asking someone to think aloud while answering. Remove or repair every question that made them pause. Then write one sentence about whom your answers will not represent."
+    },
+    {
+     "title": "Clean the data, then read it",
+     "ideas": [
+      [
+       "Look before you calculate",
+       "Sort each column. Strange dates, a birth year of 1900, \"Dubai\", \"dubai\" and \"DXB\", blank cells and prices with text will show themselves."
+      ],
+      [
+       "Keep the original",
+       "Work on a copy, and write down every change you make. If someone asks how you got the number, you should be able to walk them back to the start."
+      ],
+      [
+       "Merge doubles with care",
+       "The same phone number may belong to a family. The same name may be two people. Decide on rules, check a sample by eye and keep a way to undo."
+      ],
+      [
+       "The average can hide the truth",
+       "A few huge values pull it up. The middle value, called the median, often describes a typical customer better. Show both when they differ."
+      ],
+      [
+       "Small numbers jump about",
+       "\"Complaints doubled!\" may mean one became two. Give the counts."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Values are 10, 12, 14, 16 and 98. What is the middle value?",
+       "options": [
+        "14",
+        "30",
+        "98"
+       ],
+       "answer": 0,
+       "why": "Put them in order and take the one in the centre."
+      },
+      {
+       "q": "Two rows share a phone number. What should you do first?",
+       "options": [
+        "Delete one",
+        "Change the number",
+        "Check whether they are the same person"
+       ],
+       "answer": 2,
+       "why": "Families share phones."
+      },
+      {
+       "q": "\"Complaints doubled\" from 1 to 2. How should you report it?",
+       "options": [
+        "Doubled!",
+        "One complaint became two",
+        "Hide it"
+       ],
+       "answer": 1,
+       "why": "Counts keep small numbers honest."
+      }
+     ],
+     "outcome": "Find the common faults in a customer list and choose a summary that does not mislead.",
+     "example": "Seven orders are 20, 22, 25, 25, 28, 30 and 480. The average is 90, yet no customer spent anything near 90. The middle value is 25. The 480 is real, a school buying for a class, so it is not deleted. The report says: \"A typical order is about 25. One school order of 480 is listed separately.\" The team designs for typical orders and phones the school.",
+     "task": "Make or find a list of 30 rows with at least five planted faults. Give it to a friend to clean and compare notes. Then calculate the average and the middle value of one column, and write which you would show and why."
+    },
+    {
+     "title": "Use data with permission and respect",
+     "ideas": [
+      [
+       "Purpose comes first",
+       "Data given to deliver a parcel was not given for advertising. Say the purpose when you collect it, and ask again if the purpose changes."
+      ],
+      [
+       "A real choice",
+       "Consent means a clear yes, freely given, that can be taken back as easily as it was given. A box already ticked is not a choice."
+      ],
+      [
+       "Keep less, for less time",
+       "Every field you store can leak, and must be looked after. Set a date to delete, and do it."
+      ],
+      [
+       "Personal can become creepy",
+       "Helpful: \"Your usual size is back in stock.\" Unsettling: \"We noticed you were sad last night.\" Ask how the message would feel from a shopkeeper you barely know."
+      ],
+      [
+       "Be ready for the request",
+       "People in many places can ask to see, correct or delete their data. Know who handles this, how you check identity, and the legal time limit."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "There is no record of consent. What do you do?",
+       "options": [
+        "Assume yes",
+        "Send only once",
+        "Do not send, and ask properly at the next contact"
+       ],
+       "answer": 2,
+       "why": "Silence is not a yes."
+      },
+      {
+       "q": "Which data should you delete?",
+       "options": [
+        "None",
+        "The newest",
+        "Data you no longer need for its purpose"
+       ],
+       "answer": 2,
+       "why": "Less data means less risk."
+      },
+      {
+       "q": "How easy should it be to stop messages?",
+       "options": [
+        "A letter and a phone call",
+        "Impossible",
+        "As easy as it was to start"
+       ],
+       "answer": 2,
+       "why": "Consent works in both directions."
+      }
+     ],
+     "outcome": "Decide whether a use of customer data is fair, explain it simply and honour a request to stop.",
+     "example": "A shop has 1,000 addresses. The records show that 640 clearly agreed to news, 210 refused and 150 have no record either way. The manager wants to \"include the 150 just in case\". The team sends only to the 640. For the others, it adds a clear choice the next time they buy. Fewer messages go out, fewer people complain, and nobody has to explain a guess to a regulator.",
+     "task": "Read the privacy notice of a service you use. Rewrite its main points in five plain sentences: what, why, who sees it, how long and how to stop. If you cannot find an answer, note that too. Then draft the kind reply you would send to someone who asks to be deleted."
+    }
+   ],
+   "sums": 7,
+   "title": "Customer experience and data in practice",
+   "summary": "Four working lessons for people who look after customers and the records about them. You will map an experience, ask better questions, clean and read data, and use it with consent.",
+   "seo_title": "Customer experience and data course: surveys, clean data and consent",
+   "seo_description": "Learn to improve customer experience with honest data. Map the journey, ask fair questions, clean records and use data with consent, with worked examples.",
+   "sector": "Digital customer experience and data",
+   "group": "Investment, enterprise, development and management"
+  },
+  {
    "code": "edtech",
    "careers": [
     {
@@ -1891,6 +2519,1234 @@
    "seo_description": "Learn how digital tools support care: map a patient journey, protect health records, understand test accuracy and introduce new tools safely with clinicians.",
    "sector": "Health technology",
    "group": "Large technology sectors"
+  },
+  {
+   "code": "industry",
+   "careers": [
+    {
+     "role": "Production operator",
+     "does": "Runs a process step to a standard and reports what changes",
+     "proof": "A clean shift log with reasons for every stop"
+    },
+    {
+     "role": "Maintenance planner",
+     "does": "Gets people, parts and permits ready before the job begins",
+     "proof": "A weekly plan compared with what was done"
+    },
+    {
+     "role": "Process improvement analyst",
+     "does": "Finds the step that limits output and tests a fix",
+     "proof": "A before-and-after study of one line"
+    },
+    {
+     "role": "Site manager",
+     "does": "Balances safety, output, cost and people",
+     "proof": "A one-page daily board the whole team uses"
+    }
+   ],
+   "market": [
+    {
+     "name": "Bottleneck study",
+     "kind": "service",
+     "gets": "One line timed, the limiting step named and three fixes ranked"
+    },
+    {
+     "name": "Maintenance planning set-up",
+     "kind": "project",
+     "gets": "Equipment list, job plans, spares list and a weekly routine"
+    },
+    {
+     "name": "Shift log and handover pack",
+     "kind": "product",
+     "gets": "Ready-to-use forms with a short guide for supervisors"
+    },
+    {
+     "name": "Contractor safety induction",
+     "kind": "service",
+     "gets": "A site-specific briefing with a check of understanding"
+    }
+   ],
+   "work": [
+    {
+     "job": "Daily production meeting",
+     "result": "Output, stops, safety concerns and one owner for each action"
+    },
+    {
+     "job": "Weekly stop review",
+     "result": "The three longest causes of lost time and what was done"
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is OEE?",
+     "a": "Overall equipment effectiveness. It multiplies availability, performance and quality to show how much good output a machine made against what it could have made in the planned time."
+    },
+    {
+     "q": "Do I need an engineering degree to start?",
+     "a": "Not for many operator, planner and support roles. Design and certain sign-offs do require qualified engineers."
+    },
+    {
+     "q": "Is a higher OEE always better?",
+     "a": "Not if it means making goods nobody ordered. Measure it at the step that limits the whole line."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Find the step that sets the pace",
+     "ideas": [
+      [
+       "A line is as fast as its slowest step",
+       "Speeding up any other step only makes a bigger pile in front of the slow one. Before you spend money, find the step that sets the pace."
+      ],
+      [
+       "Work waits where the trouble is",
+       "Walk from dispatch back to raw material. Piles before a step and idle people after it are strong clues. Ask operators; they usually know, and are rarely asked."
+      ],
+      [
+       "Time more than once",
+       "Time each step at least ten times and include small stops. An average from two good minutes will mislead you."
+      ],
+      [
+       "Protect the bottleneck",
+       "Keep it supplied, staff it through breaks, check quality before it rather than after, and move its setting-up work outside running time. These changes often cost nothing."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Steps take 20, 50 and 30 seconds. What is the most the line can make in an hour?",
+       "options": [
+        "180",
+        "72",
+        "120"
+       ],
+       "answer": 1,
+       "why": "The slowest step takes 50 seconds, and 3,600 divided by 50 is 72."
+      },
+      {
+       "q": "What happens if you speed up a step that is not the bottleneck?",
+       "options": [
+        "Mostly a bigger pile of waiting work",
+        "Output doubles",
+        "Quality improves"
+       ],
+       "answer": 0,
+       "why": "The slowest step still sets the pace."
+      },
+      {
+       "q": "Where should you check quality?",
+       "options": [
+        "Only at the customer",
+        "Never",
+        "Before the bottleneck"
+       ],
+       "answer": 2,
+       "why": "Do not waste scarce time on a part that is already bad."
+      }
+     ],
+     "outcome": "Walk a process, time each step and name the bottleneck with evidence.",
+     "example": "A workshop cuts in 40 seconds, welds in 90, paints in 60 and packs in 30. Welding limits the line to 40 pieces an hour, although packing could do 120. The manager wanted a faster packing machine. Instead, a helper now loads the next frame while the welder works, and welding falls to 75 seconds. The line rises to 48 an hour, which is 20% more, with no new machine.",
+     "task": "Watch any process with at least four steps, such as a cafe making drinks. Time each step ten times. Name the bottleneck and write two changes that need no spending."
+    },
+    {
+     "title": "Measure a machine fairly",
+     "ideas": [
+      [
+       "Three kinds of loss",
+       "A machine can be stopped when it should run, run slower than it should, or make bad parts. Each has a different cure, so measure them separately."
+      ],
+      [
+       "Availability",
+       "Running time divided by planned time. Breakdowns and changeovers reduce it. Planned breaks do not count against it if you left them out of the planned time, so state your rule."
+      ],
+      [
+       "Performance and quality",
+       "Performance is what was made divided by what could have been made in the running time at the ideal speed. Quality is good parts divided by all parts, counting parts right the first time."
+      ],
+      [
+       "The number is a torch, not a whip",
+       "If people are punished for a low figure, the figure will improve and the machine will not. Use it to choose the next problem to solve."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A machine planned for 200 minutes runs for 150. What is its availability?",
+       "options": [
+        "50%",
+        "133%",
+        "75%"
+       ],
+       "answer": 2,
+       "why": "150 divided by 200 is 75%."
+      },
+      {
+       "q": "Parts that pass only after repair count as what?",
+       "options": [
+        "Not first-time good",
+        "First-time good",
+        "Extra output"
+       ],
+       "answer": 0,
+       "why": "Counting them as good hides the repair cost."
+      },
+      {
+       "q": "What is OEE best used for?",
+       "options": [
+        "Choosing which loss to attack next",
+        "Ranking workers",
+        "Advertising"
+       ],
+       "answer": 0,
+       "why": "It points to a problem; it does not judge a person."
+      }
+     ],
+     "outcome": "Calculate availability, performance, quality and OEE for one shift and find the largest loss.",
+     "example": "A shift plans 400 minutes. Stops take 80, so the machine runs for 320 and availability is 80%. The ideal speed is 5 parts a minute, so 1,600 were possible. It made 1,280, so performance is 80%. Of those, 1,216 were good first time, so quality is 95%. OEE is 0.80 × 0.80 × 0.95, about 61%. Check it another way: 1,216 good parts out of the 2,000 that 400 minutes could give is also 60.8%.",
+     "task": "Use these figures: 450 planned minutes, 90 stopped, ideal speed 4 a minute, 1,224 made and 1,163 good. Work out all four numbers. Then write which loss you would study first and what you would record tomorrow."
+    },
+    {
+     "title": "Plan maintenance instead of waiting for noise",
+     "ideas": [
+      [
+       "Not every asset deserves the same care",
+       "Ask what happens if it fails: harm, lost production, damage or merely a nuisance. A lamp can run until it fails. A lifting device cannot."
+      ],
+      [
+       "Three approaches",
+       "Fix on failure for cheap and harmless items. Service by time or use where wear is predictable. Watch the condition, through vibration, heat, oil or noise, where early signs exist."
+      ],
+      [
+       "Planning saves more than speed",
+       "A mechanic who walks to the store three times is not slow; the job was unplanned. A job plan lists the steps, parts, tools, permits, drawings, time and the test that proves the job is finished."
+      ],
+      [
+       "Close the job properly",
+       "Record what was found, not only what was done. \"Bearing replaced\" helps nobody. \"Bearing dry, seal torn, grease line blocked\" prevents the next failure."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which item can sensibly run to failure?",
+       "options": [
+        "A crane hook",
+        "A spare corridor lamp",
+        "A pressure relief valve"
+       ],
+       "answer": 1,
+       "why": "Its failure is cheap and harmless."
+      },
+      {
+       "q": "Which maintenance note is most useful?",
+       "options": [
+        "Fixed",
+        "Seal replaced",
+        "Seal torn because the shaft was out of line; alignment corrected"
+       ],
+       "answer": 2,
+       "why": "It records the cause."
+      },
+      {
+       "q": "What should end every job plan?",
+       "options": [
+        "A signature only",
+        "A test that proves the equipment is right",
+        "A photograph of the team"
+       ],
+       "answer": 1,
+       "why": "Finished means proven."
+      }
+     ],
+     "outcome": "Choose a maintenance approach for each asset and write a job plan that can be done in one visit.",
+     "example": "A pump fails 6 times a year. Each failure stops the line for 4 hours and costs 500 an hour, so stops cost 12,000 a year. The records say \"seal replaced\" each time. A closer look finds the motor and pump out of line. Alignment costs 900, and a yearly check costs 300. If failures fall to one a year, stops cost 2,000, and the first year is better by 8,800. The figures are invented; the method is not.",
+     "task": "List six pieces of equipment around you. For each, write what failure would cause and choose one of the three approaches. Then write a full job plan for one, including the test at the end."
+    },
+    {
+     "title": "Control risky work before it starts",
+     "ideas": [
+      [
+       "Know the jobs that kill",
+       "Work at height, confined spaces, live energy, lifting, hot work and moving vehicles account for many of the worst industrial accidents. Treat them as special every time, including the hundredth time."
+      ],
+      [
+       "Remove the danger first",
+       "The best control removes the hazard. Next comes swapping it for something safer, then guards and barriers, then rules and training, and last of all gloves and helmets. If your plan begins with a helmet, go back."
+      ],
+      [
+       "Isolate and prove",
+       "Switch off, lock, tag, release stored energy, then test that it is really dead. Each worker keeps their own key. Springs, pressure, raised loads and hot surfaces store energy after the power is off."
+      ],
+      [
+       "A permit is a conversation",
+       "It says what will be done, where, by whom, until when and with which controls. If conditions change, the permit stops. A permit signed at a desk without visiting the job is only paper."
+      ],
+      [
+       "Anyone may stop the job",
+       "Say it, mean it and thank the first person who does it. Confined-space rescue kills would-be rescuers, so nobody enters to help without training, equipment and a plan."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which control is strongest?",
+       "options": [
+        "Removing the hazard",
+        "Gloves",
+        "A warning sign"
+       ],
+       "answer": 0,
+       "why": "What is not there cannot hurt anyone."
+      },
+      {
+       "q": "The power is off and locked. What is still missing?",
+       "options": [
+        "Nothing",
+        "A louder alarm",
+        "Release stored energy and test"
+       ],
+       "answer": 2,
+       "why": "Prove it is dead before you touch it."
+      },
+      {
+       "q": "Someone has collapsed in a tank. What do you do first?",
+       "options": [
+        "Raise the alarm and keep others out",
+        "Jump in",
+        "Look for a rope"
+       ],
+       "answer": 0,
+       "why": "Untrained rescuers often become the next victims."
+      }
+     ],
+     "outcome": "Spot high-risk jobs, use a permit and isolation properly, and stop work without fear.",
+     "example": "Two contractors arrive to clear a blocked conveyor. The supervisor has switched it off at the panel. The planner asks, \"What could still move?\" A counterweight holds the belt under tension. The belt is locked, the weight is secured, the start button is tried and nothing moves. The job begins 25 minutes late. That delay is the reason everybody went home.",
+     "task": "Choose one risky job and write its controls in the order given above, from removing the hazard to protective equipment. Then write the exact words you would use to stop a job run by someone senior to you."
+    }
+   ],
+   "sums": 13,
+   "title": "Industrial operations in practice",
+   "summary": "Four working lessons for people who run, supply or support industrial sites. You will find the bottleneck, measure a machine fairly, plan maintenance and control risky work before it starts.",
+   "seo_title": "Industrial operations course: bottlenecks, OEE, maintenance and safety",
+   "seo_description": "Learn how industrial sites really run. Find the bottleneck, work out equipment effectiveness, plan maintenance and control risky work, with worked examples.",
+   "sector": "Industry",
+   "group": "Investment, enterprise, development and management"
+  },
+  {
+   "code": "retail",
+   "careers": [
+    {
+     "role": "Sales associate",
+     "does": "Helps customers choose well and keeps the floor ready",
+     "proof": "A record of ten customer questions and good answers"
+    },
+    {
+     "role": "Stock controller",
+     "does": "Keeps the count true and the shelves full",
+     "proof": "A cycle count with every difference explained"
+    },
+    {
+     "role": "E-commerce assistant",
+     "does": "Writes product pages, answers messages and prepares orders",
+     "proof": "Three product pages with fewer repeat questions"
+    },
+    {
+     "role": "Store manager",
+     "does": "Runs people, stock, sales and safety together",
+     "proof": "A weekly trading note with three actions"
+    }
+   ],
+   "market": [
+    {
+     "name": "Product page writing",
+     "kind": "service",
+     "gets": "Clear titles, facts, sizes and photographs that answer buyers' questions"
+    },
+    {
+     "name": "Stock count and clean-up",
+     "kind": "project",
+     "gets": "Full count, dead stock list and reorder points for main lines"
+    },
+    {
+     "name": "Shop floor service training",
+     "kind": "service",
+     "gets": "A short practical session with role play and a follow-up visit"
+    },
+    {
+     "name": "Returns policy pack",
+     "kind": "product",
+     "gets": "A plain policy, staff guide and message texts to adapt to local law"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly stock review",
+     "result": "Best sellers, slow lines, items out of stock and orders to place"
+    },
+    {
+     "job": "Daily opening check",
+     "result": "Floor, prices, till, safety and messages ready before the door opens"
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is the difference between margin and markup?",
+     "a": "Both start from the same profit. Margin compares it with the selling price, and markup compares it with the cost."
+    },
+    {
+     "q": "Do I need a shop to begin?",
+     "a": "No. A market stall, a home business or an online listing teaches the same skills. Check registration and tax rules first."
+    },
+    {
+     "q": "Must I accept every return?",
+     "a": "It depends on your local consumer law and on what you promised. Online sales often carry extra rights for the buyer."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Price with margin in mind",
+     "ideas": [
+      [
+       "Margin and markup are different",
+       "Buy at 60 and sell at 100. The profit is 40. Margin is 40 out of 100, or 40%. Markup is 40 on 60, about 67%. Mixing the two is one of the most expensive mistakes in a small shop."
+      ],
+      [
+       "Use the full landed cost",
+       "Add delivery, duty, payment fees, packaging and damaged items to the purchase price. The invoice price alone will flatter you."
+      ],
+      [
+       "From margin to price",
+       "Price equals cost divided by one minus the margin you need. For a cost of 60 and a margin of 40%, divide 60 by 0.6."
+      ],
+      [
+       "Tax is not yours",
+       "If your shelf price includes sales tax, take the tax out before you work out the margin. The rate and rules depend on where you sell."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Cost 70, price 100. What is the margin?",
+       "options": [
+        "43%",
+        "70%",
+        "30%"
+       ],
+       "answer": 2,
+       "why": "The profit of 30 is compared with the price of 100. 43% is the markup."
+      },
+      {
+       "q": "Cost is 40 and you need a 50% margin. What is the price?",
+       "options": [
+        "60",
+        "80",
+        "90"
+       ],
+       "answer": 1,
+       "why": "40 divided by 0.5 is 80."
+      },
+      {
+       "q": "Why use landed cost?",
+       "options": [
+        "It sounds professional",
+        "To raise tax",
+        "Delivery, duty and damage are real costs too"
+       ],
+       "answer": 2,
+       "why": "Leaving them out hides a loss."
+      }
+     ],
+     "outcome": "Work out margin and markup, set a price that covers the whole cost and see what a sale really costs.",
+     "example": "A lamp costs 27, and delivery and packaging add 3, so the landed cost is 30. The shop needs a 40% margin, so the price before tax is 50. A clerk who adds 40% to the cost would charge 42, and the margin would be only about 29%. In a \"20% off\" week the price is 40, the profit falls from 20 to 10, and the shop must sell twice as many lamps to earn the same.",
+     "task": "Choose three products. Estimate the landed cost, then find the price for a 35% margin. Compare it with real prices nearby. Write one reason a customer might gladly pay more than the cheapest."
+    },
+    {
+     "title": "Keep the right stock",
+     "ideas": [
+      [
+       "Both extremes hurt",
+       "An empty shelf loses the sale and perhaps the customer. A full back room ties up cash and grows old. The aim is enough, not plenty."
+      ],
+      [
+       "The reorder point",
+       "Average daily sales multiplied by the days a delivery takes, plus a safety amount for bad weeks. When stock reaches that level, order."
+      ],
+      [
+       "Count a few lines every day",
+       "A small daily count finds errors while people still remember what happened. Count valuable and fast lines most often. Look for the cause: theft, damage, a wrong delivery or a missed scan."
+      ],
+      [
+       "Old stock is a decision, not a hope",
+       "After a set number of days, move it, bundle it, reduce it, return it or give it away. The money is already spent; the only question is what you can still recover."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "You sell 4 a day, delivery takes 7 days and safety is 10. When do you reorder?",
+       "options": [
+        "28",
+        "38",
+        "11"
+       ],
+       "answer": 1,
+       "why": "4 times 7, plus 10."
+      },
+      {
+       "q": "The system says 20 and the shelf has 17. What do you do?",
+       "options": [
+        "Correct it and find the cause",
+        "Change the number and forget it",
+        "Order 100"
+       ],
+       "answer": 0,
+       "why": "The cause will repeat if nobody finds it."
+      },
+      {
+       "q": "Stock has not sold for a year. What matters now?",
+       "options": [
+        "What you paid",
+        "Blaming the buyer",
+        "What you can still get for it, and the space it frees"
+       ],
+       "answer": 2,
+       "why": "The past cost cannot be changed."
+      }
+     ],
+     "outcome": "Set a reorder point, count little and often, and deal with stock that does not move.",
+     "example": "A shop sells 6 bags of rice a day. Delivery takes 5 days, and the owner keeps 12 as safety, so the reorder point is 42. The system says 50, but the shelf has 38. The daily count finds the cause: a delivery of 12 was entered twice. The order goes out today, not in two days, and the shelf never runs empty.",
+     "task": "Pick five things you use at home. For each, write the use per day, the days it takes to replace and a safety amount. Work out the reorder points, put a mark on the packet and see whether they work for two weeks."
+    },
+    {
+     "title": "Serve people well on the floor and on the screen",
+     "ideas": [
+      [
+       "Ask before you show",
+       "\"What will you use it for?\" is worth ten features. Listen, repeat what you heard, then offer two or three suitable choices, not twelve."
+      ],
+      [
+       "Honest help sells twice",
+       "If the cheaper one is right, say so. If you do not have what they need, say who does. People remember where they were treated as adults."
+      ],
+      [
+       "The page must do the talking",
+       "Online, nobody can touch the cloth or ask you. Give size with something for scale, material, care, what is in the box, delivery time, total price and how to return it. Show the item in use and show its limits."
+      ],
+      [
+       "Everyone should be able to buy",
+       "Clear labels, space for a wheelchair, a chair, readable print, picture descriptions and a page that works with a keyboard are good service, and in many places the law."
+      ],
+      [
+       "Reviews must be real",
+       "Never invent reviews or hide bad ones. Answer a poor review calmly, put it right, and learn from it."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What is the best first question to a customer?",
+       "options": [
+        "Can I help you?",
+        "Cash or card?",
+        "What will you use it for?"
+       ],
+       "answer": 2,
+       "why": "It opens a useful conversation."
+      },
+      {
+       "q": "Most buyers ask the same thing by message. What do you fix?",
+       "options": [
+        "The customers",
+        "The product page",
+        "The message box"
+       ],
+       "answer": 1,
+       "why": "Answer it once, where everyone can see it."
+      },
+      {
+       "q": "The cheaper item suits the customer better. What do you do?",
+       "options": [
+        "Recommend the cheaper one",
+        "Sell the dearer one",
+        "Say nothing"
+       ],
+       "answer": 0,
+       "why": "Trust brings people back."
+      }
+     ],
+     "outcome": "Hold a helpful sales conversation and write a product page that answers real questions.",
+     "example": "A shop's bag page receives 30 messages a week, and 18 ask \"Will a laptop fit?\" That is 60%. The page gains one line, \"Fits laptops up to 35 cm wide\", and a photograph of a laptop going in. The next week 4 people ask. Fewer messages, fewer returns and quicker sales came from one honest sentence.",
+     "task": "Rewrite the page for something you own as if you were selling it. Include one honest weakness. Ask a friend to read it and list every question they still have. Then practise a three-minute sales talk that starts with a question."
+    },
+    {
+     "title": "Put things right when they go wrong",
+     "ideas": [
+      [
+       "Know the law before the policy",
+       "A shop policy can add to legal rights but cannot usually take them away. Faulty goods are treated differently from a change of mind. Read the official consumer guidance for each place you sell to."
+      ],
+      [
+       "Listen, name it, fix it",
+       "Let the person finish. Say what you understood. Offer what you can do now, and by when. Most anger is about being ignored."
+      ],
+      [
+       "Give staff room to decide",
+       "A small limit, within which staff can put things right without asking, saves time and dignity on both sides. Record what was done."
+      ],
+      [
+       "Returns are information",
+       "Sort them by reason: wrong size, not as shown, damaged, late, changed mind. The biggest reason is a job for buying, packing or the product page."
+      ],
+      [
+       "Watch for abuse without treating everyone as a thief",
+       "Keep proof of purchase, note serial numbers on costly items and look for patterns. Suspicion should never be based on how someone looks."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Can a shop sign cancel a buyer's legal rights?",
+       "options": [
+        "Yes, always",
+        "Usually not",
+        "Only at weekends"
+       ],
+       "answer": 1,
+       "why": "Policies can add to rights but seldom remove them."
+      },
+      {
+       "q": "Most returns say \"not as shown\". Where is the problem?",
+       "options": [
+        "The pictures or description",
+        "The post office",
+        "The customer"
+       ],
+       "answer": 0,
+       "why": "The page promised something else."
+      },
+      {
+       "q": "What calms an angry customer first?",
+       "options": [
+        "Explaining the policy",
+        "Listening and saying what you understood",
+        "A manager's title"
+       ],
+       "answer": 1,
+       "why": "People need to be heard before they can hear."
+      }
+     ],
+     "outcome": "Handle a complaint or return kindly, lawfully and with lessons for the shop.",
+     "example": "Of 400 online orders in a month, 48 come back, which is 12%. Reasons: size 30, damage 10, changed mind 8. Each return costs about 6 in postage and handling, so size alone costs 180 a month. A better size chart with body measurements cuts size returns to 12. That saves 108 a month, and more people receive something that fits the first time.",
+     "task": "Write a returns policy in fewer than 150 words that a tired person can understand. Check it against your country's official consumer guidance. Then practise the conversation with a friend who plays an angry customer."
+    }
+   ],
+   "sums": 13,
+   "title": "Retail in practice, in store and online",
+   "summary": "Four working lessons for shop staff, online sellers and future store managers. You will price with margin in mind, keep the right stock, serve people well on the floor and on the screen, and handle returns without losing the customer.",
+   "seo_title": "Retail course: margin, stock control, customer service and returns",
+   "seo_description": "Learn retail skills you can use this week. Work out margin and markup, set reorder points, improve a product page and handle returns, with worked examples.",
+   "sector": "Retail trade",
+   "group": "Investment, enterprise, development and management"
+  },
+  {
+   "code": "smart-cities",
+   "careers": [
+    {
+     "role": "Community engagement assistant",
+     "does": "Listens to residents and records what they say accurately",
+     "proof": "A summary of thirty short interviews"
+    },
+    {
+     "role": "City data technician",
+     "does": "Installs, checks and maintains sensors and their records",
+     "proof": "A sensor check log with faults explained"
+    },
+    {
+     "role": "Urban services coordinator",
+     "does": "Joins the work of roads, waste, water and lighting teams",
+     "proof": "One shared fault map with response times"
+    },
+    {
+     "role": "Township programme manager",
+     "does": "Leads projects from need to proven benefit",
+     "proof": "A benefit report residents can understand"
+    }
+   ],
+   "market": [
+    {
+     "name": "Walkability check",
+     "kind": "service",
+     "gets": "One neighbourhood walked with residents, barriers mapped and ranked"
+    },
+    {
+     "name": "Fault reporting set-up",
+     "kind": "project",
+     "gets": "One place to report, clear owners and public response times"
+    },
+    {
+     "name": "Sensor pilot for one street question",
+     "kind": "project",
+     "gets": "Question, privacy check, installation and a decision"
+    },
+    {
+     "name": "Resident survey pack",
+     "kind": "product",
+     "gets": "Plain questions, a fair sampling plan and a report layout"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly fault review",
+     "result": "Open faults by age, area and owner"
+    },
+    {
+     "job": "Quarterly resident listening walk",
+     "result": "Ten things seen, three acted on and an answer for the rest"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is a smart city mainly about technology?",
+     "a": "No. It is about a place working better for the people in it. Sometimes a bench, a crossing or a clear phone number does more than a sensor."
+    },
+    {
+     "q": "Are cameras and sensors allowed in streets?",
+     "a": "It depends on local law, the purpose and the kind of data. Collect as little as possible, tell people clearly and seek legal advice first."
+    },
+    {
+     "q": "Where can a beginner start?",
+     "a": "With one street, one problem and the people who live there."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Begin with a day in someone's life",
+     "ideas": [
+      [
+       "Walk the journey",
+       "Go with a parent and pushchair, an older person, a night worker and a child, at the time they really travel. You will notice kerbs, dark corners and missed buses that no map shows."
+      ],
+      [
+       "Loud is not the same as common",
+       "People who attend evening meetings are often not the people who need the service. Go to the school gate, the market and the bus stop, and offer another language where it helps."
+      ],
+      [
+       "Separate need from solution",
+       "\"We want an app\" may mean \"we never know when water will be cut\". Ask why until you reach the need, then look for the simplest answer."
+      ],
+      [
+       "Rank in the open",
+       "Score each need by how many people it touches, how serious it is and whether you can act. Publish the scores, so that people can see why something waits."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A resident asks for an app. What do you ask next?",
+       "options": [
+        "Which colour?",
+        "What would it help you do?",
+        "Android or Apple?"
+       ],
+       "answer": 1,
+       "why": "Find the need before the solution."
+      },
+      {
+       "q": "Why visit the bus stop as well as the meeting?",
+       "options": [
+        "To save rent",
+        "To hear from people who do not come to meetings",
+        "To count buses"
+       ],
+       "answer": 1,
+       "why": "Fair listening goes to where people are."
+      },
+      {
+       "q": "Why publish the ranking?",
+       "options": [
+        "To end discussion",
+        "To fill the website",
+        "So that people can see and question the reasons"
+       ],
+       "answer": 2,
+       "why": "Open reasons build trust."
+      }
+     ],
+     "outcome": "Turn residents' daily difficulties into a ranked list of needs, without leaving out the quietest voices.",
+     "example": "A township plans smart parking. In 40 short interviews, 26 people mention the crossing outside the clinic, 9 mention parking and 5 mention other matters. The crossing affects 65% of those asked, and one person has already been hurt. A painted crossing, a light and a dropped kerb come first. Parking is not forgotten: it is number three on a public list, with a date for review.",
+     "task": "Walk one route with someone whose needs differ from yours. Write down every pause, detour and worry. Rank the five worst by people, seriousness and ability to act, and send the top one to whoever is responsible."
+    },
+    {
+     "title": "Use street data with care",
+     "ideas": [
+      [
+       "Start with a decision",
+       "\"If more than 300 people an hour cross here after dark, we will add lighting.\" Now you know what to count, for how long and when to stop."
+      ],
+      [
+       "Count people without identifying them",
+       "A counting beam or a trained person with a clicker may answer the question. Faces, number plates and phone signals bring heavy duties and risk. If you do not need it, do not collect it."
+      ],
+      [
+       "Sensors drift, block and lie",
+       "Check a new sensor against a hand count at quiet and busy times. Clean it, note its age and record gaps honestly. A blank is not a zero."
+      ],
+      [
+       "Ask who is missing",
+       "Reports made by phone app come mostly from people with phones, time and confidence. A district with no reports may have the most faults."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "You want to know how busy a path is. Which method is most respectful?",
+       "options": [
+        "A counting beam that stores no identity",
+        "Face recognition",
+        "Reading phones"
+       ],
+       "answer": 0,
+       "why": "It answers the question and collects nothing more."
+      },
+      {
+       "q": "A sensor sends no data for two hours. What do you record?",
+       "options": [
+        "A gap",
+        "Zero people",
+        "The average"
+       ],
+       "answer": 0,
+       "why": "A blank is not a zero."
+      },
+      {
+       "q": "One district sends no fault reports. What might that mean?",
+       "options": [
+        "People there may not be able or willing to report",
+        "It is perfect",
+        "Reports are broken everywhere"
+       ],
+       "answer": 0,
+       "why": "Silence needs a visit."
+      }
+     ],
+     "outcome": "Choose the smallest data set that answers a question and check that the sensor tells the truth.",
+     "example": "A counter shows 188 people in an hour. Two volunteers count 200 at the same time, so the counter misses 6%. The next evening, in rain and umbrellas, it shows 120 and the volunteers count 160, so it misses 25%. The team keeps the counter for dry-weather trends and uses hand counts for the lighting decision. The label on the pole says what is counted, why, and whom to call.",
+     "task": "Choose a street question. Write the decision it serves, the smallest data that would answer it and how long you need. Then make a hand count of something for 15 minutes twice, and explain why the two results differ."
+    },
+    {
+     "title": "Join services that residents see as one",
+     "ideas": [
+      [
+       "Residents see one street",
+       "They do not care which department owns the lamp, the drain or the pavement. Give one place to report and do the sorting inside."
+      ],
+      [
+       "One fault, one record",
+       "Place, photograph, kind, date, owner and status. If five neighbours report the same hole, join the reports and tell all five when it is mended."
+      ],
+      [
+       "Choose open connections",
+       "Ask suppliers for common data formats, access to your own data and a way out at the end. A cheap system that locks your records inside is expensive."
+      ],
+      [
+       "Plan for the dull years",
+       "Launch day is easy. Who cleans the sensor, pays the data charge, replaces the battery and answers messages in year four? Put it in the budget or do not begin."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Five people report one broken lamp. How many records should there be?",
+       "options": [
+        "One, linked to all five people",
+        "Five",
+        "None"
+       ],
+       "answer": 0,
+       "why": "One fault, one record, and everyone hears the result."
+      },
+      {
+       "q": "What should you ask a supplier about your data?",
+       "options": [
+        "Is it blue?",
+        "Can we take it with us in a common format?",
+        "How fast do you type?"
+       ],
+       "answer": 1,
+       "why": "Your records should never be trapped."
+      },
+      {
+       "q": "Which cost is most often forgotten?",
+       "options": [
+        "Care and running in later years",
+        "The launch event",
+        "The logo"
+       ],
+       "answer": 0,
+       "why": "A system without upkeep becomes street litter."
+      }
+     ],
+     "outcome": "Connect the teams behind one everyday problem, with a single record and a clear owner.",
+     "example": "Three teams dig up the same road in one spring. Each reopening costs 7,000 to restore. A shared works map, updated every Monday, shows the overlap, and the next road is opened once for water, power and data together. Two reopenings are avoided, which saves 14,000 and spares the shopkeepers two months of dust. The map is a shared sheet; no new system was needed.",
+     "task": "Take one local problem, such as rubbish left beside bins. List everyone who touches it. Draw how a report travels today and how it could travel with one record and one owner. Mark the step where reports get lost."
+    },
+    {
+     "title": "Prove that daily life improved",
+     "ideas": [
+      [
+       "Measure before you build",
+       "Without a \"before\", every \"after\" is a story. Record the same thing, in the same way, at the same times."
+      ],
+      [
+       "Choose a similar place that did not change",
+       "If accidents fall everywhere because of a dry winter, your crossing did not do it alone. A comparison street helps you tell the difference."
+      ],
+      [
+       "Count results, not equipment",
+       "\"120 sensors installed\" is an activity. \"Faults mended in 3 days, down from 9\" is a result."
+      ],
+      [
+       "Look inside the average",
+       "Response may be faster in the centre and slower at the edge. Report by area, and say what you will do for the places left behind."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which is a result?",
+       "options": [
+        "50 cameras fitted",
+        "Bus waits fell from 14 to 9 minutes",
+        "A new control room"
+       ],
+       "answer": 1,
+       "why": "Residents feel results, not equipment."
+      },
+      {
+       "q": "Why use a comparison street?",
+       "options": [
+        "It looks scientific",
+        "To double the cost",
+        "To see what would have changed anyway"
+       ],
+       "answer": 2,
+       "why": "Other causes affect both places."
+      },
+      {
+       "q": "The average improved but one area did not. What do you do?",
+       "options": [
+        "Hide it",
+        "Remove the area",
+        "Report it and say what happens next"
+       ],
+       "answer": 2,
+       "why": "Fairness is part of the result."
+      }
+     ],
+     "outcome": "Set a baseline, compare fairly and report the result, including who did not benefit.",
+     "example": "Before the project, faults took 9 days on average to mend. After it they take 5, which is 44% faster. A similar district with no project also improved, from 9 to 8. A fair claim is that the project probably accounts for about 3 of the 4 days gained. The report adds that the eastern blocks still wait 8 days, and that a second crew starts there next month.",
+     "task": "Choose a small public improvement near you. Write what you would have measured before, the comparison place, the result you would look for and the group most likely to be missed. Turn it into a half-page public report."
+    }
+   ],
+   "sums": 7,
+   "title": "Smart towns and townships in practice",
+   "summary": "Four working lessons for people who plan, supply or run places. You will start from residents' needs, use street data with care, join services together and prove that a project improved daily life.",
+   "seo_title": "Smart cities course: resident needs, urban data and useful projects",
+   "seo_description": "Learn to plan smart town projects that residents value. Map needs, use sensors and data fairly, connect services and measure results, with worked examples.",
+   "sector": "Smart cities and townships",
+   "group": "Investment, enterprise, development and management"
+  },
+  {
+   "code": "sme",
+   "careers": [
+    {
+     "role": "Office and accounts assistant",
+     "does": "Keeps invoices, receipts and records complete",
+     "proof": "A month of records that matches the bank"
+    },
+    {
+     "role": "Operations coordinator",
+     "does": "Turns promises into scheduled work",
+     "proof": "A weekly plan with on-time results"
+    },
+    {
+     "role": "Business adviser (junior)",
+     "does": "Helps owners see their numbers and choose one change",
+     "proof": "A break-even sheet an owner used"
+    },
+    {
+     "role": "Owner-manager",
+     "does": "Decides where time and money go",
+     "proof": "A thirteen-week cash plan kept up to date"
+    }
+   ],
+   "market": [
+    {
+     "name": "Break-even and price check",
+     "kind": "service",
+     "gets": "Costs sorted, break-even found and prices tested"
+    },
+    {
+     "name": "Procedure writing",
+     "kind": "service",
+     "gets": "Five one-page procedures tested by a new starter"
+    },
+    {
+     "name": "Late payment routine",
+     "kind": "product",
+     "gets": "Message texts, dates and a tracker for unpaid invoices"
+    },
+    {
+     "name": "Business records clean-up",
+     "kind": "project",
+     "gets": "Three months of records sorted, matched and explained"
+    }
+   ],
+   "work": [
+    {
+     "job": "Friday money hour",
+     "result": "Cash position, money owed, bills due and one decision"
+    },
+    {
+     "job": "Monthly customer review",
+     "result": "Who came back, who left and why"
+    }
+   ],
+   "faq": [
+    {
+     "q": "How much cash should a small business keep?",
+     "a": "There is no single right figure. Work out your fixed monthly costs, look at how uneven your income is and decide how many months you want to be able to survive."
+    },
+    {
+     "q": "Is this course tax advice?",
+     "a": "No. Tax, employment and registration rules differ by country. Use a qualified accountant or official guidance."
+    },
+    {
+     "q": "I work alone. Do I need procedures?",
+     "a": "Yes, short ones. They save time, reduce mistakes and let you hand work over when you are ill or busy."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Know what you really earn",
+     "ideas": [
+      [
+       "Sales are not profit",
+       "Money in the till belongs first to suppliers, staff, landlords and the tax office. Profit is what remains after every cost, including your own pay."
+      ],
+      [
+       "Two kinds of cost",
+       "Variable costs rise with each sale: materials, packaging, payment fees. Fixed costs arrive even if nobody buys: rent, insurance, software, salaries."
+      ],
+      [
+       "Contribution pays the rent",
+       "Price minus variable cost is the contribution of one sale. Fixed costs divided by contribution tells you how many sales you need before you earn anything."
+      ],
+      [
+       "Discounts cost more than they look",
+       "A discount comes entirely out of contribution. A small cut in price can demand a large rise in volume just to stand still."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Price 50, variable cost 30, fixed costs 4,000. What is break-even?",
+       "options": [
+        "200 sales",
+        "80 sales",
+        "133 sales"
+       ],
+       "answer": 0,
+       "why": "4,000 divided by a contribution of 20 is 200."
+      },
+      {
+       "q": "Which is a fixed cost?",
+       "options": [
+        "Packaging",
+        "Card fees",
+        "Rent"
+       ],
+       "answer": 2,
+       "why": "It arrives whether or not you sell."
+      },
+      {
+       "q": "Where does a discount come from?",
+       "options": [
+        "The supplier",
+        "Your contribution",
+        "The tax office"
+       ],
+       "answer": 1,
+       "why": "Costs stay the same while the price falls."
+      }
+     ],
+     "outcome": "Separate fixed and variable costs, find your break-even point and test a price.",
+     "example": "A candle sells for 20. Wax, jar, box and fees cost 8, so each sale contributes 12. Fixed costs, including the owner's modest pay, are 1,800 a month, so break-even is 150 candles. A 10% discount brings the price to 18 and the contribution to 10. Break-even is now 180 candles, which is 20% more work for the same result.",
+     "task": "Choose one product or service you know. List its variable costs and the monthly fixed costs. Find the break-even point. Then test a price 10% higher and one 10% lower, and write which customers you might lose or gain."
+    },
+    {
+     "title": "Keep cash alive",
+     "ideas": [
+      [
+       "Profitable businesses can still run out of cash",
+       "You pay for materials today and the customer pays in 60 days. The gap has to be funded by someone, and usually it is you."
+      ],
+      [
+       "Look thirteen weeks ahead",
+       "List the opening balance, money expected in and money due out for each week. Be strict about when customers really pay, not when they should."
+      ],
+      [
+       "Find the lowest week",
+       "The plan exists to show you the worst week early, while you still have choices: ask for a deposit, invoice sooner, delay a purchase, agree new dates with a supplier or talk to the bank."
+      ],
+      [
+       "Get paid on purpose",
+       "Agree terms before you start. Invoice on the day the work ends. Remind politely before the due date. Make paying easy. Stop new work for customers who do not pay old bills."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Why can a profitable firm fail?",
+       "options": [
+        "Profit is illegal",
+        "It has too many customers",
+        "Cash can run out before customers pay"
+       ],
+       "answer": 2,
+       "why": "Bills are paid with cash, not with profit."
+      },
+      {
+       "q": "When should you send the invoice?",
+       "options": [
+        "At the end of the year",
+        "When you need money",
+        "On the day the work is finished"
+       ],
+       "answer": 2,
+       "why": "The payment clock starts with the invoice."
+      },
+      {
+       "q": "What is the most useful line in the plan?",
+       "options": [
+        "The highest balance",
+        "The lowest balance",
+        "The total sales"
+       ],
+       "answer": 1,
+       "why": "It shows when you must act."
+      }
+     ],
+     "outcome": "Build a thirteen-week cash plan and act before the low point arrives.",
+     "example": "A firm opens with 5,000. In week one it receives 2,000 and pays 4,000. In week two it receives 1,000 and pays 3,500. In week three it receives 6,000 and pays 2,500. Balances are 3,000, then 500, then 4,000. The three weeks together look fine, but week two leaves 500, so one late customer would stop the wages. A 30% deposit on a new 4,000 order brings in 1,200 in week two and turns a frightening week into a dull one.",
+     "task": "Make a thirteen-week plan for a real or invented business. Mark the lowest week in colour. Move one large customer payment three weeks later and see what happens. Write the two actions you would take now."
+    },
+    {
+     "title": "Write down how the work is done",
+     "ideas": [
+      [
+       "The business should not live in one head",
+       "If only you know how to do it, you cannot rest, grow or sell. Begin with the task that is asked about most often."
+      ],
+      [
+       "One page, one task",
+       "Title, when to do it, what you need, numbered steps, what good looks like, what to do if it goes wrong and who to ask. Use photographs where words are clumsy."
+      ],
+      [
+       "Test it on a beginner",
+       "Give the page to someone who has never done the task and stay silent. Every question they ask is a missing line."
+      ],
+      [
+       "Put a check where mistakes are costly",
+       "A short checklist before sending, charging or cutting prevents more trouble than a long rulebook. Keep it to the points people really miss."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "How do you test a procedure?",
+       "options": [
+        "Watch a beginner use it without help",
+        "Read it twice yourself",
+        "Ask a lawyer"
+       ],
+       "answer": 0,
+       "why": "A beginner finds the gaps you no longer see."
+      },
+      {
+       "q": "Which task should you write down first?",
+       "options": [
+        "The one people ask about most",
+        "The rarest",
+        "The easiest"
+       ],
+       "answer": 0,
+       "why": "You save the most time there."
+      },
+      {
+       "q": "Where does a checklist help most?",
+       "options": [
+        "Just before a costly mistake could happen",
+        "Everywhere",
+        "At the office party"
+       ],
+       "answer": 0,
+       "why": "Put the pause where it prevents loss."
+      }
+     ],
+     "outcome": "Turn one repeated task into a one-page procedure that a new person can follow.",
+     "example": "A repair shop loses time because parts are ordered for the wrong model. The new page has six steps, and step two is \"photograph the label\". A second person checks the photo against the order for anything above 100. In the month before, 9 of 60 orders were wrong, which is 15%. In the month after, 2 of 50 were wrong, which is 4%. The page took one hour to write.",
+     "task": "Write a one-page procedure for something you do often. Ask someone who has never done it to follow it without help. Count their questions, fix the page and test it again with another person."
+    },
+    {
+     "title": "Win customers who return",
+     "ideas": [
+      [
+       "Choose who you are for",
+       "\"Everyone\" is not a customer. \"Parents of children starting school, within three kilometres\" can be found, spoken to and served well."
+      ],
+      [
+       "Say it in one breath",
+       "Who it is for, what they get, by when, and how to begin. If a stranger cannot repeat your offer, make it shorter."
+      ],
+      [
+       "Keep the promise, then ask",
+       "Do what you said, on the day you said. Then ask for a review or an introduction while the customer is pleased. Never write or buy false reviews; it is dishonest and, in many places, illegal."
+      ],
+      [
+       "Repeat trade is quiet profit",
+       "You have already paid to be found by an existing customer. Count how many come back, and call a few who did not. Their answers are free research."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which describes a customer best?",
+       "options": [
+        "People with money",
+        "Everybody",
+        "Cafe owners in the old town who open before seven"
+       ],
+       "answer": 2,
+       "why": "You can find them and learn what they need."
+      },
+      {
+       "q": "You spend 200 and win 10 customers. What did each cost?",
+       "options": [
+        "20",
+        "10",
+        "2,000"
+       ],
+       "answer": 0,
+       "why": "200 divided by 10 is 20."
+      },
+      {
+       "q": "When is the best time to ask for a review?",
+       "options": [
+        "Before the work starts",
+        "After a complaint is ignored",
+        "When a promise has just been kept"
+       ],
+       "answer": 2,
+       "why": "Ask honestly, when the experience is fresh."
+      }
+     ],
+     "outcome": "Describe one ideal customer, make a clear offer and measure whether people come back.",
+     "example": "A tailor spends 300 on leaflets and gains 20 customers, so each costs 15 to win. An average order contributes 25. If nobody returns, the leaflets earn 200 after their cost. If 8 of the 20 return twice more within the year, that is 16 extra orders and another 400, with no new leaflets. The tailor now sends a reminder before the wedding season, only to people who agreed to hear from the shop.",
+     "task": "Write your offer in one sentence and say it to three strangers. Ask each to repeat it. Then list your last ten customers, or a friend's, and mark who returned. Contact two who did not and ask one kind question."
+    }
+   ],
+   "sums": 13,
+   "title": "Running a small business well",
+   "summary": "Four working lessons for owners and first managers. You will see your real profit, protect your cash, write down how the work is done and win customers who come back.",
+   "seo_title": "Small business course: profit, cash flow, systems and repeat customers",
+   "seo_description": "Practical small business lessons. Work out break-even, plan 13 weeks of cash, write simple procedures and win repeat customers, with real sums to follow.",
+   "sector": "Small and growing businesses",
+   "group": "Investment, enterprise, development and management"
   }
  ]
 }
