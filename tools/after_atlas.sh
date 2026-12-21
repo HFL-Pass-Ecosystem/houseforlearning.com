@@ -5,7 +5,7 @@ set -e
 python3 tools/build_atlas_courses.py
 python3 tools/build_sector_pages.py
 python3 tools/build_sector_worlds70.py
-python3 tools/publish_courses.py
+python3 tools/open_to_search.py
 python3 tools/build_sitemap.py
 python3 tools/sync_share_tags.py
 python3 tools/seo_pass.py
