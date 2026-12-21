@@ -321,6 +321,646 @@
    "group": "Large technology sectors"
   },
   {
+   "code": "animal-welfare",
+   "careers": [
+    {
+     "role": "Animal care assistant",
+     "does": "Feeds, cleans, watches and reports",
+     "proof": "A two-week care log that caught one early change"
+    },
+    {
+     "role": "Stock worker",
+     "does": "Looks after farm animals day by day",
+     "proof": "A daily check record with action taken"
+    },
+    {
+     "role": "Shelter coordinator",
+     "does": "Finds good homes and keeps animals well while they wait",
+     "proof": "An adoption process with follow-up results"
+    },
+    {
+     "role": "Animal welfare officer",
+     "does": "Assesses care, advises and acts on neglect",
+     "proof": "An assessment with evidence, advice and a second visit"
+    }
+   ],
+   "market": [
+    {
+     "name": "Welfare check for a farm or stable",
+     "kind": "service",
+     "gets": "An observed score, photographs and a ranked fix list"
+    },
+    {
+     "name": "New owner preparation class",
+     "kind": "service",
+     "gets": "True costs, time, housing, health and behaviour before the animal arrives"
+    },
+    {
+     "name": "Shelter care log",
+     "kind": "product",
+     "gets": "Daily sheets for food, behaviour, health and enrichment"
+    },
+    {
+     "name": "Heat and transport plan",
+     "kind": "project",
+     "gets": "Water, shade, loading and rest planned for working or farm animals"
+    }
+   ],
+   "work": [
+    {
+     "job": "Daily animal check",
+     "result": "Eating, movement, droppings, behaviour and action"
+    },
+    {
+     "job": "Monthly housing review",
+     "result": "Space, dryness, air, floor and enrichment with fixes"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does this replace a veterinary surgeon?",
+     "a": "No. It helps you to notice problems early and prevent many of them. Diagnosis and medicines belong to a veterinary professional."
+    },
+    {
+     "q": "Which animals does it cover?",
+     "a": "The principles fit dogs, cats, horses, donkeys, cattle, goats and poultry. Always learn the needs of your own species as well."
+    },
+    {
+     "q": "Is good welfare too costly for a small farm?",
+     "a": "Many improvements are cheap: shade, dry bedding, clean water and calm handling. Illness and injury cost more."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "See how the animal is doing",
+     "ideas": [
+      [
+       "Five areas to look at",
+       "Food and water, surroundings, health, chance to behave naturally, and how the animal feels as a result of all four."
+      ],
+      [
+       "Watch before you walk in",
+       "Animals hide weakness when a person comes. Five quiet minutes at a distance tell you more."
+      ],
+      [
+       "Learn normal first",
+       "How much does it eat, how does it stand, who does it lie beside? Change from normal is the first symptom."
+      ],
+      [
+       "Pain can be quiet",
+       "Standing apart, half-closed eyes, a tucked belly, less grooming, sudden bad temper. A silent animal is not always a comfortable one."
+      ],
+      [
+       "Score and repeat",
+       "Use the same simple scale each month. A score you can repeat is better than a strong opinion."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Why watch from a distance first?",
+       "options": [
+        "To save time",
+        "To avoid the smell",
+        "Animals may hide problems when people come near"
+       ],
+       "answer": 2,
+       "why": "Their natural behaviour returns."
+      },
+      {
+       "q": "Which can be a sign of pain?",
+       "options": [
+        "Standing apart and grooming less",
+        "Playing",
+        "Eating well"
+       ],
+       "answer": 0,
+       "why": "Pain is often quiet."
+      },
+      {
+       "q": "5 are lame, 8 have sores and 3 have both. How many have a problem?",
+       "options": [
+        "10",
+        "13",
+        "16"
+       ],
+       "answer": 0,
+       "why": "The three must not be counted twice."
+      }
+     ],
+     "outcome": "Assess an animal's welfare by watching it, not only its food bowl.",
+     "example": "A stable has 20 donkeys. The owner says they are \"all fine\". Two people watch and score body condition, wounds and walking. They find 5 lame animals and 8 with sores from the harness, 3 of which are also lame. So 10 of the 20, or 50%, have at least one problem. The harness pads are changed first, because one cause explains most of the sores.",
+     "task": "Watch one animal for five minutes from a distance, on three days. Write what it does each minute. Then score the five areas from 1 to 5, and give a reason for each. Ask another person to score it too, and discuss any difference."
+    },
+    {
+     "title": "Handle without fear",
+     "ideas": [
+      [
+       "Fear makes accidents",
+       "Most kicks and bites come from an animal that saw no way out. Always leave one."
+      ],
+      [
+       "Move the way they see",
+       "Cattle and horses see widely to the side but not directly behind. Come from the side, talk quietly and do not surprise them."
+      ],
+      [
+       "Reward what you want",
+       "An animal repeats what works for it. Food, scratching or simply releasing the pressure at the right moment teaches faster than pain."
+      ],
+      [
+       "Timing is everything",
+       "A reward that comes ten seconds late teaches something else."
+      ],
+      [
+       "Fix the place before the animal",
+       "If cattle stop at one point, look for the shadow, the flapping bag or the wet floor."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Cattle refuse to pass one spot. What do you check first?",
+       "options": [
+        "Their courage",
+        "Shadows, noise, objects or slippery floor",
+        "A longer stick"
+       ],
+       "answer": 1,
+       "why": "They are reacting to something."
+      },
+      {
+       "q": "When should a reward come?",
+       "options": [
+        "At once",
+        "In the evening",
+        "Next day"
+       ],
+       "answer": 0,
+       "why": "The animal links it with what it just did."
+      },
+      {
+       "q": "Why do many animals bite or kick?",
+       "options": [
+        "Revenge",
+        "Boredom only",
+        "Fear with no way out"
+       ],
+       "answer": 2,
+       "why": "Give them room and time."
+      }
+     ],
+     "outcome": "Move, hold and train an animal calmly, with less risk to both of you.",
+     "example": "Loading 30 goats takes 45 minutes, with shouting and a stick. A visitor walks the ramp at goat height and sees light shining through gaps in the floor. The gaps are covered with old matting, and one calm goat goes first. Loading now takes 15 minutes. Nobody shouts. The time per goat falls from 1.5 minutes to half a minute.",
+     "task": "Choose one small behaviour, such as standing still for ten seconds. Reward it at once each time, in sessions of two minutes, twice a day. Record how many tries are needed each day for a week."
+    },
+    {
+     "title": "Prevent more than you treat",
+     "ideas": [
+      [
+       "Water first",
+       "Clean water, enough places to drink and a check that it works. Animals that drink too little soon eat too little."
+      ],
+      [
+       "Clean, dry, airy",
+       "Wet bedding and stale air invite disease of the feet, skin and lungs."
+      ],
+      [
+       "New arrivals wait",
+       "Keep them apart, watch them and get veterinary advice before they join the others."
+      ],
+      [
+       "Vaccines and worms by plan",
+       "Follow a calendar made with a veterinary professional for your area. Treating too often, or with the wrong dose, breeds resistant parasites."
+      ],
+      [
+       "Never share or guess medicines",
+       "A medicine safe for one species can kill another. Common human painkillers are dangerous to cats and dogs."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A new goat arrives. What should you do?",
+       "options": [
+        "Keep it apart and watch it",
+        "Let it join at once",
+        "Wash it and forget it"
+       ],
+       "answer": 0,
+       "why": "It may carry illness that you cannot see."
+      },
+      {
+       "q": "The cat seems to be in pain. May you give a human painkiller?",
+       "options": [
+        "A small one",
+        "Only at night",
+        "No, call a veterinary professional"
+       ],
+       "answer": 2,
+       "why": "Many are poisonous to cats."
+      },
+      {
+       "q": "Why not treat for worms every week?",
+       "options": [
+        "It is boring",
+        "It cures too fast",
+        "It can breed resistant worms"
+       ],
+       "answer": 2,
+       "why": "Overuse makes medicines fail."
+      }
+     ],
+     "outcome": "Plan routine care that stops common problems before they start.",
+     "example": "A small dairy has 40 cows and 12 cases of lameness in a year. Each case costs about 80 in treatment and lost milk, so 960 in all. The farmer lays rubber mats at the water trough, scrapes the yard twice a day and has the hooves trimmed on a plan, for 500 a year. The next year there are 5 cases, costing 400. The total is now 900 instead of 960, and seven cows did not suffer. Prevention only just paid in money that year, and the farmer keeps it for both reasons.",
+     "task": "Draw a 12-month care calendar for one animal or herd: cleaning, feet, teeth, vaccines, parasites, weather risks. Mark which items need a veterinary professional. Put the next three dates in your phone now."
+    },
+    {
+     "title": "Plan for a whole life",
+     "ideas": [
+      [
+       "Count the real cost",
+       "Food, housing, health, time and holidays, for all the years the species lives."
+      ],
+      [
+       "Match, do not sell",
+       "An active dog in a small flat with nobody at home is a future return. A kind \"no\" is good adoption work."
+      ],
+      [
+       "Work has limits",
+       "Loads, hours, heat, rest days and a retirement age belong in the plan of every working animal."
+      ],
+      [
+       "Prepare for emergencies",
+       "Who takes them in a flood, a fire or if you fall ill? Keep carriers, papers and a contact ready."
+      ],
+      [
+       "The end is part of care",
+       "When suffering cannot be relieved, ask a veterinary professional about a peaceful death. Delay is often for us, not for them."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which figure best shows good rehoming?",
+       "options": [
+        "Animals still in a good home later",
+        "Animals handed over",
+        "Visitors to the shelter"
+       ],
+       "answer": 0,
+       "why": "The aim is a lasting home."
+      },
+      {
+       "q": "What belongs in a working animal's plan?",
+       "options": [
+        "Loads, rest, heat limits and retirement",
+        "Only its load",
+        "Its price"
+       ],
+       "answer": 0,
+       "why": "Work must fit the animal's life."
+      },
+      {
+       "q": "When should you plan for a flood or fire?",
+       "options": [
+        "During it",
+        "Before it happens",
+        "After it"
+       ],
+       "answer": 1,
+       "why": "In a crisis there is no time to choose."
+      }
+     ],
+     "outcome": "Match an animal to a home or a job, and plan honestly for age, crisis and the end.",
+     "example": "A shelter rehomes 100 dogs a year and 22 come back. It finds that 14 of the 22 returns say \"not enough time\". It adds a half-hour talk, a trial weekend and a call after ten days. The next year it rehomes 90, and 9 come back. The rate falls from 22% to 10%. Fewer adoptions on paper, but 81 lasting homes instead of 78.",
+     "task": "Write the life plan of one animal you know: yearly cost, hours a day, who helps in a crisis, signs of old age and who will decide at the end. Share it with the people it names."
+    }
+   ],
+   "sums": 12,
+   "title": "Animal welfare: kind and safe care",
+   "summary": "Four working lessons for owners, farm staff, shelters and working-animal handlers. You will read an animal's state, handle without fear, prevent illness and plan for a whole life.",
+   "seo_title": "Animal welfare course: read behaviour, handle kindly, prevent illness",
+   "seo_description": "Learn kind, practical animal care. Read behaviour and pain, handle without fear, prevent illness and plan for a full life, with examples and practice tasks.",
+   "sector": "Animal welfare",
+   "group": "Sustainability"
+  },
+  {
+   "code": "climate",
+   "careers": [
+    {
+     "role": "Sustainability assistant",
+     "does": "Collects energy, fuel and waste data and keeps it traceable",
+     "proof": "A carbon count for one small site with sources"
+    },
+    {
+     "role": "Energy and carbon analyst",
+     "does": "Finds where emissions come from and compares cuts",
+     "proof": "Three options compared by cost and tonnes"
+    },
+    {
+     "role": "Climate adaptation officer",
+     "does": "Prepares people and places for heat, flood and drought",
+     "proof": "A heat plan for one school or workplace"
+    },
+    {
+     "role": "Sustainability reporting manager",
+     "does": "Makes sure public claims match the evidence",
+     "proof": "A claim register with proof for each line"
+    }
+   ],
+   "market": [
+    {
+     "name": "First carbon count",
+     "kind": "service",
+     "gets": "A one-year count for a small organisation, with data sources and gaps shown"
+    },
+    {
+     "name": "Reduction plan workshop",
+     "kind": "service",
+     "gets": "Ten options ranked by effect, cost and ease, with three chosen"
+    },
+    {
+     "name": "Heat and flood readiness plan",
+     "kind": "project",
+     "gets": "Local risks, triggers, named duties and a practice day"
+    },
+    {
+     "name": "Green claim check",
+     "kind": "service",
+     "gets": "Each public claim compared with its evidence and rewritten where needed"
+    }
+   ],
+   "work": [
+    {
+     "job": "Monthly energy and fuel data",
+     "result": "A clean table with sources and unusual changes explained"
+    },
+    {
+     "job": "Yearly carbon update",
+     "result": "New count, change since the base year and the reasons"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I need a science degree?",
+     "a": "No. You need careful records, simple arithmetic and honesty about gaps. Specialist roles may ask for more."
+    },
+    {
+     "q": "Which emission factors should I use?",
+     "a": "The current official ones for your country, or a recognised database, with the year written down. The factors in our examples are invented round numbers for practice."
+    },
+    {
+     "q": "Can a small firm make a difference?",
+     "a": "It controls its own energy, travel, buying and waste, and its customers and staff notice. Begin with the largest item you control."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Count what you emit",
+     "ideas": [
+      [
+       "Draw the boundary first",
+       "Which sites, vehicles and activities are inside? Write it down, or next year's figure cannot be compared."
+      ],
+      [
+       "Know the three scopes",
+       "Scope 1 is fuel you burn. Scope 2 is energy you buy, such as electricity. Scope 3 is everything else in your chain, such as goods, travel and waste."
+      ],
+      [
+       "Activity times factor",
+       "Amount used multiplied by an emission factor gives emissions. The arithmetic is easy. Finding the bills is the work."
+      ],
+      [
+       "Mark the quality",
+       "Metered, billed, estimated or guessed? A guess that is labelled can be improved. A hidden guess becomes a \"fact\"."
+      ],
+      [
+       "Biggest first",
+       "Do not spend a week on paper cups if the boiler makes half the total."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A firm's own van burns diesel. Which scope is it?",
+       "options": [
+        "Scope 2",
+        "Scope 1",
+        "Scope 3"
+       ],
+       "answer": 1,
+       "why": "The firm burns the fuel itself."
+      },
+      {
+       "q": "Why write down the boundary?",
+       "options": [
+        "It looks official",
+        "To reduce the total",
+        "So that years can be compared fairly"
+       ],
+       "answer": 2,
+       "why": "A changed boundary changes the number."
+      },
+      {
+       "q": "A figure is a guess. What should you do?",
+       "options": [
+        "Hide it",
+        "Leave out the whole category in silence",
+        "Label it as a guess and plan to improve it"
+       ],
+       "answer": 2,
+       "why": "Honest labels make better data next year."
+      }
+     ],
+     "outcome": "Build a simple, traceable carbon count for a small organisation.",
+     "example": "A bakery uses 50,000 units of electricity and 4,000 litres of fuel in a year. For practice, we use round factors: 0.5 kg for each unit and 2.5 kg for each litre. Electricity gives 25,000 kg and fuel 10,000 kg, so the total is 35 tonnes. Electricity is about 71% of what was counted. Flour, packaging and deliveries were not counted yet, and the report says so on its first line.",
+     "task": "Collect a year of electricity and fuel bills for a home or small workplace. Find the official factors for your country. Calculate each part, mark the quality of each figure and list what you left out."
+    },
+    {
+     "title": "Choose cuts that count",
+     "ideas": [
+      [
+       "Avoid, reduce, replace, then compensate",
+       "First stop needless use, then use less, then use a cleaner source. Buying offsets comes last and does not remove your own emissions."
+      ],
+      [
+       "Compare on one scale",
+       "Cost for each tonne avoided lets a new boiler stand beside a new habit. A saving can make the cost negative."
+      ],
+      [
+       "Start with things that pay back",
+       "Leaks, timers, insulation and settings often repay quickly and give money for harder steps."
+      ],
+      [
+       "Beware of moving the problem",
+       "If work goes to a supplier, the emissions go too. Count them where they land."
+      ],
+      [
+       "Give each cut an owner and a date",
+       "A plan with no names is a wish."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What comes first?",
+       "options": [
+        "Buying offsets",
+        "Avoiding needless use",
+        "A press release"
+       ],
+       "answer": 1,
+       "why": "The cleanest energy is the energy not needed."
+      },
+      {
+       "q": "An option costs 1,000 and avoids 20 tonnes. What is the cost per tonne?",
+       "options": [
+        "20",
+        "50",
+        "20,000"
+       ],
+       "answer": 1,
+       "why": "1,000 divided by 20."
+      },
+      {
+       "q": "Work is moved to a supplier. What happens to emissions?",
+       "options": [
+        "They vanish",
+        "They move, so they should still be counted",
+        "They always halve"
+       ],
+       "answer": 1,
+       "why": "They fall somewhere in the chain."
+      }
+     ],
+     "outcome": "Compare ways to cut emissions by effect, cost and ease, and choose an order.",
+     "example": "A school compares two options. Timers cost 1,000 and avoid 4 tonnes a year. Solar panels cost 60,000 and avoid 30 tonnes a year for an assumed 20 years, or 600 tonnes. Timers are assumed to last 5 years, so they avoid 20 tonnes at 50 a tonne. The panels cost 100 a tonne, before counting the electricity bills saved. The school does the timers this month and asks for three solar quotes. It does both, in a sensible order.",
+     "task": "List eight possible cuts for a place you know. Estimate the cost, tonnes per year and life of each. Calculate the cost per tonne. Choose one for this month and one for this year, with an owner for each."
+    },
+    {
+     "title": "Prepare for heat and flood",
+     "ideas": [
+      [
+       "Risk has three parts",
+       "The hazard, who and what is exposed, and how easily they are harmed. You can often reduce the last two even when you cannot stop the first."
+      ],
+      [
+       "Decide triggers in calm weather",
+       "\"When the official heat warning is issued, outdoor work moves to early morning.\" No debate on the day."
+      ],
+      [
+       "Start with those most at risk",
+       "Older people, babies, outdoor workers, those who live alone and people with some illnesses. Know their names."
+      ],
+      [
+       "Shade, trees and drains",
+       "Many good measures are plain. A cleared drain before the rains may be worth more than a new report."
+      ],
+      [
+       "Practise once",
+       "A plan that nobody has tried is a document, not a protection."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What makes a good trigger?",
+       "options": [
+        "When it feels bad",
+        "When someone is ill",
+        "An agreed official warning level"
+       ],
+       "answer": 2,
+       "why": "It removes doubt on the day."
+      },
+      {
+       "q": "Who needs attention first in a heatwave?",
+       "options": [
+        "The loudest",
+        "The managers",
+        "Those most easily harmed, such as people who are old and alone"
+       ],
+       "answer": 2,
+       "why": "Harm is not spread equally."
+      },
+      {
+       "q": "You cannot stop heavy rain. What can you still reduce?",
+       "options": [
+        "Nothing",
+        "Exposure and vulnerability",
+        "Only the cost of the report"
+       ],
+       "answer": 1,
+       "why": "Risk has more than one part."
+      }
+     ],
+     "outcome": "Write a short plan that protects people when the weather becomes dangerous.",
+     "example": "A delivery firm has 40 riders. It looks at last summer: 9 riders were ill, 7 of them between 12 and 4 in the afternoon. That is about 78% of the cases. The new plan says that on official warning days, there is no riding from 12 to 4, water is at every stop and each rider has a partner who checks on them. The firm accepts slower delivery on those days, and tells customers why.",
+     "task": "Write a one-page heat or flood plan for a real place: the trigger, the first three actions, who does them, who needs a visit and where the official warnings are found. Ask one person named in it whether it would work."
+    },
+    {
+     "title": "Make claims you can defend",
+     "ideas": [
+      [
+       "Say what, how much and since when",
+       "\"We cut electricity use at our two shops by 18% between 2024 and 2025\" can be checked. \"We are green\" cannot."
+      ],
+      [
+       "Do not tidy away the bad part",
+       "If travel went up while electricity went down, say both. Trust grows from the uncomfortable line."
+      ],
+      [
+       "Totals and intensity",
+       "Emissions per item can fall while the total rises. Show both."
+      ],
+      [
+       "Be careful with \"neutral\"",
+       "Such words depend on offsets, boundaries and local law. Several countries limit them. Ask what the reader will understand by the word."
+      ],
+      [
+       "Keep the proof",
+       "For each claim, keep the calculation, the data and the name of the person who checked it."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which claim can be checked?",
+       "options": [
+        "Electricity use fell 18% from 2024 to 2025 at two shops",
+        "Kind to the planet",
+        "Naturally better"
+       ],
+       "answer": 0,
+       "why": "It has a number, a place and a time."
+      },
+      {
+       "q": "Emissions per item fell but the total rose. What do you report?",
+       "options": [
+        "Only the good one",
+        "Both",
+        "Neither"
+       ],
+       "answer": 1,
+       "why": "Either one alone misleads."
+      },
+      {
+       "q": "Why keep the calculation behind each claim?",
+       "options": [
+        "For decoration",
+        "To make it longer",
+        "So that someone else can check it"
+       ],
+       "answer": 2,
+       "why": "A claim is as strong as its proof."
+      }
+     ],
+     "outcome": "Write a climate claim that is clear, specific and supported.",
+     "example": "A factory made 10,000 items with 200 tonnes last year, or 20 kg for each. This year it made 14,000 with 238 tonnes, or 17 kg for each. The first draft says \"15% cleaner\". The honest version says: \"Emissions per item fell by 15%, from 20 kg to 17 kg. Because we made more, our total rose by 19%, from 200 to 238 tonnes. Next year we aim to lower the total.\"",
+     "task": "Find three green claims on products near you. For each, write what you would need to see to believe it. Then rewrite the weakest so that it is specific and can be checked."
+    }
+   ],
+   "sums": 13,
+   "title": "Climate action in practice",
+   "summary": "Four working lessons for people asked to do something real about climate. You will count emissions, choose cuts, prepare for heat and flood, and make claims you can defend.",
+   "seo_title": "Climate action course: count emissions, cut them and adapt honestly",
+   "seo_description": "Learn climate action you can use at work. Build a simple carbon count, choose the best cuts, prepare for heat and floods and report honestly, with examples.",
+   "sector": "Climate action",
+   "group": "Sustainability"
+  },
+  {
    "code": "cme-medicine",
    "careers": [
     {
@@ -4745,6 +5385,650 @@
    "group": "Investment, enterprise, development and management"
   },
   {
+   "code": "nature",
+   "careers": [
+    {
+     "role": "Nursery worker",
+     "does": "Raises healthy local plants from seed",
+     "proof": "A batch record from seed to planting out"
+    },
+    {
+     "role": "Restoration field technician",
+     "does": "Prepares, plants, protects and counts",
+     "proof": "A plot with survival counted after one year"
+    },
+    {
+     "role": "Soil and land adviser",
+     "does": "Reads soil and helps people to improve it",
+     "proof": "Two soils compared, with a plan for each"
+    },
+    {
+     "role": "Outdoor learning leader",
+     "does": "Runs safe, curious sessions outside",
+     "proof": "A session plan with a risk check and pupils' findings"
+    }
+   ],
+   "market": [
+    {
+     "name": "Site reading report",
+     "kind": "service",
+     "gets": "Soil, water, plants, pressures and a realistic goal for the land"
+    },
+    {
+     "name": "Native planting project",
+     "kind": "project",
+     "gets": "Species list, planting, protection and three years of care and counting"
+    },
+    {
+     "name": "School nature trail kit",
+     "kind": "product",
+     "gets": "Ten stops, simple tasks and record cards suited to local species"
+    },
+    {
+     "name": "Compost corner set-up",
+     "kind": "service",
+     "gets": "Bins, a feeding guide, training and a follow-up visit"
+    }
+   ],
+   "work": [
+    {
+     "job": "Seasonal plot count",
+     "result": "Survival, growth, damage and what to do next"
+    },
+    {
+     "job": "Monthly nature session",
+     "result": "Plan, risk check and what the group discovered"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is planting trees always good?",
+     "a": "No. Trees in natural grassland or wetland can do harm. First ask what belongs in that place."
+    },
+    {
+     "q": "How long does restoration take?",
+     "a": "Some signs, such as ground cover, can appear in a season. Soil and forest take years to decades. Plan for care, not only for planting day."
+    },
+    {
+     "q": "Do I need land?",
+     "a": "No. A school yard, a roadside strip or a balcony is enough for most tasks, with permission."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Read the land before you change it",
+     "ideas": [
+      [
+       "Ask what was here",
+       "Old photographs, older neighbours and nearby healthy land tell you what the place can become."
+      ],
+      [
+       "Find the pressure",
+       "Grazing, fire, cutting, rubbish, weeds, dry wells. If the pressure stays, what you plant will go."
+      ],
+      [
+       "Watch the water",
+       "Visit during rain. Where does it run, stand or cut? Water shows the real shape of the land."
+      ],
+      [
+       "Sometimes, only protect",
+       "Where roots and seeds remain, removing the pressure may let the land recover without planting at all."
+      ],
+      [
+       "Choose a goal you can count",
+       "\"Ground covered from 20% to 60% in three years\" is better than \"make it green\"."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Living stumps are grazed every year. What comes first?",
+       "options": [
+        "Plant more trees",
+        "Control the grazing",
+        "Add fertiliser"
+       ],
+       "answer": 1,
+       "why": "The land is trying to recover already."
+      },
+      {
+       "q": "Why visit during rain?",
+       "options": [
+        "For the photographs",
+        "To see where water runs and stands",
+        "To test your boots"
+       ],
+       "answer": 1,
+       "why": "Water explains the site."
+      },
+      {
+       "q": "Which goal can be counted?",
+       "options": [
+        "Make it beautiful",
+        "Ground cover from 20% to 60% in three years",
+        "Help nature"
+       ],
+       "answer": 1,
+       "why": "A number and a date allow you to learn."
+      }
+     ],
+     "outcome": "Describe a site and choose a goal that fits it.",
+     "example": "A group wants to plant 1,000 trees on a bare hill. They first look closely. In ten small squares they count 47 living stumps and seedlings, almost 5 for each square. Goats eat them each spring. The group spends its money on an agreement with the herders and a living fence around one part. In two years the stumps are taller than a person. They planted only 150 trees, in the gaps.",
+     "task": "Visit one piece of land three times: dry, after rain and at a different hour. Draw a map with slope, water, plants, bare ground and pressures. Write what would happen if you did nothing except remove one pressure."
+    },
+    {
+     "title": "Bring soil back to life",
+     "ideas": [
+      [
+       "Feel it",
+       "Wet a handful. Sand is gritty and falls apart. Clay is sticky and rolls into a ribbon. Loam sits between them."
+      ],
+      [
+       "Keep it covered",
+       "Bare soil bakes, blows and washes away. Mulch, leaves or living plants protect it."
+      ],
+      [
+       "Feed it with what once lived",
+       "Compost and leaves feed the small creatures that make crumbs and hold water."
+      ],
+      [
+       "Disturb it less",
+       "Digging breaks the channels made by roots and worms. Dig where you must, and not from habit."
+      ],
+      [
+       "Make compost with balance",
+       "Mix dry brown material with fresh green, keep it as damp as a squeezed sponge and let air in. If it smells bad, it needs air and dry material."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Water takes ten times longer to sink into bare ground. What does it risk?",
+       "options": [
+        "Nothing",
+        "Water running off and taking soil with it",
+        "Too much life"
+       ],
+       "answer": 1,
+       "why": "What cannot sink will run."
+      },
+      {
+       "q": "Compost smells bad and is slimy. What helps?",
+       "options": [
+        "More water",
+        "Plastic",
+        "Air and dry brown material"
+       ],
+       "answer": 2,
+       "why": "It is too wet and short of air."
+      },
+      {
+       "q": "What is mulch for?",
+       "options": [
+        "Decoration only",
+        "Stopping rain",
+        "Protecting and feeding the soil"
+       ],
+       "answer": 2,
+       "why": "Cover is protection."
+      }
+     ],
+     "outcome": "Test soil with simple tools and improve it by feeding, covering and disturbing it less.",
+     "example": "A class pours one litre of water into a ring pressed into the soil in two places. On the bare path it takes 20 minutes to sink in. Under the old tree it takes 2 minutes, ten times faster. They spread leaves over a trial square of 4 square metres to a depth of 5 cm, which needs 0.2 cubic metres. Six months later that square takes 9 minutes. It is one small trial, so they repeat it in three places.",
+     "task": "Do the ring test in three places with the same amount of water. Write the times. Cover one small area with mulch, leave the one beside it bare, and test both again after two months."
+    },
+    {
+     "title": "Plant fewer, keep more alive",
+     "ideas": [
+      [
+       "Right plant, right place",
+       "Local species from local seed are used to the climate and feed local animals. Avoid species known to spread and take over."
+      ],
+      [
+       "Time it with the rain",
+       "Plant when the soil is moist and will stay so. A dry month after planting day undoes the speeches."
+      ],
+      [
+       "Protect from the first night",
+       "Grazing, weeds and thirst kill most young trees. Money for guarding and watering belongs in the plan."
+      ],
+      [
+       "Mix, do not line up",
+       "Many kinds at different heights resist pests and storms better than one kind in rows."
+      ],
+      [
+       "Count survivors, not holes",
+       "\"We planted 10,000\" says nothing. \"6,200 alive after two years\" does."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which figure shows success?",
+       "options": [
+        "Trees planted",
+        "Photographs taken",
+        "Trees alive after two years"
+       ],
+       "answer": 2,
+       "why": "Survival is the result."
+      },
+      {
+       "q": "Where should part of the money go?",
+       "options": [
+        "All into seedlings",
+        "Into protection and care",
+        "Into a larger sign"
+       ],
+       "answer": 1,
+       "why": "The early years decide."
+      },
+      {
+       "q": "Why prefer mixed local species?",
+       "options": [
+        "They are always cheaper",
+        "They grow in straight lines",
+        "They suit the place and resist trouble better"
+       ],
+       "answer": 2,
+       "why": "Variety spreads the risk."
+      }
+     ],
+     "outcome": "Plan planting so that trees survive, and count honestly.",
+     "example": "Project A plants 10,000 trees at 2 each, a cost of 20,000, with no care afterwards. After two years 1,500 are alive, so each living tree cost about 13. Project B plants 3,000 at 2 each and spends 9,000 on care, a total of 15,000. 2,400 are alive, at about 6 each. B planted less, spent less and has more trees.",
+     "task": "Find a planting done one to three years ago. Count 50 places where a tree was planted and how many are alive. Write the survival percentage, the likely causes of death and what you would do differently."
+    },
+    {
+     "title": "Take people outside to learn",
+     "ideas": [
+      [
+       "Visit first",
+       "Walk the route, look for hazards, toilets, shade and phone signal. Conditions change, so look again on the day."
+      ],
+      [
+       "Begin with a question",
+       "\"Who has eaten this leaf?\" opens more eyes than a list of names."
+      ],
+      [
+       "Leave it as you found it",
+       "Turn stones back, stay on paths, take only photographs and notes. Never disturb nests."
+      ],
+      [
+       "Do not taste or touch what you do not know",
+       "Teach this first. Some plants and animals can hurt."
+      ],
+      [
+       "Finish with sharing",
+       "Each person shows one thing they noticed. Learning grows when it is spoken."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What should you do before leading a group?",
+       "options": [
+        "Trust the map",
+        "Buy uniforms",
+        "Visit the place and look for hazards"
+       ],
+       "answer": 2,
+       "why": "You cannot plan for what you have not seen."
+      },
+      {
+       "q": "What is a good way to begin?",
+       "options": [
+        "A list of names",
+        "A test",
+        "A question they can investigate"
+       ],
+       "answer": 2,
+       "why": "Curiosity does the work."
+      },
+      {
+       "q": "Someone finds an unknown berry. What is the rule?",
+       "options": [
+        "Do not taste it",
+        "Taste a little",
+        "Give it to a friend"
+       ],
+       "answer": 0,
+       "why": "Some berries are poisonous."
+      }
+     ],
+     "outcome": "Lead a safe outdoor session where people discover something for themselves.",
+     "example": "Twenty-four pupils go to a park with four adults, one for every six. In pairs they get a string loop one metre round, and 15 minutes to find as many different living things as they can inside it. The lawn loops hold between 2 and 5 kinds. The loops under the hedge hold between 9 and 14. No adult explains it. The pupils ask whether a part of the lawn could be left to grow, and write to the park office.",
+     "task": "Plan a 45-minute outdoor session for ten people: the question, the task, equipment, hazards and what you will do about each, and how it ends. Run it with friends first and change one thing."
+    }
+   ],
+   "sums": 7,
+   "title": "Nature: restore land, trees and soil",
+   "summary": "Four working lessons for land carers, schools and community groups. You will read a place, bring soil back, plant trees that survive and take people outdoors to learn.",
+   "seo_title": "Nature restoration course: soil, trees and outdoor learning in practice",
+   "seo_description": "Learn to restore land that lasts. Read a site, rebuild soil, plant trees that survive and lead outdoor learning, with checked examples and field tasks.",
+   "sector": "Nature",
+   "group": "Sustainability"
+  },
+  {
+   "code": "oil-gas",
+   "careers": [
+    {
+     "role": "Field or plant operator",
+     "does": "Watches, records and keeps a process within limits",
+     "proof": "A shift log that shows a problem caught early"
+    },
+    {
+     "role": "Safety technician",
+     "does": "Checks permits, gas tests and barriers",
+     "proof": "A permit review with faults found"
+    },
+    {
+     "role": "Emissions technician",
+     "does": "Finds, measures and follows up leaks",
+     "proof": "A leak survey with repairs confirmed"
+    },
+    {
+     "role": "Energy transition planner",
+     "does": "Moves skills and sites towards lower-carbon work",
+     "proof": "A skills map for one team with training gaps"
+    }
+   ],
+   "market": [
+    {
+     "name": "Permit and barrier refresher",
+     "kind": "service",
+     "gets": "A half-day for site teams, using their own forms and work"
+    },
+    {
+     "name": "Leak finding plan",
+     "kind": "project",
+     "gets": "Survey route, equipment list, repair targets and a record system"
+    },
+    {
+     "name": "Skills map for transition",
+     "kind": "service",
+     "gets": "Each person's skills matched with nearby lower-carbon roles"
+    },
+    {
+     "name": "Shift handover template",
+     "kind": "product",
+     "gets": "Status, abnormal points, open permits and temporary changes on one page"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly permit sample check",
+     "result": "Ten permits reviewed, with faults and coaching"
+    },
+    {
+     "job": "Monthly leak and flare summary",
+     "result": "Volumes, causes, repairs and overdue items"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Will this let me work offshore or at a plant?",
+     "a": "No. Those jobs need site inductions, certificates and often medical checks set by the operator and the law. This course is a foundation."
+    },
+    {
+     "q": "Is the industry still a good career choice?",
+     "a": "Demand and rules are changing, and forecasts disagree. Choose skills that travel: safety, maintenance, electrical work, measurement and project control."
+    },
+    {
+     "q": "Does the course give engineering design values?",
+     "a": "No. It explains principles with invented numbers. Design needs qualified engineers and current standards."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Follow the barrel and the gas",
+     "ideas": [
+      [
+       "Three parts of the chain",
+       "Upstream finds and produces. Midstream moves and stores. Downstream refines, processes and sells."
+      ],
+      [
+       "Oil and gas behave differently",
+       "Oil can wait in a tank. Gas needs a pipe, or must be compressed or chilled into a liquid. That is why unwanted gas is sometimes burned at the well."
+      ],
+      [
+       "A field declines",
+       "Pressure and flow fall over the years, while water often rises. Costs per barrel then go up."
+      ],
+      [
+       "One price, many costs",
+       "The price is set in markets. The cost depends on depth, distance, age and skill. A project must survive a low price, not only today's."
+      ],
+      [
+       "The end is part of the project",
+       "Wells must be sealed and sites cleaned. Money for this should be set aside from the start."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Why is gas sometimes burned at an oil well?",
+       "options": [
+        "For light",
+        "There is no pipe or plant to use it",
+        "It is the law everywhere"
+       ],
+       "answer": 1,
+       "why": "Gas is hard to store and move."
+      },
+      {
+       "q": "Costs stay fixed while production falls. What happens to the cost per barrel?",
+       "options": [
+        "It rises",
+        "It falls",
+        "It stays equal"
+       ],
+       "answer": 0,
+       "why": "The same cost is shared by fewer barrels."
+      },
+      {
+       "q": "When should money for sealing wells be planned?",
+       "options": [
+        "From the start of the project",
+        "After closure",
+        "Never"
+       ],
+       "answer": 0,
+       "why": "At the end there is no income to pay for it."
+      }
+     ],
+     "outcome": "Explain the chain from the ground to the user and where value and risk arise.",
+     "example": "A small invented field produces 10,000 barrels a day and falls by 10% a year. After one year it makes 9,000 and after two years 8,100. Daily costs of 200,000 stay the same. The cost per barrel rises from 20 to about 24.7. The team can now see the question in good time: lower the costs, slow the decline or prepare to close with care.",
+     "task": "Choose one product you used today that depends on oil or gas. Draw its path from the ground to you. Mark where people could be hurt, where gas could escape and who earns at each step."
+    },
+    {
+     "title": "Work behind strong barriers",
+     "ideas": [
+      [
+       "Hazard, barrier, harm",
+       "Pressure, fuel and height are always there. Barriers keep them from people. Ask each day which barriers are weak."
+      ],
+      [
+       "A permit is a conversation",
+       "It says what will be done, where, when, by whom and what has been made safe. If the job changes, the permit stops."
+      ],
+      [
+       "Isolate, lock, prove",
+       "Close it, lock it with your own lock and tag, then test that it is truly dead or empty before you touch it."
+      ],
+      [
+       "Air can kill without a smell",
+       "Enclosed spaces may lack oxygen or hold gas. Test before entry and keep testing. Hydrogen sulphide smells of rotten eggs at first, and then the nose stops noticing."
+      ],
+      [
+       "Do not rush in after a colleague",
+       "Many deaths in enclosed spaces are rescuers. Raise the alarm and use the trained rescue plan."
+      ],
+      [
+       "Anyone may stop the job",
+       "And must be thanked for it, even when they were wrong."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "The job changes after the permit is signed. What should happen?",
+       "options": [
+        "Carry on carefully",
+        "Stop and review the permit",
+        "Add a note next week"
+       ],
+       "answer": 1,
+       "why": "The permit covers only the job described."
+      },
+      {
+       "q": "You closed and locked a valve. What is still needed?",
+       "options": [
+        "Nothing",
+        "A photograph",
+        "Proof that the line is safe"
+       ],
+       "answer": 2,
+       "why": "Valves can leak or be mislabelled."
+      },
+      {
+       "q": "A colleague collapses in a tank. What do you do?",
+       "options": [
+        "Climb in fast",
+        "Open a window",
+        "Raise the alarm and start the rescue plan"
+       ],
+       "answer": 2,
+       "why": "The same air may take you too."
+      }
+     ],
+     "outcome": "Use permits, isolation and gas tests as living protection, not paperwork.",
+     "example": "A supervisor samples 25 permits. In 5, the gas test time is missing. In 3, the job had changed since signing. One permit has both faults. So 7 of the 25, or 28%, had a weakness. Nobody was hurt that week. The supervisor does not send an email about \"paying attention\". She stands with two crews and fills in the next permits with them at the job, not in the office.",
+     "task": "Choose a task with a serious hazard, at work or at home, such as changing an electrical fitting. List the hazard, each barrier and how you would prove that each works. Write the point at which you would stop."
+    },
+    {
+     "title": "Stop losing gas",
+     "ideas": [
+      [
+       "Methane warms strongly",
+       "It is the main part of natural gas. Over a few decades it traps far more heat than the same mass of carbon dioxide, so stopping leaks helps soon."
+      ],
+      [
+       "Three ways to lose it",
+       "Leaks are accidental. Venting is a release on purpose. Flaring burns the gas, but not always completely."
+      ],
+      [
+       "A few leaks cause most of the loss",
+       "Rank by size, and mend the largest first."
+      ],
+      [
+       "Find, fix, prove",
+       "A leak is closed only when a second measurement shows it is gone."
+      ],
+      [
+       "Ask why it is routine",
+       "Safety flaring in an emergency is one thing. Burning the same gas each day is a design or contract problem that can be solved."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What is venting?",
+       "options": [
+        "An accidental leak",
+        "Releasing gas on purpose",
+        "Burning gas"
+       ],
+       "answer": 1,
+       "why": "It is a deliberate release without burning."
+      },
+      {
+       "q": "Which leak should be repaired first?",
+       "options": [
+        "The largest, unless a smaller one is a danger to people",
+        "The nearest",
+        "The newest"
+       ],
+       "answer": 0,
+       "why": "Size and safety decide the order."
+      },
+      {
+       "q": "When is a leak closed?",
+       "options": [
+        "When the order is written",
+        "When a second test shows it has gone",
+        "When the fitter leaves"
+       ],
+       "answer": 1,
+       "why": "Proof, not hope."
+      }
+     ],
+     "outcome": "Explain leaks, venting and flaring, and set up a simple cycle to find and fix them.",
+     "example": "A survey of 500 parts finds 20 leaks, which is 4%. Together they lose 100 units of gas a day. The three largest lose 70. The crew repairs these three on the first day, and 70% of the loss is gone. The other 17 are planned within a month. On the second survey, one of the three still leaks, at 5 units a day. Without that check, the report would have been wrong.",
+     "task": "Write a one-page plan to find and repair leaks in a system you know. Gas, water or compressed air all work. Include the route, the method, how leaks are ranked, repair times and how the repair is proved."
+    },
+    {
+     "title": "Carry your skills into lower-carbon work",
+     "ideas": [
+      [
+       "Skills travel further than job titles",
+       "\"Kept rotating machines running safely\" fits wind, water, factories and hospitals."
+      ],
+      [
+       "Sort the gap",
+       "What transfers now, what needs a short course and what needs a long qualification? Most people have more in the first group than they think."
+      ],
+      [
+       "Look at real vacancies",
+       "Read twenty adverts and count what is asked for. Do not plan from headlines."
+      ],
+      [
+       "Places can change too",
+       "Sites have grid connections, land, workshops and trained neighbours. Some can host new uses, after the ground and structures are checked."
+      ],
+      [
+       "Be fair about it",
+       "Early notice, paid training and a voice for workers and the town decide whether change is accepted."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which description travels best?",
+       "options": [
+        "Unit 4 operator",
+        "Senior staff",
+        "Kept rotating machines running safely and logged faults"
+       ],
+       "answer": 2,
+       "why": "Other employers understand it."
+      },
+      {
+       "q": "How do you learn what is needed?",
+       "options": [
+        "From headlines",
+        "By guessing",
+        "By counting skills in real vacancies"
+       ],
+       "answer": 2,
+       "why": "Employers have written it down."
+      },
+      {
+       "q": "What makes change fair to workers?",
+       "options": [
+        "A surprise",
+        "Early notice, training and a voice",
+        "A farewell gift"
+       ],
+       "answer": 1,
+       "why": "People can prepare and take part."
+      }
+     ],
+     "outcome": "Map your skills to other energy work, and plan the first step.",
+     "example": "Tarek has run pumps for 12 years. He reads 20 adverts for solar, water treatment and district cooling jobs. Fault finding appears in 16, permits in 14, electrical isolation in 12 and solar design in 3. He already has the first two. He books training in electrical isolation, and leaves design for later. Of the four skills he counted, three cover nearly every advert that he likes.",
+     "task": "Write ten things you do well, without using your job title. Read ten real adverts in another field and tick the skills that match. Name one gap you could close in three months, and who could help."
+    }
+   ],
+   "sums": 13,
+   "title": "Oil and gas: safer work and a cleaner path",
+   "summary": "Four working lessons for people who work in or beside the industry. You will understand the chain, control hazards, cut leaks and flaring, and plan a move into lower-carbon work.",
+   "seo_title": "Oil and gas course: safety basics, methane leaks and career change",
+   "seo_description": "Understand oil and gas work: the chain from well to user, permits and barriers, methane and flaring, and how skills move into lower-carbon jobs.",
+   "sector": "Oil and natural gas",
+   "group": "Sustainability"
+  },
+  {
    "code": "retail",
    "careers": [
     {
@@ -5663,6 +6947,642 @@
    "seo_description": "Practical small business lessons. Work out break-even, plan 13 weeks of cash, write simple procedures and win repeat customers, with real sums to follow.",
    "sector": "Small and growing businesses",
    "group": "Investment, enterprise, development and management"
+  },
+  {
+   "code": "water",
+   "careers": [
+    {
+     "role": "Water meter and leak technician",
+     "does": "Reads flows, finds losses and repairs them",
+     "proof": "A leak found by numbers, with before and after readings"
+    },
+    {
+     "role": "Water treatment operator",
+     "does": "Keeps treatment and testing within the rules",
+     "proof": "A daily log with action taken on one bad reading"
+    },
+    {
+     "role": "Watershed or community water officer",
+     "does": "Helps people to share and protect a source",
+     "proof": "A source map with risks and a shared agreement"
+    },
+    {
+     "role": "Building water manager",
+     "does": "Looks after storage, hygiene and use in a building",
+     "proof": "A tank and outlet plan with records"
+    }
+   ],
+   "market": [
+    {
+     "name": "Building water check",
+     "kind": "service",
+     "gets": "Meter readings, night flow, tank condition and a ranked fix list"
+    },
+    {
+     "name": "Rainwater storage design",
+     "kind": "project",
+     "gets": "Roof, rainfall, tank size and safe use, worked out for one site"
+    },
+    {
+     "name": "Community source protection plan",
+     "kind": "project",
+     "gets": "Map, hazards, agreed rules and a testing plan with an approved laboratory"
+    },
+    {
+     "name": "Water log book",
+     "kind": "product",
+     "gets": "Simple sheets for meters, tanks, tests and repairs"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly meter reading",
+     "result": "Use, change from normal and action on odd readings"
+    },
+    {
+     "job": "Quarterly tank and outlet check",
+     "result": "Condition, cleaning dates and faults closed"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I test drinking water at home?",
+     "a": "Simple kits help to spot changes, but they do not replace testing by an approved laboratory. Clear water can still carry disease."
+    },
+    {
+     "q": "Is this course enough to run a treatment plant?",
+     "a": "No. Operators usually need local training and a licence. This course gives the foundation."
+    },
+    {
+     "q": "Where should I begin to save water?",
+     "a": "With leaks and toilets in a building, and with irrigation on a farm. Measure first."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Know where the water goes",
+     "ideas": [
+      [
+       "Read the meter at the same time",
+       "Weekly readings at one hour show normal use. Without a normal, nothing looks strange."
+      ],
+      [
+       "In equals out plus lost",
+       "Water that comes in must be used, stored or lost. Add up the uses you know. The gap is your question."
+      ],
+      [
+       "Measure a tap with a bucket",
+       "Time how long it takes to fill 10 litres. It costs nothing and is accurate enough to act on."
+      ],
+      [
+       "People, not only pipes",
+       "Two showers of the same type can use very different amounts. Look at how long, not just how fast."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What is the gap between the meter and known uses?",
+       "options": [
+        "Profit",
+        "A meter fee",
+        "Unknown use or loss to be investigated"
+       ],
+       "answer": 2,
+       "why": "The balance points to what you have missed."
+      },
+      {
+       "q": "Why read the meter at the same time?",
+       "options": [
+        "It is tidy",
+        "So readings can be compared",
+        "The meter sleeps"
+       ],
+       "answer": 1,
+       "why": "Equal periods make a fair comparison."
+      },
+      {
+       "q": "A bucket of 10 litres fills in 50 seconds. What is the flow per minute?",
+       "options": [
+        "12 litres",
+        "5 litres",
+        "50 litres"
+       ],
+       "answer": 0,
+       "why": "10 divided by 50, times 60."
+      }
+     ],
+     "outcome": "Build a simple water balance and find the use that matters most.",
+     "example": "A hostel of 50 people uses 9,000 litres a day, or 180 litres each. A simple survey finds showers at 4,000 litres, toilets at 2,500, kitchen at 900 and laundry at 700. That adds up to 8,100. The missing 900 litres are 10% of the total. The warden now knows two things: showers are the largest use, and something unknown is taking as much water as the kitchen.",
+     "task": "Read your meter at the same hour for seven days. Measure one tap and one shower with a bucket and a clock. Estimate the main uses, add them up and compare the sum with the meter."
+    },
+    {
+     "title": "Find the leak nobody sees",
+     "ideas": [
+      [
+       "Listen at night",
+       "When nobody is using water, the meter should stand still. If it moves, something is running."
+      ],
+      [
+       "Small and constant beats large and brief",
+       "A drip works every hour of the year. A burst is noticed the same day."
+      ],
+      [
+       "Divide to find it",
+       "Close one section at a time. When the meter stops, the leak is in the section you just closed."
+      ],
+      [
+       "Test the toilet",
+       "Put a few drops of food colour in the cistern and wait without flushing. Colour in the bowl means it leaks."
+      ],
+      [
+       "Pressure matters",
+       "High pressure pushes more water through every hole and wears out pipes. Ask whether it is higher than needed."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "The meter moves at night when nobody uses water. What does it suggest?",
+       "options": [
+        "A good meter",
+        "A leak or something left running",
+        "Rain"
+       ],
+       "answer": 1,
+       "why": "Water is going somewhere."
+      },
+      {
+       "q": "A leak loses 100 litres an hour. How much in a day?",
+       "options": [
+        "1,000 litres",
+        "2,400 litres",
+        "240 litres"
+       ],
+       "answer": 1,
+       "why": "100 times 24."
+      },
+      {
+       "q": "How do you find which part leaks?",
+       "options": [
+        "Dig everywhere",
+        "Raise the pressure",
+        "Close sections one at a time and watch the meter"
+       ],
+       "answer": 2,
+       "why": "The meter stops when you isolate it."
+      }
+     ],
+     "outcome": "Use night readings and simple tests to find and rank leaks.",
+     "example": "At 1 am an office meter reads 4,512.30 cubic metres, and at 5 am it reads 4,512.70. In four hours, 0.40 cubic metres have gone, which is 400 litres, or 100 litres an hour. In a day that is 2,400 litres, and in a year 876 cubic metres. Closing sections one by one leads to an old garden pipe. The repair takes two hours. The night reading the next week is zero.",
+     "task": "Read a meter last thing at night and first thing in the morning, with no use between. If it moved, calculate litres per hour and per year. Then close sections or test toilets until you find the cause."
+    },
+    {
+     "title": "Keep drinking water safe",
+     "ideas": [
+      [
+       "Clear is not the same as clean",
+       "Germs are invisible, and some chemicals have no taste. Only testing tells."
+      ],
+      [
+       "Several barriers",
+       "Protect the source, let dirt settle, filter, disinfect, store safely. If one barrier fails, another still stands."
+      ],
+      [
+       "Boiling and disinfection have limits",
+       "Boiling kills germs but does not remove salts or metals such as arsenic. Chlorine works poorly in cloudy water. Follow the product label and your health authority's advice for amounts."
+      ],
+      [
+       "Storage undoes good treatment",
+       "A covered container with a tap or narrow neck keeps hands and cups out."
+      ],
+      [
+       "Look after tanks",
+       "Covers, screens, cleaning dates and no dead ends where water stands warm and still. Warm standing water can let harmful bacteria grow."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Water is perfectly clear. Is it safe?",
+       "options": [
+        "Yes",
+        "You cannot tell without testing",
+        "Only if cold"
+       ],
+       "answer": 1,
+       "why": "Germs and many chemicals cannot be seen."
+      },
+      {
+       "q": "What does boiling not remove?",
+       "options": [
+        "Germs",
+        "Cold",
+        "Dissolved salts and metals"
+       ],
+       "answer": 2,
+       "why": "Heat kills living things, not minerals."
+      },
+      {
+       "q": "Safe at the pump, unsafe in the pot. Where is the problem?",
+       "options": [
+        "The aquifer",
+        "Handling and storage",
+        "The test kit, always"
+       ],
+       "answer": 1,
+       "why": "The change happens between the two points."
+      }
+     ],
+     "outcome": "Explain the main steps from source to glass, and prevent contamination in storage.",
+     "example": "A village school has safe water at the pump, but pupils fall ill. The test shows no germs at the pump and germs in the classroom pots. Children dip cups by hand. The school replaces 12 open pots with covered containers with taps, and gives two pupils a weekly cleaning job. The next tests are clean in 11 of the 12. The last lid is cracked, and is replaced the same day.",
+     "task": "Follow one glass of water back to its source. Draw every step, and mark where it could be contaminated. Choose the weakest point and write one action. If you doubt the water, ask your local health office about testing."
+    },
+    {
+     "title": "Care for the source",
+     "ideas": [
+      [
+       "Water is shared upstream and down",
+       "What one farm washes off, the next village drinks. Draw the whole slope, not only your plot."
+      ],
+      [
+       "Groundwater is a savings account",
+       "If more is pumped each year than rain puts back, the level falls. Measure the depth of the well at the same season each year."
+      ],
+      [
+       "Let rain walk, not run",
+       "Trees, small bunds, ponds and bare ground covered with mulch slow the water, so that it sinks in and carries off less soil."
+      ],
+      [
+       "Keep dirt at a distance",
+       "Toilets, animals, fuel and rubbish must be kept well away from a source. Local rules give the distances."
+      ],
+      [
+       "Agreements need fairness",
+       "People keep rules they helped to make. Ask who loses under the new rule, and what they receive."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "The well falls half a metre each year. What does it mean?",
+       "options": [
+        "Good weather",
+        "The rope is long",
+        "More is taken than is put back"
+       ],
+       "answer": 2,
+       "why": "The level is the balance of the account."
+      },
+      {
+       "q": "What slows rainwater on a slope?",
+       "options": [
+        "Bare soil",
+        "A smooth concrete channel",
+        "Plants, bunds and mulch"
+       ],
+       "answer": 2,
+       "why": "Slow water sinks in."
+      },
+      {
+       "q": "Which rule is most likely to be kept?",
+       "options": [
+        "One written far away",
+        "The longest",
+        "One the users helped to make"
+       ],
+       "answer": 2,
+       "why": "People keep what they own."
+      }
+     ],
+     "outcome": "Map a river, well or lake with its users and risks, and agree one shared action.",
+     "example": "A village roof of 200 square metres gets 600 mm of rain a year. That is 120 cubic metres. If about 80% can be caught, the yield is 96 cubic metres. The village well has fallen from 12 m deep to 15 m in six years, half a metre each year. The meeting agrees to store the roof water for washing and gardens, dig three soak pits and measure the well every May, with the result painted on the school wall.",
+     "task": "Draw a map of your nearest stream, well or lake: who uses it, what flows in, where animals and waste are. Talk with two users who disagree. Write one action both would accept, and how you will measure it."
+    }
+   ],
+   "sums": 11,
+   "title": "Water: use it well and keep it clean",
+   "summary": "Four working lessons for homes, farms, buildings and communities. You will measure use, find losses, protect drinking water and care for the river or well it comes from.",
+   "seo_title": "Water management course: save water, find leaks, keep supplies safe",
+   "seo_description": "Learn practical water care. Measure use, find leaks, store and treat drinking water safely and look after rivers and wells, with clear worked examples.",
+   "sector": "Water",
+   "group": "Sustainability"
+  },
+  {
+   "code": "wildlife",
+   "careers": [
+    {
+     "role": "Field survey assistant",
+     "does": "Collects careful wildlife records",
+     "proof": "A survey with effort, method and limits written down"
+    },
+    {
+     "role": "Community wildlife officer",
+     "does": "Helps people and animals to live side by side",
+     "proof": "A conflict case with causes and results"
+    },
+    {
+     "role": "Nature guide",
+     "does": "Shows visitors wild places without harm",
+     "proof": "A guided walk plan with distance rules"
+    },
+    {
+     "role": "Protected area ranger",
+     "does": "Patrols, records, helps visitors and protects the place",
+     "proof": "A patrol record that changed the next plan"
+    }
+   ],
+   "market": [
+    {
+     "name": "Species count for a site",
+     "kind": "service",
+     "gets": "A repeatable survey with a map, data and an honest statement of limits"
+    },
+    {
+     "name": "Conflict reduction visit",
+     "kind": "service",
+     "gets": "A walk with the farmer or resident, causes found and three trials set up"
+    },
+    {
+     "name": "Guide training day",
+     "kind": "service",
+     "gets": "Distance, noise, light, storytelling and emergencies"
+    },
+    {
+     "name": "Garden for wildlife plan",
+     "kind": "product",
+     "gets": "Water, shelter, local plants and a seasonal calendar"
+    }
+   ],
+   "work": [
+    {
+     "job": "Monthly wildlife count",
+     "result": "The same route, time and method, with the trend"
+    },
+    {
+     "job": "Conflict call log",
+     "result": "Place, time, species, cause and follow-up"
+    }
+   ],
+   "faq": [
+    {
+     "q": "May I handle or rescue wild animals?",
+     "a": "Usually only with training and a permit. Keep your distance and call the local wildlife authority or a licensed rescuer."
+    },
+    {
+     "q": "Is feeding wild animals kind?",
+     "a": "It often harms them. They may lose their fear, fall ill or become a danger, and are sometimes killed for it."
+    },
+    {
+     "q": "Can volunteers' records be used by scientists?",
+     "a": "Yes, when the method, place, time and effort are recorded. Zero sightings also count as data."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Count animals fairly",
+     "ideas": [
+      [
+       "A count is not a population",
+       "You see some of what is there. Say \"we saw 14 in two hours\", not \"there are 14\"."
+      ],
+      [
+       "Record the effort",
+       "Hours, distance, number of watchers and weather. Twice the watching finds more, even if nothing has changed."
+      ],
+      [
+       "Same route, same time, same way",
+       "Then a change in the count may mean a change in the animals."
+      ],
+      [
+       "Zero is information",
+       "A visit with nothing seen must be recorded, or your record will look too good."
+      ],
+      [
+       "Signs count too",
+       "Tracks, droppings, calls and camera photographs show shy animals. Learn the look-alikes, and write \"unsure\" when you are."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Twice as many watchers see twice as many animals. What can you say?",
+       "options": [
+        "The population doubled",
+        "Counting is useless",
+        "Effort changed, so compare per hour or per kilometre"
+       ],
+       "answer": 2,
+       "why": "More eyes find more."
+      },
+      {
+       "q": "You saw nothing today. What do you do?",
+       "options": [
+        "Skip the record",
+        "Record zero with the effort",
+        "Write one"
+       ],
+       "answer": 1,
+       "why": "Zeros keep the data honest."
+      },
+      {
+       "q": "Which comparison is fairest?",
+       "options": [
+        "March with June",
+        "March with next March, same route",
+        "Any two days"
+       ],
+       "answer": 1,
+       "why": "Seasons change behaviour."
+      }
+     ],
+     "outcome": "Carry out a small survey that can be repeated and compared.",
+     "example": "In March two people walk 5 km and see 20 deer, or 4 per kilometre. In June, six people walk 15 km and see 45, or 3 per kilometre. The newspaper wants to say \"deer have more than doubled\". The careful answer is that they saw fewer per kilometre, and that seasons differ as well. They will compare March with next March, on the same route.",
+     "task": "Choose a 500-metre route. Walk it at the same hour on five days. Record each bird or animal, the weather and the minutes. Calculate sightings per hour. Then write two reasons why your number may be wrong."
+    },
+    {
+     "title": "Live beside wild animals",
+     "ideas": [
+      [
+       "Ask what the animal wants",
+       "Food, water, shelter or a path it has always used. Remove the attraction and the visits often stop."
+      ],
+      [
+       "Look at time and place",
+       "Damage every night at one corner calls for one repair, not for a war."
+      ],
+      [
+       "Barriers and habits first",
+       "Strong night pens, closed bins, better fences, lights and guarding. Moving an animal often moves the problem, and may kill the animal."
+      ],
+      [
+       "Losses are real",
+       "A family that loses three goats has lost school fees. Respect comes before advice. Know the local compensation scheme and its deadline."
+      ],
+      [
+       "Safety has no exceptions",
+       "Never corner, chase or crowd a wild animal. Keep people back and call those who are trained."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Most losses come from three open pens at night. What is the first fix?",
+       "options": [
+        "Hunt the animal",
+        "Make the three pens secure",
+        "Move the village"
+       ],
+       "answer": 1,
+       "why": "The pattern shows where to act."
+      },
+      {
+       "q": "Why is moving the animal often a poor answer?",
+       "options": [
+        "It can move the problem and harm the animal",
+        "It is too cheap",
+        "It is always easy"
+       ],
+       "answer": 0,
+       "why": "New animals or new places, the same cause."
+      },
+      {
+       "q": "A crowd surrounds a trapped wild cat. What comes first?",
+       "options": [
+        "Take photographs",
+        "Move people back and call trained help",
+        "Throw food"
+       ],
+       "answer": 1,
+       "why": "A frightened animal is dangerous."
+      }
+     ],
+     "outcome": "Investigate a conflict and try the least harmful fix that works.",
+     "example": "A village reports 18 goat losses to a leopard in a year. A visit finds that 15 were taken at night from three open pens, and 3 in the day near the forest. That is 83% from three pens. Strong roofs and doors for the three pens cost 900 in total, and a goat is worth about 100. In the next year there are 4 losses, all in the day. The herders now test keeping the goats together with a dog.",
+     "task": "Choose a common conflict near you, such as monkeys, dogs, wild boar or birds on crops. Map ten incidents with time and place, by asking neighbours. Find the pattern, and propose two fixes that do not harm the animal."
+    },
+    {
+     "title": "Guide visitors without harm",
+     "ideas": [
+      [
+       "If it changes what it is doing, you are too close",
+       "An animal that stops feeding, stares or moves away is asking you to step back."
+      ],
+      [
+       "Promise the place, not the animal",
+       "\"We will look for signs of otters\" is honest. A promise of a sighting pushes guides to chase."
+      ],
+      [
+       "Quiet and few",
+       "Small groups, soft voices, no playback of calls to nesting birds, no flash and dim lights at night."
+      ],
+      [
+       "Keep locations private",
+       "Do not post the exact place of rare species or nests. Photographs can carry the location inside the file."
+      ],
+      [
+       "Tell one story well",
+       "How one bird crosses a continent stays longer in the mind than forty Latin names."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "The animal stops feeding and stares at you. What do you do?",
+       "options": [
+        "Step back quietly",
+        "Move closer",
+        "Whistle"
+       ],
+       "answer": 0,
+       "why": "Its behaviour has changed because of you."
+      },
+      {
+       "q": "What should you promise visitors?",
+       "options": [
+        "A tiger",
+        "Their money back in animals",
+        "An honest search and a good walk"
+       ],
+       "answer": 2,
+       "why": "False promises lead to chasing."
+      },
+      {
+       "q": "You photograph a rare nest. What should you not share?",
+       "options": [
+        "The exact location",
+        "Your joy",
+        "The name of your camera"
+       ],
+       "answer": 0,
+       "why": "It can lead harm to the nest."
+      }
+     ],
+     "outcome": "Lead a wildlife visit that people remember and animals do not.",
+     "example": "A lake has 6 boats, each with 10 visitors, all going to the same nest. The birds leave the eggs for 40 minutes on a hot day. The guides agree on a rule: at most 2 boats at a time, 100 metres away, for 15 minutes each. With three turns, all 60 visitors still see the nest within 45 minutes. A telescope on the shore becomes the most popular stop.",
+     "task": "Write a guide's opening talk of two minutes for a wild place you know. Include what visitors may see, three rules and the reason for each. Say it aloud to a friend, and ask which rule they remember."
+    },
+    {
+     "title": "See wildlife crime and act safely",
+     "ideas": [
+      [
+       "Know the usual signs",
+       "Snares, poison baits, animals sold with no papers, unusual night vehicles, online offers with coded words."
+      ],
+      [
+       "Do not confront",
+       "Your job is to notice and report. People who break these laws may be armed."
+      ],
+      [
+       "Record like a witness",
+       "Date, time, place, what you saw, and photographs only if it is safe. Facts, not guesses."
+      ],
+      [
+       "Leave the evidence",
+       "Do not touch or move things unless an officer asks you to. Poison can kill a person too."
+      ],
+      [
+       "Buy with care",
+       "Do not buy ivory, shells, skins, wild pets or medicines made from threatened animals. International trade in many species is controlled, and \"it is old\" is not a permit."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "You find a snare. What is best?",
+       "options": [
+        "Take it home",
+        "Record it, leave it and report it",
+        "Wait for the owner"
+       ],
+       "answer": 1,
+       "why": "It is evidence, and waiting may be dangerous."
+      },
+      {
+       "q": "What belongs in a report?",
+       "options": [
+        "Your theory about the neighbour",
+        "Only your feelings",
+        "Time, place and what you saw"
+       ],
+       "answer": 2,
+       "why": "Facts can be used."
+      },
+      {
+       "q": "A shop sells a carved tusk and says it is old. What do you do?",
+       "options": [
+        "Do not buy it, and report it if it seems illegal",
+        "Buy it, since it is old",
+        "Ask for a discount"
+       ],
+       "answer": 0,
+       "why": "Age alone does not make it legal."
+      }
+     ],
+     "outcome": "Recognise likely signs of wildlife crime and report them without putting yourself at risk.",
+     "example": "A walker finds a wire snare. They do not pull it out for a souvenir. They stay on the path, note the time, 7:40, and the coordinates, take one photograph and leave. They call the ranger office. The rangers find 11 more snares within 300 metres, 12 in all. Because the scene was not disturbed, they can wait and watch. The walker's name is kept private.",
+     "task": "Find the number of your local wildlife authority, and save it. Write a report about an imagined snare in five lines: when, where, what, evidence and what you did not touch. Check that it holds no guesses."
+    }
+   ],
+   "sums": 9,
+   "title": "Wildlife: protect wild animals and their homes",
+   "summary": "Four working lessons for rangers, volunteers, guides and neighbours of wild places. You will survey without disturbing, reduce conflict, guide visitors and act against wildlife crime safely.",
+   "seo_title": "Wildlife conservation course: surveys, conflict and safe guiding",
+   "seo_description": "Learn practical wildlife conservation. Survey animals fairly, reduce conflict with people, guide visitors with care and report wildlife crime safely.",
+   "sector": "Wildlife",
+   "group": "Sustainability"
   }
  ]
 }
