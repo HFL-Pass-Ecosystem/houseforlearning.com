@@ -2584,5 +2584,2300 @@
     "a": "Class fill rate."
    }
   ]
+ },
+ {
+  "slug": "horticulture-and-protect",
+  "name": "Horticulture and protected cultivation",
+  "intro": "This sector grows vegetables, fruit, flowers and nursery plants in open beds, net houses, polyhouses and hydroponic rooms. Growers, nursery owners and buyers can find training, plans, supplies and work in one place.",
+  "workforce": "It needs nursery hands, irrigation technicians, crop scouts, polyhouse supervisors and greenhouse managers. Most people start with sowing, transplanting or picking.",
+  "workflow": "Work moves from crop choice and nursery sowing through transplanting, feeding, scouting and picking to grading and dispatch, with one record sheet for each crop.",
+  "marketplace": "Seedlings, growing media, drip kits, shade nets, feed plans and graded produce are bought and sold here.",
+  "workplace": "Work happens in nurseries, polyhouses, net houses, open fields and packing sheds, with crop planning and advice done online.",
+  "value_chain": [
+   "Crop and variety choice",
+   "Nursery raising",
+   "Transplanting and support",
+   "Feeding, watering and scouting",
+   "Picking and grading",
+   "Fresh produce reaches buyers"
+  ],
+  "roles": [
+   "Nursery Helper",
+   "Nursery Technician",
+   "Crop Technician",
+   "Irrigation and Fertigation Technician",
+   "Polyhouse Supervisor",
+   "Greenhouse Manager",
+   "Head of Horticulture"
+  ],
+  "first_task": {
+   "task": "Write a seven-day watering and scouting plan for one polyhouse bed of tomatoes.",
+   "condition": "A free spreadsheet, a practice bed plan and made-up readings for moisture, temperature and humidity.",
+   "standard": "The plan gives a water volume for each day, names three pests or diseases to look for, and states one action for each reading outside its range."
+  },
+  "measures": [
+   "marketable yield per square metre",
+   "percentage of first-grade produce",
+   "litres of water per kilogram"
+  ],
+  "rules": "Check local rules on pesticide use and harvest intervals, seed and nursery registration, water abstraction and produce grading.",
+  "checks": [
+   {
+    "q": "What comes straight after nursery raising?",
+    "a": "Transplanting and support."
+   },
+   {
+    "q": "What must the plan state for a reading outside its range?",
+    "a": "One action."
+   },
+   {
+    "q": "Which measure shows how well water is used?",
+    "a": "Litres of water per kilogram."
+   }
+  ]
+ },
+ {
+  "slug": "animal-husbandry-and-vet",
+  "name": "Animal husbandry and veterinary services",
+  "intro": "This sector covers dairy, poultry, sheep, goats and the veterinary care that keeps them healthy. Farmers, farm hands and animal health workers can find training, record systems, services and buyers.",
+  "workforce": "It needs animal attendants, milking staff, poultry technicians, para-veterinary workers and qualified veterinarians. Newcomers usually begin with feeding, cleaning and daily checks.",
+  "workflow": "Work runs from housing and feed planning through daily observation, vaccination and breeding records to milk, egg or animal sale, with sick animals kept apart and reported.",
+  "marketplace": "Feed, bedding, milking supplies, housing plans, herd records and farm visits are offered here. Prescription medicines are left to registered professionals.",
+  "workplace": "Work takes place on farms, in milk collection centres, hatcheries and clinics, with record keeping and advice online.",
+  "value_chain": [
+   "Stock and housing plan",
+   "Feed and water supply",
+   "Daily care and observation",
+   "Vaccination and breeding",
+   "Milk, egg or animal collection",
+   "Safe animal products reach buyers"
+  ],
+  "roles": [
+   "Trainee Animal Attendant",
+   "Animal Attendant",
+   "Herd or Flock Technician",
+   "Para-veterinary Assistant",
+   "Farm Supervisor",
+   "Livestock Farm Manager",
+   "Director of Livestock Operations"
+  ],
+  "first_task": {
+   "task": "Complete a daily health and feed sheet for a practice herd of ten dairy cows.",
+   "condition": "A blank sheet, a made-up herd list and photographs of five signs of illness.",
+   "standard": "Every cow has a feed, milk and condition entry, and each cow showing a sign of illness is marked for separation and a veterinary call."
+  },
+  "measures": [
+   "litres of milk per cow per day",
+   "mortality percentage",
+   "vaccinations given on schedule"
+  ],
+  "rules": "Check local rules on animal welfare, movement permits, medicine use and withdrawal periods, disease reporting and veterinary registration.",
+  "checks": [
+   {
+    "q": "What happens first when an animal looks ill?",
+    "a": "It is kept apart and reported."
+   },
+   {
+    "q": "Who handles prescription medicines?",
+    "a": "Registered professionals."
+   },
+   {
+    "q": "What are the three entries for each cow?",
+    "a": "Feed, milk and condition."
+   }
+  ]
+ },
+ {
+  "slug": "fisheries-and-aquacultur",
+  "name": "Fisheries and aquaculture",
+  "intro": "This sector covers fish and shrimp farming, inland and coastal fishing, hatcheries and the cold chain that follows. Producers and buyers can find pond plans, training, supplies and trade contacts.",
+  "workforce": "It needs pond hands, hatchery technicians, water quality testers, boat crew and processing staff. Many people start with feeding, netting or sorting.",
+  "workflow": "Work moves from site and water testing through stocking, feeding and sampling to harvest, icing and sale, with dissolved oxygen and temperature logged every day.",
+  "marketplace": "Fingerlings, feed, aerators, test kits, nets, ice boxes and graded fish are traded here.",
+  "workplace": "Work happens at ponds, tanks, hatcheries, landing sites and cold stores, with stock and feed planning online.",
+  "value_chain": [
+   "Site and water survey",
+   "Pond or tank preparation",
+   "Stocking",
+   "Feeding and water checks",
+   "Harvest and icing",
+   "Fresh fish reaches buyers"
+  ],
+  "roles": [
+   "Pond Helper",
+   "Pond Technician",
+   "Hatchery Technician",
+   "Water Quality Technician",
+   "Farm Supervisor",
+   "Aquaculture Manager",
+   "Head of Fisheries Operations"
+  ],
+  "first_task": {
+   "task": "Work out a week of feed for one practice pond and log its water checks.",
+   "condition": "A calculator, a made-up fish count and average weight, and a table of daily oxygen and temperature readings.",
+   "standard": "The feed amount for each day is correct to one decimal place, and each low-oxygen reading has an action beside it."
+  },
+  "measures": [
+   "feed conversion ratio",
+   "survival percentage at harvest",
+   "hours from harvest to ice"
+  ],
+  "rules": "Check local rules on fishing seasons and licences, protected species, pond discharge, water rights and food hygiene.",
+  "checks": [
+   {
+    "q": "Which two water readings are logged every day?",
+    "a": "Dissolved oxygen and temperature."
+   },
+   {
+    "q": "What follows harvest?",
+    "a": "Icing, then sale."
+   },
+   {
+    "q": "What does feed conversion ratio compare?",
+    "a": "Feed given with weight gained."
+   }
+  ]
+ },
+ {
+  "slug": "food-processing-and-pres",
+  "name": "Food processing and preservation",
+  "intro": "This sector turns raw produce into safe food that keeps longer, by drying, chilling, freezing, canning, milling and packing. Small producers and factories can find process plans, training, packaging and buyers.",
+  "workforce": "It needs line workers, machine operators, hygiene staff, food technologists and quality managers. New workers usually start on sorting, washing or packing.",
+  "workflow": "Work moves from raw material checks through washing, processing, packing and labelling to batch release, with temperature and hygiene checks recorded at every critical step.",
+  "marketplace": "Process plans, packaging, small machines, laboratory testing bookings and packed foods are listed here.",
+  "workplace": "Work happens in kitchens, small units, factories and cold stores, with recipe files, labels and batch records kept online.",
+  "value_chain": [
+   "Raw material checks",
+   "Washing and preparation",
+   "Heating, drying or chilling",
+   "Packing and labelling",
+   "Batch testing and release",
+   "Safe food reaches the table"
+  ],
+  "roles": [
+   "Production Helper",
+   "Line Operator",
+   "Machine Operator",
+   "Quality Checker",
+   "Shift Supervisor",
+   "Food Technologist",
+   "Plant Manager"
+  ],
+  "first_task": {
+   "task": "Write a one-page batch record for a jar of mango pickle.",
+   "condition": "A practice recipe, a blank batch form and a list of possible hazards.",
+   "standard": "The record shows ingredients by weight, two critical checks with limits, a batch number, a best-before date and a space for release by a second person."
+  },
+  "measures": [
+   "batches right first time",
+   "kilograms of waste per 100 kilograms",
+   "complaints per 10,000 packs"
+  ],
+  "rules": "Check local rules on food business registration, hygiene, additives, labelling, allergens and shelf-life evidence.",
+  "checks": [
+   {
+    "q": "What is recorded at every critical step?",
+    "a": "Temperature and hygiene checks."
+   },
+   {
+    "q": "Who releases the batch in the practice record?",
+    "a": "A second person."
+   },
+   {
+    "q": "What comes after packing and labelling?",
+    "a": "Batch testing and release."
+   }
+  ]
+ },
+ {
+  "slug": "forestry-and-biodiversit",
+  "name": "Forestry and biodiversity",
+  "intro": "This sector covers nurseries, planting, agroforestry, forest care and the protection of species and habitats. Land owners, communities and companies can find surveys, planting plans, training and field work.",
+  "workforce": "It needs nursery workers, planting crews, forest guards, species surveyors and restoration planners. Entry usually comes through nursery or planting work.",
+  "workflow": "Work moves from a site survey and species list through planting, protection and survival counts to a yearly report with maps and photographs.",
+  "marketplace": "Native saplings, survey services, planting days, agroforestry plans and responsibly sourced forest products are listed here.",
+  "workplace": "Work happens in forests, farms, nurseries and city green areas, with mapping and reporting online.",
+  "value_chain": [
+   "Site and habitat survey",
+   "Native species choice",
+   "Nursery and planting",
+   "Protection and care",
+   "Survival and species counts",
+   "Living habitats benefit people"
+  ],
+  "roles": [
+   "Nursery Assistant",
+   "Planting Crew Member",
+   "Field Survey Assistant",
+   "Forest Technician",
+   "Restoration Supervisor",
+   "Biodiversity Manager",
+   "Director of Conservation"
+  ],
+  "first_task": {
+   "task": "Plan a 100-tree native planting on a practice plot and set up its survival count.",
+   "condition": "A sketch map of the plot, a sample list of twelve species and a blank count sheet.",
+   "standard": "The plan uses at least five native species, shows the spacing on the map, and sets three dates in the first year for counting survivors."
+  },
+  "measures": [
+   "percentage of saplings alive after one year",
+   "number of native species recorded",
+   "hectares under active care"
+  ],
+  "rules": "Check local rules on tree felling, forest rights, protected areas and species, land ownership and community consent.",
+  "checks": [
+   {
+    "q": "How many native species must the plan use?",
+    "a": "At least five."
+   },
+   {
+    "q": "What is counted three times in the first year?",
+    "a": "Surviving saplings."
+   },
+   {
+    "q": "What comes before nursery and planting?",
+    "a": "Native species choice."
+   }
+  ]
+ },
+ {
+  "slug": "electrical-grids-and-ene",
+  "name": "Electrical grids and energy storage",
+  "intro": "This sector carries power from where it is made to where it is used, and stores it for when it is needed. Utilities, contractors, building owners and technicians can find studies, training, parts and project teams.",
+  "workforce": "It needs line workers, cable jointers, substation technicians, battery technicians and protection engineers. A first step is usually supervised work on dead circuits.",
+  "workflow": "Work moves from a load study and design through installation, testing and energising to monitoring, with isolation proved and recorded before anyone touches a circuit.",
+  "marketplace": "Single-line diagram reviews, test services, storage sizing, switchgear parts and maintenance visits are listed here.",
+  "workplace": "Work happens in substations, on lines, in battery rooms and at customer sites, with load studies and monitoring online.",
+  "value_chain": [
+   "Load and site study",
+   "Network or storage design",
+   "Installation",
+   "Testing and safe energising",
+   "Monitoring and maintenance",
+   "Steady power at every point"
+  ],
+  "roles": [
+   "Electrical Helper",
+   "Line or Cable Technician",
+   "Substation Technician",
+   "Protection and Test Technician",
+   "Site Engineer",
+   "Network Operations Manager",
+   "Head of Grid and Storage"
+  ],
+  "first_task": {
+   "task": "Size a battery for a small clinic that must run four hours without the grid.",
+   "condition": "A practice load list with hours of use, a calculator and a one-page storage data sheet.",
+   "standard": "The daily energy is added correctly, usable capacity allows for depth of discharge and losses, and the answer lists every assumption."
+  },
+  "measures": [
+   "supply interruptions per customer",
+   "network loss percentage",
+   "storage round-trip efficiency"
+  ],
+  "rules": "Check local grid codes, wiring rules, permits to work, battery fire safety and connection approvals. Live work is for authorised people only.",
+  "checks": [
+   {
+    "q": "What must be proved before anyone touches a circuit?",
+    "a": "Isolation."
+   },
+   {
+    "q": "Which two allowances reduce usable battery capacity?",
+    "a": "Depth of discharge and losses."
+   },
+   {
+    "q": "What follows installation?",
+    "a": "Testing and safe energising."
+   }
+  ]
+ },
+ {
+  "slug": "environmental-monitoring",
+  "name": "Environmental monitoring and pollution control",
+  "intro": "This sector measures air, water, soil and noise, then helps sites reduce what they release. Factories, cities and communities can find sampling plans, instruments, reports and trained field staff.",
+  "workforce": "It needs sampling assistants, field technicians, laboratory analysts, data reviewers and environmental engineers. Entry is usually through supervised sampling.",
+  "workflow": "Work moves from a sampling plan through calibration, collection and laboratory analysis to a checked report and a control action, with a custody form for every sample.",
+  "marketplace": "Monitoring visits, sensor sets, laboratory bookings, treatment system reviews and reporting templates are offered here.",
+  "workplace": "Work happens at outfalls, stacks, streets, streams and laboratories, with dashboards and reports online.",
+  "value_chain": [
+   "Monitoring plan",
+   "Calibration and sampling",
+   "Laboratory analysis",
+   "Data check and reporting",
+   "Control action",
+   "Cleaner air, water and soil"
+  ],
+  "roles": [
+   "Sampling Assistant",
+   "Field Technician",
+   "Laboratory Analyst",
+   "Environmental Data Officer",
+   "Environmental Engineer",
+   "Environment Manager",
+   "Head of Environmental Performance"
+  ],
+  "first_task": {
+   "task": "Prepare a one-day air sampling plan for a small workshop.",
+   "condition": "A sketch of the site, a blank custody form and a list of three possible dust sources.",
+   "standard": "The plan marks at least three sampling points with a reason for each, gives start and end times, and includes a calibration check before and after."
+  },
+  "measures": [
+   "valid samples as a percentage",
+   "days above the permitted limit",
+   "days from sampling to report"
+  ],
+  "rules": "Check local limits for air, water, noise and soil, consent conditions, laboratory approval and reporting dates.",
+  "checks": [
+   {
+    "q": "What travels with every sample?",
+    "a": "A custody form."
+   },
+   {
+    "q": "When is calibration checked?",
+    "a": "Before and after sampling."
+   },
+   {
+    "q": "What comes after data check and reporting?",
+    "a": "Control action."
+   }
+  ]
+ },
+ {
+  "slug": "mechanical-engineering-a",
+  "name": "Mechanical engineering and machinery",
+  "intro": "This sector designs, makes, installs and repairs the machines that other sectors depend on. Workshops, plants and buyers can find drawings, machining, maintenance and trained people.",
+  "workforce": "It needs fitters, machinists, welders, design drafters and maintenance engineers. Newcomers often start with measuring, marking out and basic fitting.",
+  "workflow": "Work moves from the requirement and drawing through material choice, machining, assembly and testing to handover, with dimensions checked against the drawing at each stage.",
+  "marketplace": "Machined parts, drawings, maintenance contracts, spare parts and refurbished machines are listed here.",
+  "workplace": "Work happens in design offices, machine shops, plants and customer sites, with drawings and reviews online.",
+  "value_chain": [
+   "Requirement and load case",
+   "Design and drawing",
+   "Material and process plan",
+   "Machining and assembly",
+   "Testing and handover",
+   "Machines that run well"
+  ],
+  "roles": [
+   "Workshop Helper",
+   "Fitter or Machinist",
+   "Senior Machinist",
+   "Maintenance Technician",
+   "Workshop Supervisor",
+   "Mechanical Engineer",
+   "Engineering Manager"
+  ],
+  "first_task": {
+   "task": "Produce an inspection sheet for a simple turned shaft with three diameters.",
+   "condition": "A practice drawing with tolerances and a table of made-up measurements.",
+   "standard": "Every dimension shows its limits, its measured value and pass or fail, and both out-of-limit values are found."
+  },
+  "measures": [
+   "parts right first time",
+   "mean time between failures",
+   "on-time delivery percentage"
+  ],
+  "rules": "Check local rules on machine guarding, pressure equipment, lifting gear, welding qualifications and product safety.",
+  "checks": [
+   {
+    "q": "What is each dimension checked against?",
+    "a": "The drawing."
+   },
+   {
+    "q": "What three things does the sheet show for each dimension?",
+    "a": "Limits, measured value, and pass or fail."
+   },
+   {
+    "q": "What does mean time between failures describe?",
+    "a": "How long a machine runs between breakdowns."
+   }
+  ]
+ },
+ {
+  "slug": "electrical-equipment-man",
+  "name": "Electrical equipment manufacturing",
+  "intro": "This sector builds switchboards, transformers, motors, cables and control panels. Panel builders, factories and buyers can find designs, assembly work, testing and trained technicians.",
+  "workforce": "It needs wiring assemblers, winders, panel builders, test technicians and design engineers. A common first task is cutting, stripping and labelling wires.",
+  "workflow": "Work moves from the specification and drawing through busbar work, wiring and assembly to routine tests, with torque marks and test results kept for each unit.",
+  "marketplace": "Control panels, wiring looms, spare parts, panel design files and factory test witnessing are offered here.",
+  "workplace": "Work happens in panel shops, winding rooms and test bays, with design, quotations and records online.",
+  "value_chain": [
+   "Specification and rating",
+   "Electrical design",
+   "Cutting, winding and wiring",
+   "Assembly and torque checks",
+   "Routine testing",
+   "Safe equipment goes into service"
+  ],
+  "roles": [
+   "Wiring Helper",
+   "Wiring Assembler",
+   "Panel Builder",
+   "Test Technician",
+   "Production Supervisor",
+   "Electrical Design Engineer",
+   "Manufacturing Manager"
+  ],
+  "first_task": {
+   "task": "Check a small control panel against its wiring diagram on paper.",
+   "condition": "A practice diagram and photographs of a panel with three planted wiring errors.",
+   "standard": "All three errors are found, each is described by terminal number, and a correction is written for each."
+  },
+  "measures": [
+   "panels passed at first test",
+   "wiring errors per 100 connections",
+   "on-time dispatch percentage"
+  ],
+  "rules": "Check the product standards that apply, earthing and enclosure rules, type-test evidence and marking requirements.",
+  "checks": [
+   {
+    "q": "Which two records are kept for each unit?",
+    "a": "Torque marks and test results."
+   },
+   {
+    "q": "How is each wiring error described?",
+    "a": "By terminal number."
+   },
+   {
+    "q": "What comes before routine testing?",
+    "a": "Assembly and torque checks."
+   }
+  ]
+ },
+ {
+  "slug": "electronics-and-semicond",
+  "name": "Electronics and semiconductor manufacturing",
+  "intro": "This sector makes circuit boards, assembled modules and chips, and the test systems behind them. Product teams, factories and learners can find design reviews, assembly, inspection and training.",
+  "workforce": "It needs assembly operators, soldering technicians, inspectors, process engineers and layout designers. Many people begin with component handling and visual inspection.",
+  "workflow": "Work moves from the design file and manufacturability check through fabrication, assembly, inspection and test to packed shipment, with static control at every bench.",
+  "marketplace": "Board files, prototype builds, component kits, inspection services and tested modules are listed here.",
+  "workplace": "Work happens in design rooms, clean areas, assembly lines and laboratories, with file review and build tracking online.",
+  "value_chain": [
+   "Product design files",
+   "Manufacturability check",
+   "Board or wafer fabrication",
+   "Assembly and soldering",
+   "Inspection and test",
+   "Working electronics reach users"
+  ],
+  "roles": [
+   "Assembly Trainee",
+   "Assembly Operator",
+   "Soldering Technician",
+   "Inspection Technician",
+   "Line Leader",
+   "Process Engineer",
+   "Operations Manager"
+  ],
+  "first_task": {
+   "task": "Inspect ten photographs of solder joints and sort good from faulty.",
+   "condition": "A practice photo set and a one-page guide to common solder faults.",
+   "standard": "At least nine of ten joints are sorted correctly, and every faulty joint is named by fault type."
+  },
+  "measures": [
+   "first-pass yield",
+   "defects per million opportunities",
+   "build turnaround in days"
+  ],
+  "rules": "Check rules on hazardous substances, static control, chemical handling, waste solder, export control and product marking.",
+  "checks": [
+   {
+    "q": "What control applies at every bench?",
+    "a": "Static control."
+   },
+   {
+    "q": "How many joints out of ten must be sorted correctly?",
+    "a": "At least nine."
+   },
+   {
+    "q": "What does first-pass yield show?",
+    "a": "The share of units that pass without rework."
+   }
+  ]
+ },
+ {
+  "slug": "automotive-manufacturing",
+  "name": "Automotive manufacturing and repair",
+  "intro": "This sector builds, services and repairs cars, two-wheelers, buses and trucks, including electric ones. Garages, fleets, parts sellers and technicians can find training, service plans, parts and work.",
+  "workforce": "It needs service helpers, mechanics, auto electricians, body repairers and workshop managers. A first role is often washing, checking and basic servicing.",
+  "workflow": "Work moves from booking and inspection through estimate, approval, repair and road test to handover, with the customer agreeing the estimate before work starts.",
+  "marketplace": "Service packages, spare parts, diagnostic sessions, fleet checks and refurbished components are listed here.",
+  "workplace": "Work happens in garages, dealer workshops, factories and at the roadside, with bookings and service history online.",
+  "value_chain": [
+   "Booking and vehicle check",
+   "Diagnosis",
+   "Estimate and approval",
+   "Repair and parts fitting",
+   "Road test and quality check",
+   "Safe vehicles return to the road"
+  ],
+  "roles": [
+   "Workshop Trainee",
+   "Service Assistant",
+   "Vehicle Technician",
+   "Diagnostic Technician",
+   "Workshop Supervisor",
+   "Service Manager",
+   "Head of After-sales"
+  ],
+  "first_task": {
+   "task": "Carry out a 20-point visual check on one parked vehicle and write an estimate.",
+   "condition": "A parked vehicle or photographs, a blank checklist and a practice price list.",
+   "standard": "All 20 points are marked, urgent safety items are listed first, and the estimate separates parts, labour and tax."
+  },
+  "measures": [
+   "repairs right first time",
+   "average repair time in hours",
+   "estimates approved as a percentage"
+  ],
+  "rules": "Check local rules on roadworthiness, waste oil and batteries, high-voltage vehicle safety, parts labelling and consumer estimates.",
+  "checks": [
+   {
+    "q": "What must the customer agree before work starts?",
+    "a": "The estimate."
+   },
+   {
+    "q": "What is listed first in the estimate?",
+    "a": "Urgent safety items."
+   },
+   {
+    "q": "Which three costs are kept separate?",
+    "a": "Parts, labour and tax."
+   }
+  ]
+ },
+ {
+  "slug": "chemicals-and-advanced-m",
+  "name": "Chemicals and advanced materials",
+  "intro": "This sector makes and supplies chemicals, coatings, polymers, composites and new materials. Producers, laboratories and users can find safety files, testing, training and responsible supply.",
+  "workforce": "It needs plant operators, laboratory technicians, safety officers, process engineers and materials scientists. Newcomers often begin with sampling and store work.",
+  "workflow": "Work moves from formula and hazard review through weighing, reaction or mixing, testing and packing to dispatch, with a safety data sheet for every material.",
+  "marketplace": "Test services, safety file reviews, sample packs, handling courses and non-restricted materials are listed here. Restricted chemicals are not offered.",
+  "workplace": "Work happens in laboratories, pilot plants, factories and stores, with safety files and batch data online.",
+  "value_chain": [
+   "Need and formula",
+   "Hazard review",
+   "Small-batch trial",
+   "Controlled production",
+   "Testing and packing",
+   "Useful materials used safely"
+  ],
+  "roles": [
+   "Store and Sampling Assistant",
+   "Process Operator",
+   "Laboratory Technician",
+   "Senior Operator",
+   "Safety and Quality Officer",
+   "Process Engineer",
+   "Plant Manager"
+  ],
+  "first_task": {
+   "task": "Build a storage plan for eight common workshop chemicals.",
+   "condition": "A practice list of eight products with short safety data sheets and a sketch of a store room.",
+   "standard": "Incompatible products are kept apart, each has its hazard label and protective equipment listed, and a spill step is written."
+  },
+  "measures": [
+   "batches within specification",
+   "safety incidents per 200,000 hours",
+   "kilograms of waste per tonne"
+  ],
+  "rules": "Check local rules on hazardous chemicals, storage limits, labelling, transport, worker exposure and emissions.",
+  "checks": [
+   {
+    "q": "Which document exists for every material?",
+    "a": "A safety data sheet."
+   },
+   {
+    "q": "What must be kept apart in the store?",
+    "a": "Incompatible products."
+   },
+   {
+    "q": "What comes straight after need and formula?",
+    "a": "Hazard review."
+   }
+  ]
+ },
+ {
+  "slug": "industrial-automation-an",
+  "name": "Industrial automation and robotics",
+  "intro": "This sector uses sensors, controllers, robots and software to run machines safely and evenly. Factories, integrators and technicians can find design help, training, spare parts and project teams.",
+  "workforce": "It needs panel wirers, instrument technicians, controller programmers, robot operators and automation engineers. Entry often comes through wiring or instrument work.",
+  "workflow": "Work moves from process mapping and risk assessment through design, programming and simulation to commissioning, with every safety stop tested and signed.",
+  "marketplace": "Control panels, sensors, program reviews, robot cell studies and maintenance contracts are listed here.",
+  "workplace": "Work happens on factory floors, in workshops and test bays, with programming, simulation and support online.",
+  "value_chain": [
+   "Process and risk study",
+   "Control design",
+   "Programming and simulation",
+   "Installation and wiring",
+   "Commissioning and safety tests",
+   "Steady and safe production"
+  ],
+  "roles": [
+   "Automation Trainee",
+   "Panel and Wiring Technician",
+   "Instrument Technician",
+   "Controller Programmer",
+   "Commissioning Engineer",
+   "Automation Manager",
+   "Head of Operations Technology"
+  ],
+  "first_task": {
+   "task": "Write the step sequence for a two-tank filling system with an emergency stop.",
+   "condition": "A practice sketch with two level sensors, one pump, one valve and a stop button.",
+   "standard": "The sequence covers start, fill, switch-over and stop, and the emergency stop brings every output to a safe state from any step."
+  },
+  "measures": [
+   "overall equipment effectiveness",
+   "unplanned stops per week",
+   "cycle time in seconds"
+  ],
+  "rules": "Check machine safety rules, risk assessment duties, robot guarding, electrical codes and control system security.",
+  "checks": [
+   {
+    "q": "What does the emergency stop do?",
+    "a": "It brings every output to a safe state from any step."
+   },
+   {
+    "q": "What is tested and signed at commissioning?",
+    "a": "Every safety stop."
+   },
+   {
+    "q": "What comes before programming?",
+    "a": "Control design."
+   }
+  ]
+ },
+ {
+  "slug": "building-services-and-fa",
+  "name": "Building services and facility management",
+  "intro": "This sector keeps buildings safe, comfortable and efficient, from lifts and air conditioning to water, power and cleaning. Owners, tenants and technicians can find plans, services and work.",
+  "workforce": "It needs helpers, electricians, plumbers, air-conditioning technicians, supervisors and facility managers. Many begin with routine inspection rounds.",
+  "workflow": "Work moves from an asset list and yearly plan through inspections and work orders to repair, sign-off and a monthly report on cost and comfort.",
+  "marketplace": "Maintenance contracts, inspection rounds, energy reviews, spare parts and emergency call-outs are listed here.",
+  "workplace": "Work happens in offices, homes, malls, hospitals and factories, with work orders and reports online.",
+  "value_chain": [
+   "Asset list and condition survey",
+   "Yearly maintenance plan",
+   "Inspections and work orders",
+   "Repair and sign-off",
+   "Monthly cost and energy report",
+   "Safe and comfortable buildings"
+  ],
+  "roles": [
+   "Facility Helper",
+   "Maintenance Technician",
+   "Multi-skilled Technician",
+   "Shift Supervisor",
+   "Building Engineer",
+   "Facility Manager",
+   "Head of Property Operations"
+  ],
+  "first_task": {
+   "task": "Build a one-month inspection plan for a small office floor.",
+   "condition": "A practice list of twelve assets and a blank calendar.",
+   "standard": "Every asset has a check, an interval and an owner, fire safety items are checked weekly, and no day has more than three hours of work."
+  },
+  "measures": [
+   "work orders closed on time",
+   "energy use per square metre",
+   "planned work as a share of all work"
+  ],
+  "rules": "Check local rules on fire safety, lifts, electrical inspection, water hygiene, refrigerants and contractor permits.",
+  "checks": [
+   {
+    "q": "How often are fire safety items checked in the practice plan?",
+    "a": "Weekly."
+   },
+   {
+    "q": "What three things does each asset need?",
+    "a": "A check, an interval and an owner."
+   },
+   {
+    "q": "What is the first step?",
+    "a": "An asset list and condition survey."
+   }
+  ]
+ },
+ {
+  "slug": "surveying-geospatial-and",
+  "name": "Surveying, geospatial and metrology",
+  "intro": "This sector measures land, buildings and parts, and turns the measurements into maps and records. Builders, farmers, cities and factories can find surveys, calibration, training and mapped data.",
+  "workforce": "It needs survey helpers, instrument operators, mapping technicians, metrology technicians and licensed surveyors. Entry usually starts with holding targets and keeping the field book.",
+  "workflow": "Work moves from the brief and control points through measurement and check readings to processing, drawing and delivery, with the error stated on every result.",
+  "marketplace": "Site surveys, drone mapping, calibration visits, map layers and measurement training are offered here.",
+  "workplace": "Work happens outdoors, on building sites and in measuring rooms, with processing and map delivery online.",
+  "value_chain": [
+   "Brief and accuracy needed",
+   "Control points and calibration",
+   "Measurement",
+   "Check readings and processing",
+   "Maps, drawings and certificates",
+   "Decisions based on true positions"
+  ],
+  "roles": [
+   "Survey Helper",
+   "Instrument Assistant",
+   "Survey Technician",
+   "Mapping or Metrology Technician",
+   "Senior Surveyor",
+   "Survey Manager",
+   "Head of Geospatial Services"
+  ],
+  "first_task": {
+   "task": "Measure one room, draw it to scale and state the likely error.",
+   "condition": "A tape measure, squared paper and a calculator.",
+   "standard": "Every wall is measured twice, the two readings are within one centimetre, both diagonals are checked, and the drawing shows its scale and stated error."
+  },
+  "measures": [
+   "closing error of the survey",
+   "redraws per project",
+   "days from field work to delivery"
+  ],
+  "rules": "Check local rules on licensed surveys, land records, drone flights, map data and calibration traceability.",
+  "checks": [
+   {
+    "q": "What must be stated on every result?",
+    "a": "The error."
+   },
+   {
+    "q": "How many times is each wall measured?",
+    "a": "Twice."
+   },
+   {
+    "q": "What do the diagonals check?",
+    "a": "Whether the room is square and the measurements agree."
+   }
+  ]
+ },
+ {
+  "slug": "data-science-and-analyti",
+  "name": "Data science and analytics",
+  "intro": "This sector turns records into answers that people can act on. Companies, public bodies and learners can find data clean-up, dashboards, training and analysts who explain their work plainly.",
+  "workforce": "It needs data entry staff, report builders, analysts, data engineers and data scientists. Most people begin by cleaning spreadsheets and checking totals.",
+  "workflow": "Work moves from the question to data collection, cleaning, analysis and a chart or model, then to a short written answer that a second person has checked.",
+  "marketplace": "Dashboards, data clean-up, report templates, forecasting studies and analyst hours are offered here.",
+  "workplace": "Most work is online, with workshops at the customer's site to agree the question and present the answer.",
+  "value_chain": [
+   "Business question",
+   "Data collection and permission",
+   "Cleaning and checks",
+   "Analysis or model",
+   "Review and explanation",
+   "Better decisions"
+  ],
+  "roles": [
+   "Data Entry Assistant",
+   "Reporting Assistant",
+   "Data Analyst",
+   "Senior Analyst",
+   "Data Engineer",
+   "Analytics Manager",
+   "Head of Data"
+  ],
+  "first_task": {
+   "task": "Clean a sales table of 200 rows and report total sales by month.",
+   "condition": "A practice file with duplicates, blank dates and two currency formats.",
+   "standard": "Duplicates are removed, each blank is explained, the monthly totals add up to the grand total, and three plain sentences sum up the result."
+  },
+  "measures": [
+   "percentage of records complete",
+   "hours from question to answer",
+   "forecast error percentage"
+  ],
+  "rules": "Check local rules on personal data, consent, storage location, retention and automated decisions.",
+  "checks": [
+   {
+    "q": "What must the monthly totals add up to?",
+    "a": "The grand total."
+   },
+   {
+    "q": "Where does the work begin?",
+    "a": "With the business question."
+   },
+   {
+    "q": "Who checks the written answer?",
+    "a": "A second person."
+   }
+  ]
+ },
+ {
+  "slug": "cloud-computing-and-digi",
+  "name": "Cloud computing and digital infrastructure",
+  "intro": "This sector runs the servers, networks and storage behind websites and business systems. Small firms and large teams can find migration plans, monitoring, backup, training and support.",
+  "workforce": "It needs support staff, system administrators, cloud engineers, reliability engineers and architects. Many start on a service desk.",
+  "workflow": "Work moves from a needs review through design, set-up and migration to monitoring and backup tests, with every change recorded and reversible.",
+  "marketplace": "Migration plans, managed hosting, backup reviews, cost reviews and support hours are listed here.",
+  "workplace": "Work is mostly remote, with visits to server rooms and offices when hardware or cabling is involved.",
+  "value_chain": [
+   "Needs and risk review",
+   "Architecture and cost plan",
+   "Set-up and security",
+   "Migration and testing",
+   "Monitoring and backup",
+   "Services people can rely on"
+  ],
+  "roles": [
+   "Service Desk Trainee",
+   "Support Technician",
+   "System Administrator",
+   "Cloud Engineer",
+   "Reliability Engineer",
+   "Infrastructure Manager",
+   "Head of Platform"
+  ],
+  "first_task": {
+   "task": "Write a backup and restore plan for a five-person office.",
+   "condition": "A practice list of six systems and the longest time each may be offline.",
+   "standard": "Each system has a backup interval, a storage place away from the office and a restore test date, and the plan names who does each step."
+  },
+  "measures": [
+   "service availability percentage",
+   "minutes to restore service",
+   "monthly cost per user"
+  ],
+  "rules": "Check local rules on data location, access logs, incident reporting, software licences and service contracts.",
+  "checks": [
+   {
+    "q": "What makes a change safe to try?",
+    "a": "It is recorded and reversible."
+   },
+   {
+    "q": "Where should one backup copy be kept?",
+    "a": "Away from the office."
+   },
+   {
+    "q": "What proves that a backup works?",
+    "a": "A restore test."
+   }
+  ]
+ },
+ {
+  "slug": "digital-product-design-a",
+  "name": "Digital product design and immersive technology",
+  "intro": "This sector designs apps, websites, 3D scenes and virtual training that people find easy to use. Product teams, trainers and shops can find research, prototypes, testing and designers.",
+  "workforce": "It needs interface designers, user researchers, 3D artists, interaction developers and design leads. Many begin by testing screens with real users.",
+  "workflow": "Work moves from user interviews through sketches, prototype and test to a design file ready for developers, with each decision tied to something a user did or said.",
+  "marketplace": "Interface kits, prototypes, usability tests, 3D product models and virtual walk-throughs are offered here.",
+  "workplace": "Work happens online and in test sessions, with headsets and mock-ups used on site for training scenes.",
+  "value_chain": [
+   "User research",
+   "Problem statement",
+   "Sketches and prototype",
+   "User testing",
+   "Design files and handover",
+   "Products that are easy to use"
+  ],
+  "roles": [
+   "Design Trainee",
+   "Junior Interface Designer",
+   "Interface Designer",
+   "User Researcher",
+   "Senior Product Designer",
+   "Design Manager",
+   "Head of Product Design"
+  ],
+  "first_task": {
+   "task": "Redesign one booking form so that a first-time user can finish it in under two minutes.",
+   "condition": "A practice form with twelve fields and three volunteers.",
+   "standard": "The new form has no more fields than it needs, all three volunteers finish within two minutes, and two changes made after testing are described."
+  },
+  "measures": [
+   "task completion percentage",
+   "time to complete a task",
+   "accessibility issues open"
+  ],
+  "rules": "Check local rules on accessibility, consent and tracking, children's data, image rights and headset safety.",
+  "checks": [
+   {
+    "q": "What is each design decision tied to?",
+    "a": "Something a user did or said."
+   },
+   {
+    "q": "How many volunteers test the form?",
+    "a": "Three."
+   },
+   {
+    "q": "What comes after sketches and prototype?",
+    "a": "User testing."
+   }
+  ]
+ },
+ {
+  "slug": "nursing-and-allied-healt",
+  "name": "Nursing and allied healthcare",
+  "intro": "This sector covers nurses, care assistants, technicians and therapists who support patients every day. Learners, families and care providers can find training, staffing support and home care services.",
+  "workforce": "It needs care assistants, registered nurses, laboratory and imaging technicians, therapists and ward leaders. Registered roles need approved study and a licence.",
+  "workflow": "Work moves from assessment and care plan through daily care and observation to handover and discharge, with every change written down and reported.",
+  "marketplace": "Care training, home care visits by registered staff, care plan templates and staffing support are offered here.",
+  "workplace": "Work happens in hospitals, clinics and homes, with learning, rosters and records online.",
+  "value_chain": [
+   "Assessment",
+   "Care plan",
+   "Daily care and observation",
+   "Records and reporting",
+   "Handover or discharge",
+   "Patients recover with dignity"
+  ],
+  "roles": [
+   "Trainee Care Assistant",
+   "Care Assistant",
+   "Senior Care Assistant",
+   "Registered Nurse or Technician",
+   "Ward Leader",
+   "Nurse Manager",
+   "Director of Nursing"
+  ],
+  "first_task": {
+   "task": "Write a clear shift handover for one practice patient.",
+   "condition": "A made-up chart with six observations and two changes during the shift.",
+   "standard": "The handover covers situation, background, assessment and request, both changes are included, and it can be read aloud in under two minutes."
+  },
+  "measures": [
+   "observations recorded on time",
+   "falls per 1,000 patient days",
+   "patient experience score"
+  ],
+  "rules": "Check local rules on professional registration, patient consent, privacy, infection control and medicine handling. Learning here does not replace a licence.",
+  "checks": [
+   {
+    "q": "What four parts does the handover cover?",
+    "a": "Situation, background, assessment and request."
+   },
+   {
+    "q": "What do registered roles need?",
+    "a": "Approved study and a licence."
+   },
+   {
+    "q": "What happens to every change in a patient?",
+    "a": "It is written down and reported."
+   }
+  ]
+ },
+ {
+  "slug": "medical-devices-and-diag",
+  "name": "Medical devices and diagnostics",
+  "intro": "This sector designs, tests, supplies and maintains equipment that helps find and treat illness. Hospitals, makers and technicians can find training, file preparation, maintenance and approved supply.",
+  "workforce": "It needs assembly technicians, biomedical technicians, quality staff, regulatory writers and design engineers. Entry is often through equipment checks and records.",
+  "workflow": "Work moves from user need and risk file through design, testing and approval to supply, maintenance and reports of any problem in use.",
+  "marketplace": "Maintenance plans, calibration visits, training, file reviews and approved low-risk supplies are listed here.",
+  "workplace": "Work happens in clean rooms, laboratories, hospitals and workshops, with files and service records online.",
+  "value_chain": [
+   "Clinical need",
+   "Risk file and design",
+   "Verification and validation",
+   "Regulatory approval",
+   "Supply and maintenance",
+   "Accurate and safe care"
+  ],
+  "roles": [
+   "Device Assembly Trainee",
+   "Assembly Technician",
+   "Biomedical Equipment Technician",
+   "Quality Specialist",
+   "Regulatory Specialist",
+   "Product Manager",
+   "Head of Medical Technology"
+  ],
+  "first_task": {
+   "task": "Prepare a yearly maintenance plan for ten practice devices in a clinic.",
+   "condition": "A made-up device list with risk class, age and last service date.",
+   "standard": "High-risk devices are checked most often, overdue devices are marked first, and every entry has a date, a check and a record number."
+  },
+  "measures": [
+   "devices available for use",
+   "calibrations done on time",
+   "days to close a problem report"
+  ],
+  "rules": "Check local rules on device registration, quality systems, clinical evidence, traceability and problem reporting.",
+  "checks": [
+   {
+    "q": "Which devices are checked most often?",
+    "a": "High-risk devices."
+   },
+   {
+    "q": "What must come before supply?",
+    "a": "Regulatory approval."
+   },
+   {
+    "q": "What three things does each plan entry need?",
+    "a": "A date, a check and a record number."
+   }
+  ]
+ },
+ {
+  "slug": "public-health-and-preven",
+  "name": "Public health and preventive care",
+  "intro": "This sector prevents illness through clean water, vaccination, nutrition, screening and clear information. Communities, employers and health teams can find programmes, training, materials and field staff.",
+  "workforce": "It needs community health workers, health educators, data officers, sanitarians and programme managers. Many people start by helping at camps and home visits.",
+  "workflow": "Work moves from a community needs survey through planning, outreach and referral to follow-up, with results shared back with the community.",
+  "marketplace": "Workplace health days, awareness materials, survey services, hygiene training and screening camps with registered staff are offered here.",
+  "workplace": "Work happens in villages, schools, workplaces and clinics, with surveys and learning online.",
+  "value_chain": [
+   "Needs survey",
+   "Plan and partners",
+   "Awareness and outreach",
+   "Screening and referral",
+   "Follow-up and results",
+   "Fewer people fall ill"
+  ],
+  "roles": [
+   "Community Volunteer",
+   "Community Health Worker",
+   "Health Educator",
+   "Field Supervisor",
+   "Programme Officer",
+   "Public Health Manager",
+   "Director of Preventive Health"
+  ],
+  "first_task": {
+   "task": "Plan a one-day handwashing campaign for a school of 300 pupils.",
+   "condition": "A practice school timetable, a small supplies list and a blank plan.",
+   "standard": "Every class has a session, supplies are calculated for 300 pupils, and one simple before-and-after check is included."
+  },
+  "measures": [
+   "people reached per month",
+   "referrals completed",
+   "vaccination coverage percentage"
+  ],
+  "rules": "Check local rules on health programmes, screening by registered staff, consent, children's safeguarding and health data.",
+  "checks": [
+   {
+    "q": "Who gets to see the results?",
+    "a": "The community itself."
+   },
+   {
+    "q": "What does the plan measure before and after?",
+    "a": "One simple check, such as correct handwashing."
+   },
+   {
+    "q": "What follows screening?",
+    "a": "Referral, then follow-up."
+   }
+  ]
+ },
+ {
+  "slug": "rehabilitation-and-assis",
+  "name": "Rehabilitation and assistive technology",
+  "intro": "This sector helps people regain movement, speech and independence, and matches them with aids that fit. Families, clinics and makers can find therapy support, home adaptation, aids and training.",
+  "workforce": "It needs therapy assistants, prosthetic and wheelchair technicians, registered therapists and home adaptation advisers. Entry is often as a therapy or workshop assistant.",
+  "workflow": "Work moves from assessment and personal goals through fitting and practice to review, with the person deciding which goals matter most.",
+  "marketplace": "Home access reviews, mobility and daily living aids, repair services, training and therapy sessions with registered staff are listed here.",
+  "workplace": "Work happens in clinics, workshops, schools and homes, with follow-up sessions online.",
+  "value_chain": [
+   "Assessment and goals",
+   "Therapy or aid plan",
+   "Fitting and adjustment",
+   "Practice and training",
+   "Review and repair",
+   "People live more independently"
+  ],
+  "roles": [
+   "Therapy Support Trainee",
+   "Therapy Assistant",
+   "Assistive Technology Technician",
+   "Registered Therapist",
+   "Senior Therapist",
+   "Rehabilitation Manager",
+   "Director of Rehabilitation"
+  ],
+  "first_task": {
+   "task": "Review a practice home for a person who uses a wheelchair.",
+   "condition": "A floor plan with sizes and a checklist for doors, ramps, bathroom and reach.",
+   "standard": "Every barrier is marked on the plan, the three most urgent are explained, and each has a low-cost and a full solution."
+  },
+  "measures": [
+   "personal goals reached",
+   "days from assessment to fitting",
+   "aids still in use after six months"
+  ],
+  "rules": "Check local rules on therapist registration, device approval, accessibility codes, consent and disability rights.",
+  "checks": [
+   {
+    "q": "Who decides which goals matter most?",
+    "a": "The person receiving support."
+   },
+   {
+    "q": "What two solutions does each urgent barrier need?",
+    "a": "A low-cost one and a full one."
+   },
+   {
+    "q": "What follows fitting and adjustment?",
+    "a": "Practice and training."
+   }
+  ]
+ },
+ {
+  "slug": "accounting-and-financial",
+  "name": "Accounting and financial reporting",
+  "intro": "This sector keeps the books, prepares statements and helps owners understand their numbers. Small firms, charities and learners can find bookkeeping, templates, training and review by qualified accountants.",
+  "workforce": "It needs accounts assistants, bookkeepers, payroll staff, accountants and finance managers. Entry is usually through invoices and bank matching.",
+  "workflow": "Work moves from vouchers and entries through bank matching and month-end checks to statements and filing, with a document behind every figure.",
+  "marketplace": "Bookkeeping packages, month-end reviews, templates, software set-up and training are listed here. Audits and tax opinions come only from qualified, registered professionals.",
+  "workplace": "Most work is online, with visits for stock counts, set-up and training.",
+  "value_chain": [
+   "Vouchers and invoices",
+   "Entries and coding",
+   "Bank matching",
+   "Month-end checks",
+   "Statements and filing",
+   "Owners know where they stand"
+  ],
+  "roles": [
+   "Accounts Trainee",
+   "Accounts Assistant",
+   "Bookkeeper",
+   "Senior Accountant",
+   "Finance Supervisor",
+   "Finance Manager",
+   "Finance Director"
+  ],
+  "first_task": {
+   "task": "Match one month of a practice bank statement to the cash book.",
+   "condition": "A made-up statement with 30 lines and a cash book with five differences.",
+   "standard": "All five differences are found and explained, the adjusted balances agree, and each correction has a document reference."
+  },
+  "measures": [
+   "days to close the month",
+   "entries corrected after closing",
+   "receivables older than 60 days"
+  ],
+  "rules": "Check local rules on accounting standards, tax invoices, record keeping, payroll filings and who may sign an audit.",
+  "checks": [
+   {
+    "q": "What must stand behind every figure?",
+    "a": "A document."
+   },
+   {
+    "q": "How many differences are in the practice cash book?",
+    "a": "Five."
+   },
+   {
+    "q": "Who may give an audit opinion?",
+    "a": "Only a qualified, registered professional."
+   }
+  ]
+ },
+ {
+  "slug": "wholesale-trade-and-dist",
+  "name": "Wholesale trade and distribution",
+  "intro": "This sector buys in bulk, stores stock and supplies shops, caterers and factories. Distributors, brands and buyers can find stock lists, route plans, trade terms and sales training.",
+  "workforce": "It needs warehouse pickers, order clerks, field sales staff, stock controllers and buyers. Most people start by picking and checking orders.",
+  "workflow": "Work moves from demand planning and purchase through receiving, storage and picking to delivery and collection of payment, with counts checked every week.",
+  "marketplace": "Bulk lots, trade packs, storage space, delivery routes and distributor training are listed here.",
+  "workplace": "Work happens in warehouses, trade counters and customers' shops, with orders, stock and invoices online.",
+  "value_chain": [
+   "Demand plan and buying",
+   "Receiving and checks",
+   "Storage and stock control",
+   "Order picking and packing",
+   "Delivery and collection",
+   "Shelves stay full"
+  ],
+  "roles": [
+   "Warehouse Helper",
+   "Order Picker",
+   "Order Desk Clerk",
+   "Stock Controller",
+   "Area Sales Supervisor",
+   "Distribution Manager",
+   "Head of Wholesale"
+  ],
+  "first_task": {
+   "task": "Set reorder points for ten practice products.",
+   "condition": "A table with weekly sales, supplier lead time and safety stock in days.",
+   "standard": "All ten reorder points are correct, products already below the point are marked, and the first order is listed by urgency."
+  },
+  "measures": [
+   "order fill rate",
+   "stock turns per year",
+   "days sales outstanding"
+  ],
+  "rules": "Check local rules on trade licences, tax invoices, product labelling, storage, fair trading and weights.",
+  "checks": [
+   {
+    "q": "What three figures set a reorder point?",
+    "a": "Weekly sales, lead time and safety stock."
+   },
+   {
+    "q": "How often are counts checked?",
+    "a": "Every week."
+   },
+   {
+    "q": "What does order fill rate show?",
+    "a": "The share of ordered goods supplied in full."
+   }
+  ]
+ },
+ {
+  "slug": "road-and-rail-transporta",
+  "name": "Road and rail transportation",
+  "intro": "This sector moves people and goods by road and rail. Fleet owners, drivers, operators and passengers can find training, route plans, vehicle checks, freight loads and bookings.",
+  "workforce": "It needs drivers, conductors, dispatchers, track and vehicle maintenance staff and transport planners. Many start as helpers, loaders or trainee drivers.",
+  "workflow": "Work moves from booking and route plan through vehicle check, loading and the trip to proof of delivery, with driving hours recorded and rest breaks kept.",
+  "marketplace": "Freight loads, seats, route planning, fleet checks and driver training are listed here.",
+  "workplace": "Work happens in depots, stations, yards and on the road, with booking, tracking and records online.",
+  "value_chain": [
+   "Booking and load details",
+   "Route and driver plan",
+   "Vehicle and safety check",
+   "Trip and tracking",
+   "Delivery and proof",
+   "People and goods arrive safely"
+  ],
+  "roles": [
+   "Transport Helper",
+   "Trainee Driver",
+   "Driver or Conductor",
+   "Dispatcher",
+   "Depot Supervisor",
+   "Fleet Manager",
+   "Head of Transport Operations"
+  ],
+  "first_task": {
+   "task": "Plan a one-day delivery route with six stops and a legal rest break.",
+   "condition": "A practice list of six addresses with time windows and a map.",
+   "standard": "Every time window is met, the rest break is shown, total distance is added up, and one backup is given for a closed road."
+  },
+  "measures": [
+   "on-time arrival percentage",
+   "fuel used per 100 kilometres",
+   "incidents per million kilometres"
+  ],
+  "rules": "Check local rules on driving licences and hours, axle loads, vehicle fitness, dangerous goods and rail safety.",
+  "checks": [
+   {
+    "q": "What is recorded for every driver?",
+    "a": "Driving hours."
+   },
+   {
+    "q": "What closes the job at the customer's door?",
+    "a": "Proof of delivery."
+   },
+   {
+    "q": "How many stops are in the practice route?",
+    "a": "Six."
+   }
+  ]
+ },
+ {
+  "slug": "aviation-and-airport-ser",
+  "name": "Aviation and airport services",
+  "intro": "This sector covers airports, airlines, ground handling, cargo and aircraft support. Learners, employers and service companies can find training, staffing plans, cargo help and support services.",
+  "workforce": "It needs passenger service agents, ramp staff, cargo handlers, safety officers and duty managers. Security clearance and approved training come before airside work.",
+  "workflow": "Work follows the flight schedule: staffing, check-in, loading, turnaround and departure, with each safety check signed before the aircraft moves.",
+  "marketplace": "Ground service planning, cargo document help, passenger assistance and training are listed here. Work on aircraft is for approved organisations only.",
+  "workplace": "Work happens in terminals, cargo sheds, hangars and on the ramp, with rosters, records and learning online.",
+  "value_chain": [
+   "Flight schedule and staffing",
+   "Passenger or cargo acceptance",
+   "Security and safety checks",
+   "Loading and turnaround",
+   "Departure and records",
+   "Safe and punctual journeys"
+  ],
+  "roles": [
+   "Airport Service Trainee",
+   "Passenger or Cargo Agent",
+   "Ramp Agent",
+   "Load Control Assistant",
+   "Shift Supervisor",
+   "Duty Manager",
+   "Head of Airport Operations"
+  ],
+  "first_task": {
+   "task": "Draw a turnaround timeline for a practice flight with 45 minutes on the ground.",
+   "condition": "A list of ten tasks with their times and which tasks must wait for others.",
+   "standard": "All ten tasks fit inside 45 minutes, no dependent task starts early, and the longest chain of tasks is marked."
+  },
+  "measures": [
+   "on-time departure percentage",
+   "mishandled bags per 1,000 passengers",
+   "turnaround minutes"
+  ],
+  "rules": "Check civil aviation rules, airside permits, security checks, dangerous goods training and working-hour limits.",
+  "checks": [
+   {
+    "q": "What comes before any airside work?",
+    "a": "Security clearance and approved training."
+   },
+   {
+    "q": "What must be signed before the aircraft moves?",
+    "a": "Each safety check."
+   },
+   {
+    "q": "How long is the practice turnaround?",
+    "a": "45 minutes."
+   }
+  ]
+ },
+ {
+  "slug": "maritime-and-port-servic",
+  "name": "Maritime and port services",
+  "intro": "This sector covers ships, ports, cargo handling, crew support and coastal services. Shippers, agents and seafarers can find documents, training, supplies and port services.",
+  "workforce": "It needs port workers, tally clerks, documentation staff, seafarers and marine engineers. Shore roles are often the first step; sea roles need approved training.",
+  "workflow": "Work moves from vessel notice and berth plan through cargo checks, handling and customs papers to departure, with each container matched to its document.",
+  "marketplace": "Agency services, cargo papers, ship supplies, container checks and port training are offered here.",
+  "workplace": "Work happens on quays, in yards, warehouses and vessels, with documents and planning online.",
+  "value_chain": [
+   "Vessel notice and berth plan",
+   "Cargo and document check",
+   "Discharge or loading",
+   "Customs and release",
+   "Yard, gate and onward move",
+   "Trade flows safely by sea"
+  ],
+  "roles": [
+   "Port Helper",
+   "Tally Clerk",
+   "Documentation Assistant",
+   "Yard or Berth Planner",
+   "Port Operations Supervisor",
+   "Terminal Manager",
+   "Head of Maritime Services"
+  ],
+  "first_task": {
+   "task": "Check a practice set of shipping papers for one container.",
+   "condition": "An invoice, a packing list and a transport document with four planted differences.",
+   "standard": "All four differences are found, each is linked to the document and line, and the message asking for a correction is polite and complete."
+  },
+  "measures": [
+   "vessel waiting hours",
+   "container moves per hour",
+   "documents accepted first time"
+  ],
+  "rules": "Check local port, customs, dangerous goods, seafarer certification, pollution and security rules.",
+  "checks": [
+   {
+    "q": "What must each container match?",
+    "a": "Its document."
+   },
+   {
+    "q": "How many differences are hidden in the practice papers?",
+    "a": "Four."
+   },
+   {
+    "q": "What follows customs and release?",
+    "a": "The yard, gate and onward move."
+   }
+  ]
+ },
+ {
+  "slug": "film-animation-and-visua",
+  "name": "Film, animation and visual effects",
+  "intro": "This sector makes films, animation, training videos and visual effects. Brands, trainers and storytellers can find scripts, crews, editing, 3D scenes and courses.",
+  "workforce": "It needs runners, camera and sound assistants, editors, animators, compositors and producers. A short portfolio matters more than a long application.",
+  "workflow": "Work moves from idea and script through storyboard, shoot or modelling, edit and sound to delivery, with written permission for every face, voice and track used.",
+  "marketplace": "Explainer films, animation, editing hours, sound clean-up, storyboards and project files are listed here.",
+  "workplace": "Work happens in studios, on location and at editing desks, with reviews and file delivery online.",
+  "value_chain": [
+   "Idea and script",
+   "Storyboard and budget",
+   "Shoot or animation",
+   "Edit, effects and sound",
+   "Review and release",
+   "Stories that reach an audience"
+  ],
+  "roles": [
+   "Production Runner",
+   "Assistant Editor or Animator",
+   "Editor or Animator",
+   "Compositor",
+   "Senior Artist",
+   "Producer",
+   "Head of Production"
+  ],
+  "first_task": {
+   "task": "Make a 60-second training film that shows one simple skill.",
+   "condition": "A phone camera, free editing software and a blank storyboard of eight frames.",
+   "standard": "The film is 55 to 65 seconds long, matches the storyboard, has readable subtitles and clear sound, and lists permissions for all content."
+  },
+  "measures": [
+   "average watch time",
+   "review rounds per film",
+   "delivery on the agreed date"
+  ],
+  "rules": "Check rules on copyright, music licences, filming permits, consent of people shown, child performers and age ratings.",
+  "checks": [
+   {
+    "q": "What needs written permission?",
+    "a": "Every face, voice and track used."
+   },
+   {
+    "q": "How long is the practice film?",
+    "a": "About 60 seconds."
+   },
+   {
+    "q": "What comes before the shoot?",
+    "a": "Storyboard and budget."
+   }
+  ]
+ },
+ {
+  "slug": "events-and-recreation-ma",
+  "name": "Events and recreation management",
+  "intro": "This sector plans conferences, exhibitions, weddings, festivals and recreation programmes. Hosts, venues and suppliers can find plans, budgets, crew, bookings and training.",
+  "workforce": "It needs event assistants, registration staff, stage and sound crew, coordinators and safety leads. Many people begin as event-day crew.",
+  "workflow": "Work moves from brief and budget through venue, permits, suppliers and run sheet to the event day, then to final accounts and feedback.",
+  "marketplace": "Venue finding, run sheets, stage and sound hire, registration desks and event crew are offered here.",
+  "workplace": "Work happens in halls, hotels, parks and stadiums, with planning, tickets and feedback online.",
+  "value_chain": [
+   "Brief and budget",
+   "Venue and permits",
+   "Suppliers and programme",
+   "Tickets and registration",
+   "Event day",
+   "Guests leave happy and safe"
+  ],
+  "roles": [
+   "Event Assistant",
+   "Registration or Crew Member",
+   "Event Coordinator",
+   "Senior Coordinator",
+   "Event Manager",
+   "Programme Manager",
+   "Director of Events"
+  ],
+  "first_task": {
+   "task": "Write the run sheet and budget for a half-day seminar of 60 people.",
+   "condition": "A practice brief, a price list and a spending limit.",
+   "standard": "Each 15-minute slot has an owner, the budget stays within the limit with a ten per cent reserve, and there is a plan for a late speaker."
+  },
+  "measures": [
+   "attendance against registrations",
+   "cost per guest",
+   "guest satisfaction score"
+  ],
+  "rules": "Check local rules on public gathering permits, crowd safety, music licences, food service, noise and insurance.",
+  "checks": [
+   {
+    "q": "What reserve does the practice budget keep?",
+    "a": "Ten per cent."
+   },
+   {
+    "q": "What does each 15-minute slot need?",
+    "a": "An owner."
+   },
+   {
+    "q": "What happens after the event day?",
+    "a": "Final accounts and feedback."
+   }
+  ]
+ },
+ {
+  "slug": "public-administration-an",
+  "name": "Public administration and governance",
+  "intro": "This sector covers the offices that plan, deliver and account for public services. Officials, suppliers and citizens can find training, process reviews, tender guidance and service design.",
+  "workforce": "It needs front-desk officers, records staff, programme officers, procurement staff and policy advisers. Public posts are filled through official recruitment only.",
+  "workflow": "Work moves from a citizen request or policy goal through rules, decision and service to a published result, with reasons recorded for each decision.",
+  "marketplace": "Service reviews, citizen guide writing, tender readiness support and training are offered here. No one can buy a decision, a licence or a place in a queue.",
+  "workplace": "Work happens in public offices, service centres and field visits, with forms, records and training online.",
+  "value_chain": [
+   "Public need or request",
+   "Rules and budget",
+   "Decision with reasons",
+   "Service delivery",
+   "Audit and publication",
+   "Fair services people trust"
+  ],
+  "roles": [
+   "Office Trainee",
+   "Front-desk Officer",
+   "Records Officer",
+   "Programme Officer",
+   "Section Head",
+   "Department Manager",
+   "Director of Public Services"
+  ],
+  "first_task": {
+   "task": "Rewrite one official form guide so that a first-time applicant can follow it.",
+   "condition": "A practice two-page guide full of technical terms.",
+   "standard": "The new guide fits on one page, lists documents, fee, time and place to complain, and a volunteer can explain it back correctly."
+  },
+  "measures": [
+   "days to decide an application",
+   "applications complete first time",
+   "complaints answered on time"
+  ],
+  "rules": "Check rules on public procurement, conflicts of interest, records, access to information and data protection.",
+  "checks": [
+   {
+    "q": "What is recorded for each decision?",
+    "a": "The reasons."
+   },
+   {
+    "q": "How are public posts filled?",
+    "a": "Through official recruitment only."
+   },
+   {
+    "q": "What four things must the new guide list?",
+    "a": "Documents, fee, time and place to complain."
+   }
+  ]
+ },
+ {
+  "slug": "safety-emergency-and-dis",
+  "name": "Safety, emergency and disaster management",
+  "intro": "This sector prepares people and places for fire, flood, heat, accidents and other emergencies. Employers, schools and communities can find plans, drills, equipment checks and trained responders.",
+  "workforce": "It needs safety stewards, first-aiders, fire wardens, emergency planners and control room staff. Many people begin as trained volunteers at work.",
+  "workflow": "Work moves from risk assessment and plan through training, drills and equipment checks to response and an honest review of what to improve.",
+  "marketplace": "Risk assessments, evacuation plans, drills, first-aid kits, signage and safety training are listed here.",
+  "workplace": "Work happens in workplaces, schools, public venues and communities, with planning and learning online.",
+  "value_chain": [
+   "Risk assessment",
+   "Emergency plan",
+   "Training and equipment",
+   "Drills and checks",
+   "Response and recovery",
+   "People get home safely"
+  ],
+  "roles": [
+   "Safety Volunteer",
+   "Safety Steward",
+   "First-aider or Fire Warden",
+   "Safety Officer",
+   "Emergency Planner",
+   "Emergency Manager",
+   "Head of Resilience"
+  ],
+  "first_task": {
+   "task": "Draw an evacuation plan for one floor and run a table-top drill.",
+   "condition": "A practice floor plan for 40 people, one of whom uses a wheelchair.",
+   "standard": "Two exits are marked, everyone has a route, the assembly point is outside, and the drill notes list at least two improvements."
+  },
+  "measures": [
+   "evacuation time in minutes",
+   "safety actions closed on time",
+   "staff trained as a percentage"
+  ],
+  "rules": "Check local rules on workplace safety, fire certificates, first-aid cover, drills and incident reporting. In an emergency, call the local emergency number first.",
+  "checks": [
+   {
+    "q": "What comes first in a real emergency?",
+    "a": "Calling the local emergency number."
+   },
+   {
+    "q": "How many exits must be marked?",
+    "a": "Two."
+   },
+   {
+    "q": "What follows every response?",
+    "a": "An honest review of what to improve."
+   }
+  ]
+ },
+ {
+  "slug": "research-innovation-and-",
+  "name": "Research, innovation and technology transfer",
+  "intro": "This sector takes ideas from the laboratory to a tested product or service. Inventors, institutions and companies can find literature reviews, prototypes, pilot sites and transfer agreements.",
+  "workforce": "It needs research assistants, laboratory staff, grant writers, patent searchers and transfer managers. A first role is usually reading, recording and preparing trials.",
+  "workflow": "Work moves from question and literature review through trial, evidence and protection of rights to a pilot and an agreement, with a dated notebook kept throughout.",
+  "marketplace": "Literature reviews, prototype support, pilot plans, testing sessions and licensing preparation are listed here.",
+  "workplace": "Work happens in laboratories, workshops and pilot sites, with reading, writing and reviews online.",
+  "value_chain": [
+   "Question and prior work",
+   "Method and ethics",
+   "Trial and evidence",
+   "Rights and protection",
+   "Pilot with a user",
+   "Ideas in everyday use"
+  ],
+  "roles": [
+   "Research Trainee",
+   "Research Assistant",
+   "Research Associate",
+   "Project Researcher",
+   "Innovation Officer",
+   "Technology Transfer Manager",
+   "Director of Research"
+  ],
+  "first_task": {
+   "task": "Write a two-page review of what is already known on one practical question.",
+   "condition": "Free library access and a blank table for sources.",
+   "standard": "At least eight sources are listed with date and method, two disagreements between them are explained, and one open question is stated."
+  },
+  "measures": [
+   "trials completed on plan",
+   "pilots that lead to use",
+   "months from idea to pilot"
+  ],
+  "rules": "Check local rules on research ethics, consent, invention disclosure, patents, export control and funding conditions.",
+  "checks": [
+   {
+    "q": "What is kept throughout the work?",
+    "a": "A dated notebook."
+   },
+   {
+    "q": "How many sources does the review need?",
+    "a": "At least eight."
+   },
+   {
+    "q": "What follows rights and protection?",
+    "a": "A pilot with a user."
+   }
+  ]
+ },
+ {
+  "slug": "advanced-computing-and-e",
+  "name": "Advanced computing and emerging technologies",
+  "intro": "This sector explores high-performance, edge and quantum computing and other new tools before they are common. Teams can find plain briefings, trial projects, training and technical review.",
+  "workforce": "It needs programmers, system engineers, algorithm specialists and technical translators who can explain limits as well as possibilities. Entry is usually through programming or mathematics.",
+  "workflow": "Work moves from a use case and baseline through a small trial and measurement to a decision to stop, wait or build, with the baseline always reported next to the result.",
+  "marketplace": "Briefings, trial designs, benchmark reports, code reviews and training labs are offered here.",
+  "workplace": "Work is mostly online and in laboratories, with workshops at the customer's site.",
+  "value_chain": [
+   "Use case and baseline",
+   "Feasibility check",
+   "Small trial",
+   "Measurement and review",
+   "Decision to stop, wait or build",
+   "Useful tools without hype"
+  ],
+  "roles": [
+   "Computing Trainee",
+   "Junior Developer",
+   "Systems Developer",
+   "Performance Engineer",
+   "Senior Specialist",
+   "Technical Programme Manager",
+   "Head of Emerging Technology"
+  ],
+  "first_task": {
+   "task": "Compare two ways of sorting a large list and report which is faster and why.",
+   "condition": "A free coding tool and a practice list of 100,000 numbers.",
+   "standard": "Each method is timed five times, the middle value is reported, and the explanation names one case where the slower method would still be chosen."
+  },
+  "measures": [
+   "speed compared with the baseline",
+   "cost per run",
+   "trials with a clear decision"
+  ],
+  "rules": "Check rules on export control, data protection, energy use, cryptography and responsible use of automated systems.",
+  "checks": [
+   {
+    "q": "What is always reported next to the result?",
+    "a": "The baseline."
+   },
+   {
+    "q": "What are the three possible decisions?",
+    "a": "Stop, wait or build."
+   },
+   {
+    "q": "How many times is each method timed?",
+    "a": "Five."
+   }
+  ]
+ },
+ {
+  "slug": "beauty-salon-and-persona",
+  "name": "Beauty, salon and personal care",
+  "intro": "This sector covers hair, skin, nails, make-up and grooming in salons and at home. Salon owners, professionals and customers can find training, bookings, supplies and hygiene support.",
+  "workforce": "It needs salon assistants, hairdressers, beauticians, make-up artists and salon managers. A first role is often shampooing, cleaning and preparing tools.",
+  "workflow": "Work moves from booking and consultation through patch test and service to aftercare and rebooking, with tools cleaned and logged between customers.",
+  "marketplace": "Salon services, bridal bookings, sealed care products, hygiene kits and salon training are listed here.",
+  "workplace": "Work happens in salons, at customers' homes and at events, with bookings and consultations online.",
+  "value_chain": [
+   "Booking and consultation",
+   "Patch test and preparation",
+   "Service",
+   "Aftercare advice",
+   "Hygiene and stock check",
+   "Customers feel confident"
+  ],
+  "roles": [
+   "Salon Trainee",
+   "Salon Assistant",
+   "Junior Stylist or Beautician",
+   "Senior Stylist",
+   "Artistic Lead",
+   "Salon Manager",
+   "Multi-salon Director"
+  ],
+  "first_task": {
+   "task": "Write a hygiene routine for one work station and time it.",
+   "condition": "A practice station with ten tools and a blank log.",
+   "standard": "Every tool has a cleaning method and contact time, the routine takes under 15 minutes, and the log has space for time and initials."
+  },
+  "measures": [
+   "customers who rebook",
+   "service time in minutes",
+   "hygiene checks passed"
+  ],
+  "rules": "Check local rules on salon licences, cosmetic product safety, patch tests, waste and treatments that need a medical professional.",
+  "checks": [
+   {
+    "q": "What happens to tools between customers?",
+    "a": "They are cleaned and logged."
+   },
+   {
+    "q": "What comes before the service itself?",
+    "a": "A patch test and preparation."
+   },
+   {
+    "q": "How long may the hygiene routine take?",
+    "a": "Under 15 minutes."
+   }
+  ]
+ },
+ {
+  "slug": "cleaning-and-laundry-ser",
+  "name": "Cleaning and laundry services",
+  "intro": "This sector keeps homes, offices, hotels and clinics clean, and washes linen and clothes. Customers, cleaning companies and workers can find service plans, supplies, training and shifts.",
+  "workforce": "It needs cleaners, laundry operators, supervisors, quality checkers and account managers. Newcomers can start after short safety and product training.",
+  "workflow": "Work moves from a site survey and area plan through daily cleaning and checks to a signed sheet, with colour-coded cloths to stop germs spreading.",
+  "marketplace": "Regular and deep cleaning, laundry pick-up, supplies, equipment hire and checklists are offered here.",
+  "workplace": "Work happens at customer sites, laundries and vehicles, with schedules and inspections online.",
+  "value_chain": [
+   "Site survey",
+   "Area and frequency plan",
+   "Products and equipment",
+   "Cleaning or washing",
+   "Inspection and sign-off",
+   "Clean and healthy places"
+  ],
+  "roles": [
+   "Cleaning Trainee",
+   "Cleaner or Laundry Assistant",
+   "Machine Operator",
+   "Team Leader",
+   "Area Supervisor",
+   "Contract Manager",
+   "Head of Cleaning Services"
+  ],
+  "first_task": {
+   "task": "Make a weekly cleaning plan for a small clinic with four rooms.",
+   "condition": "A practice floor plan, a product list and a colour chart.",
+   "standard": "Every surface has a method and frequency, washroom cloths are kept separate by colour, and total hours are added up."
+  },
+  "measures": [
+   "inspection score",
+   "square metres cleaned per hour",
+   "linen items returned damaged"
+  ],
+  "rules": "Check local rules on chemical safety, clinical waste, water discharge, working hours and protective equipment.",
+  "checks": [
+   {
+    "q": "Why are cloths colour-coded?",
+    "a": "To stop germs spreading between areas."
+   },
+   {
+    "q": "What proves the work was checked?",
+    "a": "A signed sheet."
+   },
+   {
+    "q": "What comes before choosing products?",
+    "a": "The area and frequency plan."
+   }
+  ]
+ },
+ {
+  "slug": "furniture-wood-and-inter",
+  "name": "Furniture, wood and interiors",
+  "intro": "This sector designs and makes furniture, joinery and finished rooms. Homes, offices, hotels and makers can find designs, cutting lists, custom pieces, fitting and training.",
+  "workforce": "It needs carpentry helpers, joiners, machine operators, upholsterers, interior designers and site supervisors. Many begin with sanding and assembly.",
+  "workflow": "Work moves from measuring and design through cutting list, making and finishing to fitting on site, with the customer approving a drawing and sample first.",
+  "marketplace": "Ready furniture, custom joinery, room designs, wood finishes and fitting services are listed here.",
+  "workplace": "Work happens in workshops, showrooms and customers' rooms, with design and approvals online.",
+  "value_chain": [
+   "Measure and brief",
+   "Design and sample",
+   "Cutting list and materials",
+   "Making and finishing",
+   "Delivery and fitting",
+   "Rooms people enjoy using"
+  ],
+  "roles": [
+   "Workshop Helper",
+   "Assembly Assistant",
+   "Joiner or Upholsterer",
+   "Machine Operator",
+   "Workshop Supervisor",
+   "Interior Project Manager",
+   "Head of Furniture and Interiors"
+  ],
+  "first_task": {
+   "task": "Make the drawing and cutting list for a simple bookshelf.",
+   "condition": "A practice wall size, a standard board size and a pencil or free drawing tool.",
+   "standard": "All parts are listed with length, width and thickness, they fit on the fewest boards possible, and the saw cut width is allowed for."
+  },
+  "measures": [
+   "material waste percentage",
+   "pieces fitted right first time",
+   "days from order to fitting"
+  ],
+  "rules": "Check local rules on timber origin, formaldehyde limits, fire-tested upholstery, machine safety and dust.",
+  "checks": [
+   {
+    "q": "What does the customer approve first?",
+    "a": "A drawing and a sample."
+   },
+   {
+    "q": "What must the cutting list allow for?",
+    "a": "The width of the saw cut."
+   },
+   {
+    "q": "Which stage follows design and sample?",
+    "a": "Cutting list and materials."
+   }
+  ]
+ },
+ {
+  "slug": "grocery-and-daily-essent",
+  "name": "Grocery and daily essentials",
+  "intro": "This sector supplies food, cleaning items and household basics through shops and home delivery. Shopkeepers, suppliers and families can find stock plans, training, orders and work.",
+  "workforce": "It needs shop assistants, pickers, delivery riders, category buyers and store managers. Most people start on shelves or packing.",
+  "workflow": "Work moves from daily orders and receiving through date checks and shelf filling to picking, delivery and cash closing, with the oldest stock sold first.",
+  "marketplace": "Staples, fresh produce, household packs, weekly baskets and shop set-up support are offered here.",
+  "workplace": "Work happens in neighbourhood shops, dark stores and on delivery routes, with orders and payments online.",
+  "value_chain": [
+   "Demand and supplier plan",
+   "Receiving and date checks",
+   "Storage and shelves",
+   "Order picking and packing",
+   "Delivery and returns",
+   "Homes have what they need"
+  ],
+  "roles": [
+   "Shop Trainee",
+   "Shop Assistant",
+   "Picker and Packer",
+   "Shift Leader",
+   "Category Buyer",
+   "Store Manager",
+   "Head of Grocery"
+  ],
+  "first_task": {
+   "task": "Plan the shelf and first order for 20 daily essentials in a small shop.",
+   "condition": "A practice sales list, a shelf drawing and a spending limit.",
+   "standard": "All 20 items have a place and an opening quantity, short-life goods are ordered little and often, and the order stays within the limit."
+  },
+  "measures": [
+   "stock-outs per week",
+   "food waste as a percentage of sales",
+   "orders delivered on time"
+  ],
+  "rules": "Check local rules on food safety, price display, expiry dates, weights, packaging and delivery work.",
+  "checks": [
+   {
+    "q": "Which stock is sold first?",
+    "a": "The oldest."
+   },
+   {
+    "q": "How should short-life goods be ordered?",
+    "a": "Little and often."
+   },
+   {
+    "q": "What ends the shop day?",
+    "a": "Delivery and cash closing."
+   }
+  ]
+ },
+ {
+  "slug": "handicrafts-and-artisan-",
+  "name": "Handicrafts and artisan trades",
+  "intro": "This sector covers pottery, weaving, metalwork, wood carving, basketry and other skilled handwork. Artisans, shops and buyers can find fair orders, training, packing help and stories that credit the maker.",
+  "workforce": "It needs apprentices, artisans, design partners, quality checkers and craft managers. Most skills are learned beside a master.",
+  "workflow": "Work moves from design and sample through making in small batches to checking, packing and sale, with the maker's name and time recorded.",
+  "marketplace": "Handmade goods, custom orders, craft kits, workshops and gift sets are listed here.",
+  "workplace": "Work happens in homes, village workshops, studios and fairs, with orders and photographs online.",
+  "value_chain": [
+   "Design and tradition",
+   "Materials",
+   "Sample and costing",
+   "Making in small batches",
+   "Checking and packing",
+   "Makers are paid and credited"
+  ],
+  "roles": [
+   "Craft Apprentice",
+   "Assistant Artisan",
+   "Artisan",
+   "Senior Artisan",
+   "Master Artisan",
+   "Craft Production Manager",
+   "Director of Craft Programmes"
+  ],
+  "first_task": {
+   "task": "Work out a fair price for one handmade basket.",
+   "condition": "A practice list of materials, hours and packing costs.",
+   "standard": "Materials, time, packing and a share of workshop costs are all included, the price covers a stated hourly rate, and the sums are shown."
+  },
+  "measures": [
+   "hourly return to the maker",
+   "orders delivered as sampled",
+   "repeat buyers"
+  ],
+  "rules": "Check rules on protected craft names, designs held by communities, material origin, wildlife products and labelling.",
+  "checks": [
+   {
+    "q": "What is recorded with every batch?",
+    "a": "The maker's name and time."
+   },
+   {
+    "q": "What four costs go into the price?",
+    "a": "Materials, time, packing and workshop costs."
+   },
+   {
+    "q": "What comes before making a batch?",
+    "a": "A sample and costing."
+   }
+  ]
+ },
+ {
+  "slug": "home-services-and-repair",
+  "name": "Home services and repair",
+  "intro": "This sector covers plumbing, electrical repairs, painting, carpentry, appliance repair and small jobs at home. Households and tradespeople can find bookings, fair estimates, training and spares.",
+  "workforce": "It needs helpers, plumbers, electricians, painters, appliance technicians and service coordinators. Many learn beside an experienced tradesperson.",
+  "workflow": "Work moves from request and photographs through estimate, visit and repair to a test in front of the customer, payment and a short warranty note.",
+  "marketplace": "Repair visits, yearly maintenance plans, installation, spare parts and trade training are listed here.",
+  "workplace": "Work happens in homes and small shops, with booking, estimates and receipts online.",
+  "value_chain": [
+   "Request and photographs",
+   "Estimate and time slot",
+   "Safe visit and repair",
+   "Test with the customer",
+   "Payment and warranty note",
+   "Homes that work"
+  ],
+  "roles": [
+   "Trade Helper",
+   "Trainee Technician",
+   "Home Service Technician",
+   "Senior Technician",
+   "Team Leader",
+   "Service Manager",
+   "Head of Home Services"
+  ],
+  "first_task": {
+   "task": "Write a fair estimate for fixing a leaking kitchen tap.",
+   "condition": "Photographs of a practice fault, a parts list and an hourly labour rate.",
+   "standard": "The estimate separates visit, parts, labour and tax, states what is not included, and gives a time range and a warranty period."
+  },
+  "measures": [
+   "jobs fixed on the first visit",
+   "arrival within the time slot",
+   "repeat calls within 30 days"
+  ],
+  "rules": "Check local rules on licensed electrical and gas work, consumer estimates, waste, background checks and insurance.",
+  "checks": [
+   {
+    "q": "Where is the repair tested?",
+    "a": "In front of the customer."
+   },
+   {
+    "q": "What must the estimate say besides the cost?",
+    "a": "What is not included, the time range and the warranty."
+   },
+   {
+    "q": "What does the customer send with the request?",
+    "a": "Photographs."
+   }
+  ]
+ },
+ {
+  "slug": "jewellery-gems-and-watch",
+  "name": "Jewellery, gems and watches",
+  "intro": "This sector designs, makes, repairs and sells jewellery, set stones and watches. Makers, shops and buyers can find designs, repairs, valuation contacts and training.",
+  "workforce": "It needs bench trainees, goldsmiths, stone setters, polishers, watch repairers and sales advisers. Honesty checks and careful records matter from the first day.",
+  "workflow": "Work moves from design and quotation through weighing, making and setting to finishing, testing and handover, with metal weighed in and out at each step.",
+  "marketplace": "Custom designs, repairs, hallmarked pieces from registered sellers, stone reports and bench training are listed here.",
+  "workplace": "Work happens at jewellers' benches, showrooms and testing centres, with design approval online.",
+  "value_chain": [
+   "Design and quotation",
+   "Metal and stone selection",
+   "Making and setting",
+   "Polishing and finishing",
+   "Testing and marking",
+   "Pieces people treasure"
+  ],
+  "roles": [
+   "Bench Trainee",
+   "Polisher",
+   "Jeweller or Setter",
+   "Senior Goldsmith",
+   "Workshop Supervisor",
+   "Showroom Manager",
+   "Head of Jewellery"
+  ],
+  "first_task": {
+   "task": "Complete a repair intake form for a practice ring.",
+   "condition": "Photographs of a ring with two faults and a blank form.",
+   "standard": "Weight, metal mark, stone count and both faults are recorded, photographs are numbered, and the customer's approval line is ready."
+  },
+  "measures": [
+   "metal loss percentage",
+   "repairs finished on the promised day",
+   "returns within 90 days"
+  ],
+  "rules": "Check local rules on hallmarking, stone disclosure, responsible sourcing, anti-money-laundering checks and precious metal trading.",
+  "checks": [
+   {
+    "q": "What is weighed in and out at each step?",
+    "a": "The metal."
+   },
+   {
+    "q": "What must a repair intake form record?",
+    "a": "Weight, metal mark, stone count and faults."
+   },
+   {
+    "q": "What comes before handover?",
+    "a": "Finishing and testing."
+   }
+  ]
+ },
+ {
+  "slug": "leather-and-footwear",
+  "name": "Leather and footwear",
+  "intro": "This sector makes and repairs shoes, bags, belts and small leather goods, including pieces in alternative materials. Makers, brands and buyers can find patterns, materials, training and orders.",
+  "workforce": "It needs cutters, stitchers, lasting operators, pattern makers and quality checkers. A first task is often marking, trimming or gluing.",
+  "workflow": "Work moves from design and pattern through material grading, cutting, stitching and lasting to finishing and inspection, with matched pairs kept together.",
+  "marketplace": "Finished goods, patterns, hides from traceable suppliers, repair services and maker training are listed here.",
+  "workplace": "Work happens in workshops, factories and repair shops, with pattern files and orders online.",
+  "value_chain": [
+   "Design and pattern",
+   "Material grading",
+   "Cutting",
+   "Stitching and assembly",
+   "Finishing and inspection",
+   "Goods that last"
+  ],
+  "roles": [
+   "Workshop Trainee",
+   "Cutter's Assistant",
+   "Cutter or Stitcher",
+   "Pattern Maker",
+   "Line Supervisor",
+   "Production Manager",
+   "Head of Leather Goods"
+  ],
+  "first_task": {
+   "task": "Make a paper pattern for a simple card holder and plan the cutting.",
+   "condition": "Card, a ruler and a sheet that stands in for a small hide with three marked flaws.",
+   "standard": "Every part avoids the flaws, stitch lines are marked at an even distance from the edge, and two cards fit the folded pattern."
+  },
+  "measures": [
+   "pairs or pieces right first time",
+   "leather used as a percentage",
+   "repairs returned"
+  ],
+  "rules": "Check local rules on tanning waste, restricted chemicals, protected species, labelling of materials and worker ventilation.",
+  "checks": [
+   {
+    "q": "What must cutting avoid?",
+    "a": "Flaws in the material."
+   },
+   {
+    "q": "What is kept together through production?",
+    "a": "Matched pairs."
+   },
+   {
+    "q": "What comes before cutting?",
+    "a": "Material grading."
+   }
+  ]
+ },
+ {
+  "slug": "pet-care-and-supplies",
+  "name": "Pet care and supplies",
+  "intro": "This sector covers grooming, day care, training, walking and supplies for pets. Owners, shops and carers can find bookings, care plans, safe products and training.",
+  "workforce": "It needs kennel assistants, groomers, dog walkers, trainers and centre managers. Calm handling is the first skill to learn.",
+  "workflow": "Work moves from a pet profile and vaccination check through care or grooming to a short report for the owner, with any sign of illness sent to a veterinarian.",
+  "marketplace": "Grooming, day care, walking, training sessions, food, bedding and travel kits are listed here. Live animals are not sold here.",
+  "workplace": "Work happens in salons, day-care centres, homes and parks, with bookings and reports online.",
+  "value_chain": [
+   "Pet profile and vaccination check",
+   "Care plan",
+   "Grooming, care or training",
+   "Cleaning and safety",
+   "Report to the owner",
+   "Healthy pets and calm homes"
+  ],
+  "roles": [
+   "Pet Care Trainee",
+   "Kennel Assistant",
+   "Groomer or Walker",
+   "Senior Groomer or Trainer",
+   "Shift Supervisor",
+   "Centre Manager",
+   "Head of Pet Services"
+  ],
+  "first_task": {
+   "task": "Write a one-day care plan for a practice dog staying at day care.",
+   "condition": "A made-up pet profile with diet, medicine and two dislikes.",
+   "standard": "The plan covers food, water, rest, exercise and cleaning by the hour, both dislikes are respected, and there is a clear step for illness."
+  },
+  "measures": [
+   "returning customers",
+   "incidents per 1,000 visits",
+   "vaccination records on file"
+  ],
+  "rules": "Check local rules on boarding licences, animal welfare, vaccination, waste, pet food labels and transport.",
+  "checks": [
+   {
+    "q": "Who sees a pet that shows signs of illness?",
+    "a": "A veterinarian."
+   },
+   {
+    "q": "What is checked before a pet is accepted?",
+    "a": "Its profile and vaccination record."
+   },
+   {
+    "q": "What does the owner receive at the end?",
+    "a": "A short report."
+   }
+  ]
+ },
+ {
+  "slug": "photography-and-visual-s",
+  "name": "Photography and visual services",
+  "intro": "This sector covers product, portrait, event, property and industrial photography and photo restoration. Businesses and families can find photographers, editing, training and licensed pictures.",
+  "workforce": "It needs studio assistants, photographers, retouchers, picture editors and studio managers. A small, honest portfolio opens the first door.",
+  "workflow": "Work moves from brief and shot list through set-up, shoot and selection to editing and delivery, with consent forms and usage terms agreed first.",
+  "marketplace": "Product shoots, event coverage, editing, restoration, picture licences and photography lessons are listed here.",
+  "workplace": "Work happens in studios, homes, venues and factories, with selection and delivery online.",
+  "value_chain": [
+   "Brief and shot list",
+   "Consent and usage terms",
+   "Set-up and shoot",
+   "Selection and editing",
+   "Delivery and storage",
+   "Pictures that tell the truth"
+  ],
+  "roles": [
+   "Studio Trainee",
+   "Photography Assistant",
+   "Photographer",
+   "Senior Photographer",
+   "Picture Editor",
+   "Studio Manager",
+   "Head of Visual Services"
+  ],
+  "first_task": {
+   "task": "Photograph one product so that it can be sold online.",
+   "condition": "A phone or camera, a window, a white sheet and a practice product.",
+   "standard": "There are five pictures: front, back, detail, scale and in use. Colours look true, the background is clean and file names match the product code."
+  },
+  "measures": [
+   "pictures accepted first time",
+   "delivery time in days",
+   "bookings from past customers"
+  ],
+  "rules": "Check rules on consent, children's images, privacy, drone use, location permits and copyright.",
+  "checks": [
+   {
+    "q": "What is agreed before the shoot?",
+    "a": "Consent forms and usage terms."
+   },
+   {
+    "q": "Which five pictures does the task need?",
+    "a": "Front, back, detail, scale and in use."
+   },
+   {
+    "q": "What links the picture to the product?",
+    "a": "The file name."
+   }
+  ]
+ },
+ {
+  "slug": "printing-signage-and-pac",
+  "name": "Printing, signage and packaging",
+  "intro": "This sector prints books, labels, signs and boxes, and designs packs that protect goods. Shops, brands and makers can find artwork checks, samples, printing and training.",
+  "workforce": "It needs machine helpers, press operators, prepress technicians, pack designers and production planners. Entry is usually in finishing or packing.",
+  "workflow": "Work moves from artwork and size check through proof and approval to printing, finishing and delivery, with a signed proof kept for every job.",
+  "marketplace": "Labels, cartons, signs, books, pack design and artwork checks are listed here.",
+  "workplace": "Work happens in print shops, packaging units and installation sites, with artwork and proofs online.",
+  "value_chain": [
+   "Brief and size",
+   "Artwork and material choice",
+   "Proof and approval",
+   "Printing and finishing",
+   "Quality check and packing",
+   "Goods look right and arrive whole"
+  ],
+  "roles": [
+   "Print Shop Helper",
+   "Finishing Operator",
+   "Press Operator",
+   "Prepress Technician",
+   "Production Planner",
+   "Production Manager",
+   "Head of Print and Packaging"
+  ],
+  "first_task": {
+   "task": "Check a practice label before printing.",
+   "condition": "A label file with six planted mistakes and a list of required details.",
+   "standard": "All six mistakes are found, the barcode space and margins are measured, and a corrected proof is ready for signature."
+  },
+  "measures": [
+   "jobs approved at first proof",
+   "waste sheets per 1,000",
+   "goods damaged in transit"
+  ],
+  "rules": "Check local rules on label contents, food-contact materials, sign permits, recycled content and packaging waste.",
+  "checks": [
+   {
+    "q": "What is kept for every job?",
+    "a": "A signed proof."
+   },
+   {
+    "q": "How many mistakes are in the practice label?",
+    "a": "Six."
+   },
+   {
+    "q": "What comes straight after artwork and material choice?",
+    "a": "Proof and approval."
+   }
+  ]
+ },
+ {
+  "slug": "security-services",
+  "name": "Security services",
+  "intro": "This sector protects people, premises and events through trained guards, access control and calm response. Property managers, organisers and security companies can find plans, training and staffing support.",
+  "workforce": "It needs guards, control room operators, access control technicians, supervisors and security managers. Guards need background checks and, in most places, a licence.",
+  "workflow": "Work moves from a site survey and post orders through patrols and access checks to incident reports and review, with the least force and the most calm.",
+  "marketplace": "Site surveys, post orders, patrol plans, access systems, training and event stewarding are listed here. Weapons are not listed.",
+  "workplace": "Work happens at offices, homes, shops, warehouses and events, with rosters and reports online.",
+  "value_chain": [
+   "Site survey",
+   "Risk and post orders",
+   "Staffing and equipment",
+   "Patrol and access control",
+   "Incident report and review",
+   "People feel safe"
+  ],
+  "roles": [
+   "Security Trainee",
+   "Security Guard",
+   "Control Room Operator",
+   "Shift Supervisor",
+   "Site Security Manager",
+   "Regional Security Manager",
+   "Head of Security"
+  ],
+  "first_task": {
+   "task": "Write the post orders for one reception desk.",
+   "condition": "A practice floor plan, opening hours and a list of visitors.",
+   "standard": "The orders cover visitors, deliveries, keys, emergencies and lost property, name who to call for each, and fit on two pages."
+  },
+  "measures": [
+   "incidents reported within the hour",
+   "patrol points completed",
+   "visitor waiting time"
+  ],
+  "rules": "Check local rules on guard licensing, background checks, use of force, camera privacy, working hours and event stewarding.",
+  "checks": [
+   {
+    "q": "What do guards need in most places?",
+    "a": "A background check and a licence."
+   },
+   {
+    "q": "What rule guides every response?",
+    "a": "The least force and the most calm."
+   },
+   {
+    "q": "Where are duties for each post written?",
+    "a": "In the post orders."
+   }
+  ]
  }
 ]

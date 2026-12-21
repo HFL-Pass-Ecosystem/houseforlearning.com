@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Builds the Pravesha foundation course: site/foundation.html (hub), foundation-1..6.html (core lessons),
 foundation-7.html (choose your sector) and foundation-s-<sector>.html (one sector lesson for each sector).
-Content: tools/foundation_data.py and data/foundation/sector_copy.json (51 sectors, same slugs as the
+Content: tools/foundation_data.py and data/foundation/sector_copy.json (96 sectors, same slugs as the
 marketplace sector pages). Own words, no outside brand, tool or engine names. Lesson 1 is the free preview;
 assets/access.js reads data-series on <main>. DRAFT: no payment is taken. Run: python3 tools/build_foundation.py"""
 import os, re, html, json, sys
