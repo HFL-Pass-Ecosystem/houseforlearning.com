@@ -3,7 +3,7 @@
 Text: tools/sector_data/sector_courses.json. Sector list: site/assets/worlds/sectors70.json.
 Career pathways: read from the pathway lists on site/sector-worlds.html.
 The final-check questions are NOT here and must never be added to this repository (docs/assessment-key-incident.md).
-Also keeps two marked links up to date: on sector-worlds.html (one per sector) and on courses-hub.html.
+Also keeps marked links up to date: on sector-worlds.html (one per sector), on each sector guide page and on courses-hub.html.
 Idempotent.  Run from the repo root:  python3 tools/build_sector_courses.py"""
 import html, json, pathlib, re
 import build_full_courses as B
@@ -132,7 +132,7 @@ def course_page(c, paths, by_n):
         + 'A course does not guarantee a job or income.</p>')
     today = B.sec('alt', 'nw', 'the sector today', 'Technology and people',
         f'<div class="tcs"><div><h3>Connected technology</h3><p>{e(w["i4"])}</p></div><div><h3>People first</h3><p>{e(w["i5"])}</p></div>'
-        f'<div><h3>Step inside</h3><p><a href="sector-worlds.html#sector-{n}">Visit this sector in 3D</a></p></div></div>'
+        f'<div><h3>Step inside</h3><p><a href="sector-worlds.html#sector-{n}">Visit this sector in 3D</a> or <a href="{guide(c)}">read the free sector guide</a></p></div></div>'
         '<p class="ws-note">General education, version 1, December 2026. It is not a licence and does not replace professional, legal, medical or financial advice. '
         'Rules differ by country, so check yours with a qualified local professional before you act.</p>')
     fam = [k for k in by_n if (k - 1) // 7 == (n - 1) // 7 and k != n]
@@ -174,12 +174,21 @@ def hub_page():
         crumbs_ld([('Home', ''), ('Sector courses', HUB)])])
 
 
+def guide(c):
+    """The sector's free guide page, built by build_sector_pages.py."""
+    return re.sub(r'^learn-sector-\d\d-', 'sector-', c['file'])
+
+
 def link_pages(page):
-    """One marked course link per sector on the sector worlds page, and one card on the courses hub."""
+    """One marked course link per sector on the sector worlds page and its guide page, and one card on the courses hub."""
     page = re.sub(r'<p class="w70-course">.*?</p>', '', page)
     for c in COURSES:
         page = re.sub(r'(<article id="sector-%d"><h3>.*?</h3>)' % c['n'],
                       lambda m: m.group(1) + f'<p class="w70-course"><a href="{c["file"]}">Take the full {e(c["name"])} course</a></p>', page, count=1, flags=re.S)
+        g = S / guide(c)
+        t = re.sub(r'<p class="w70-course">.*?</p>\n', '', g.read_text(encoding='utf-8'))
+        g.write_text(t.replace('<h2>Course and career pathways</h2>\n', '<h2>Course and career pathways</h2>\n'
+                     f'<p class="w70-course"><a href="{c["file"]}">Take the full {e(c["name"])} course</a></p>\n', 1), encoding='utf-8')
     WORLDS_PAGE.write_text(page, encoding='utf-8')
     hub = S / 'courses-hub.html'
     h = re.sub(r'<li class="cc" data-sector-courses>.*?</li>', '', hub.read_text(encoding='utf-8'), flags=re.S)

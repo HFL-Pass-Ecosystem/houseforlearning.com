@@ -31,12 +31,14 @@ STEPS = [
     'build_topic_procurement', # procurement analytics learning topic guide
     'build_session_kit',       # live session kit: guides, priming, assessments with consent rules, clickable agenda
     'build_ecosystem_catalog',  # linked catalogue: products, free knowledge, courses, ladders, earning + sections on marketplace/workplace/pathways
+    'build_sector_pages',      # one full guide page for each of the 70 sector worlds, linked from sector-worlds.html
     'externalise_inline_scripts',   # inline scripts never run under the site's CSP: move them to site/assets/pages/
     'build_sector_courses',    # 70 sector courses and their hub: after courses-hub.html is built
     'build_nav',               # site-wide navigation layer
     'add_hearyou',             # We Hear You: reaction, read ticks, typing and warm reply after a message goes through
     'atle_hfl',                # ATLE(it) ribbon and footer strip on every page, linking to the proofed atle.html
     'build_quizzes',           # final-check questions (assets/quiz) and answer keys (netlify/functions/quizkeys.json)
+    'open_to_search',          # finished course pages listed in data/open-to-search.json lose the draft tag: after every page builder
     'build_sitemap',           # sitemap from the indexable pages: after all page builders
     'build_seo',               # titles at most 70 characters, unique, and real meta descriptions: always last
     'sync_share_tags',         # share tags follow each page's own title, description and address: always last
