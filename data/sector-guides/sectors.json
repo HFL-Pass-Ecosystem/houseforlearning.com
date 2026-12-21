@@ -9885,6 +9885,326 @@
    "group": "Sciences, arts and service"
   },
   {
+   "code": "film-animation-and-visual-effects",
+   "careers": [
+    {
+     "role": "Production assistant",
+     "does": "Keeps a shoot moving, safely and on time",
+     "proof": "A shoot day with call sheet and report"
+    },
+    {
+     "role": "Animator",
+     "does": "Brings figures and objects to life by timing and pose",
+     "proof": "Ten seconds of movement with sketches"
+    },
+    {
+     "role": "Editor",
+     "does": "Finds rhythm and meaning in the material",
+     "proof": "A scene cut in two different ways"
+    },
+    {
+     "role": "Visual effects artist",
+     "does": "Joins real and created images invisibly",
+     "proof": "A shot before and after, with steps shown"
+    }
+   ],
+   "market": [
+    {
+     "name": "Short explainer film",
+     "kind": "project",
+     "gets": "Script, pictures, voice, subtitles, two rounds of changes, final files"
+    },
+    {
+     "name": "Animated logo or title",
+     "kind": "product",
+     "gets": "Original movement in agreed formats with clear rights"
+    },
+    {
+     "name": "Shoot day plan",
+     "kind": "service",
+     "gets": "Shot list, schedule, permissions, safety and equipment"
+    },
+    {
+     "name": "Subtitles and picture description",
+     "kind": "service",
+     "gets": "Checked text files and an audio description script"
+    }
+   ],
+   "work": [
+    {
+     "job": "Monthly staff film",
+     "result": "One process or person in 60 seconds"
+    },
+    {
+     "job": "Media archive upkeep",
+     "result": "Files named, saved twice, rights and expiry noted"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I need an expensive camera?",
+     "a": "No. A telephone, a window, a quiet place and a good story go a long way. Spend first on sound."
+    },
+    {
+     "q": "May I use well-known music?",
+     "a": "Only with licences for the composition and the recording. \"Just 10 seconds\" is not a rule that protects you."
+    },
+    {
+     "q": "Does AI replace animators?",
+     "a": "It changes tasks. Taste, story, consistency, rights and responsibility stay with people. Say what you used if the client or law requires it, and never imitate real people without their consent."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Shape a story in one page",
+     "ideas": [
+      [
+       "Who wants what, and why not?",
+       "A girl wants to post a letter. The box is too high."
+      ],
+      [
+       "Show it",
+       "\"He is lonely\" cannot be filmed. \"He sets two cups, and puts one back\" can."
+      ],
+      [
+       "In late, out early",
+       "Begin when something is happening, end before it is explained."
+      ],
+      [
+       "One place, two people",
+       "Limits make short films strong and cheap."
+      ],
+      [
+       "One page is about one minute",
+       "In the usual script format. A rough guide, but a useful one."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which sentence can be filmed?",
+       "options": [
+        "She has regretted it for years",
+        "She is a good person",
+        "She dials the number and hangs up"
+       ],
+       "answer": 2,
+       "why": "We see an action."
+      },
+      {
+       "q": "Where does a scene best begin?",
+       "options": [
+        "When something is already happening",
+        "With the alarm clock",
+        "With the weather"
+       ],
+       "answer": 0,
+       "why": "The audience catches up quickly."
+      },
+      {
+       "q": "The script has 12 pages. How long, roughly, will the film be?",
+       "options": [
+        "1 minute",
+        "2 hours",
+        "12 minutes"
+       ],
+       "answer": 2,
+       "why": "One page is about one minute."
+      }
+     ],
+     "outcome": "Write a short film with a person, a wish, an obstacle and a change.",
+     "example": "The first draft has 9 pages, 6 places and 8 people. With one shooting day it is impossible. The author asks: \"What is it about?\" About a father who cannot say sorry. Now it is 3 pages, a kitchen and two people. The apology is never spoken. He repairs the daughter's bicycle lamp while she pretends to sleep. The light goes on. About three minutes, and nobody asks about the five other places.",
+     "task": "Write one page: a person, a wish, an obstacle, a change, without dialogue. Read it to someone. Ask what the person wanted, and when they noticed the change. Cut one explaining sentence."
+    },
+    {
+     "title": "Plan and shoot in one day",
+     "ideas": [
+      [
+       "Draw simply",
+       "Stick figures show whether you need a wide, medium or close shot."
+      ],
+      [
+       "Shoot in the order of light and place",
+       "Not in the order of the story."
+      ],
+      [
+       "Sound first",
+       "Listen for a minute: refrigerator, traffic, wind. Record the silence of each room as well."
+      ],
+      [
+       "Permission and consent",
+       "Place, people, music, brands, children. In writing and before the shoot."
+      ],
+      [
+       "Nobody gets hurt for a picture",
+       "Cables taped, breaks, food, no driving while tired. No weapons, height, water or fire without professionals."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "In which order do you shoot?",
+       "options": [
+        "In the order of the story",
+        "By place, light and people",
+        "Alphabetically"
+       ],
+       "answer": 1,
+       "why": "It saves changing and waiting."
+      },
+      {
+       "q": "Why record the silence of a room?",
+       "options": [
+        "For fun",
+        "To cover gaps and cuts in the sound",
+        "To test the battery"
+       ],
+       "answer": 1,
+       "why": "No two rooms are silent in the same way."
+      },
+      {
+       "q": "A stunt \"would only take a minute\". What do you say?",
+       "options": [
+        "Do it quickly",
+        "Not without a professional and a safety plan",
+        "Film it secretly"
+       ],
+       "answer": 1,
+       "why": "No picture is worth an injury."
+      }
+     ],
+     "outcome": "Make a shot list and schedule, and work safely and with permission.",
+     "example": "18 shots are planned. With 25 minutes each for light, rehearsal and takes, that is 450 minutes, 7.5 hours. With set-up of 60, lunch of 45 and packing of 30, it comes to 585 minutes, nearly 10 hours. The window has good light from 9 to 2, five hours, so 12 shots at most. The director marks 11 that must have the window, does them first and combines 3 others. So 15 remain, 8.5 hours in all. Everybody gets home for supper.",
+     "task": "Break your page down into at most ten shots with little drawings. Sort them by light and place. Calculate the time with set-up and breaks. Write a list with permissions and dangers. Shoot three shots with a telephone."
+    },
+    {
+     "title": "Make it move, make it believable",
+     "ideas": [
+      [
+       "Many still images",
+       "Film usually has 24 a second. Animation often uses each drawing twice, \"on twos\"."
+      ],
+      [
+       "Slow in, slow out",
+       "Hardly anything starts at once. Drawings close together are slow, far apart fast."
+      ],
+      [
+       "Squash, stretch, anticipate",
+       "Before the jump comes the crouch. The volume stays the same."
+      ],
+      [
+       "An effect begins on set",
+       "Note light, lens, height, distance. Photograph a grey and a mirror ball, or simply the surroundings."
+      ],
+      [
+       "What gives it away",
+       "Wrong light direction, missing shadow, too sharp, too clean. Look there first."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "5 seconds at 24 images, on twos. How many drawings?",
+       "options": [
+        "120",
+        "24",
+        "60"
+       ],
+       "answer": 2,
+       "why": "120 divided by 2."
+      },
+      {
+       "q": "Drawings lie close together. How does the movement look?",
+       "options": [
+        "Slow",
+        "Fast",
+        "Loud"
+       ],
+       "answer": 0,
+       "why": "Little change from image to image."
+      },
+      {
+       "q": "An inserted object looks false. What do you check first?",
+       "options": [
+        "The price of the software",
+        "Light direction, shadow and sharpness",
+        "The file name"
+       ],
+       "answer": 1,
+       "why": "The eye notices light first."
+      }
+     ],
+     "outcome": "Animate a simple movement with timing, and explain how an effect is joined to a real image.",
+     "example": "A ball bounces for 3 seconds: 72 images at 24 a second. On twos, that is 36 drawings. If each takes 6 minutes, 216 minutes or 3.6 hours. The first attempt has even spacing and looks like a ball on a string. In the second, the drawings are close together at the top and far apart near the ground. The number of drawings is the same. Now it has weight.",
+     "task": "Animate a coin with a telephone app: 24 pictures that begin slowly, become fast and stop slowly. Then do it again with even spacing. Show both and ask which one looks heavier or more alive."
+    },
+    {
+     "title": "Finish, deliver and earn",
+     "ideas": [
+      [
+       "First the story, then the beauty",
+       "A rough cut without music. If it does not work there, music will not save it."
+      ],
+      [
+       "Cut on a reason",
+       "New information, a look, a movement, a sound."
+      ],
+      [
+       "Sound, colour, text",
+       "Even loudness, calm colours, readable titles. Check it on a telephone and with closed eyes."
+      ],
+      [
+       "Save three times",
+       "Original, copy, copy elsewhere. Clear names: project_scene_version."
+      ],
+      [
+       "Agree on changes and rights",
+       "How many rounds, what counts as new, where may it be shown, for how long, who gets the raw files?"
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "The rough cut is boring. What do you do?",
+       "options": [
+        "Add loud music",
+        "Add more effects",
+        "Work on the story and the order"
+       ],
+       "answer": 2,
+       "why": "Decoration does not replace content."
+      },
+      {
+       "q": "What should be agreed about changes?",
+       "options": [
+        "Nothing, be generous",
+        "Only the colour",
+        "How many rounds are included and what an extra one costs"
+       ],
+       "answer": 2,
+       "why": "It prevents quarrels."
+      },
+      {
+       "q": "How many copies of the material should there be?",
+       "options": [
+        "One good one",
+        "At least three, one of them elsewhere",
+        "None after delivery"
+       ],
+       "answer": 1,
+       "why": "Disks fail without asking."
+      }
+     ],
+     "outcome": "Edit with rhythm, deliver correct files and make a fair offer.",
+     "example": "An explainer film of 60 seconds: script 6 hours, pictures 22, voice and sound 5, edit 7, meetings 4: 44 hours at 30, or 1,320, plus voice and music licence 180: 1,500. Two rounds of changes are included. The client wants a third with a new ending: 9 hours, 270. Because it is in the offer, it takes one email and not an argument. The licence for the music covers the web and not television. That stands there as well.",
+     "task": "Cut your three shots together in two different orders. Show both to someone, and ask what happened. Then write an offer for a film of 30 seconds: hours, costs, rounds, rights, dates, files."
+    }
+   ],
+   "sums": 12,
+   "title": "Film, animation and visual effects in practice",
+   "summary": "Four working lessons for makers with a telephone or a studio. You will shape a story, plan a shoot, understand movement and effects and finish, deliver and earn.",
+   "seo_title": "Film and animation course: story, shoot plan, frames, effects, rights",
+   "seo_description": "Learn practical film, animation and effects. Shape a short story, plan a shoot day, animate with timing and deliver a finished film with rights in order.",
+   "sector": "Film, Animation and Visual Effects",
+   "group": "Stories, public service and space"
+  },
+  {
    "code": "fintech",
    "careers": [
     {
@@ -14341,6 +14661,334 @@
    "group": "Moving people and goods"
   },
   {
+   "code": "media-broadcasting-and-journalism",
+   "careers": [
+    {
+     "role": "Community reporter",
+     "does": "Finds and tells stories from close by",
+     "proof": "Three published pieces with sources noted"
+    },
+    {
+     "role": "Podcast or radio producer",
+     "does": "Plans, records, edits and publishes sound",
+     "proof": "An episode of ten minutes with a running order"
+    },
+    {
+     "role": "Fact checker",
+     "does": "Verifies claims, figures and pictures",
+     "proof": "Five checks with method and result"
+    },
+    {
+     "role": "News editor",
+     "does": "Chooses, improves and takes responsibility",
+     "proof": "An edition with reasons for its choices"
+    }
+   ],
+   "market": [
+    {
+     "name": "Podcast start",
+     "kind": "project",
+     "gets": "Concept, two trial episodes, equipment list, workflow and rights"
+    },
+    {
+     "name": "Fact check for reports and texts",
+     "kind": "service",
+     "gets": "Claims marked, sources found, corrections suggested"
+    },
+    {
+     "name": "Interview training",
+     "kind": "service",
+     "gets": "Practice with recording, for guests and for hosts"
+    },
+    {
+     "name": "Newsroom rules template",
+     "kind": "product",
+     "gets": "Sources, corrections, AI, advertising and protection, to adapt"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly story meeting",
+     "result": "Topics, reasons, voices missing and responsibilities"
+    },
+    {
+     "job": "Monthly corrections review",
+     "result": "Errors, causes and what will be changed"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I need a press card?",
+     "a": "Not everywhere. What you need is care, fairness and knowledge of the law where you work. In some places registration is required."
+    },
+    {
+     "q": "May I use photographs from social media?",
+     "a": "Not simply because they can be seen. You need permission or a legal basis, and proof that they are real."
+    },
+    {
+     "q": "May AI write my articles?",
+     "a": "It can help with transcripts or ideas. You check facts, protect sources, and tell readers where it matters. The responsibility remains yours."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Find a story that matters",
+     "ideas": [
+      [
+       "A topic is not yet a story",
+       "\"Water\" is a topic. \"Why has the Hill quarter had no water on Fridays for three months?\" is a story."
+      ],
+      [
+       "Who is affected, who decides, who pays?",
+       "Talk to all three."
+      ],
+      [
+       "Leave the office",
+       "The bus, market and waiting room know more than the press release."
+      ],
+      [
+       "Ask openly and follow up",
+       "\"How do you know that?\" is the most important question in the world."
+      ],
+      [
+       "Protect the weak",
+       "Children, victims, people in shock. Explain what publication means. Some names stay out."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which is a story?",
+       "options": [
+        "Why has class 4 had no teacher since May?",
+        "Education",
+        "Schools"
+       ],
+       "answer": 0,
+       "why": "It has people, place, time and a question."
+      },
+      {
+       "q": "An official gives you a figure. What do you ask?",
+       "options": [
+        "Nothing",
+        "Can I have more?",
+        "How was it counted?"
+       ],
+       "answer": 2,
+       "why": "The method decides the meaning."
+      },
+      {
+       "q": "A child has seen an accident. What do you do?",
+       "options": [
+        "Film quickly",
+        "Ask for the name",
+        "Protect the child, and do not interview without responsible adults and good reason"
+       ],
+       "answer": 2,
+       "why": "Harm weighs more than a quotation."
+      }
+     ],
+     "outcome": "Turn a topic into a clear question with people, facts and consequences.",
+     "example": "The council reports: \"98% of households have water.\" The reporter asks how it was counted. Those with a connection were counted, not those with running water. She visits 40 homes on the hill: 26 had no water last Friday, 65%. The water company explains it with a pump that has been waiting for a part for 11 weeks. The story is no longer \"98%\", nor \"scandal\", but a part for 700. It arrives eight days after publication.",
+     "task": "Listen for one hour in a public place, and note five things that people complain about or are proud of. Choose one. Formulate it as a question, and list three people whom you must speak to: affected, responsible, independent."
+    },
+    {
+     "title": "Verify before you publish",
+     "ideas": [
+      [
+       "Two independent sources",
+       "Independent means that they do not know it from each other."
+      ],
+      [
+       "Go to the origin",
+       "Document, eyewitness, data set. Not the article about the article."
+      ],
+      [
+       "Pictures lie by their place",
+       "Search backwards for the image, compare shadows, signs, weather. Ask for the original. AI pictures are getting better, so ask where they come from."
+      ],
+      [
+       "Percentages need a base",
+       "\"Up by 50%\" can be from two to three."
+      ],
+      [
+       "Hear the other side",
+       "Before publication, with enough time and the concrete accusation."
+      ],
+      [
+       "Correct it visibly",
+       "What was wrong, what is right, when changed. That costs a moment and buys trust."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Three websites report the same, all from one agency. How many sources?",
+       "options": [
+        "Three",
+        "Four",
+        "One"
+       ],
+       "answer": 2,
+       "why": "They are not independent."
+      },
+      {
+       "q": "Theft has \"risen by 50%\", from 2 to 3 cases. What do you write?",
+       "options": [
+        "Wave of crime!",
+        "Three cases instead of two",
+        "Nothing at all"
+       ],
+       "answer": 1,
+       "why": "The number is honest, the percentage deceives."
+      },
+      {
+       "q": "You have made a mistake. What do you do?",
+       "options": [
+        "Delete it quietly",
+        "Wait",
+        "Correct it visibly and say what was wrong"
+       ],
+       "answer": 2,
+       "why": "Openness creates trust."
+      }
+     ],
+     "outcome": "Check a claim, a picture and a source, and correct errors openly.",
+     "example": "A video shows \"yesterday's flood in our town\". 14,000 have shared it. The checker searches for a still image: the same video was online three years ago. The bus in it has a number that has never run here. The real rain yesterday was 18 mm at the weather station. She writes: \"The video is old and from another place. Yesterday there was 18 mm of rain, and two cellars were flooded.\" 900 people read it. 900 is less than 14,000, about 6%, but the mayor's office uses her text.",
+     "task": "Take a shared picture or claim. Find its first appearance, place, date and maker. Keep a record of your steps. Decide: true, false, misleading or not verifiable, and explain it in 60 words."
+    },
+    {
+     "title": "Tell it for ear and eye",
+     "ideas": [
+      [
+       "The most important thing first",
+       "Who, what, where, when, and why it matters. The end can be cut off."
+      ],
+      [
+       "For the ear: short, spoken, once",
+       "The listener cannot turn back. One idea in each sentence, round numbers, names after the function."
+      ],
+      [
+       "Let people speak",
+       "A good quotation carries feeling or opinion. Facts you say yourself, more briefly."
+      ],
+      [
+       "Sound comes before picture",
+       "People forgive a shaky picture. They switch off with bad sound."
+      ],
+      [
+       "Headline = promise",
+       "\"You won't believe...\" No. Say it."
+      ],
+      [
+       "Make it accessible",
+       "Subtitles, transcript, picture description, plain language."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What comes first in a news item?",
+       "options": [
+        "The most important fact",
+        "The history",
+        "The reporter's name"
+       ],
+       "answer": 0,
+       "why": "Many read only the beginning."
+      },
+      {
+       "q": "How many words fit into 2 minutes at 150 words a minute?",
+       "options": [
+        "150",
+        "75",
+        "300"
+       ],
+       "answer": 2,
+       "why": "2 times 150."
+      },
+      {
+       "q": "What do people forgive least?",
+       "options": [
+        "Bad sound",
+        "A shaky picture",
+        "A short text"
+       ],
+       "answer": 0,
+       "why": "They no longer understand it."
+      }
+     ],
+     "outcome": "Write a news item, a short script and a headline that keeps its promise.",
+     "example": "A radio item may last 90 seconds. At about 150 words a minute, that is 225 words. There is a quotation of 25 seconds, so 65 are left, about 160 words. The first draft has 310. The editor cuts the history of the water company, two second names and one of three figures. What remains: no water, since when, why, until when, and Mrs Adeyemi, who gets up at four for it. Nobody misses the rest.",
+     "task": "Write a real event from your street as news with 60 words, as a script for 45 seconds, and as a headline with a maximum of eight words. Read the script aloud with a clock. Cut until you can breathe."
+    },
+    {
+     "title": "Earn money and keep trust",
+     "ideas": [
+      [
+       "Separate and label",
+       "Advertising says that it is advertising. Whoever pays does not decide about the news."
+      ],
+      [
+       "Several legs",
+       "Members, events, services, advertising, grants. If one gives more than half, it has power over you."
+      ],
+      [
+       "Rights",
+       "Music, pictures, archive. Whoever made it has a right to it. Get it in writing."
+      ],
+      [
+       "Protect your sources",
+       "Collect little, encrypt, promise only what you can keep. And learn the law before you promise."
+      ],
+      [
+       "Protect yourselves",
+       "Hostile messages, dangerous places, hard pictures. Nobody goes alone, and afterwards someone listens."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A sponsor wants to see texts in advance. What do you say?",
+       "options": [
+        "With pleasure",
+        "No, those who pay do not decide on content",
+        "Only on Fridays"
+       ],
+       "answer": 1,
+       "why": "Otherwise your trust is sold."
+      },
+      {
+       "q": "What must a paid contribution carry?",
+       "options": [
+        "A nice picture",
+        "A clear label as advertising",
+        "Nothing"
+       ],
+       "answer": 1,
+       "why": "Readers have a right to know."
+      },
+      {
+       "q": "A source asks for complete secrecy. What do you do first?",
+       "options": [
+        "Promise everything",
+        "Publish the name",
+        "Find out what you can truly guarantee and protect"
+       ],
+       "answer": 2,
+       "why": "A broken promise can put people in danger."
+      }
+     ],
+     "outcome": "Set rules for advertising, rights, safety and income, and calculate a small budget.",
+     "example": "A town podcast costs 620 a month: work 450, technology 70, room 100. A carpet shop offers 500, if it may \"see the episodes in advance\". The team says no. Instead, 60 listeners pay 5, or 300, two labelled advertisements bring 90 each, 180, and an evening event a month 160. That is 640. No source gives more than 47%. The carpet shop later buys one of the advertisements. Without a preview.",
+     "task": "Write the five rules of your medium: advertising, gifts, corrections, sources, AI. A maximum of 120 words in all. Make a monthly budget with at least three sources of income. How large is the biggest?"
+    }
+   ],
+   "sums": 7,
+   "title": "Media and journalism in practice",
+   "summary": "Four working lessons for reporters, podcasters, community media and communication staff. You will find a story, verify it, tell it for ear and eye and earn trust and income honestly.",
+   "seo_title": "Journalism and media course: find, verify and tell a true story",
+   "seo_description": "Learn practical journalism and media work. Find a real story, verify claims and pictures, write for ear and screen and fund it honestly, with worked examples.",
+   "sector": "Media, Broadcasting and Journalism",
+   "group": "Stories, public service and space"
+  },
+  {
    "code": "mining-and-mineral-resources",
    "careers": [
     {
@@ -15303,6 +15951,326 @@
    "seo_description": "Understand oil and gas work: the chain from well to user, permits and barriers, methane and flaring, and how skills move into lower-carbon jobs.",
    "sector": "Oil and natural gas",
    "group": "Sustainability"
+  },
+  {
+   "code": "public-administration-and-governance",
+   "careers": [
+    {
+     "role": "Citizen service officer",
+     "does": "Helps people to get what they are entitled to",
+     "proof": "A case solved across three offices"
+    },
+    {
+     "role": "Policy assistant",
+     "does": "Gathers facts, options and views for a decision",
+     "proof": "A two-page note with three options"
+    },
+    {
+     "role": "Public procurement officer",
+     "does": "Buys openly, fairly and well",
+     "proof": "A complete tender file with reasons"
+    },
+    {
+     "role": "Municipal programme manager",
+     "does": "Turns a decision into a result",
+     "proof": "A programme with target, budget and public report"
+    }
+   ],
+   "market": [
+    {
+     "name": "Service path review",
+     "kind": "service",
+     "gets": "One service followed as a citizen, with waiting, forms and repairs"
+    },
+    {
+     "name": "Citizens' budget",
+     "kind": "project",
+     "gets": "A budget explained in pictures and plain words, tested with residents"
+    },
+    {
+     "name": "Plain forms workshop",
+     "kind": "service",
+     "gets": "Three forms shortened, tested and made accessible"
+    },
+    {
+     "name": "Public meeting kit",
+     "kind": "product",
+     "gets": "Invitation, rules, notes, answers and follow-up list"
+    }
+   ],
+   "work": [
+    {
+     "job": "Monthly service figures",
+     "result": "Requests, days, errors and one improvement"
+    },
+    {
+     "job": "Public promise list",
+     "result": "What was promised, by when, status"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is the course party political?",
+     "a": "No. It deals with craft: fairness, clarity, evidence and accountability, whoever governs."
+    },
+    {
+     "q": "Does it count for a public service examination?",
+     "a": "We do not claim that. Please check the official requirements of your authority."
+    },
+    {
+     "q": "I am an ordinary citizen. Is it useful?",
+     "a": "Yes. Anyone who understands budgets, tenders and meetings can ask better questions."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "See the service through the citizen's eyes",
+     "ideas": [
+      [
+       "Do it yourself",
+       "Apply for a permit as an ordinary person, with form, queue and telephone."
+      ],
+      [
+       "Working time is not waiting time",
+       "An application with 40 minutes of work can take 30 days, as it lies in piles."
+      ],
+      [
+       "Why do we ask this?",
+       "For every field: which law, which decision? If none, delete it."
+      ],
+      [
+       "Once is enough",
+       "What the administration already knows, it should not ask again, if the law allows the exchange."
+      ],
+      [
+       "Digital, but not only",
+       "Counter, telephone and help remain, for all who cannot or do not want to go online."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "An application needs 1 hour of work and takes 20 days. Where do you look?",
+       "options": [
+        "At the speed of typing",
+        "At the waiting between the steps",
+        "At the citizen"
+       ],
+       "answer": 1,
+       "why": "That is where the time lies."
+      },
+      {
+       "q": "A form asks for the grandfather's profession. What do you do?",
+       "options": [
+        "Leave it, it was always there",
+        "Make it compulsory",
+        "Ask what it is needed for, and delete it if for nothing"
+       ],
+       "answer": 2,
+       "why": "Every question costs people time."
+      },
+      {
+       "q": "The service is now online. What must remain?",
+       "options": [
+        "Nothing",
+        "The old software",
+        "A way for people without internet"
+       ],
+       "answer": 2,
+       "why": "Public service is for all."
+      }
+     ],
+     "outcome": "Follow a public service, measure it and remove a needless step.",
+     "example": "A trading permit takes 26 days. The work itself adds up to 95 minutes. The file passes through 7 hands, and three of them only sign that they have seen it. No law requires it. In addition, 38 of 100 applications come back because of an unclear question. The question is rewritten, and the three signatures are dropped. After two months: 9 days and 11 returns. No new employee, no new software.",
+     "task": "Choose a public service and follow it as far as you can without disturbing. Note steps, days, forms, uncertainties. Mark each step as decides, checks or only waits. Suggest one that could be dropped, and the question you would first ask the legal department."
+    },
+    {
+     "title": "Read and explain a budget",
+     "ideas": [
+      [
+       "Income, spending, difference",
+       "And where does the difference come from: savings, loans, sale of property?"
+      ],
+      [
+       "Running or once",
+       "A new playground is paid for once, and looked after for twenty years."
+      ],
+      [
+       "Bound and free",
+       "Wages, interest and legal duties are fixed. The argument is often about the last few percent."
+      ],
+      [
+       "Divide by people",
+       "Millions say nothing. \"38 for each resident a year\" can be imagined."
+      ],
+      [
+       "Planned against real",
+       "The plan is a promise, and the accounts are the truth. Compare them."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What does a playground cost?",
+       "options": [
+        "Building and years of care",
+        "Only the building",
+        "Nothing, it is public"
+       ],
+       "answer": 0,
+       "why": "Follow-on costs are often larger."
+      },
+      {
+       "q": "3 million for 60,000 people. How much each?",
+       "options": [
+        "50",
+        "5",
+        "500"
+       ],
+       "answer": 0,
+       "why": "3,000,000 divided by 60,000."
+      },
+      {
+       "q": "Where do you see what was really spent?",
+       "options": [
+        "In the plan",
+        "In the closed accounts",
+        "In the election poster"
+       ],
+       "answer": 1,
+       "why": "The plan is only the intention."
+      }
+     ],
+     "outcome": "Read a public budget, spot the scope for choice and explain it in plain words.",
+     "example": "A town of 50,000 people spends 20 million: wages 9, duties by law 6, interest 1.4, maintenance 2, and 1.6 is free to decide. So 8%, or 32 per person. The council argues for three evenings about a fountain for 90,000. That is 1.80 per person, once. The street lamps use 640,000 a year, 12.80 per person. New ones would cost 1.2 million and halve this. They would pay back in under four years. Nobody had put the two numbers side by side.",
+     "task": "Look up your town's budget on its official site. Find income, five largest expenses, loans and the free part. Divide by the number of residents. Explain it to a neighbour in two minutes, and note their first question."
+    },
+    {
+     "title": "Buy fairly and well",
+     "ideas": [
+      [
+       "Describe the need, not the brand",
+       "\"Lights the path with ... for 10 years\" instead of a product name."
+      ],
+      [
+       "Criteria before offers",
+       "With weights, published. Nobody may change them afterwards."
+      ],
+      [
+       "Price is not the only one",
+       "Costs over the years, quality, delivery, environment, accessibility, as the law allows."
+      ],
+      [
+       "Warning signs",
+       "Only one offer each time, very short periods, orders just under the limit, the same mistakes in different offers."
+      ],
+      [
+       "Say who knows whom",
+       "Anyone with a relationship declares it and stays out. And reasons are given to those who lose."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "When must the criteria be fixed?",
+       "options": [
+        "Before the offers arrive",
+        "After opening the offers",
+        "At the ceremony"
+       ],
+       "answer": 0,
+       "why": "Otherwise they can be bent."
+      },
+      {
+       "q": "There is only one bidder every time. What do you ask?",
+       "options": [
+        "Is the description tailored to one, or the period too short?",
+        "Nothing",
+        "For a discount"
+       ],
+       "answer": 0,
+       "why": "It is a warning sign."
+      },
+      {
+       "q": "Your cousin's firm is bidding. What do you do?",
+       "options": [
+        "Help a little",
+        "Declare it and stay out of the process",
+        "Say nothing"
+       ],
+       "answer": 1,
+       "why": "Trust needs distance."
+      }
+     ],
+     "outcome": "Prepare a tender with clear needs, fair criteria and a record that stands up to questions.",
+     "example": "Two offers for a vehicle. Price has a weight of 60 and quality 40. A costs 40,000 and gets full price marks, 60, and 20 for quality: 80. B costs 48,000, so 40 divided by 48 times 60 is 50, and 38 for quality: 88. B wins, although it is dearer. The losing firm asks why. The officer shows the table, which was published before. The answer takes a page, and there is no court case.",
+     "task": "Write a needs description for ten chairs for a library, with no brand. Add three criteria with weights, and how you will measure each. Test it with two invented offers. Would a stranger come to the same result?"
+    },
+    {
+     "title": "Decide with people, and answer for it",
+     "ideas": [
+      [
+       "What is still open?",
+       "Say honestly what can be decided and what is already fixed. Pretended participation is worse than none."
+      ],
+      [
+       "Go to them",
+       "At the bus stop, school, factory gate, in several languages. The evening meeting is one way among many."
+      ],
+      [
+       "Choose by lot",
+       "People drawn at random, with information and time, often decide more thoughtfully than those who shout."
+      ],
+      [
+       "Answer everything",
+       "\"You said, we did, and this we did not do, because...\""
+      ],
+      [
+       "Publish and be findable",
+       "Decisions, votes, costs, results. In plain language, and protect personal data."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Everything has already been decided. What do you do about participation?",
+       "options": [
+        "Hold it anyway, it looks good",
+        "Say it openly, and ask only about what is still open",
+        "Cancel all information"
+       ],
+       "answer": 1,
+       "why": "False participation destroys trust."
+      },
+      {
+       "q": "80% of those present are over 55, but only 25% of residents. What do you do?",
+       "options": [
+        "Look for the missing groups",
+        "Follow the evening",
+        "Send the old home"
+       ],
+       "answer": 0,
+       "why": "The room does not represent the area."
+      },
+      {
+       "q": "Which report is best?",
+       "options": [
+        "\"We received many ideas\"",
+        "No report",
+        "Each wish with result and reason"
+       ],
+       "answer": 2,
+       "why": "People see that it counted."
+      }
+     ],
+     "outcome": "Plan genuine participation, and report openly on what became of it.",
+     "example": "On a new park, 60 people come to the evening, 48 of them over 55, 80%. In the area only 25% are. The team stands for three mornings at the bus stop and in two schools, and speaks to 210 others. The evening wanted benches and quiet, the others light, a toilet and football. The plan now has both, with a hedge in between. On the notice board stand 14 wishes: 9 fulfilled, 5 not, with a reason for each.",
+     "task": "Plan participation for a small decision, such as the hours of a library. What is open? Who is affected and does not come? Three ways to reach them, one question, one date. Write the answer already: \"You said ... we do ...\""
+    }
+   ],
+   "sums": 15,
+   "title": "Public administration in practice",
+   "summary": "Four working lessons for public servants, councillors and active citizens. You will improve a service, read and explain a budget, buy fairly and open decisions to people.",
+   "seo_title": "Public administration course: services, budgets, fair buying, trust",
+   "seo_description": "Learn practical public administration. Improve a public service, explain a budget, buy fairly and involve citizens in decisions, with clear worked examples.",
+   "sector": "Public Administration and Governance",
+   "group": "Stories, public service and space"
   },
   {
    "code": "public-health-and-preventive-care",
@@ -18471,6 +19439,326 @@
    "seo_description": "Learn practical software engineering. Write clear requirements, keep code readable, test the risky parts and release in small safe steps, with worked examples.",
    "sector": "Software Engineering and Application Development",
    "group": "Digital systems"
+  },
+  {
+   "code": "space-technology-and-satellite-applicati",
+   "careers": [
+    {
+     "role": "Satellite data technician",
+     "does": "Finds, prepares and checks images",
+     "proof": "A map from free data with its limits stated"
+    },
+    {
+     "role": "Spacecraft assembly or test technician",
+     "does": "Builds and tests in clean, documented conditions",
+     "proof": "A test record with a deviation handled well"
+    },
+    {
+     "role": "Ground station operator",
+     "does": "Plans contacts and monitors signals and health",
+     "proof": "A contact plan with a fault resolved"
+    },
+    {
+     "role": "Earth observation application specialist",
+     "does": "Turns images into decisions for users",
+     "proof": "A service that a farmer or town really uses"
+    }
+   ],
+   "market": [
+    {
+     "name": "Field or flood map from free satellite data",
+     "kind": "service",
+     "gets": "Map, explanation, accuracy and visit points"
+    },
+    {
+     "name": "School satellite workshop",
+     "kind": "service",
+     "gets": "Orbit game, image task and a radio listening experiment within the rules"
+    },
+    {
+     "name": "Data source study",
+     "kind": "project",
+     "gets": "Which satellite, how often, how sharp, what it costs, tested on one site"
+    },
+    {
+     "name": "Mission budget sheet",
+     "kind": "product",
+     "gets": "Mass, power, data and money with reserves"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly image check for a site",
+     "result": "Changes, clouds, probable cause and visit needed"
+    },
+    {
+     "job": "Monthly data use review",
+     "result": "Which map led to a decision?"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I have to be an engineer?",
+     "a": "To design satellites, usually yes. Many jobs with the data need geography, farming, programming or good questions."
+    },
+    {
+     "q": "Is satellite data expensive?",
+     "a": "Much is free, for example from large public programmes. Very sharp or very frequent images usually cost money."
+    },
+    {
+     "q": "Can I see individual people from space?",
+     "a": "Not in the free images, where one picture element is usually 10 m or more. Even so, data on homes and people must be protected."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Understand orbits",
+     "ideas": [
+      [
+       "Falling past the Earth",
+       "A satellite falls all the time. It is so fast sideways that the ground curves away beneath it."
+      ],
+      [
+       "Low, medium, high",
+       "Low, some hundreds of km: sharp images, about 90 minutes for a round. Medium: navigation. At nearly 36,000 km it needs a day and appears to stand still over the equator."
+      ],
+      [
+       "Over the poles",
+       "The Earth turns beneath it, and so it sees nearly everything, at about the same local time."
+      ],
+      [
+       "Distance costs time",
+       "A signal to the high orbit and back needs about a quarter of a second. You hear it on the telephone."
+      ],
+      [
+       "Rubbish up there",
+       "Even small pieces hit with enormous energy. Every mission needs a plan for its end."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Why does a satellite not fall down?",
+       "options": [
+        "It falls, but moves sideways fast enough to keep missing the Earth",
+        "There is no gravity up there",
+        "It hangs on a signal"
+       ],
+       "answer": 0,
+       "why": "Gravity holds it in orbit."
+      },
+      {
+       "q": "Which orbit suits a permanent television link?",
+       "options": [
+        "High above the equator, where it appears to stand still",
+        "Low",
+        "Over the poles"
+       ],
+       "answer": 0,
+       "why": "The dish can stay fixed."
+      },
+      {
+       "q": "What belongs in every mission plan?",
+       "options": [
+        "A flag",
+        "A song",
+        "What happens to the satellite at the end"
+       ],
+       "answer": 2,
+       "why": "Otherwise it becomes rubbish."
+      }
+     ],
+     "outcome": "Explain why a satellite stays up, and choose an orbit for a purpose.",
+     "example": "A low satellite needs 95 minutes for one round, so about 15 rounds a day. In one round, the Earth turns by nearly 24 degrees. At the equator that is about 2,640 km. If its camera sees a strip 180 km wide, it would need about 15 days of shifted tracks to see everything once. A second satellite would halve this. A weather satellite stands high up and sees half the Earth at once, but not your field.",
+     "task": "Walk round a table (the Earth) while a friend turns a globe or ball. Mark where you are after each round. Then look up when the space station next passes over your town, on an official site, and go out to see it."
+    },
+    {
+     "title": "Build for a place without repair",
+     "ideas": [
+      [
+       "Shaken, then left alone",
+       "At launch strong vibration and noise. Then vacuum, heat in the sun, cold in the shade, radiation."
+      ],
+      [
+       "Heat has only one way out",
+       "With no air, only radiation remains. A small computer can cook itself in the cold."
+      ],
+      [
+       "Everything is counted",
+       "Mass, power, data, money. Each with a reserve that shrinks as the design becomes certain."
+      ],
+      [
+       "Test as you fly",
+       "Shake table, vacuum chamber, and the whole day with the real software. And do not touch anything after the last test."
+      ],
+      [
+       "Simple survives",
+       "A mode in which it only stays alive, points its panels to the sun and calls home."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "How does a satellite lose heat?",
+       "options": [
+        "By wind",
+        "By water",
+        "By radiation"
+       ],
+       "answer": 2,
+       "why": "There is no air to carry it away."
+      },
+      {
+       "q": "What is a survival mode for?",
+       "options": [
+        "To sleep in",
+        "To save money",
+        "To stay alive and reachable after a fault"
+       ],
+       "answer": 2,
+       "why": "Then people can repair it from the ground."
+      },
+      {
+       "q": "Production is 12 Wh and use 10 Wh. How large is the reserve compared with use?",
+       "options": [
+        "2%",
+        "120%",
+        "20%"
+       ],
+       "answer": 2,
+       "why": "2 divided by 10."
+      }
+     ],
+     "outcome": "Name the hard conditions of space, and make a simple power calculation with reserve.",
+     "example": "A small satellite has panels with 10 W in the sun. Of 95 minutes, 60 are sunny: 10 Wh a round. After losses of 20%, 8 Wh remain. It needs 4 W on average, so 6.3 Wh. A reserve of 1.7 Wh, or 27%. Then someone wants a camera with 3 W for 30 minutes, 1.5 Wh. Now only 0.2 Wh are left, about 3% of the 7.8 Wh in use. The team limits the camera to 10 minutes: 0.5 Wh. On paper, that takes one evening. In orbit it would have been the end.",
+     "task": "Make a power budget for a lamp or weather station with a solar panel: production, losses, use, reserve. What happens after three dark days? Write what it switches off first, and what must stay alive."
+    },
+    {
+     "title": "Turn images into decisions",
+     "ideas": [
+      [
+       "Four kinds of sharpness",
+       "How small (in space), how often (in time), which colours, how fine the steps."
+      ],
+      [
+       "Plants show themselves in invisible light",
+       "Healthy leaves reflect a lot of near infrared and little red. The common index is (infrared minus red) divided by (infrared plus red)."
+      ],
+      [
+       "Clouds",
+       "Optical images see only clouds there. Radar sees through them, also at night, but is harder to read."
+      ],
+      [
+       "Compare like with like",
+       "Same season, same time, same processing."
+      ],
+      [
+       "Go and look",
+       "The image shows that something is different. Why, only the visit tells."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "One element is 10 m wide. Can you count bicycles?",
+       "options": [
+        "Yes",
+        "No, they are far smaller than an element",
+        "Only red ones"
+       ],
+       "answer": 1,
+       "why": "It needs a sharper image."
+      },
+      {
+       "q": "It has been cloudy for weeks and you must map a flood. What helps?",
+       "options": [
+        "Waiting",
+        "Radar images",
+        "Brighter colours"
+       ],
+       "answer": 1,
+       "why": "Radar passes through clouds."
+      },
+      {
+       "q": "The map shows a weak corner of the field. What do you do next?",
+       "options": [
+        "Fertilise it",
+        "Sell the field",
+        "Go there and look for the cause"
+       ],
+       "answer": 2,
+       "why": "The image shows where, not why."
+      }
+     ],
+     "outcome": "Choose a suitable image, read it with care and check it on the ground.",
+     "example": "In a field the infrared value is 0.50 and red 0.10: the index is about 0.67. In one corner there are 0.30 and 0.20, so 0.20. The corner has 24 picture elements of 10 by 10 m, 2,400 square metres. \"Lack of fertiliser\", says the program. The farmer goes there: a blocked drain, and the roots are standing in water. Fertiliser would have been money into the ditch. Two weeks after cleaning, the index is 0.41.",
+     "task": "Open a free satellite image viewer from a public programme. Find a place that you know in two seasons. Describe three changes. Visit one, or ask someone there, and write what the image could not show."
+    },
+    {
+     "title": "Plan a small mission or service",
+     "ideas": [
+      [
+       "Which decision, by when?",
+       "\"Every Monday by 8, a list of fields to water.\" Everything else follows from it."
+      ],
+      [
+       "Do you need a satellite of your own?",
+       "Usually not. First test with existing data, a drone or ten people with telephones."
+      ],
+      [
+       "Data must come down",
+       "Contacts are short. What does not fit stays up there."
+      ],
+      [
+       "Permission takes time",
+       "Frequencies, launch, observation, insurance, export rules, registration. Often longer than the building. Ask your national authority early."
+      ],
+      [
+       "Think of failure",
+       "One in several small missions does not work as planned. What will you have learned or delivered even so?"
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What comes first in a mission?",
+       "options": [
+        "The user's decision",
+        "The rocket",
+        "The logo"
+       ],
+       "answer": 0,
+       "why": "It determines the instrument, orbit and data."
+      },
+      {
+       "q": "10 minutes of contact at 4 megabits a second. How many megabytes?",
+       "options": [
+        "300",
+        "40",
+        "2,400"
+       ],
+       "answer": 0,
+       "why": "600 seconds times 4, divided by 8."
+      },
+      {
+       "q": "Do you need your own satellite for a field map?",
+       "options": [
+        "Always",
+        "Two",
+        "Usually not, existing data are often enough"
+       ],
+       "answer": 2,
+       "why": "Test the service before you build."
+      }
+     ],
+     "outcome": "Begin with the user, calculate the data and prepare for law, risk and end.",
+     "example": "A university wants 40 images a day, each of 30 MB, 1,200 MB. The satellite has 4 contacts of 8 minutes: 32 minutes. At 2 megabits a second, 480 MB come down, 40%. Options: a faster radio, a second ground station, or fewer images. Someone asks which images are needed. Only those without clouds, about a third: 400 MB. A small program on board sorts them. It fits, with 80 MB to spare.",
+     "task": "Write a page for a service with satellite data: user, decision, date, data source, sharpness, how often, cost, what if clouds? Then ask a possible user what they would do differently on Monday. If they do not know, begin again."
+    }
+   ],
+   "sums": 21,
+   "title": "Space technology and satellite uses in practice",
+   "summary": "Four working lessons for students, technicians and people who use satellite data. You will understand orbits, build for a hard place, turn pictures into decisions and plan a small mission or service.",
+   "seo_title": "Space and satellite course: orbits, satellite images, small missions",
+   "seo_description": "Understand space technology in plain words. Learn orbits, satellite power, image use for farms and floods and how to plan a small mission, with worked sums.",
+   "sector": "Space Technology and Satellite Applications",
+   "group": "Stories, public service and space"
   },
   {
    "code": "surveying-geospatial-technology-and-metr",
