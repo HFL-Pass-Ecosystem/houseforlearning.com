@@ -35,6 +35,7 @@ STEPS = [
     'build_sector_pages',      # one full guide page for each of the 70 sector worlds, linked from sector-worlds.html
     'externalise_inline_scripts',   # inline scripts never run under the site's CSP: move them to site/assets/pages/
     'build_sector_courses',    # 70 sector courses and their hub: after courses-hub.html is built
+    'build_skill_courses',     # skill courses and their hub: after the sector courses
     'build_nav',               # site-wide navigation layer
     'add_hearyou',             # We Hear You: reaction, read ticks, typing and warm reply after a message goes through
     'atle_hfl',                # ATLE(it) ribbon and footer strip on every page, linking to the proofed atle.html
