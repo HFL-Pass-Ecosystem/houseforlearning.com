@@ -3,9 +3,10 @@
 # pages that seo_pass and sync_share_tags rewrite on every run. Run from the repository root.
 set -e
 python3 tools/build_atlas_courses.py
+python3 tools/build_sector_pages.py
 python3 tools/build_sector_worlds70.py
 python3 tools/publish_courses.py
 python3 tools/build_sitemap.py
 python3 tools/sync_share_tags.py
 python3 tools/seo_pass.py
-git status --short | grep -v "pathway-course\|sector-world-\|tools/\|data/atlas\|sitemap.xml\|pathways-atlas.js\|pathways-v2.json" | awk '{print $2}' | xargs -r git checkout --
+git status --short | grep -v "pathway-course\|site/sector-\|tools/\|data/atlas\|sitemap.xml\|pathways-atlas.js\|pathways-v2.json" | awk '{print $2}' | xargs -r git checkout --

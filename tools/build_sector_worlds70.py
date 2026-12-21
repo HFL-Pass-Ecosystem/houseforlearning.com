@@ -95,8 +95,8 @@ def page(n, fams, secs, content, mapping, full, slugs):
     s, c, ps = secs[n], content[n], mapping.get(n, [])
     name = s['name']; fam = fams[(n - 1) // 7]; f = slugs[n]; url = BASE + f
     courses = matched(c['kw'], full)
-    title = next((t for t in (f'{name}: courses and careers | House for Learning', f'{name}: courses and careers | HFL',
-                              f'{name} courses | HFL') if len(t) <= 70), f'{name} | HFL')
+    title = next((t for t in (f'{name}: career ladder and all courses | House for Learning', f'{name}: career ladder and all courses | HFL',
+                              f'{name}: career ladder, courses | HFL', f'{name}: all courses | HFL') if len(t) <= 70), f'{name} | HFL')
     total = sum(p['course_count'] for p in ps)
     first = c['what'].split('. ')[0].rstrip('.') + '.'
     tail = f' Career ladder, {total} courses and a first task.'
@@ -115,7 +115,8 @@ def page(n, fams, secs, content, mapping, full, slugs):
             {'@type': 'Question', 'name': a, 'acceptedAnswer': {'@type': 'Answer', 'text': b}} for a, b in qa]}]}
     main = [
         f'<nav class="sw-crumb" aria-label="You are here"><a href="index.html">Home</a> &rsaquo; <a href="sector-worlds.html">70 sector worlds</a> &rsaquo; <span>{E(name)}</span></nav>',
-        f'<p class="sw-kicker">{E(fam)} &middot; sector {n} of 70</p><h1>{E(name)}</h1><p class="sw-lead">{E(c["what"])}</p>',
+        f'<p class="sw-kicker">{E(fam)} &middot; sector {n} of 70</p><h1>{E(name)}: career ladder and all courses</h1><p class="sw-lead">{E(c["what"])}</p>'
+        f'<p>New to this sector? <a href="sector-{f[len("sector-world-"):]}">Read the sector guide: the work, tools, standards and first jobs</a>.</p>',
         '<nav class="sw-toc" aria-label="On this page"><a href="#flow">How the work flows</a><a href="#ladder">Career ladder</a>'
         '<a href="#pathways">Courses</a><a href="#measures">Measures</a><a href="#care">Care</a><a href="#task">First task</a><a href="#questions">Questions</a></nav>',
         f'<h2 id="flow">How the work flows</h2><p>Every job in this sector sits at one of six steps. Knowing the whole chain shows you who depends on your work and whose work you depend on.</p>{ul(c["chain"], "ol", "sw-chain")}',
@@ -189,8 +190,8 @@ def link_hub(slugs, secs):
     """Each sector heading on sector-worlds.html links to its own page; the page gets a canonical address."""
     f = SITE / 'sector-worlds.html'; h = f.read_text(encoding='utf-8'); o = h
     for n, s in secs.items():
-        plain = f'<h3>{n}. {E(s["name"])}</h3>'
-        h = h.replace(plain, f'<h3><a href="{slugs[n]}">{n}. {E(s["name"])}</a></h3>')
+        # the links to these pages are written by build_sector_pages (the "Career ladder and every course" link)
+        h = h.replace(f'<h3><a href="{slugs[n]}">{n}. {E(s["name"])}</a></h3>', f'<h3>{n}. {E(s["name"])}</h3>')
     if 'rel="canonical"' not in h:
         h = h.replace('<link rel="icon"', f'<link rel="canonical" href="{BASE}sector-worlds.html">\n<link rel="icon"', 1)
     if h != o: f.write_text(h, encoding='utf-8')
