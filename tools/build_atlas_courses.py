@@ -8,7 +8,7 @@ records the page address on the course in the atlas data so the atlas and the se
 can link to it. The text is our own wording; the source record is shown as recorded.
 
 Line format of the text files (one course per line, '#' lines are notes):
-code|page title|third outcome|four lessons "Title: text" (;;)|practice task|standard|three checks "Question? Answer" (;;)
+code|page title|extra outcome|four lessons "Title: text" (;;)|practice task|standard|three checks "Question? Answer" (;;)
 
 Safe to run again: pages are rewritten only when their content changes.
 """
@@ -53,7 +53,8 @@ def page(p, c, t, order):
     outcomes = [tidy(o) for o in c['outcomes']] + [tidy(t['third'])]
     title = next((x for x in (f'{title_txt}: {c["level"]} course | House for Learning', f'{title_txt}: {c["level"]} course | HFL',
                               f'{title_txt} | HFL') if len(x) <= 70), f'{title_txt} | HFL')
-    d1 = f'{c["level"]} course in {p["name"].lower()}, {c["hours"]} hours. Learn to {can(c["outcomes"][0])} and {can(c["outcomes"][1])}.'
+    second = c['outcomes'][1] if len(c['outcomes']) > 1 else t['third']   # some outlines carry one outcome only
+    d1 = f'{c["level"]} course in {p["name"].lower()}, {c["hours"]} hours. Learn to {can(c["outcomes"][0])} and {can(second)}.'
     desc = d1 if len(d1) <= 160 else f'{c["level"]} course in {p["name"].lower()}. Learn to {can(c["outcomes"][0])}.'
     if len(desc) > 160: desc = desc[:157].rsplit(' ', 1)[0] + '…'
     i = order.index(code)
