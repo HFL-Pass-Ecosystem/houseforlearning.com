@@ -299,7 +299,7 @@ def sectors():
              btn('join.html', 'Join') + btn('partner.html', 'Partner with us', True))
     m += split('the fifteen', 'Pick a sector', flips(SECTORS)
                + '<ul class="o-mini" style="margin-top:26px">' + ''.join(f'<li><a href="{f}.html">{t}</a></li>' for f, t, p in SECTORS) + '</ul>'
-               + '<div class="o-links">' + btn('sector-guides.html', 'Sector guides with free lessons') + '</div>',
+               + '<div class="o-links">' + btn('sector-lessons.html', 'A free lesson from every sector') + '</div>',
                lead='Pick a sector to see what it covers and how learning fits in.', full=True)
     m += cta('not sure where you fit?', 'Tell us what you do', 'We will point you to the right pathway.',
              btn('join.html', 'Join') + btn('partner.html', 'Partner with us', True) + btn('contact.html', 'Contact', True))
