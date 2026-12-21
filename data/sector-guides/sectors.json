@@ -12741,6 +12741,646 @@
    "group": "Investment, enterprise, development and management"
   },
   {
+   "code": "insurance-and-risk-management",
+   "careers": [
+    {
+     "role": "Insurance service assistant",
+     "does": "Answers questions and keeps policies correct",
+     "proof": "Ten enquiries answered clearly and accurately"
+    },
+    {
+     "role": "Claims handler",
+     "does": "Examines and settles claims fairly and quickly",
+     "proof": "A claim file from report to decision"
+    },
+    {
+     "role": "Underwriting assistant",
+     "does": "Gathers facts about risks and prepares decisions",
+     "proof": "A risk description with open questions"
+    },
+    {
+     "role": "Risk manager",
+     "does": "Finds, reduces and finances an organisation's risks",
+     "proof": "A risk register with measures that work"
+    }
+   ],
+   "market": [
+    {
+     "name": "Small firm risk check",
+     "kind": "service",
+     "gets": "Top ten risks, measures and questions for your insurance adviser"
+    },
+    {
+     "name": "Policy in plain words",
+     "kind": "service",
+     "gets": "A two-page summary with limits, exclusions and duties"
+    },
+    {
+     "name": "Claim readiness folder",
+     "kind": "product",
+     "gets": "Inventory, photographs, contacts, steps and forms"
+    },
+    {
+     "name": "Business interruption study",
+     "kind": "project",
+     "gets": "What would stop you, for how long and at what cost per day"
+    }
+   ],
+   "work": [
+    {
+     "job": "Quarterly risk review",
+     "result": "What has changed, what is overdue and who decides"
+    },
+    {
+     "job": "Monthly claims pattern note",
+     "result": "Causes, places and prevention"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do you recommend particular insurance?",
+     "a": "No. We teach you to ask and compare. For a decision, speak with a licensed adviser or the insurer."
+    },
+    {
+     "q": "Do I need to insure everything?",
+     "a": "No. Insure what you could not bear. Small things can often be paid for from savings."
+    },
+    {
+     "q": "Are the rules the same everywhere?",
+     "a": "No. Compulsory insurance, notice periods and consumer rights differ. Read your policy and your local law."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Rank risks and choose an answer",
+     "ideas": [
+      [
+       "Think in events",
+       "\"Fire\" is a word. \"Fire in the store on Sunday night, when nobody is there\" is a risk that you can work with."
+      ],
+      [
+       "Twice from 1 to 5",
+       "How likely, how bad? But look at every catastrophe separately, even if it is rare."
+      ],
+      [
+       "Four answers",
+       "Avoid, reduce, pass on, carry. Insurance is only one of them."
+      ],
+      [
+       "Reduce before you insure",
+       "Money does not bring back a burnt archive, or a person."
+      ],
+      [
+       "Look at how things hang together",
+       "One flood takes stock, computers and the backup on the shelf below."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What are the four answers to a risk?",
+       "options": [
+        "Avoid, reduce, pass on, carry",
+        "Hope, wait, pray, pay",
+        "Yes, no, perhaps, later"
+       ],
+       "answer": 0,
+       "why": "Insurance is a form of passing on."
+      },
+      {
+       "q": "Which risk should you insure first?",
+       "options": [
+        "A broken cup",
+        "The most frequent small one",
+        "One you could not bear financially"
+       ],
+       "answer": 2,
+       "why": "Small losses you can carry yourself."
+      },
+      {
+       "q": "A rare risk scores low but would ruin you. What do you do?",
+       "options": [
+        "Ignore it",
+        "Deal with it separately",
+        "Delete it"
+       ],
+       "answer": 1,
+       "why": "The product of two numbers can hide ruin."
+      }
+     ],
+     "outcome": "Assess risks by likelihood and effect, and choose between four answers.",
+     "example": "A joinery rates: small theft 4 times 1, or 4, fire 2 times 5, or 10, illness of the owner 3 times 4, or 12, and late payers 4 times 3, or 12. Theft fills the conversations, but stands at the bottom. For the owner's illness there is nothing at all: nobody else knows the passwords or the prices. The first measure costs nothing. It is an afternoon with the sister and a folder.",
+     "task": "Write ten risks for your work or household as events. Rate each. For the top three choose avoid, reduce, pass on or carry, and write down the first step with a date."
+    },
+    {
+     "title": "Read a policy before you need it",
+     "ideas": [
+      [
+       "Five places",
+       "What is insured, against what, up to how much, what is excluded, what must I do?"
+      ],
+      [
+       "Excess",
+       "The part that you pay yourself. A higher excess lowers the premium, if you can bear it."
+      ],
+      [
+       "Insured for too little",
+       "If the sum insured is only half the value, some policies pay only half of a partial loss."
+      ],
+      [
+       "New or present value?",
+       "Ten-year-old computers at present value are worth almost nothing."
+      ],
+      [
+       "Tell the truth and report changes",
+       "Wrong or missing answers can cost you your cover."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Value 100,000, insured for 50,000, loss 10,000, with a clause for underinsurance and no excess. What is paid?",
+       "options": [
+        "5,000",
+        "10,000",
+        "50,000"
+       ],
+       "answer": 0,
+       "why": "Half insured, half paid."
+      },
+      {
+       "q": "What is the excess?",
+       "options": [
+        "A bonus",
+        "The part you pay yourself",
+        "The agent's fee"
+       ],
+       "answer": 1,
+       "why": "It is deducted from the payment."
+      },
+      {
+       "q": "Your business has moved. What do you do?",
+       "options": [
+        "Inform the insurer",
+        "Nothing",
+        "Wait for a loss"
+       ],
+       "answer": 0,
+       "why": "The risk has changed."
+      }
+     ],
+     "outcome": "Find cover, limits, exclusions, excess and duties, and calculate what would be paid.",
+     "example": "A store holds goods worth 80,000, insured for 60,000. Water damages goods worth 20,000. The policy has a clause for underinsurance: 60 divided by 80 is 75%, so 15,000. Less an excess of 500, that is 14,500. The owner had expected 19,500. The stock had grown over two years and the policy had not. One telephone call a year would have been worth 5,000.",
+     "task": "Take one of your policies. Fill in one page: what, against what, up to how much, excluded, excess, duties, time limits, telephone number. Mark three sentences that you do not understand, and ask the insurer in writing."
+    },
+    {
+     "title": "Handle a claim fairly",
+     "ideas": [
+      [
+       "First people, then things",
+       "Help the injured, prevent more damage, then photograph."
+      ],
+      [
+       "Report quickly",
+       "Many policies set short periods. Do not throw away damaged things without agreement."
+      ],
+      [
+       "Tell it plainly",
+       "What, when, where, who, how much. No guesses, no additions. A small lie can destroy a true claim."
+      ],
+      [
+       "To examine is not to suspect",
+       "Most claims are honest. Ask precisely, explain why, decide by the policy and not by sympathy."
+      ],
+      [
+       "Give reasons for a refusal",
+       "Which clause, which fact, and how someone can object."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What comes first after an accident?",
+       "options": [
+        "Photographs",
+        "Help people and prevent more damage",
+        "Calling the insurer"
+       ],
+       "answer": 1,
+       "why": "Life goes before property."
+      },
+      {
+       "q": "May you add something small to your claim?",
+       "options": [
+        "Everyone does it",
+        "Only below 100",
+        "No, it is fraud and can cost you everything"
+       ],
+       "answer": 2,
+       "why": "Trust and claim are lost."
+      },
+      {
+       "q": "What belongs in a refusal?",
+       "options": [
+        "The clause, the reason and the right to object",
+        "Regret only",
+        "Nothing"
+       ],
+       "answer": 0,
+       "why": "People must be able to understand and check it."
+      }
+     ],
+     "outcome": "Report a claim completely, and examine one with evidence and respect.",
+     "example": "A team settles 400 claims in a quarter. On average it takes 21 days. 11 of these are spent waiting for missing papers. In 60% of files, the same thing was missing: proof of purchase. The team changes the first message. It now contains a list with pictures and three alternatives to a receipt. The average falls to 14 days. The number of complaints falls too, though the same amount is paid.",
+     "task": "Make an inventory of a room: photograph, thing, year, value, proof. Keep a copy outside the house. Then write a sample report of water damage in ten lines, with facts only."
+    },
+    {
+     "title": "See how a premium is made",
+     "ideas": [
+      [
+       "Many pay for few",
+       "Nobody knows whose house will burn. How many will burn can be estimated fairly well."
+      ],
+      [
+       "Often times how much",
+       "Frequency times average loss gives the pure premium. Then come costs, a safety margin and tax."
+      ],
+      [
+       "It works only with many, independent risks",
+       "If an earthquake hits all at once, the pot is empty. For this there is reinsurance."
+      ],
+      [
+       "People behave differently",
+       "Those with high risk look for cover more eagerly, and those who are insured may take less care. Excess and questions balance this."
+      ],
+      [
+       "Fair or just exact?",
+       "Which data may be used? Prices based on origin or genes can be exact and still wrong, or illegal."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "2% of houses suffer an average loss of 5,000. What is the pure premium?",
+       "options": [
+        "100",
+        "5,000",
+        "250"
+       ],
+       "answer": 0,
+       "why": "0.02 times 5,000."
+      },
+      {
+       "q": "Why is it hard to insure an earthquake zone?",
+       "options": [
+        "Nobody wants it",
+        "Houses are too cheap",
+        "Many losses happen at the same time"
+       ],
+       "answer": 2,
+       "why": "The risks are not independent."
+      },
+      {
+       "q": "What is reinsurance?",
+       "options": [
+        "Insuring again after a claim",
+        "Paying twice",
+        "Insurance for insurers"
+       ],
+       "answer": 2,
+       "why": "It carries very large losses."
+      }
+     ],
+     "outcome": "Explain risk sharing, and calculate a simple premium and loss ratio.",
+     "example": "Of 10,000 bicycles insured, 3% are stolen each year, 300. The average loss is 400, so 120,000, or 12 for each bicycle. With costs of 5 and a margin of 1, the premium is 18. In the second year 420 are stolen: 168,000, or 16.80 each. Income was 180,000, so the loss ratio is about 93%, and with costs there is a deficit. Instead of only raising the price, the insurer gives 2 off for a tested lock.",
+     "task": "Calculate for 1,000 telephones: 8% damaged a year, average 90, costs 4, margin 1. What is the premium? What if 12% are damaged? Which condition would you add so that people take care?"
+    }
+   ],
+   "sums": 17,
+   "title": "Insurance and risk in practice",
+   "summary": "Four working lessons for insurance beginners, small firms and careful households. You will rank risks, understand a policy, handle a claim fairly and see how a premium is made.",
+   "seo_title": "Insurance and risk course: rank risks, read a policy, make a claim",
+   "seo_description": "Learn insurance and risk management clearly. Rank risks, read cover and exclusions, handle a claim well and see how premiums are worked out, with examples.",
+   "sector": "Insurance and Risk Management",
+   "group": "Care, safety and rules"
+  },
+  {
+   "code": "legal-regulatory-and-compliance-services",
+   "careers": [
+    {
+     "role": "Legal assistant",
+     "does": "Prepares files, dates and drafts accurately",
+     "proof": "A complete file with a list of deadlines"
+    },
+    {
+     "role": "Contract administrator",
+     "does": "Keeps contracts, dates and duties in view",
+     "proof": "A contract register with notices given on time"
+    },
+    {
+     "role": "Compliance officer",
+     "does": "Turns rules into workable habits",
+     "proof": "A risk-based programme with tested controls"
+    },
+    {
+     "role": "Data protection coordinator",
+     "does": "Knows which personal data is where, and why",
+     "proof": "A record of processing and a request answered on time"
+    }
+   ],
+   "market": [
+    {
+     "name": "Duty register",
+     "kind": "service",
+     "gets": "Laws, licences, dates and owners in one list, for checking by your lawyer"
+    },
+    {
+     "name": "Contract overview",
+     "kind": "service",
+     "gets": "Dates, renewals, duties and risks from your existing contracts"
+    },
+    {
+     "name": "Plain policy writing",
+     "kind": "service",
+     "gets": "Rules on one or two pages, tested with staff"
+    },
+    {
+     "name": "Conflict of interest form set",
+     "kind": "product",
+     "gets": "Declaration, decision and register, ready to adapt"
+    }
+   ],
+   "work": [
+    {
+     "job": "Monthly deadline check",
+     "result": "What is due in 30, 60 and 90 days"
+    },
+    {
+     "job": "Quarterly control test",
+     "result": "One rule, ten samples, result and action"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is this legal advice?",
+     "a": "No. It teaches methods. For your own case, especially with courts, dismissal, taxes or criminal matters, consult a lawyer admitted where you are."
+    },
+    {
+     "q": "Is compliance only for corporations?",
+     "a": "No. Small firms have fewer rules but less reserve if something goes wrong. One page often helps more than a manual."
+    },
+    {
+     "q": "Can AI check contracts?",
+     "a": "It can help to find passages. It can overlook or invent things. Someone qualified must check and be responsible."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Find the rules that apply to you",
+     "ideas": [
+      [
+       "What do you do, where, with whom?",
+       "From activity, place, product, people and data come the rules."
+      ],
+      [
+       "Layers",
+       "Constitution, statute, regulation, licence conditions, contract, own rules. The higher one goes first, but the lower one is often what you feel."
+      ],
+      [
+       "Go to the official source",
+       "With version and date. A blog may explain, but it does not bind."
+      ],
+      [
+       "Must, may, should",
+       "Mark the verbs. And look in the definitions. \"Employee\" may mean something different there."
+      ],
+      [
+       "One duty, one name, one date",
+       "Without these three it is only reading."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which source binds?",
+       "options": [
+        "A blog",
+        "The current official text of the law",
+        "A forum"
+       ],
+       "answer": 1,
+       "why": "Explanations help, but the text applies."
+      },
+      {
+       "q": "What does a duty need to be fulfilled?",
+       "options": [
+        "Good will",
+        "A name and a date",
+        "A large folder"
+       ],
+       "answer": 1,
+       "why": "Otherwise everyone waits for the others."
+      },
+      {
+       "q": "Why read the definitions?",
+       "options": [
+        "They are short",
+        "Words may have a special meaning there",
+        "They are nicer"
+       ],
+       "answer": 1,
+       "why": "They decide who is covered."
+      }
+     ],
+     "outcome": "Make a register of duties, and test whether a source is current and valid.",
+     "example": "A bakery with a delivery service lists 34 duties: food 11, staff 9, vehicles 5, tax 6, data 3. For 8 nobody is named, 24%, and 3 have already expired, among them the insurance paper of one vehicle. It is renewed on the same day. The remaining 26 had always been in good order, because somebody had them in their head. Now they are also in the calendar.",
+     "task": "Write ten duties of a small shop or association. For each: official source with date, what exactly, who, by when, proof. Mark those where you are unsure, and formulate a question for a professional."
+    },
+    {
+     "title": "Read a contract with a pencil",
+     "ideas": [
+      [
+       "Who, what, when, how much, how does it end?",
+       "Answer these five from the text before you discuss details."
+      ],
+      [
+       "Calendar at once",
+       "Renewal, notice, price changes, guarantee. Put the date in when you sign."
+      ],
+      [
+       "Look at what is missing",
+       "What happens if they deliver late, if someone goes bankrupt, if the data is lost?"
+      ],
+      [
+       "Dangerous places",
+       "Unlimited liability, one-sided change, automatic renewal, foreign court, rights to your work."
+      ],
+      [
+       "Everything spoken belongs in it",
+       "\"We'll manage that between us\" lasts until people change."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "The contract renews unless you give notice 90 days before. When do you enter a reminder?",
+       "options": [
+        "Well before those 90 days",
+        "On the last day",
+        "After renewal"
+       ],
+       "answer": 0,
+       "why": "You need time to decide."
+      },
+      {
+       "q": "The other side promises something orally. What do you ask for?",
+       "options": [
+        "A handshake",
+        "A smile",
+        "That it be put in the contract"
+       ],
+       "answer": 2,
+       "why": "People and memories change."
+      },
+      {
+       "q": "Which clause needs special care?",
+       "options": [
+        "The address",
+        "Unlimited liability",
+        "The date"
+       ],
+       "answer": 1,
+       "why": "It can cost everything."
+      }
+     ],
+     "outcome": "Find the key points of a contract, and recognise risky clauses.",
+     "example": "A contract for a copier runs for 36 months at 95. It renews by 12 months, if notice is not given 90 days before the end. The office thinks of it 60 days before: too late. It pays another 12 times 95, or 1,140, for a machine that nobody uses. In the contract register it now says: \"Decide 120 days before.\" With 14 contracts, they find two more that would have renewed in the same quarter.",
+     "task": "Take a contract such as your telephone or rent. Answer the five questions. Mark notice period, renewal, liability and changes in colour. Put the date in the calendar 30 days earlier. Write down what you would have asked before signing."
+    },
+    {
+     "title": "Build compliance people can follow",
+     "ideas": [
+      [
+       "Where could it really happen?",
+       "Gifts, purchasing, data, working hours, sanctions, money laundering. Not everywhere the same."
+      ],
+      [
+       "Rules like road signs",
+       "Short, at the right place, with an example. \"Gifts over 30: ask first. Cash: never.\""
+      ],
+      [
+       "The tone is set at the top",
+       "If the boss makes an exception for himself, the rule is dead."
+      ],
+      [
+       "Test instead of hoping",
+       "Ten samples show more than a hundred signatures under \"read and understood\"."
+      ],
+      [
+       "Data: as little as possible",
+       "Purpose, legal basis, access, deletion, and answers to requests on time."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What does \"read and understood\" prove?",
+       "options": [
+        "Compliance",
+        "Nothing is wrong",
+        "Only a signature"
+       ],
+       "answer": 2,
+       "why": "Whether people do it is shown by a test."
+      },
+      {
+       "q": "Orders of 600 and 550 to the same supplier on the same day. What do you look at?",
+       "options": [
+        "The spelling",
+        "The weather",
+        "Whether the limit was avoided"
+       ],
+       "answer": 2,
+       "why": "Together it is 1,150."
+      },
+      {
+       "q": "Which rule is best?",
+       "options": [
+        "Forty pages",
+        "Short, clear, with an example, at the right place",
+        "A secret one"
+       ],
+       "answer": 1,
+       "why": "People can follow it."
+      }
+     ],
+     "outcome": "Set up a small programme with risks, a clear rule, training and a test.",
+     "example": "A rule says: from 1,000 upwards, three offers. The test takes 20 purchases. In 13 there are three offers, 65%. In 4 there was just one supplier, which nobody had noted. In 3, the amount was split into two orders, 600 and 550. These three are the real finding. The team changes the form: \"Only one supplier? Reason here\", and the system adds up orders by supplier for each month. In the next test it is 19 of 20.",
+     "task": "Choose a rule at your work. Rewrite it in 40 words with one example. Test it with ten cases. What do you find: unknown, impractical or avoided? Each needs a different answer."
+    },
+    {
+     "title": "Handle a concern fairly",
+     "ideas": [
+      [
+       "Several doors",
+       "Direct superior, a neutral person, an anonymous way. If there is only one door, the person behind it may be the problem."
+      ],
+      [
+       "Thank, do not judge",
+       "\"Thank you. I take this seriously. This is what happens next.\" Do not promise complete secrecy if you cannot keep it."
+      ],
+      [
+       "Protect against revenge",
+       "Watch shifts, tasks, tone. Even small punishments silence everyone."
+      ],
+      [
+       "Presumed innocent",
+       "The accused person has a right to be heard. Facts, documents, dates. Whoever is involved does not investigate."
+      ],
+      [
+       "Get help in time",
+       "With crimes, violence or danger: lawyer, police, authority. Secure evidence and do not play detective."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What do you say first?",
+       "options": [
+        "Thank you, I take this seriously",
+        "Are you sure?",
+        "Who else knows?"
+       ],
+       "answer": 0,
+       "why": "It takes courage to speak."
+      },
+      {
+       "q": "The report concerns the head of purchasing. Who examines it?",
+       "options": [
+        "The head of purchasing",
+        "Nobody",
+        "Someone independent"
+       ],
+       "answer": 2,
+       "why": "Nobody can judge their own case."
+      },
+      {
+       "q": "Reports have risen since a new channel opened. What can this mean?",
+       "options": [
+        "Everything has become worse",
+        "The channel is faulty",
+        "People now trust that they will be heard"
+       ],
+       "answer": 2,
+       "why": "Silence is not the same as order."
+      }
+     ],
+     "outcome": "Receive a report, protect the person, examine it fairly and draw conclusions.",
+     "example": "In a year 18 reports come in: 6 about treatment at work, 5 about purchasing, 4 about safety, 3 others. 11 are confirmed at least in part, about 61%. For 15 of 18 the person who reported hears about the outcome. In the staff survey the year before, 38% had said they would dare to report. Now it is 64%. So more reports are not a sign of a worse firm. Perhaps it has only begun to hear.",
+     "task": "Write your first answer to a report in five sentences. Then a plan: who examines, what is secured, who must not know yet, by when is there an answer? Look up which protection your law gives to people who report."
+    }
+   ],
+   "sums": 12,
+   "title": "Legal support and compliance in practice",
+   "summary": "Four working lessons for legal assistants, office managers and responsible owners. You will find the rules that apply, read a contract, build compliance that works and handle a report of wrongdoing.",
+   "seo_title": "Compliance and legal support course: rules, contracts, reporting",
+   "seo_description": "Learn practical compliance and legal support. Find the rules that apply, read a contract, build simple controls and handle concerns fairly, with examples.",
+   "sector": "Legal, Regulatory and Compliance Services",
+   "group": "Care, safety and rules"
+  },
+  {
    "code": "life-sciences",
    "careers": [
     {
@@ -14665,6 +15305,326 @@
    "group": "Sustainability"
   },
   {
+   "code": "public-health-and-preventive-care",
+   "careers": [
+    {
+     "role": "Community health worker",
+     "does": "Connects people with care and trusted information",
+     "proof": "A home visit plan with follow-up"
+    },
+    {
+     "role": "Health promotion officer",
+     "does": "Makes healthy choices easier in schools, work and towns",
+     "proof": "A small programme with before and after figures"
+    },
+    {
+     "role": "Disease surveillance assistant",
+     "does": "Collects and checks reports, and notices patterns",
+     "proof": "A weekly chart with a signal explained"
+    },
+    {
+     "role": "Public health programme manager",
+     "does": "Plans, funds and evaluates prevention",
+     "proof": "A programme plan with targets and result"
+    }
+   ],
+   "market": [
+    {
+     "name": "Workplace health plan",
+     "kind": "service",
+     "gets": "Real causes of illness, three measures and a check after six months"
+    },
+    {
+     "name": "Handwashing and hygiene kit for schools",
+     "kind": "product",
+     "gets": "Lesson cards, pictures, supply list and observation sheet"
+    },
+    {
+     "name": "Community health survey",
+     "kind": "project",
+     "gets": "Questions, consent, fair sample, report back and priorities"
+    },
+    {
+     "name": "Clear health message writing",
+     "kind": "service",
+     "gets": "Texts tested with readers, with the final check by your health professionals"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly illness pattern note",
+     "result": "Absence by day, group and reason, without names"
+    },
+    {
+     "job": "Yearly prevention calendar",
+     "result": "Themes, partners, materials and what was achieved"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is this medical advice?",
+     "a": "No. For questions about your own health, please speak with a health professional or your local health service."
+    },
+    {
+     "q": "Do I need a medical background?",
+     "a": "No. Many public health jobs need observation, organisation, language and trust."
+    },
+    {
+     "q": "Where do I find reliable health information?",
+     "a": "At your ministry of health, recognised health authorities and professional bodies. Look at the date and the source."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Read health figures fairly",
+     "ideas": [
+      [
+       "Number needs a population",
+       "50 cases in a town of 10,000 are more than 80 in a town of 100,000."
+      ],
+      [
+       "New or existing",
+       "Incidence counts new cases in a period. Prevalence counts all who have it at one time."
+      ],
+      [
+       "Age changes everything",
+       "An older town has more heart disease, without being less healthy. Compare the same age groups."
+      ],
+      [
+       "More tests, more cases",
+       "If you look harder, you find more. Ask whether the disease or the looking has grown."
+      ],
+      [
+       "Small numbers jump",
+       "From one to three cases is \"a rise of 200%\". Say the numbers."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "30 cases in 5,000 people. How many per 1,000?",
+       "options": [
+        "30",
+        "6",
+        "0.6"
+       ],
+       "answer": 1,
+       "why": "30 divided by 5."
+      },
+      {
+       "q": "What does prevalence count?",
+       "options": [
+        "Only new cases",
+        "All existing cases at a time",
+        "Deaths"
+       ],
+       "answer": 1,
+       "why": "It is a snapshot."
+      },
+      {
+       "q": "Cases double after twice as many tests. What do you ask first?",
+       "options": [
+        "Has the share of positive tests changed?",
+        "Who is guilty?",
+        "Where is the sun?"
+       ],
+       "answer": 0,
+       "why": "Perhaps only the looking has grown."
+      }
+     ],
+     "outcome": "Calculate and compare rates, and recognise a misleading headline.",
+     "example": "Town A has 50 new cases among 10,000 people: 5 per 1,000. Town B has 80 among 100,000: 0.8 per 1,000. The newspaper writes \"B hit hardest\". The rate in A is more than six times higher. When the health officer looks at A, she finds that a clinic began testing everybody in May. So she compares the share of positive tests: 10% before and 10% after. Probably nothing has grown except the testing.",
+     "task": "Find a health headline with a percentage. Look for the actual numbers, the population, the age and the period. Rewrite the headline so that it is true, and no longer than twelve words."
+    },
+    {
+     "title": "Break the chain of infection",
+     "ideas": [
+      [
+       "Six links",
+       "Germ, where it lives, way out, route, way in, person at risk. Break one and it stops."
+      ],
+      [
+       "Know the route",
+       "Air, droplets, hands and surfaces, food and water, insects, blood, sex. Handwashing does little against a mosquito."
+      ],
+      [
+       "Several thin layers",
+       "Vaccination, fresh air, staying home when ill, hands, clean water. Each has holes, and together they hold."
+      ],
+      [
+       "Vaccination protects others too",
+       "If enough people are protected, the germ no longer finds a way to those who cannot be vaccinated. Follow your national programme, and take questions seriously."
+      ],
+      [
+       "Antibiotics do not cure viruses",
+       "Unneeded use helps resistant germs. Take them only as prescribed."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "An illness is spread by mosquitoes. What helps most?",
+       "options": [
+        "Removing standing water and using nets or repellent",
+        "Washing hands",
+        "Masks"
+       ],
+       "answer": 0,
+       "why": "The measure must fit the route."
+      },
+      {
+       "q": "Do antibiotics help against a common cold?",
+       "options": [
+        "Yes, quickly",
+        "No, it is caused by viruses",
+        "Only double the dose"
+       ],
+       "answer": 1,
+       "why": "They act against bacteria."
+      },
+      {
+       "q": "Why use several measures at once?",
+       "options": [
+        "Each has gaps, and together they protect better",
+        "To be strict",
+        "To use everything up"
+       ],
+       "answer": 0,
+       "why": "Layers cover each other's holes."
+      }
+     ],
+     "outcome": "Explain how infections travel, and choose measures that fit the route.",
+     "example": "In a school, 48 children are absent within five days with stomach illness. It looks like a kitchen problem. The nurse maps it: 39 of the 48 are in two classes in the same corridor, and only 9 in the ten others. All ate the same food. So the route is probably from person to person. The soap in the washroom of this corridor had been empty for a week. Soap, cleaning, and staying at home until the health service's waiting time has passed. In the following week, 6 new cases.",
+     "task": "Watch a public washroom for ten minutes, discreetly and without noting persons: how many wash with soap for at least 20 seconds? Count soap, water, towels. Remove one obstacle. Repeat after two weeks."
+    },
+    {
+     "title": "Make the healthy choice the easy one",
+     "ideas": [
+      [
+       "Knowledge alone changes little",
+       "Most people who smoke know that it harms them."
+      ],
+      [
+       "Change the place",
+       "Water within reach, stairs that are light and visible, fruit at eye level, tobacco out of sight."
+      ],
+      [
+       "Without shame",
+       "Shame drives people away. Speak of steps, not of weight or guilt."
+      ],
+      [
+       "The large ones",
+       "Tobacco, unhealthy food, too little movement, alcohol, polluted air. Also sleep, loneliness and work."
+      ],
+      [
+       "One thing, measured",
+       "What do you want to see, by when, and how will you know?"
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Everybody knows it and nobody does it. What is missing?",
+       "options": [
+        "An easier way in everyday life",
+        "Another poster",
+        "A fine"
+       ],
+       "answer": 0,
+       "why": "Surroundings steer behaviour."
+      },
+      {
+       "q": "How do you talk about weight?",
+       "options": [
+        "With respect and concrete steps",
+        "With shock pictures",
+        "Loudly"
+       ],
+       "answer": 0,
+       "why": "Shame rarely helps and often harms."
+      },
+      {
+       "q": "What makes a programme testable?",
+       "options": [
+        "A measured target with a date",
+        "A slogan",
+        "A famous person"
+       ],
+       "answer": 0,
+       "why": "You can compare before and after."
+      }
+     ],
+     "outcome": "Plan a small prevention programme that changes the surroundings and not only minds.",
+     "example": "A firm with 150 staff has expensive posters about water. Sales of sweet drinks remain at 420 a week. Then it puts cooled water at the entrance and moves the sweet drinks from the counter to the back. After six weeks it is 290, a fall of about 31%. Nothing was forbidden and nobody was lectured. The posters had cost 600, the cooler 250.",
+     "task": "Choose a place where people eat, wait or work. Note what is easiest to do there. Change one thing so that a healthier choice becomes easier. Count for a week before and a week after."
+    },
+    {
+     "title": "Reach those who are missed",
+     "ideas": [
+      [
+       "Averages hide people",
+       "85% coverage can mean 95% here and 40% there."
+      ],
+      [
+       "Ask why, not what is wrong with them",
+       "Distance, cost, hours, language, fear, bad experience, no papers."
+      ],
+      [
+       "Trust has a face",
+       "A neighbour, midwife, hairdresser or imam often reaches further than an office."
+      ],
+      [
+       "Answer rumours with respect",
+       "Ask what they have heard. Say what is known, what is not, and where you got it."
+      ],
+      [
+       "Screening has two sides",
+       "It can save lives, and it can cause false alarms and unnecessary treatment. People need both sides to decide. Follow the national recommendations."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Coverage is 85%. What do you ask next?",
+       "options": [
+        "How do we celebrate?",
+        "Who is to blame?",
+        "Is it the same everywhere?"
+       ],
+       "answer": 2,
+       "why": "Gaps hide in the average."
+      },
+      {
+       "q": "Parents do not come between 8 and 4. What is the first idea?",
+       "options": [
+        "They do not care",
+        "Opening hours that fit their work",
+        "A letter with a threat"
+       ],
+       "answer": 1,
+       "why": "Ask about the obstacle."
+      },
+      {
+       "q": "What should people hear before a screening?",
+       "options": [
+        "Benefit and possible harm",
+        "Only the benefit",
+        "Nothing, to avoid worry"
+       ],
+       "answer": 0,
+       "why": "It is their decision."
+      }
+     ],
+     "outcome": "Find out who is not reached, why, and change the offer with them.",
+     "example": "Of 500 children, 425 are vaccinated, 85%. The nurse separates it by area: centre 380 of 400, or 95%, and the workers' hostel 45 of 100, or 45%. The parents there work from 6 to 6, and the clinic is open from 8 to 4. Nobody had refused. A team comes on two Friday evenings with an interpreter from the hostel. Afterwards it is 88 of 100. The average rises to 93.6%, but the important number is another one.",
+     "task": "Take an offer that you know, such as a check-up day or a course. Who comes, and who does not? Ask three people from the missing group what stops them. Change one thing with them, and ask again."
+    }
+   ],
+   "sums": 9,
+   "title": "Public health and prevention in practice",
+   "summary": "Four working lessons for community health workers, teachers, employers and local leaders. You will read health figures, stop the spread of infection, help healthy choices and reach those who are missed.",
+   "seo_title": "Public health course: rates, infection control, prevention, outreach",
+   "seo_description": "Learn practical public health. Compare rates fairly, break the chain of infection, make healthy choices easier and reach people who are missed, with examples.",
+   "sector": "Public Health and Preventive Care",
+   "group": "Care, safety and rules"
+  },
+  {
    "code": "real-estate-development-and-management",
    "careers": [
     {
@@ -14983,6 +15943,326 @@
    "seo_description": "Learn practical property skills. Judge a location, calculate yield, test a development budget, treat tenants fairly and plan repairs, with worked examples.",
    "sector": "Real Estate Development and Management",
    "group": "Building and running places"
+  },
+  {
+   "code": "rehabilitation-and-assistive-technology",
+   "careers": [
+    {
+     "role": "Rehabilitation assistant",
+     "does": "Supports exercises and daily tasks under professional guidance",
+     "proof": "A record of progress in the person's own goals"
+    },
+    {
+     "role": "Assistive technology technician",
+     "does": "Adjusts, maintains and repairs aids",
+     "proof": "Ten aids checked, with faults and repairs"
+    },
+    {
+     "role": "Accessibility adviser",
+     "does": "Finds and removes barriers in buildings and services",
+     "proof": "A visit with a ranked plan"
+    },
+    {
+     "role": "Inclusive employment coach",
+     "does": "Matches people, tasks and adjustments at work",
+     "proof": "A successful placement after six months"
+    }
+   ],
+   "market": [
+    {
+     "name": "Home access visit",
+     "kind": "service",
+     "gets": "Entrance, bathroom, bed, kitchen, with sketches and costs"
+    },
+    {
+     "name": "Wheelchair care day",
+     "kind": "service",
+     "gets": "Tyres, brakes, cushion and fit checked, with small repairs"
+    },
+    {
+     "name": "Workplace adjustment plan",
+     "kind": "service",
+     "gets": "Tasks, barriers, solutions and an agreed trial"
+    },
+    {
+     "name": "Low-cost aid guide",
+     "kind": "product",
+     "gets": "Simple aids to make or buy, with safety limits"
+    }
+   ],
+   "work": [
+    {
+     "job": "Monthly aid check",
+     "result": "Brakes, tips, straps, batteries and defects"
+    },
+    {
+     "job": "Follow-up calls",
+     "result": "Is it used, does it hurt, what has changed?"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I treat patients after this course?",
+     "a": "No. Assessment and therapy belong to qualified and, where required, registered professionals. You learn to support, observe and organise."
+    },
+    {
+     "q": "Are assistive devices only for old people?",
+     "a": "No. Children, workers, athletes, everyone. Glasses are one as well."
+    },
+    {
+     "q": "Is good technology always expensive?",
+     "a": "No. A handrail, a contrasting strip or a thicker handle can change a day. What matters is that it fits."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Begin with what the person wants",
+     "ideas": [
+      [
+       "What would you like to do again?",
+       "\"Bend the knee to 90 degrees\" is a measurement. \"Go to the mosque on Friday\" is a goal."
+      ],
+      [
+       "Ability is more than the body",
+       "Body, activity, taking part, surroundings, and the person themself. A ramp can do more than a muscle."
+      ],
+      [
+       "Nothing about us without us",
+       "The person decides, even if you would choose differently. Speak to them, not about them."
+      ],
+      [
+       "Little steps, visible",
+       "Something that works this week."
+      ],
+      [
+       "Safety and red flags",
+       "New weakness, chest pain, sudden confusion, falls, swelling, wounds: stop, and get medical help."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which is a goal for the person?",
+       "options": [
+        "Going to Friday prayers alone",
+        "90 degrees of bending",
+        "Ten repetitions"
+       ],
+       "answer": 0,
+       "why": "It has meaning in their life."
+      },
+      {
+       "q": "The person wants something different from you. Who decides?",
+       "options": [
+        "The family",
+        "The person themself",
+        "Whoever shouts loudest"
+       ],
+       "answer": 1,
+       "why": "It is their life."
+      },
+      {
+       "q": "Sudden new weakness appears during an exercise. What do you do?",
+       "options": [
+        "Carry on more gently",
+        "Take a break and wait until tomorrow",
+        "Stop and get medical help at once"
+       ],
+       "answer": 2,
+       "why": "It may be an emergency."
+      }
+     ],
+     "outcome": "Agree on a goal that is meaningful and measurable, and break it into steps.",
+     "example": "After a stroke, Mr Osei wants to buy bread himself. The shop is 180 m away. Today he manages 40 m with a stick, which is about 22% of the way. The therapist sets the plan: 10 m more each week, a bench at 90 m, practising the kerb and paying with one hand. With the bench he needs two stretches of 90 m. After five weeks he manages 90 m. In the sixth he comes home with bread, and with the news from the street.",
+     "task": "Ask someone, or yourself, about an activity that has become difficult. Write the goal in their own words. Divide it into the body, the activity, the surroundings. Which change of surroundings would help tomorrow?"
+    },
+    {
+     "title": "Choose and fit an aid",
+     "ideas": [
+      [
+       "Person, task, place",
+       "The best wheelchair for a hospital corridor is the worst for a sandy road."
+      ],
+      [
+       "Try it before you buy",
+       "Several models, on the real path, for several days."
+      ],
+      [
+       "Fit is health",
+       "A wrong wheelchair causes sores, pain and crooked sitting. Let trained people measure it."
+      ],
+      [
+       "Simple points",
+       "A stick reaches about to the wrist crease when the person stands upright with arms hanging. A crutch does not press into the armpit."
+      ],
+      [
+       "Training belongs to it",
+       "Kerbs, transfer, charging, cleaning. And the family as well."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What should be considered besides the person?",
+       "options": [
+        "The colour only",
+        "The seller",
+        "The task and the place"
+       ],
+       "answer": 2,
+       "why": "An aid must fit into life."
+      },
+      {
+       "q": "Why do many aids end up in a cupboard?",
+       "options": [
+        "Ingratitude",
+        "They do not fit, are heavy, broken or were never explained",
+        "Too few colours"
+       ],
+       "answer": 1,
+       "why": "All of that can be prevented."
+      },
+      {
+       "q": "Where should an armpit crutch not press?",
+       "options": [
+        "On the hand",
+        "On the floor",
+        "Into the armpit"
+       ],
+       "answer": 2,
+       "why": "Nerves and vessels run there."
+      }
+     ],
+     "outcome": "Match an aid with person, task and place, and check the most important points of fit.",
+     "example": "Of 60 aids given out a year ago, 21 are no longer used, 35%. On the telephone people say: too heavy 8, broken 6, does not fit through the door 4, never shown how 3. So 7 of 21 could have been prevented by trying at home and by a short training, and 6 more by a repair number. The next 60 are tested at home first. A year later 9 are unused.",
+     "task": "Look at an aid in your surroundings, with the owner's consent. Check brakes, rubber tips, screws, straps, height. Ask what annoys them most. Measure the narrowest door on their daily path."
+    },
+    {
+     "title": "Change the home and the job",
+     "ideas": [
+      [
+       "Follow the day",
+       "From bed to toilet, kitchen, door, street, work. Note where help is needed."
+      ],
+      [
+       "Small before large",
+       "Light, a contrasting edge, moving the bed, a second rail, removing the loose carpet."
+      ],
+      [
+       "The bathroom is dangerous",
+       "Non-slip floor, firm handles in solid walls, a shower without a step. A towel rail is not a handle."
+      ],
+      [
+       "Work: change the task, not the person",
+       "Swap tasks, times, tools, seats, software. Much costs nothing."
+      ],
+      [
+       "Way out in an emergency",
+       "Can they get out in a fire, who helps, how do they hear the alarm?"
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What do you check first in a bathroom?",
+       "options": [
+        "Slippery floor, handles and steps",
+        "The colour of the tiles",
+        "The mirror"
+       ],
+       "answer": 0,
+       "why": "Falls happen here most easily."
+      },
+      {
+       "q": "May a towel rail be used as a handle?",
+       "options": [
+        "Yes",
+        "No, it can tear out",
+        "Only with a towel"
+       ],
+       "answer": 1,
+       "why": "Handles need firm anchoring."
+      },
+      {
+       "q": "What is often the cheapest adjustment at work?",
+       "options": [
+        "Swapping tasks, times or places",
+        "A new building",
+        "A lift"
+       ],
+       "answer": 0,
+       "why": "Organisation costs little."
+      }
+     ],
+     "outcome": "Find barriers on a daily path, and propose changes in a sensible order.",
+     "example": "Leila uses a wheelchair and has accounting skills. The office says, \"Too expensive for us.\" The coach lists: ramp 400, desk on blocks 0, exchange of the parking space 0, screen software 90, door closer adjusted 0. In all 490. Looking for and training somebody else would cost an estimated 3,000. After six months she is the one who knows the ledger. The ramp is used by the parcel service as well.",
+     "task": "Follow one daily path at home or at work, and imagine that you use a wheelchair, see poorly or have only one hand free. List the barriers with a price for the solution. Do two of those that cost nothing."
+    },
+    {
+     "title": "Follow up and keep it working",
+     "ideas": [
+      [
+       "Needs change",
+       "Children grow, illnesses progress, homes change. Set a date for the next look."
+      ],
+      [
+       "Skin first",
+       "Red or dark marks, warmth, hardness, pain under seat, straps or splint: relieve the pressure and have it checked."
+      ],
+      [
+       "Repair must be near",
+       "Spare parts, a telephone number, a replacement for the time without."
+      ],
+      [
+       "Measure in life",
+       "How far, how often outside, how much help, how satisfied from 1 to 10?"
+      ],
+      [
+       "Those who care need care",
+       "Lifting technique, aids, rest, somebody to talk to."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A dark, warm mark appears under a strap. What do you do?",
+       "options": [
+        "Relieve the pressure and have it checked",
+        "Pull the strap tighter",
+        "Put powder on it and wait"
+       ],
+       "answer": 0,
+       "why": "It may be the beginning of a wound."
+      },
+      {
+       "q": "What shows that an aid really helps?",
+       "options": [
+        "Its price",
+        "The person does more of what they want",
+        "The brochure"
+       ],
+       "answer": 1,
+       "why": "Life is the measure."
+      },
+      {
+       "q": "Why arrange a next date?",
+       "options": [
+        "For the statistics",
+        "To sell more",
+        "Needs and bodies change"
+       ],
+       "answer": 2,
+       "why": "What fits today may not fit in a year."
+      }
+     ],
+     "outcome": "Set up follow-up, repair and measurement so that the benefit lasts.",
+     "example": "A repair corner records 48 jobs in three months. 26 are tyres, 9 brakes, 7 cushions, 6 others. Tyres are more than half. With puncture-proof ones for 18, and at 12 for each repair and each user having two or three punctures a year, they pay for themselves within a year, if the rougher ride is acceptable. For two people with back pain it is not. They keep air tyres and get a pump. One size does not fit all here either.",
+     "task": "Make a follow-up sheet with six questions: is it used, where not, pain or marks, defects, what has changed, next goal. Call or visit someone after two weeks and after three months."
+    }
+   ],
+   "sums": 12,
+   "title": "Rehabilitation and assistive technology in practice",
+   "summary": "Four working lessons for care staff, technicians, families and employers. You will set goals that matter to the person, choose and fit aids, change homes and workplaces and follow up.",
+   "seo_title": "Rehabilitation and assistive technology course: goals, aids, access",
+   "seo_description": "Learn practical rehabilitation support. Set goals with the person, choose and check assistive devices, remove barriers at home and work and follow up well.",
+   "sector": "Rehabilitation and Assistive Technology",
+   "group": "Care, safety and rules"
   },
   {
    "code": "retail",
@@ -15619,6 +16899,330 @@
    "seo_description": "Learn practical transport skills. Plan a safe trip, calculate cost per kilometre, secure loads, manage tiredness and maintain vehicles, with worked examples.",
    "sector": "Road and Rail Transportation",
    "group": "Moving people and goods"
+  },
+  {
+   "code": "safety-emergency-and-disaster-management",
+   "careers": [
+    {
+     "role": "Safety representative",
+     "does": "Notices dangers and helps to remove them",
+     "proof": "Ten hazards reported, eight removed"
+    },
+    {
+     "role": "Emergency planning officer",
+     "does": "Prepares plans, partners and exercises",
+     "proof": "An exercise with report and improvements"
+    },
+    {
+     "role": "Emergency communications operator",
+     "does": "Takes calls, asks the right questions and sends help",
+     "proof": "A calm, complete call record in training"
+    },
+    {
+     "role": "Community resilience coordinator",
+     "does": "Helps neighbourhoods to prepare and recover",
+     "proof": "A street plan with names and tasks"
+    }
+   ],
+   "market": [
+    {
+     "name": "Site emergency plan",
+     "kind": "service",
+     "gets": "Hazards, roles, routes, contacts and first practice"
+    },
+    {
+     "name": "Tabletop exercise",
+     "kind": "service",
+     "gets": "A realistic case for your leadership, two hours, with a report"
+    },
+    {
+     "name": "Household emergency guide",
+     "kind": "product",
+     "gets": "Water, food, papers, medicine, contacts, adapted to your region"
+    },
+    {
+     "name": "School safety project",
+     "kind": "project",
+     "gets": "Pupils, staff and parents find hazards, practise and improve"
+    }
+   ],
+   "work": [
+    {
+     "job": "Monthly drill or check",
+     "result": "One part practised: alarm, route, call, meeting point"
+    },
+    {
+     "job": "Yearly plan update",
+     "result": "Names, numbers, dangers and lessons"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does this replace first aid training?",
+     "a": "No. Please take a practical first aid course as well. Some things must be practised with your hands."
+    },
+    {
+     "q": "Whom do I call in an emergency?",
+     "a": "Your local emergency number. Save it now, along with fire, ambulance, police and poison service."
+    },
+    {
+     "q": "Is planning worthwhile for a small team?",
+     "a": "Especially there. If three people know what to do, half the battle has been won."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Find the danger before it finds you",
+     "ideas": [
+      [
+       "Walk, look, ask",
+       "With those who do the work, including at night and when cleaning."
+      ],
+      [
+       "Hazard, who, how, what is there, what is missing?",
+       "Five columns are enough."
+      ],
+      [
+       "The order of protection",
+       "Remove, replace, separate by technology, organise, and last equipment for the person."
+      ],
+      [
+       "Near misses are gifts",
+       "Nothing happened, and you know where it will happen."
+      ],
+      [
+       "Who is not standard?",
+       "New, young, pregnant, disabled, alone, not speaking the language. Think of them separately."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which measure is strongest?",
+       "options": [
+        "Gloves",
+        "A sign",
+        "Removing the hazard"
+       ],
+       "answer": 2,
+       "why": "What is not there cannot harm anyone."
+      },
+      {
+       "q": "Someone nearly fell. What do you do?",
+       "options": [
+        "Laugh",
+        "Record it and remove the cause",
+        "Forget it, nothing happened"
+       ],
+       "answer": 1,
+       "why": "Next time someone will fall."
+      },
+      {
+       "q": "Who should take part in the assessment?",
+       "options": [
+        "Those who do the work",
+        "Only the boss",
+        "Nobody"
+       ],
+       "answer": 0,
+       "why": "They know the real way of working."
+      }
+     ],
+     "outcome": "Carry out a risk assessment, and choose measures by the order of strength.",
+     "example": "A kitchen has recorded 26 near misses. 11 are slips at the dishwasher, 42%. The first idea is a sign. The team looks more closely: water drips from the baskets onto smooth tiles. Measures: a grid with a drain (removes the cause), a rough mat (separates), shoes with a good sole (equipment). After three months there is 1 slip. The sign was never hung up.",
+     "task": "Walk through a room with someone who works there. Write five hazards in the five columns. For each, look for a measure higher up the order than the first one you thought of. Do one of them today."
+    },
+    {
+     "title": "Write a plan that fits on one page",
+     "ideas": [
+      [
+       "What is likely here?",
+       "Fire, flood, heat, power cut, earthquake, violence, chemicals. Not everything everywhere."
+      ],
+      [
+       "Three decisions",
+       "Get out, stay in or lock in? For each hazard this must be clear in advance."
+      ],
+      [
+       "Roles, not heroes",
+       "Who alarms, who leads, who counts, who meets the fire service? With a deputy, because someone is always on holiday."
+      ],
+      [
+       "Everyone gets out",
+       "Personal plans for people who cannot use stairs, do not hear the alarm or are frightened. Made with them."
+      ],
+      [
+       "Paper, light, charger",
+       "The plan must work when power and network are gone."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Where should the plan be?",
+       "options": [
+        "Where everyone passes daily, and on paper",
+        "In the safe",
+        "Only in the cloud"
+       ],
+       "answer": 0,
+       "why": "It must be known and reachable."
+      },
+      {
+       "q": "Who makes the plan for a colleague in a wheelchair?",
+       "options": [
+        "The boss alone",
+        "Nobody, the fire service comes",
+        "The colleague together with those responsible"
+       ],
+       "answer": 2,
+       "why": "They know best what works."
+      },
+      {
+       "q": "Why does each role need a deputy?",
+       "options": [
+        "Someone is always absent",
+        "For status",
+        "For the salary"
+       ],
+       "answer": 0,
+       "why": "Emergencies do not look at the holiday list."
+      }
+     ],
+     "outcome": "Prepare a short emergency plan with roles, routes, contacts and people who need help.",
+     "example": "An office with 64 people on three floors has a 40-page plan. In a surprise test, 9 of 20 people asked can name the meeting point, 45%. The plan becomes one page with a drawing, six telephone numbers and four roles with deputies. It hangs beside each kettle. Two months later 18 of 20 know the place. The 40 pages still exist, for the authority.",
+     "task": "Write the plan for your home or your team on one page: dangers, three decisions, route and second route, meeting place, roles, contacts, who needs help. Hang it up. Ask three people about it a week later."
+    },
+    {
+     "title": "Lead the first hour",
+     "ideas": [
+      [
+       "Stop, breathe, look",
+       "Three seconds. Are you safe yourself? A second victim helps nobody."
+      ],
+      [
+       "Alarm early",
+       "It is better to call once too often. Where, what, how many, which injuries or dangers, then wait for questions."
+      ],
+      [
+       "One leads, all know it",
+       "Say it aloud: \"I am in charge until the fire service arrives.\" Give tasks to people by name."
+      ],
+      [
+       "Rescue, contain, care",
+       "People before property. Fight a small fire only if you have your back to the exit, the right extinguisher and training."
+      ],
+      [
+       "Write down times",
+       "What was known when, and what was decided. It helps the services, and later it helps you."
+      ],
+      [
+       "Say what is certain",
+       "What we know, what we do not know, when the next information comes. Do not name victims publicly."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What is the first thing to check?",
+       "options": [
+        "Whether you yourself are safe",
+        "Who is to blame",
+        "The time"
+       ],
+       "answer": 0,
+       "why": "Only then can you help."
+      },
+      {
+       "q": "One person is missing in the smoke. What do you do?",
+       "options": [
+        "Run in",
+        "Wait silently",
+        "Tell the fire service exactly where they might be"
+       ],
+       "answer": 2,
+       "why": "Trained people with breathing equipment will go."
+      },
+      {
+       "q": "What do you tell worried relatives?",
+       "options": [
+        "What is certain, what is not, and when there will be more",
+        "Guesses",
+        "Nothing at all"
+       ],
+       "answer": 0,
+       "why": "Honesty and a time help."
+      }
+     ],
+     "outcome": "Act in the right order, call for help clearly and pass on information properly.",
+     "example": "10:42 smoke in the store. 10:43 alarm, 10:44 call to the fire service, 10:47 all out. Of 38 people, 37 are counted. Someone wants to run back. The leader stops him and tells the fire service, \"One person missing, probably in the washroom at the back.\" At 10:53 she is brought out. If two people had gone in, three might have been missing. From alarm to counting it took 4 minutes.",
+     "task": "Practise an emergency call with a friend, with an invented event: where, what, how many, which, wait. Swap over. Then write the three sentences with which you would take the lead in a group."
+    },
+    {
+     "title": "Recover, and come back stronger",
+     "ideas": [
+      [
+       "First needs",
+       "Safety, water, warmth, contact with family, information, toilet. Then the rest."
+      ],
+      [
+       "Reactions are normal",
+       "Shaking, sleeplessness, anger, silence. Listen, do not force them to tell. If it does not ease after some weeks or someone is in danger, get professional help."
+      ],
+      [
+       "What must run again first?",
+       "Which service, for whom, in how many hours? Decide this in advance."
+      ],
+      [
+       "Look back within days",
+       "What was planned, what happened, why, what do we change? Without blame."
+      ],
+      [
+       "Do not build the old weakness again",
+       "The socket higher up, the archive on the first floor, the second road."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Someone is very quiet after an accident. What do you do?",
+       "options": [
+        "Make them tell everything",
+        "Offer company, listen, and stay attentive",
+        "Tell them others had it worse"
+       ],
+       "answer": 1,
+       "why": "Do not push, but do not leave them alone."
+      },
+      {
+       "q": "What is a review for?",
+       "options": [
+        "To find someone guilty",
+        "For the archive",
+        "To learn and to change something"
+       ],
+       "answer": 2,
+       "why": "Only a change makes it worthwhile."
+      },
+      {
+       "q": "Help goes to those who apply first. Who is overlooked?",
+       "options": [
+        "Nobody",
+        "The fast ones",
+        "People who cannot apply"
+       ],
+       "answer": 2,
+       "why": "Go and look for them."
+      }
+     ],
+     "outcome": "Support people after an event, set priorities and turn lessons into changes.",
+     "example": "After a flood, a town has 220 damaged homes. By list, help would go first to those who had applied first. By visits, the team finds 31 homes with people who had not applied: old, ill, without internet. These are 14%. They come first. In the review, 23 lessons are written down. A year later 9 have been carried out, 39%. The mayor puts the remaining 14 on the agenda, with a name and a date, at the first meeting of each month.",
+     "task": "Think of an event, large or small: a power cut, a broken pipe. Answer the four questions of the review. Write no more than three changes, each with a name and date. Look in three months whether they have been done."
+    }
+   ],
+   "sums": 10,
+   "title": "Safety and emergency management in practice",
+   "summary": "Four working lessons for responsible people in firms, schools and communities. You will find hazards, plan and practise, lead in the first hour and help recovery.",
+   "seo_title": "Emergency management course: hazards, plans, drills, first hour",
+   "seo_description": "Learn practical safety and emergency management. Find hazards, write a short plan, run useful drills, lead the first hour and support recovery, with tasks.",
+   "sector": "Safety, Emergency and Disaster Management",
+   "group": "Care, safety and rules"
   },
   {
    "code": "smart-cities",
@@ -18147,6 +19751,326 @@
    "seo_description": "Learn practical water care. Measure use, find leaks, store and treat drinking water safely and look after rivers and wells, with clear worked examples.",
    "sector": "Water",
    "group": "Sustainability"
+  },
+  {
+   "code": "wellness-naturopathy-and-integrative-hea",
+   "careers": [
+    {
+     "role": "Wellness assistant",
+     "does": "Prepares rooms, welcomes guests and explains offers honestly",
+     "proof": "A session plan with safety questions"
+    },
+    {
+     "role": "Habit or wellness coach",
+     "does": "Helps people to reach their own goals, without treating illness",
+     "proof": "A four-week plan with weekly talks"
+    },
+    {
+     "role": "Workplace wellbeing coordinator",
+     "does": "Improves working days and not only fruit baskets",
+     "proof": "A programme with measured change"
+    },
+    {
+     "role": "Integrative clinic coordinator",
+     "does": "Keeps traditional and medical care in contact",
+     "proof": "A shared record with consent and clear limits"
+    }
+   ],
+   "market": [
+    {
+     "name": "Four-week habit programme",
+     "kind": "service",
+     "gets": "One goal, weekly talks, simple records and a review"
+    },
+    {
+     "name": "Workplace wellbeing check",
+     "kind": "service",
+     "gets": "Load, breaks, sleep, movement and three changes at the source"
+    },
+    {
+     "name": "Safe session set-up",
+     "kind": "service",
+     "gets": "Questions beforehand, hygiene, consent, emergencies and honest texts"
+    },
+    {
+     "name": "Weekly meal planner",
+     "kind": "product",
+     "gets": "Seasonal, affordable, adaptable to culture and allergies"
+    }
+   ],
+   "work": [
+    {
+     "job": "Monthly wellbeing pulse",
+     "result": "Five anonymous questions, one change and a report back"
+    },
+    {
+     "job": "Claim check before publishing",
+     "result": "Health statements tested against evidence and law"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does this course teach how to cure diseases?",
+     "a": "No. It teaches healthy habits and careful judgement. Please do not stop or change any treatment without your doctor."
+    },
+    {
+     "q": "Is natural always gentle?",
+     "a": "No. Plants can be strong, poisonous or react with medicines. Always tell your doctor and pharmacist what you take."
+    },
+    {
+     "q": "Am I allowed to practise as a naturopath?",
+     "a": "That depends on your country's laws. Many places require recognised training and registration. This course is neither."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Build habits that stay",
+     "ideas": [
+      [
+       "So small that it is almost funny",
+       "Two minutes, one glass, one page. It may grow when it is there every day."
+      ],
+      [
+       "Hang it on something",
+       "\"After brushing my teeth I will...\" An existing habit is the best reminder."
+      ],
+      [
+       "Make the way easy",
+       "Shoes by the door, telephone in another room."
+      ],
+      [
+       "Missing once is life",
+       "Missing twice becomes a new habit. So simply continue the next day."
+      ],
+      [
+       "Not everything is willpower",
+       "Shifts, money, care, fear. If the load is too great, the load must be changed."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which beginning is most promising?",
+       "options": [
+        "One hour every day",
+        "From the first of January",
+        "Five minutes after the morning coffee"
+       ],
+       "answer": 2,
+       "why": "Small, with a clear trigger."
+      },
+      {
+       "q": "You missed one day. What now?",
+       "options": [
+        "Start again next month",
+        "Do double as a punishment",
+        "Simply carry on tomorrow"
+       ],
+       "answer": 2,
+       "why": "One gap is harmless."
+      },
+      {
+       "q": "Someone is exhausted from two jobs. What helps least?",
+       "options": [
+        "Rest",
+        "Support",
+        "\"You need more willpower\""
+       ],
+       "answer": 2,
+       "why": "The load is the problem."
+      }
+     ],
+     "outcome": "Design a small habit with a trigger, and cope with setbacks.",
+     "example": "Jonas wants to do an hour of sport every day. After nine days he stops. New attempt: after his morning coffee, five minutes' walk. In the first month he does it on 26 of 30 days, about 87%, 130 minutes in all. In the third month it is 20 minutes on 25 days, 500 minutes. The first plan sounded better. The second is taking place.",
+     "task": "Choose a habit that takes less than two minutes. Write: \"After ... I will ...\". Mark it in a calendar for 14 days. If it does not work, make it smaller or change the trigger, and do not blame yourself."
+    },
+    {
+     "title": "Eat, move, sleep",
+     "ideas": [
+      [
+       "Half the plate",
+       "Vegetables and fruit. A quarter whole grains, a quarter protein such as pulses, fish or eggs, a little good oil, water. Adapt it to your kitchen and culture."
+      ],
+      [
+       "Beware of forbidding",
+       "The stricter the plan, the shorter it lasts. Those who are ill, pregnant, very young or have had an eating disorder need professional advice."
+      ],
+      [
+       "Movement adds up",
+       "Many health authorities recommend at least 150 minutes of moderate movement a week for adults, and strengthening twice. Every minute counts."
+      ],
+      [
+       "Sleep is not a luxury",
+       "Most adults need about 7 to 9 hours. A fixed time to get up, darkness, cool room, no screen just before."
+      ],
+      [
+       "Stress needs an outlet",
+       "Breathing out slowly, walking, talking, praying, singing. And looking at the cause."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "How much moderate movement a week do many authorities recommend for adults?",
+       "options": [
+        "15 minutes",
+        "1,500 minutes",
+        "At least 150 minutes"
+       ],
+       "answer": 2,
+       "why": "And every start is worthwhile."
+      },
+      {
+       "q": "What helps sleep?",
+       "options": [
+        "A different time each day",
+        "A regular time to get up and a dark room",
+        "Coffee in the evening"
+       ],
+       "answer": 1,
+       "why": "The body loves rhythm."
+      },
+      {
+       "q": "Someone with diabetes asks for a fasting plan. What do you do?",
+       "options": [
+        "Give them one",
+        "Refer them to their doctor or dietitian",
+        "Forbid sugar for ever"
+       ],
+       "answer": 1,
+       "why": "Fasting can be dangerous with medicines."
+      }
+     ],
+     "outcome": "Plan a balanced day without extremes.",
+     "example": "Rosa moves for 10 minutes on the way to the bus, there and back, on five days: 100 minutes. She lacks 50 to reach 150. She does not book a gym. She gets off one stop earlier in the evening, 6 minutes more, for five days: 30. On Saturday she dances for 20 minutes in the kitchen. That is 150. She has not found an extra hour. She has hidden it.",
+     "task": "Write down for three days what you eat, how much you move and how you sleep, without judging. Choose one gap. Plan a change that is cheap, tastes good and fits in your day. Look at it again after a week."
+    },
+    {
+     "title": "Judge health claims",
+     "ideas": [
+      [
+       "Who says so, and who earns?",
+       "The seller is not a neutral source."
+      ],
+      [
+       "Compared with what?",
+       "Many complaints improve by themselves. Only a comparison shows whether the remedy did it."
+      ],
+      [
+       "One story is not proof",
+       "It can be true, and still be no proof for others."
+      ],
+      [
+       "Natural things act as well",
+       "St John's wort, for example, can weaken some medicines, including the pill. Whoever has an effect also has side effects."
+      ],
+      [
+       "Red words",
+       "\"Cures everything\", \"detox\", \"doctors hate it\", \"without side effects\", \"secret\". The more diseases, the less evidence."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "80% improved within a week. What is missing?",
+       "options": [
+        "A photograph",
+        "A star",
+        "The comparison without the remedy"
+       ],
+       "answer": 2,
+       "why": "Many things pass by themselves."
+      },
+      {
+       "q": "A guest takes herbs and heart medicine. What do you advise?",
+       "options": [
+        "Tell the doctor or pharmacist about all of it",
+        "Take more of both",
+        "Stop the medicine"
+       ],
+       "answer": 0,
+       "why": "Interactions can be dangerous."
+      },
+      {
+       "q": "Which phrase is a warning sign?",
+       "options": [
+        "\"Cures 30 diseases without side effects\"",
+        "\"May help with relaxation\"",
+        "\"Ask your doctor\""
+       ],
+       "answer": 0,
+       "why": "Nothing cures everything."
+      }
+     ],
+     "outcome": "Test a claim about a remedy with five questions, and speak about it honestly.",
+     "example": "\"80% feel better after a week of drops against colds.\" 100 people took them. That sounds good. Without drops, suppose 78 of 100 also feel better after a week, because colds pass. The difference is 2 in 100, and may be chance. A bottle costs 19. For the same money there are four kilos of oranges and a pot of tea, and nobody promises that they cure anything.",
+     "task": "Find an advertisement for a health product. Answer: who earns, compared with what, how many people, what harm, what do health authorities say? Rewrite the text so that it is true. How much is left?"
+    },
+    {
+     "title": "Know your limits and work safely",
+     "ideas": [
+      [
+       "Ask beforehand",
+       "Illness, medicines, pregnancy, operations, allergies, pain. Protect the answers."
+      ],
+      [
+       "Consent each time",
+       "Say what you will do, where you will touch, and that they can stop at any time. Then respect it."
+      ],
+      [
+       "Danger signs",
+       "Chest pain, breathlessness, sudden weakness on one side, the worst headache of one's life, loss of blood, unexplained weight loss, high fever with a stiff neck. Get help, some of it at once."
+      ],
+      [
+       "Thoughts of suicide",
+       "Take them seriously, ask calmly, stay with the person, and contact a crisis line or emergency service. You need not solve it alone."
+      ],
+      [
+       "Work together",
+       "\"I'd like you to have this checked\" is a strength. Never advise against a doctor."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A guest has pain in the chest and is short of breath. What do you do?",
+       "options": [
+        "A breathing exercise",
+        "Call emergency help at once",
+        "Offer tea"
+       ],
+       "answer": 1,
+       "why": "It may be a heart attack."
+      },
+      {
+       "q": "How often is consent needed?",
+       "options": [
+        "Once in a lifetime",
+        "Each time, and it can be withdrawn",
+        "Never, they paid"
+       ],
+       "answer": 1,
+       "why": "People may change their mind."
+      },
+      {
+       "q": "When do you refer someone on?",
+       "options": [
+        "Never, or you lose a client",
+        "When it lies beyond your competence or a danger sign appears",
+        "Only when they ask"
+       ],
+       "answer": 1,
+       "why": "Safety comes before business."
+      }
+     ],
+     "outcome": "Lead a safe session with consent, and recognise signs that need a doctor.",
+     "example": "In a studio, 200 guests fill in a short sheet beforehand. 23 mention something important, 11.5%: high blood pressure, pregnancy, a new hip, blood thinners. For 19, the session is adapted. 4 are kindly asked to see a doctor first. One of them comes back after two weeks with flowers. The sheet has six questions, and takes 90 seconds.",
+     "task": "Write a sheet with six questions for a movement or relaxation session. Add your sentences for consent and for referral. Practise saying aloud, \"I'd like you to have this checked first.\" Put the emergency numbers beside it."
+    }
+   ],
+   "sums": 9,
+   "title": "Wellness and healthy habits in practice",
+   "summary": "Four working lessons for wellness staff, coaches and anyone who wants to live well. You will build habits, plan food, movement and sleep, judge health claims and know when to send someone to a doctor.",
+   "seo_title": "Wellness course: habits, food, sleep, safe natural health choices",
+   "seo_description": "Learn honest wellness practice. Build habits, plan food, movement and sleep, judge natural health claims and know when to refer to a doctor, with tasks.",
+   "sector": "Wellness, Naturopathy and Integrative Health",
+   "group": "Care, safety and rules"
   },
   {
    "code": "wholesale-trade-and-distribution",
