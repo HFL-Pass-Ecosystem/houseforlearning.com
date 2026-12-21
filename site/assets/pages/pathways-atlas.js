@@ -30,7 +30,7 @@
     return wrap;
   }
   function card(p){
-    var art = el('article', {'class':'pa-card'});
+    var art = el('article', {'class':'pa-card', 'id': p.code});
     art.appendChild(el('p', {'class':'sector'}, p.code + ' · ' + p.sector));
     art.appendChild(el('h3', null, p.name));
     art.appendChild(el('p', {'class':'pa-trade'}, 'Trade for today: ' + p.trade));
@@ -103,7 +103,15 @@
     prio();
     document.getElementById('pa-q').addEventListener('input', render);
     sel.addEventListener('change', render);
+    var m = /[?&]sector=(S\d+)/.exec(location.search);
+    if (m && d.sectors.some(function(s){ return s.code === m[1]; })) sel.value = m[1];
     render();
+    var card = location.hash.length > 1 ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
+    if (card){
+      var dt = card.querySelector('details');
+      if (dt) dt.open = true;
+      card.scrollIntoView({block:'start'});
+    }
   }
   fetch(DATA_URL).then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
     .then(init)

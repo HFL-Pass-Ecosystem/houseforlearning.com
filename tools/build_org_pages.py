@@ -1,8 +1,8 @@
-"""Rebuild the organisation pages (organisations, workplace, academies, sectors + 12 sector pages,
+"""Rebuild the organisation pages (organisations, workplace, academies, sectors + 15 sector pages,
 services hub, how-we-help, partner) from the content below. Keeps each page's head, menu, footer and
 pager; replaces <main>. Run from the repo root: python3 tools/build_org_pages.py
 Wording comes from the Wix capture and knowledge-base/content-packs/hfl.md, in our own words."""
-import json, re, html
+import json, re, html, os, shutil, urllib.parse
 
 SITE = 'site/'
 E = html.escape
@@ -208,6 +208,9 @@ SECTORS = [
  ('sector-industry', 'Industrial enterprises and management', 'Industry, extraction and converting businesses.'),
  ('sector-energy-fuels', 'Oil and natural gas projects', 'Oil and gas projects.'),
  ('sector-water', 'Water enterprises and development', 'Water infrastructure and projects.'),
+ ('sector-semiconductors', 'Semiconductors and electronics', 'Chips, printed circuit boards, packaging and electronic products.'),
+ ('sector-tourism', 'Tourism and hospitality', 'Hotels, travel, attractions, events and food service.'),
+ ('sector-projects', 'Project management and contracting', 'Planning, pricing, building and handing over projects.'),
 ]
 # course ids (from data/catalogue.json) that relate to each sector, matched by title keyword
 KEYS = {
@@ -223,7 +226,34 @@ KEYS = {
  'sector-industry': ['machinery', 'robotics', '3d printing', 'construction', 'industrial'],
  'sector-energy-fuels': ['biofuel', 'fuel', 'energy'],
  'sector-water': ['water'],
+ 'sector-semiconductors': ['semiconductor', 'electronic', 'circuit'],
+ 'sector-tourism': ['tourism', 'hotel', 'hospitality', 'travel'],
+ 'sector-projects': ['project', 'contract', 'estimat'],
 }
+
+# sector page -> sector codes in assets/pathways/pathways-v2.json (the pathway atlas data)
+PATH_CODES = {
+ 'sector-education': ['S01'], 'sector-sustainability': ['S02'], 'sector-space': ['S03'], 'sector-commercial': ['S04'],
+ 'sector-agriculture': ['S05'], 'sector-sport': ['S06'], 'sector-health-tech': ['S07'], 'sector-msme': ['S08'],
+ 'sector-energy-ict': ['S09'], 'sector-industry': ['S10'], 'sector-water': ['S11'], 'sector-energy-fuels': ['S12'],
+ 'sector-semiconductors': ['S13'], 'sector-tourism': ['S14'], 'sector-projects': ['S15'],
+}
+PATHS = json.load(open(SITE + 'assets/pathways/pathways-v2.json', encoding='utf-8'))['pathways']
+
+def pathway_cards(f):
+    codes = PATH_CODES[f]
+    ps = [p for p in PATHS if p['sector_code'] in codes]
+    out = ['<ul class="o-grid">']
+    for p in ps:
+        first = [c['title'] for c in p['courses'] if c['level'] == 'Foundation'][:3]
+        lad = ' &rarr; '.join(E(x) for x in p['ladder'])
+        fc = ('<p>First courses: ' + '; '.join(E(x) for x in first) + '.</p>') if first else ''
+        out.append(f'<li><h3>{E(p["name"])}</h3><p>Trade for today: {E(p["trade"])}.</p><p>Career ladder: {lad}.</p>{fc}'
+                   f'<p>{p["course_count"]} courses, {p["hours"]} learning hours.</p>'
+                   f'<a class="o-more" href="pathways-atlas.html?sector={p["sector_code"]}#{p["code"]}">See the courses</a></li>')
+    out.append('</ul>')
+    return len(ps), ''.join(out)
+
 SERVICE_LINKS = {
  'sector-education': [('service-edtech.html', 'EdTech'), ('service-life-long-learning.html', 'Lifelong learning')],
  'sector-msme': [('service-msmetech.html', 'MSMETech'), ('service-smetech.html', 'SMETech')],
@@ -264,10 +294,10 @@ def flips(items):
     return ''.join(out)
 
 def sectors():
-    m = hero('sectors we serve', 'Twelve sectors, one learning platform',
+    m = hero('sectors we serve', 'Fifteen sectors, one learning platform',
              'Skills, careers and enterprise support for each.',
              btn('join.html', 'Join') + btn('partner.html', 'Partner with us', True))
-    m += split('the twelve', 'Pick a sector', flips(SECTORS)
+    m += split('the fifteen', 'Pick a sector', flips(SECTORS)
                + '<ul class="o-mini" style="margin-top:26px">' + ''.join(f'<li><a href="{f}.html">{t}</a></li>' for f, t, p in SECTORS) + '</ul>',
                lead='Pick a sector to see what it covers and how learning fits in.', full=True)
     m += cta('not sure where you fit?', 'Tell us what you do', 'We will point you to the right pathway.',
@@ -284,11 +314,21 @@ def sectors():
             if any(k in ct.lower() for k in KEYS[f]):
                 rel.append((href, f'{ct}'))
         rel = rel[:12]
+        if not os.path.exists(SITE + f + '.html'):  # new sector page: start from the water page's head, menu and footer
+            t = read('sector-water.html')
+            t = t.replace('sector-water.html', f + '.html')
+            open(SITE + f + '.html', 'w', encoding='utf-8').write(t)
+            write(f + '.html', '', title=f'{title} | House for Learning', desc=f'{title}: {lead}')
         m = hero('sectors we serve', title, short, btn('join.html', 'Join') + btn('partner.html', 'Partner with us', True))
         if rest:
             m += split('what it covers', 'In this sector', rest, lead=lead)
         else:
             m += split('what it covers', 'In this sector', f'<p class="o-lead">{lead}</p>')
+        npath, pcards = pathway_cards(f)
+        if npath:
+            m += split('course and career pathways', f'Pathways in this sector ({npath})', pcards
+                       + '<div class="o-links">' + btn('pathways-atlas.html?sector=' + PATH_CODES[f][0], 'All pathways in this sector') + '</div>'
+                       '<p class="o-note">Each pathway is a ladder of roles. Courses rise from Foundation to Professional. Course outlines are planned and are not yet open for enrolment.</p>', alt=True, full=True)
         if rel:
             m += split('learn in this sector', 'Related courses',
                        '<ul class="o-mini">' + ''.join(f'<li><a href="{h}">{E(t)}</a></li>' for h, t in rel) + '</ul>'
