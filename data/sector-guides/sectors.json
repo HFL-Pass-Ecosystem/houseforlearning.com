@@ -2195,11 +2195,11 @@
       {
        "q": "A customer buys your painting. May they print it on mugs?",
        "options": [
-        "Always",
         "Only in blue",
-        "Only if you gave that right"
+        "Only if you gave that right",
+        "Always"
        ],
-       "answer": 2,
+       "answer": 1,
        "why": "Owning the object is not owning the copyright."
       },
       {
@@ -6343,11 +6343,11 @@
       {
        "q": "Which comment helps most?",
        "options": [
-        "Well done",
         "Add one example to paragraph two now",
-        "7/10"
+        "7/10",
+        "Well done"
        ],
-       "answer": 1,
+       "answer": 0,
        "why": "It says what to do next."
       },
       {
@@ -15334,7 +15334,7 @@
    ],
    "market": [
     {
-     "name": "Site reading report",
+     "name": "Land condition report",
      "kind": "service",
      "gets": "Soil, water, plants, pressures and a realistic goal for the land"
     },
@@ -20039,11 +20039,11 @@
       {
        "q": "Five readings agree well, but all are 6 mm too small. What is the method?",
        "options": [
-        "True, not precise",
         "Precise, not true",
-        "Both"
+        "Both",
+        "True, not precise"
        ],
-       "answer": 1,
+       "answer": 0,
        "why": "They lie together in the wrong place."
       },
       {
