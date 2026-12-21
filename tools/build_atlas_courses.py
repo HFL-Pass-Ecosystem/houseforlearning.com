@@ -35,8 +35,9 @@ def load_text():
                      lessons=[tuple(y.strip() for y in x.split(': ', 1)) for x in lessons.split(';;')],
                      checks=[qa(x.strip()) for x in checks.split(';;')])
             assert len(c['lessons']) == 4 and all(len(l) == 2 for l in c['lessons']) and len(c['checks']) == 3, code
-            assert code not in out, code
-            out[code] = c
+            # Two writers may have covered the same course: the fuller lesson text is used, both files stay.
+            size = lambda t: sum(len(b.split()) for _, b in t['lessons'])
+            if code not in out or size(c) > size(out[code]): out[code] = c
     return out
 
 def can(o):

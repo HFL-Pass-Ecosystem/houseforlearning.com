@@ -1,0 +1,5 @@
+{
+ "_note": "Course pages that are open to search engines. tools/open_to_search.py removes the noindex tag and the draft wording from pages whose file name matches 'open' and does not match 'keep_hidden'. Take a pattern out of 'open' to hide that group again on the next rebuild. Only full, mostly unique course pages are listed: location editions and the older short versions stay hidden so search engines do not see near-copies.",
+ "open": ["learn-flagship-*.html", "learn-ca-*.html", "learn-brazil-*.html", "learn-ent-*.html"],
+ "keep_hidden": ["learn-flagship-loc-*.html"]
+}

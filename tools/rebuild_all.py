@@ -26,6 +26,7 @@ STEPS = [
     'build_lms_pages',         # LMS screens: join, final check, certificate, My courses, report (no inline scripts)
     'build_services', 'build_support', 'build_wix_content', 'build_org_pages', 'our_story_patch', 'build_home', 'build_timetool',
     'build_ai_income',          # AI side-income path: hub + 15 lessons (own words, no outside names)
+    'build_foundation',         # Pravesha foundation course: hub + 6 lessons + sector picker + 96 sector lessons
     'build_my_learning', 'build_welcome_map', 'build_learner_hub',        # signed-in learning home (test only)
     'build_start_here',        # start-a-course page: real courses a visitor can join and take
     'build_topic_procurement', # procurement analytics learning topic guide
@@ -38,7 +39,7 @@ STEPS = [
     'atle_hfl',                # ATLE(it) ribbon and footer strip on every page, linking to the proofed atle.html
     'build_quizzes',           # final-check questions (assets/quiz) and answer keys (netlify/functions/quizkeys.json)
     'build_atlas_courses', 'build_sector_worlds70',   # one full page for each of the 70 sectors, linked from sector-worlds.html
-    'publish_courses',         # finished adult course pages: open to search, draft marks out, course data for search engines
+    'open_to_search',          # finished course pages listed in data/open-to-search.json lose the draft tag: after every page builder
     'build_sitemap',           # sitemap from the indexable pages: after all page builders
     'build_seo',               # titles at most 70 characters, unique, and real meta descriptions: always last
     'sync_share_tags',         # share tags follow each page's own title, description and address: always last
