@@ -321,6 +321,326 @@
    "group": "Large technology sectors"
   },
   {
+   "code": "cme-medicine",
+   "careers": [
+    {
+     "role": "Clinician educator",
+     "does": "Teaches students and colleagues at the bedside and in class",
+     "proof": "A teaching session with feedback and one improvement"
+    },
+    {
+     "role": "Clinical audit lead",
+     "does": "Measures care against an agreed standard and helps it improve",
+     "proof": "One full audit cycle with a second measurement"
+    },
+    {
+     "role": "Medical writer or reviewer",
+     "does": "Checks that health information is accurate and clear",
+     "proof": "A leaflet rewritten and tested with readers"
+    },
+    {
+     "role": "Clinical safety lead",
+     "does": "Studies incidents and makes safe care easier",
+     "proof": "An incident review that led to a lasting change"
+    }
+   ],
+   "market": [
+    {
+     "name": "Journal club kit",
+     "kind": "product",
+     "gets": "Question sheets, a session plan and a one-page summary form for study groups"
+    },
+    {
+     "name": "Patient leaflet rewriting",
+     "kind": "service",
+     "gets": "Plain wording, tested with readers, with the final clinical check by your own doctors"
+    },
+    {
+     "name": "Audit starter pack",
+     "kind": "product",
+     "gets": "A standard form, a data sheet and a run chart you can fill in by hand"
+    },
+    {
+     "name": "Difficult conversation practice",
+     "kind": "service",
+     "gets": "Small group rehearsal with prepared cases and kind, specific feedback"
+    }
+   ],
+   "work": [
+    {
+     "job": "Monthly journal club",
+     "result": "One study appraised and a written note on whether practice should change"
+    },
+    {
+     "job": "Quarterly small audit",
+     "result": "Result against the standard and one agreed change"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does this give accredited medical education credits?",
+     "a": "We do not claim any accreditation. If you need credits, ask your council or board what it accepts before you enrol."
+    },
+    {
+     "q": "Does the course give treatment advice?",
+     "a": "No. It teaches ways of reasoning, explaining and improving. Clinical decisions follow your training, local guidelines and the patient in front of you."
+    },
+    {
+     "q": "Are the patients in the examples real?",
+     "a": "No. The cases and numbers are invented for teaching, so please do not use them as clinical data."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Read a study without being dazzled",
+     "ideas": [
+      [
+       "Begin with the question",
+       "Who was studied, what was done, compared with what, and which outcome was measured? If you cannot say this in one sentence, read the methods again."
+      ],
+      [
+       "Ask how the groups were made",
+       "Random allocation helps make the groups alike. Without it, the difference may come from who chose the treatment, not from the treatment."
+      ],
+      [
+       "Turn relative into absolute",
+       "\"Halves the risk\" may mean from 20 in 100 to 10 in 100, or from 2 in 10,000 to 1 in 10,000. Only absolute numbers help a patient to choose."
+      ],
+      [
+       "Look for harm and for those who left",
+       "Benefits get headlines. Side effects and people who dropped out are often in a small table."
+      ],
+      [
+       "Would your patients have been included?",
+       "Trials often leave out the very old, the pregnant and those with several illnesses. Say so when you apply the result."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A risk falls from 4% to 3%. What is the absolute reduction?",
+       "options": [
+        "1 percentage point",
+        "25 percentage points",
+        "7 percentage points"
+       ],
+       "answer": 0,
+       "why": "Subtract one rate from the other."
+      },
+      {
+       "q": "What is the main purpose of random allocation?",
+       "options": [
+        "To save money",
+        "To make the trial shorter",
+        "To make the groups alike apart from the treatment"
+       ],
+       "answer": 2,
+       "why": "Fair groups make a fair comparison."
+      },
+      {
+       "q": "A trial left out people over 80. What should you do for a patient of 85?",
+       "options": [
+        "Apply it without comment",
+        "Use judgement and say that the evidence is less certain",
+        "Ignore all evidence"
+       ],
+       "answer": 1,
+       "why": "The result may not carry over."
+      }
+     ],
+     "outcome": "Judge whether a study's result is believable, meaningful and relevant to your patients.",
+     "example": "In an invented trial, 1,000 people take a new medicine and 1,000 take the usual one. Over a year 30 have the event in the new group and 40 in the usual group. The rates are 3% and 4%. The relative reduction is 25%, which sounds large. The absolute reduction is 1 in 100, so about 100 people are treated for a year to prevent one event. Both statements are true. The second one is easier to weigh against cost and side effects.",
+     "task": "Take a study you quoted recently. Write the question in one sentence. Calculate the absolute difference and how many people need treatment to help one. List two groups of your patients who would not have been included."
+    },
+    {
+     "title": "Reason with test results",
+     "ideas": [
+      [
+       "No test speaks alone",
+       "A result changes how likely a disease is. How far it moves depends on how likely the disease was before the test."
+      ],
+      [
+       "Two kinds of accuracy",
+       "Sensitivity is the share of people with the disease whom the test finds. Specificity is the share of people without it whom the test clears."
+      ],
+      [
+       "Rare disease, many false alarms",
+       "When few people have the disease, even a good test produces more false alarms than true finds. This is arithmetic, not a bad laboratory."
+      ],
+      [
+       "Decide before you test",
+       "If neither answer would change what you do, the test can only add cost and worry."
+      ],
+      [
+       "Think in people, not percentages",
+       "Draw 1,000 people and count. Doctors and patients both make fewer mistakes with whole numbers."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What does sensitivity describe?",
+       "options": [
+        "How painful the test is",
+        "How many healthy people are cleared",
+        "How many people with the disease are found"
+       ],
+       "answer": 2,
+       "why": "It concerns those who have the disease."
+      },
+      {
+       "q": "Why are false alarms common in screening?",
+       "options": [
+        "Most people screened do not have the disease",
+        "Machines are old",
+        "Patients are anxious"
+       ],
+       "answer": 0,
+       "why": "A small error rate on many healthy people adds up."
+      },
+      {
+       "q": "When is a test not worth ordering?",
+       "options": [
+        "When no result would change the plan",
+        "When it is cheap",
+        "When the patient asks"
+       ],
+       "answer": 0,
+       "why": "A result should be able to alter what you do."
+      }
+     ],
+     "outcome": "Explain why the same positive test can mean different things in different patients.",
+     "example": "Imagine a test that finds 90% of cases and clears 95% of healthy people. In a screening group of 1,000, suppose 10 have the disease. The test finds 9 of them. Of the 990 without it, 5% are falsely positive, about 50 people. So about 59 are positive and only 9 are ill, roughly 15%. Now use the same test in a clinic where 400 of 1,000 are ill. It finds 360, with 30 false alarms, so about 92% of positives are ill. The test did not change. The people did.",
+     "task": "Choose a test you order often. Find its published sensitivity and specificity. Draw 1,000 people for two settings: low likelihood and high likelihood. Count the true and false positives in each, and write one sentence you could say to a patient in each setting."
+    },
+    {
+     "title": "Talk so that people understand",
+     "ideas": [
+      [
+       "Ask before you tell",
+       "\"What do you already know?\" and \"What worries you most?\" take a minute, and tell you where to begin."
+      ],
+      [
+       "Three points, not twelve",
+       "People under stress keep little. Choose the three things they must know today and write them down."
+      ],
+      [
+       "Check your explanation, not their intelligence",
+       "\"I want to be sure I explained it well. How will you describe this at home?\" This finds gaps without shame."
+      ],
+      [
+       "Give numbers on both sides",
+       "\"About 3 in 100 have this problem, and 97 do not.\" Use the same bottom number for benefit and harm."
+      ],
+      [
+       "Make room for silence",
+       "After hard news, stop. The next words should often be theirs."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What is the kindest way to check understanding?",
+       "options": [
+        "Do you understand?",
+        "Hand over a leaflet",
+        "Ask them to explain it in their own words, to test your explanation"
+       ],
+       "answer": 2,
+       "why": "\"Yes\" is an easy answer that proves little."
+      },
+      {
+       "q": "Which numbers are fair?",
+       "options": [
+        "3 in 100 have the problem and 97 do not",
+        "\"Rarely\" and \"often\"",
+        "Only the benefit"
+       ],
+       "answer": 0,
+       "why": "The same base makes comparison possible."
+      },
+      {
+       "q": "You have just given bad news. What next?",
+       "options": [
+        "Fill the silence",
+        "Pause and let the person respond",
+        "List the tests"
+       ],
+       "answer": 1,
+       "why": "People need time before facts."
+      }
+     ],
+     "outcome": "Explain a condition and a choice in plain words, and check that it was understood.",
+     "example": "A patient refuses a procedure. The doctor explains again, more loudly. A colleague asks, \"What have you heard about it?\" The patient's neighbour died \"from the same thing\". It was a different operation. The colleague explains the difference, says that in this invented case about 2 in 100 people have a serious complication and 98 in 100 do not, and asks the patient to repeat it in their own words. The patient asks for a day to think, and that is respected.",
+     "task": "Write how you would explain one common condition in under 120 words, with no medical terms. Read it to someone outside medicine. Ask them to tell it back. Change whatever they got wrong, because the fault is in the wording."
+    },
+    {
+     "title": "Improve one thing in your own practice",
+     "ideas": [
+      [
+       "Pick something small that matters",
+       "Choose a step you control, which happens often and has an agreed standard. Large topics end as large files."
+      ],
+      [
+       "Write the standard first",
+       "\"Every patient on this medicine has a kidney test recorded in the last 12 months.\" You can now answer yes or no."
+      ],
+      [
+       "A sample is enough",
+       "Thirty records chosen fairly can show a gap. Choose them by a rule, not by memory."
+      ],
+      [
+       "Change the system",
+       "A reminder in the record or a job given to a named person lasts longer than an email asking everyone to remember."
+      ],
+      [
+       "Measure again",
+       "Without the second measurement, it is a survey. Many audits stop just before they become useful."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What turns a survey into an audit cycle?",
+       "options": [
+        "A change followed by a second measurement",
+        "More pages",
+        "A larger font"
+       ],
+       "answer": 0,
+       "why": "Improvement has to be shown."
+      },
+      {
+       "q": "Which standard can be measured?",
+       "options": [
+        "Give good care",
+        "Every patient on the list has the test recorded within 12 months",
+        "Try harder"
+       ],
+       "answer": 1,
+       "why": "A clear yes or no is needed."
+      },
+      {
+       "q": "Which change is likely to last?",
+       "options": [
+        "A stern email",
+        "A poster in the staff room",
+        "Booking the test before the patient leaves"
+       ],
+       "answer": 2,
+       "why": "It no longer depends on memory."
+      }
+     ],
+     "outcome": "Run a small audit that measures care, changes something and measures again.",
+     "example": "A clinic checks 40 records for a yearly test, and 26 have it, which is 65%. The team learns that patients are asked to book it themselves and forget. They begin booking it before the patient leaves. Three months later 36 of 40 have it, which is 90%. The four that are missing had all moved between clinics, so that handover is the next small project. Names were removed from the sheet before it was shared.",
+     "task": "Write one standard for your own practice that can be answered yes or no. Check 20 records, following your workplace's rules on privacy and approval. Write the result, one change to the system and the date of the second check."
+    }
+   ],
+   "sums": 13,
+   "title": "Learning for doctors: evidence, tests and talk",
+   "summary": "Four working lessons for doctors on skills every specialty shares. You will read a study, reason with test results, talk so that patients understand and improve one part of your own practice.",
+   "seo_title": "Continuing learning for doctors: evidence, test results and clear talk",
+   "seo_description": "Shared skills for doctors in every specialty. Read a study, reason with test results, explain risk plainly and run a small audit, with worked examples.",
+   "sector": "Doctors",
+   "group": "Professional development"
+  },
+  {
    "code": "commercial",
    "careers": [
     {
@@ -631,6 +951,1602 @@
    "seo_description": "Learn to run business services well. Write a clear scope, price desks and hours, plan events and set service levels that clients trust, with worked examples.",
    "sector": "Commercial enterprise",
    "group": "Investment, enterprise, development and management"
+  },
+  {
+   "code": "cpd-engineering",
+   "careers": [
+    {
+     "role": "Graduate engineer",
+     "does": "Does checked work under guidance and records what was learned",
+     "proof": "A learning log with evidence for six months"
+    },
+    {
+     "role": "Design engineer",
+     "does": "Turns a need into a design that can be built and maintained",
+     "proof": "One calculation set that another engineer could follow"
+    },
+    {
+     "role": "Checking engineer",
+     "does": "Reviews the work of others independently",
+     "proof": "A review with findings, reasons and close-out"
+    },
+    {
+     "role": "Engineering manager",
+     "does": "Balances safety, cost, time and people",
+     "proof": "A decision note that names the options and the risk accepted"
+    }
+   ],
+   "market": [
+    {
+     "name": "Learning plan review",
+     "kind": "service",
+     "gets": "A one-hour review of your plan against your role and your professional body's published rules"
+    },
+    {
+     "name": "Calculation check template",
+     "kind": "product",
+     "gets": "A cover sheet, assumptions list, unit check and sign-off page"
+    },
+    {
+     "name": "Lessons learned workshop",
+     "kind": "service",
+     "gets": "A guided session on one project, ending in three changes with owners"
+    },
+    {
+     "name": "Report rewriting clinic",
+     "kind": "project",
+     "gets": "Three of your team's reports made shorter and clearer, with notes on why"
+    }
+   ],
+   "work": [
+    {
+     "job": "Independent check of one calculation set",
+     "result": "Findings list, corrected values and a signed record"
+    },
+    {
+     "job": "Monthly learning hour for a team",
+     "result": "One failure or method studied and one change to practice agreed"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does this course count towards my professional body's hours?",
+     "a": "Ask your own body. Each one sets its own rules on what counts and what evidence it needs. We give you a record of what you studied, and we do not claim recognition by any body."
+    },
+    {
+     "q": "Which branch of engineering is this for?",
+     "a": "All of them. The examples come from several branches, and the habits of planning, checking and explaining are shared."
+    },
+    {
+     "q": "I have twenty years of experience. Is it useful?",
+     "a": "The lessons on checking and on failure are written with experienced engineers in mind, because familiar work is where checks are most often skipped."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Plan your learning like an engineering job",
+     "ideas": [
+      [
+       "Start from a gap, not a catalogue",
+       "Compare what your role will need in the next year with what you can do unaided today. The gap is your specification. A course chosen from a list of offers often solves nobody's problem."
+      ],
+      [
+       "Mix the ways you learn",
+       "Courses are only one way. Reviewing a colleague's design, visiting a site, reading a revised standard, mentoring and giving a talk all count as learning when you reflect on them."
+      ],
+      [
+       "Record the change, not the hours",
+       "\"Attended a seminar, 3 hours\" says little. \"Learned to check bolt groups for prying, and changed our template\" says what improved."
+      ],
+      [
+       "Little and often",
+       "A steady hour each week survives a busy year. A plan that depends on one free month does not."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What should a learning plan start from?",
+       "options": [
+        "The cheapest course",
+        "The gap between your role and your ability",
+        "Last year's plan"
+       ],
+       "answer": 1,
+       "why": "The gap tells you what is worth learning."
+      },
+      {
+       "q": "Which record is most useful?",
+       "options": [
+        "Seminar, 3 hours",
+        "Certificate number only",
+        "What I learned and what I changed"
+       ],
+       "answer": 2,
+       "why": "Change shows that learning reached the work."
+      },
+      {
+       "q": "Which of these can be learning?",
+       "options": [
+        "Only classroom courses",
+        "Only paid courses",
+        "Reviewing a design and reflecting on it"
+       ],
+       "answer": 2,
+       "why": "Work teaches when you reflect on it."
+      }
+     ],
+     "outcome": "Write a one-page learning plan tied to your work, with evidence you can show.",
+     "example": "Meera works on pumping stations. Her gap is surge pressure, which a specialist has always handled for her. Her plan has four parts: 6 hours of reading, 4 hours with the specialist, 8 hours repeating an old calculation and 2 hours teaching the team. That is 20 hours. Spread over 10 weeks it is 2 hours a week. Her evidence is the repeated calculation, marked by the specialist, and a one-page guide for the team.",
+     "task": "List five things your role will need next year. Score yourself on each: 0 cannot do, 1 with help, 2 alone, 3 can teach. Choose the lowest score that matters most, and write a plan with an action, a date and the evidence you will keep."
+    },
+    {
+     "title": "Estimate first, then check",
+     "ideas": [
+      [
+       "Guess the size before you calculate",
+       "Write down roughly what you expect. If software then gives ten times more, you will stop and ask why, instead of trusting the decimals."
+      ],
+      [
+       "Units are a free check",
+       "If the units on each side do not match, the formula or an input is wrong. Mixed units have caused expensive failures."
+      ],
+      [
+       "Use a second path",
+       "Repeat the result with a different method, not the same spreadsheet twice. A hand calculation for one simple case is often enough."
+      ],
+      [
+       "Checking needs independence",
+       "A checker who is given the answer tends to find it. Give the checker the need and the inputs, and keep your result aside."
+      ],
+      [
+       "Software answers the question you typed",
+       "A model with a wrong support or a misplaced decimal solves perfectly the wrong problem. Test it on a case with a known answer."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Why estimate before using software?",
+       "options": [
+        "To notice when the answer is the wrong size",
+        "To save electricity",
+        "To replace the software"
+       ],
+       "answer": 0,
+       "why": "An expectation makes a wrong result visible."
+      },
+      {
+       "q": "What makes a check independent?",
+       "options": [
+        "A different method or person, without seeing the answer first",
+        "The same sheet opened twice",
+        "A bigger font"
+       ],
+       "answer": 0,
+       "why": "Repeating a path repeats its mistakes."
+      },
+      {
+       "q": "The units do not match on both sides. What does it mean?",
+       "options": [
+        "It is fine if the number looks right",
+        "Something in the formula or inputs is wrong",
+        "Round the answer"
+       ],
+       "answer": 1,
+       "why": "Units must balance."
+      }
+     ],
+     "outcome": "Use a rough estimate, units and an independent method to catch a wrong answer.",
+     "example": "A tank measures 4 m by 3 m by 2.5 m, so it holds 30 cubic metres. Filled with water at about 1,000 kg per cubic metre, the contents weigh about 30,000 kg. A spreadsheet gives 3,000 kg. The engineer's rough guess was \"around thirty tonnes\", so the error is noticed at once. The cause is a density typed as 100. Without the guess, the floor below would have been designed for a tenth of the load.",
+     "task": "Take a calculation you finished recently. Cover the answer. Estimate it in two lines using round numbers. Then check it by a second method. Note the difference as a percentage and decide whether you can explain it."
+    },
+    {
+     "title": "Learn from failure without blame",
+     "ideas": [
+      [
+       "Describe before you explain",
+       "Write what happened, in order, with times and evidence. Reasons come later. Early explanations close our eyes."
+      ],
+      [
+       "Look past the last person",
+       "\"Operator error\" is usually where the search should start, not stop. Why was the wrong action easy and the right one hard?"
+      ],
+      [
+       "Strong fixes change the system",
+       "Removing the hazard or making the error impossible is stronger than a warning sign. \"Be more careful\" is the weakest fix of all."
+      ],
+      [
+       "Near misses are cheap lessons",
+       "Nothing broke, so people talk freely. Thank those who report, every time, or the reports will stop."
+      ],
+      [
+       "Close the loop",
+       "A lesson is learned only when something has changed and someone has checked that it stayed changed."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which fix is strongest?",
+       "options": [
+        "A poster",
+        "Connectors that cannot be swapped",
+        "Retraining"
+       ],
+       "answer": 1,
+       "why": "Design that prevents the error does not rely on memory."
+      },
+      {
+       "q": "The report says \"operator error\". What next?",
+       "options": [
+        "Ask why the error was easy to make",
+        "Close it",
+        "Fine the operator"
+       ],
+       "answer": 0,
+       "why": "People work inside systems we design."
+      },
+      {
+       "q": "Why welcome near-miss reports?",
+       "options": [
+        "They look good in audits",
+        "They take little paper",
+        "They teach before anyone is hurt"
+       ],
+       "answer": 2,
+       "why": "The lesson comes without the loss."
+      }
+     ],
+     "outcome": "Study a failure or near miss and turn it into one change that will still work next year.",
+     "example": "Two similar hoses were swapped during maintenance, and a pump ran dry. The first draft said \"technician to be retrained\". The team looked again. Both connectors were the same size, the labels had faded and the job was done at night. They chose three changes: connectors of different sizes, engraved tags and a flow check before restart. In the previous year there had been 4 swaps in 200 jobs, or 2%. After the change they checked the next 200 jobs and found none.",
+     "task": "Choose a small failure or near miss you know. Write ten lines of plain facts in time order. Ask \"why was that possible?\" three times. List your fixes, and mark each as weak (a reminder), medium (a check) or strong (the error cannot happen). Keep at least one strong fix."
+    },
+    {
+     "title": "Write so that people can act",
+     "ideas": [
+      [
+       "Put the answer first",
+       "Start with what you recommend and why. The method belongs behind it. Readers are not detectives."
+      ],
+      [
+       "Say how sure you are",
+       "\"Measured\", \"calculated\", \"assumed\" and \"estimated\" are different things. Label each important number."
+      ],
+      [
+       "Write for the reader who will decide",
+       "A manager needs the risk, cost and time. A fitter needs the steps and the torque. One document rarely serves both."
+      ],
+      [
+       "One table beats three paragraphs",
+       "Compare options in rows with the same headings. Give units in the heading."
+      ],
+      [
+       "State what you do not know",
+       "An honest limit protects the reader and you. \"Soil below 3 m was not tested\" may be the most valuable line in the report."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What belongs in the first lines?",
+       "options": [
+        "The history",
+        "The list of software",
+        "The recommendation and the reason"
+       ],
+       "answer": 2,
+       "why": "The reader needs the decision first."
+      },
+      {
+       "q": "Why label a number \"assumed\"?",
+       "options": [
+        "To look modest",
+        "So the reader knows how far to trust it",
+        "To fill space"
+       ],
+       "answer": 1,
+       "why": "Trust depends on where a number came from."
+      },
+      {
+       "q": "A fitter and a director both need information. What is best?",
+       "options": [
+        "A document suited to each",
+        "One long report",
+        "Only a phone call"
+       ],
+       "answer": 0,
+       "why": "They have different decisions to make."
+      }
+     ],
+     "outcome": "Write a technical note whose reader knows the decision needed within a minute.",
+     "example": "A note began with two pages of history. The rewrite begins: \"Replace the cooling fan now for 1,200, or accept a likely stop in summer that would cost about 9,000.\" The new fan costs less than one seventh of the stop. A table then compares three options, each number marked measured or assumed. The manager decides the same afternoon. The history moved to an appendix, and nobody has asked for it.",
+     "task": "Take a report you wrote. Write its message in one sentence of at most 25 words, and move that sentence to the top. Mark every key number as measured, calculated or assumed. Ask someone outside your team what they think you want them to do."
+    }
+   ],
+   "sums": 7,
+   "title": "Professional development for engineers",
+   "summary": "Four working lessons for practising engineers who want to keep growing. You will plan your learning, estimate and check, learn from failure and write so that others can act.",
+   "seo_title": "CPD for engineers: plan learning, check designs, learn from failure",
+   "seo_description": "Practical professional development for engineers. Build a learning record, check calculations, study failures and write clear reports, with worked examples.",
+   "sector": "Engineers",
+   "group": "Professional development"
+  },
+  {
+   "code": "cpd-nursing",
+   "careers": [
+    {
+     "role": "Care assistant",
+     "does": "Gives daily care and reports change early",
+     "proof": "Three clear notes that led to action"
+    },
+    {
+     "role": "Registered nurse",
+     "does": "Assesses, plans and gives care within the licence held",
+     "proof": "A care plan with reasons and a review"
+    },
+    {
+     "role": "Ward or shift leader",
+     "does": "Matches staff to needs and keeps the shift safe",
+     "proof": "A shift plan that shows how priorities were set"
+    },
+    {
+     "role": "Clinical educator",
+     "does": "Helps others to practise safely and grow",
+     "proof": "A skills session with a checklist and feedback"
+    }
+   ],
+   "market": [
+    {
+     "name": "Handover card set",
+     "kind": "product",
+     "gets": "Pocket cards and a wall sheet for structured handover, adapted to your unit's rules"
+    },
+    {
+     "name": "Care home learning hour",
+     "kind": "service",
+     "gets": "A monthly session for the whole team, using everyday situations"
+    },
+    {
+     "name": "Falls review project",
+     "kind": "project",
+     "gets": "Your own falls data sorted by place, time and cause, with changes to test"
+    },
+    {
+     "name": "Family carer guide writing",
+     "kind": "service",
+     "gets": "Plain guidance for families, with the clinical check by your own professionals"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly check of handover quality",
+     "result": "Five handovers observed and one improvement agreed"
+    },
+    {
+     "job": "Monthly harm review",
+     "result": "Falls, skin damage and medicine errors with trends and actions"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can a course make me a registered nurse?",
+     "a": "No. Registration needs an approved programme and your nursing council. This course supports people who already work in care or are thinking about it."
+    },
+    {
+     "q": "Is it useful for families who care at home?",
+     "a": "Yes, especially the lessons on noticing change and on wellbeing. It does not replace advice from the person's own care team."
+    },
+    {
+     "q": "Will my council accept these hours?",
+     "a": "Councils set their own rules. Ask yours first. We give a record of study and claim no recognition."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Notice change before it becomes an emergency",
+     "ideas": [
+      [
+       "Know their normal",
+       "A pulse of 95 may be usual for one person and a warning for another. Record a baseline while the person is well."
+      ],
+      [
+       "Trends speak louder than single numbers",
+       "Four small changes in the same direction matter more than one odd reading. Look back across the chart, not only at the last column."
+      ],
+      [
+       "Breathing is easily missed",
+       "Count breaths for a full minute, quietly. A changing breathing rate is often an early sign, and it is often guessed."
+      ],
+      [
+       "Believe \"not quite right\"",
+       "The feeling of a nurse, or a daughter who says \"this is not my father\", is information. Turn it into observations and report it."
+      ],
+      [
+       "Follow your local system",
+       "Use your unit's early warning chart and call rules. If you are worried, call, even when the score is low."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Why record a baseline?",
+       "options": [
+        "For the archive",
+        "To fill the form",
+        "So that change can be seen"
+       ],
+       "answer": 2,
+       "why": "Change has meaning only against the person's normal."
+      },
+      {
+       "q": "Which finding deserves attention?",
+       "options": [
+        "One odd reading that is normal when repeated",
+        "A steady rise over several readings",
+        "A tidy chart"
+       ],
+       "answer": 1,
+       "why": "A trend shows direction."
+      },
+      {
+       "q": "A daughter says \"he is not himself\". What do you do?",
+       "options": [
+        "Reassure her and move on",
+        "Ask her to wait outside",
+        "Assess him and report what you find"
+       ],
+       "answer": 2,
+       "why": "Families know what is normal."
+      }
+     ],
+     "outcome": "Compare a person with their own usual state and report a change in time.",
+     "example": "Mr K is quiet at breakfast. His breathing rates at 6, 8, 10 and 12 o'clock are 14, 16, 19 and 22 a minute. No single step looks dramatic, yet in six hours it has risen by 8, more than half of where it began. His daughter says he is confused. The care assistant does not wait for the afternoon round. She repeats the reading, tells the nurse, and the nurse calls the doctor under the unit's rules.",
+     "task": "With permission, count a friend's breathing for a full minute while they rest, without announcing the moment you start. Repeat it three times in a day. Then write a two-line note that states the usual range and what change would make you call for help under your local rules."
+    },
+    {
+     "title": "Hand over so nothing falls between shifts",
+     "ideas": [
+      [
+       "Use four steps",
+       "Situation: what is happening now. Background: what led here. Assessment: what you think. Request: what you need, and by when."
+      ],
+      [
+       "Say the request out loud",
+       "\"I am worried\" may be heard as conversation. \"Please see her within 15 minutes\" is a request."
+      ],
+      [
+       "Ask for it to be repeated",
+       "The listener says back the key points. It takes ten seconds, and catches wrong names, doses and sides."
+      ],
+      [
+       "Reduce noise",
+       "Hand over in one place, with the notes open, and ask others not to interrupt unless it is urgent."
+      ],
+      [
+       "Hand over the unfinished",
+       "Most danger sits in what is still pending: a result, a call back, a dose that was held."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which sentence is a clear request?",
+       "options": [
+        "She does not look great",
+        "Please see her within 15 minutes",
+        "Just letting you know"
+       ],
+       "answer": 1,
+       "why": "It names the action and the time."
+      },
+      {
+       "q": "Why does the listener repeat the message?",
+       "options": [
+        "To be polite",
+        "To catch errors at once",
+        "To slow things down"
+       ],
+       "answer": 1,
+       "why": "Errors are easiest to fix in the same minute."
+      },
+      {
+       "q": "What is most often lost at shift change?",
+       "options": [
+        "The weather",
+        "The patient's name",
+        "Tasks that are still pending"
+       ],
+       "answer": 2,
+       "why": "Unfinished things need a new owner."
+      }
+     ],
+     "outcome": "Give a handover in under two minutes that says what is wrong and what you need.",
+     "example": "\"This is Asha on Ward 2 about Mrs L in bed 6. She is short of breath. She had surgery yesterday and was well this morning. Her breathing rate has gone from 16 to 26 and she cannot finish a sentence. I think she is getting worse. Please come now. Shall I start anything while you are on the way?\" That is under 30 seconds. The doctor repeats: \"Bed 6, Mrs L, breathing 26, coming now.\" Asha writes down the time of the call.",
+     "task": "Write a handover for an invented person using the four steps. Record yourself. Aim for under one minute. Check whether a listener could answer three questions: who, how urgent, and what is wanted?"
+    },
+    {
+     "title": "Prevent harm in ordinary care",
+     "ideas": [
+      [
+       "Most falls have a reason",
+       "Hurrying to the toilet, poor light, loose shoes, new medicines. Look for the reason before you reach for an alarm."
+      ],
+      [
+       "Skin tells you early",
+       "Look at heels, hips and the base of the spine. A mark that does not fade when pressed, or skin that feels warmer or harder than around it, needs reporting. On darker skin the colour change can be hard to see, so use touch and ask about pain."
+      ],
+      [
+       "Protect medicine time",
+       "Right person, medicine, dose, route and time, checked against the record each time. If someone interrupts, start the check again."
+      ],
+      [
+       "Hands first",
+       "Clean hands before and after contact, every time, remain one of the simplest ways to prevent infection."
+      ],
+      [
+       "Report without fear",
+       "An error reported early can be put right. An error hidden can be repeated by someone else tomorrow."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "You are interrupted while preparing medicines. What next?",
+       "options": [
+        "Start the check again",
+        "Carry on from memory",
+        "Ask the visitor to finish"
+       ],
+       "answer": 0,
+       "why": "Interruptions cause slips."
+      },
+      {
+       "q": "Falls cluster at 5 to 7 in the morning. What is the best first step?",
+       "options": [
+        "Buy alarms for all",
+        "Restrict walking",
+        "Find out what people need at that time"
+       ],
+       "answer": 2,
+       "why": "The reason points to the remedy."
+      },
+      {
+       "q": "How do you look for early pressure damage on dark skin?",
+       "options": [
+        "Also feel for warmth, hardness and pain",
+        "Look only for redness",
+        "Wait for a wound"
+       ],
+       "answer": 0,
+       "why": "Colour alone can miss it."
+      }
+     ],
+     "outcome": "Spot the everyday risks of falls, skin damage and medicine mix-ups, and act on them.",
+     "example": "A care home counts 20 falls in three months. When the team sorts them, 12 happened between 5 and 7 in the morning, and 9 of those 12 were on the way to the toilet. An alarm for everyone was the first idea. Instead, a member of staff offers help at 4:45, and night lights are fitted. In the next three months there are 11 falls in all, and 3 in the early hours. The team is careful to say that numbers this small can vary by chance, and it keeps counting.",
+     "task": "Walk the path from a bed to a toilet as if you were unsteady and it was dark. List every hazard. Fix one today. For the rest, write who can fix it and by when."
+    },
+    {
+     "title": "Care for the carers",
+     "ideas": [
+      [
+       "Strain is not weakness",
+       "Long shifts, grief and moral distress wear people down. Signs include poor sleep, a short temper, dread before work and feeling nothing at all."
+      ],
+      [
+       "Rest is a safety measure",
+       "Tired people miss things. A break taken properly protects patients as well as staff."
+      ],
+      [
+       "Talk soon after hard events",
+       "A ten-minute talk after a death or an emergency helps. What happened, how are we, who needs more support?"
+      ],
+      [
+       "Set kind limits",
+       "\"I can stay 15 minutes, then I must go\" is honest. A yes given with resentment helps nobody for long."
+      ],
+      [
+       "Know where help is",
+       "Keep the names of your workplace support, a doctor and a crisis line to hand before anyone needs them."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What is a useful opening to a worried colleague?",
+       "options": [
+        "Cheer up",
+        "How are you, really?",
+        "Others have it worse"
+       ],
+       "answer": 1,
+       "why": "It invites an honest answer."
+      },
+      {
+       "q": "Why are breaks a patient safety matter?",
+       "options": [
+        "They fill the rota",
+        "Tired people miss things",
+        "They are pleasant"
+       ],
+       "answer": 1,
+       "why": "Attention falls with fatigue."
+      },
+      {
+       "q": "Several staff show strain. What should a leader examine?",
+       "options": [
+        "Their character",
+        "The uniform",
+        "The workload and rota"
+       ],
+       "answer": 2,
+       "why": "A shared problem often has a shared cause."
+      }
+     ],
+     "outcome": "Recognise strain in yourself or a colleague and take one useful step.",
+     "example": "Over four weeks, a nurse works 48, 52, 50 and 54 hours, an average of 51. She snaps at a student and cries in the car. Her leader does not say \"be strong\". She asks, \"How are you, really?\" and listens. They move two night shifts, protect one full weekend and book a talk with the support service. The leader also notices that 3 of 12 staff have similar hours, so she raises the rota itself, not only one person's feelings.",
+     "task": "Write your own three early signs of strain and one thing that helps with each. Share one with someone you trust. Then find and save two contacts for support. If you are struggling now, please contact one of them today."
+    }
+   ],
+   "sums": 7,
+   "title": "Professional development for nurses and care staff",
+   "summary": "Four working lessons for nurses and the wider care team. You will notice change early, hand over clearly, prevent harm and look after the people who care.",
+   "seo_title": "Nursing CPD course: early warning, handover, safe care and wellbeing",
+   "seo_description": "Practical learning for nurses and care staff. Notice change early, give a clear handover, prevent common harm and protect your own wellbeing, with examples.",
+   "sector": "Nurses and medical staff",
+   "group": "Professional development"
+  },
+  {
+   "code": "cpd-sport",
+   "careers": [
+    {
+     "role": "Assistant coach",
+     "does": "Helps to run safe, active sessions",
+     "proof": "A session plan delivered and reviewed"
+    },
+    {
+     "role": "Fitness instructor",
+     "does": "Guides exercise for groups or individuals within their qualification",
+     "proof": "A six-week programme with records and changes"
+    },
+    {
+     "role": "Head coach",
+     "does": "Plans a season and develops people",
+     "proof": "A season plan showing load, rest and reviews"
+    },
+    {
+     "role": "Sports programme manager",
+     "does": "Runs activities that people can reach and afford",
+     "proof": "A programme report on who came, who stayed and why"
+    }
+   ],
+   "market": [
+    {
+     "name": "Session plan library",
+     "kind": "product",
+     "gets": "Ready plans by age and space, with easier and harder forms"
+    },
+    {
+     "name": "Club safety check",
+     "kind": "service",
+     "gets": "Emergency plan, equipment, child protection and record gaps, with a fix list"
+    },
+    {
+     "name": "Beginner running programme",
+     "kind": "project",
+     "gets": "Eight weeks for a workplace or community, with trained leaders"
+    },
+    {
+     "name": "Coach observation and feedback",
+     "kind": "service",
+     "gets": "One session watched and three practical points for the next"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly session plans and review",
+     "result": "Plans, attendance and one change after each session"
+    },
+    {
+     "job": "Monthly equipment and safety check",
+     "result": "Checked items, faults and who will repair them"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I work as a coach after this course?",
+     "a": "It gives useful skills, not a coaching licence. Many sports and places require a licence, first aid training and a background check. Ask your federation."
+    },
+    {
+     "q": "Is this medical advice?",
+     "a": "No. Anyone with an illness, pain, a recent injury or a pregnancy should speak to a health professional before starting or changing exercise."
+    },
+    {
+     "q": "We have no money for equipment. Will it help?",
+     "a": "Yes. The examples use open space, markers and body weight."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Plan a session people want to come back to",
+     "ideas": [
+      [
+       "One aim",
+       "\"Pass and move into space\" can be coached. \"Get better at football\" cannot."
+      ],
+      [
+       "Count the active minutes",
+       "Queues and long talks are the enemy. Small groups and more balls give everyone more practice."
+      ],
+      [
+       "Warm up for what is coming",
+       "Start gently, then rehearse the movements of the session, slowly building to full speed."
+      ],
+      [
+       "Make it easier or harder",
+       "Change the space, the time, the equipment or the number of players. Prepare both directions before you begin."
+      ],
+      [
+       "End with two questions",
+       "\"What worked? What will you try next time?\" Then write one line for yourself."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which aim can be coached today?",
+       "options": [
+        "Pass and move into space",
+        "Become champions",
+        "Be better"
+       ],
+       "answer": 0,
+       "why": "It is specific enough to see."
+      },
+      {
+       "q": "How do you give more practice without more time?",
+       "options": [
+        "Longer talks",
+        "One long queue",
+        "Smaller groups with more equipment"
+       ],
+       "answer": 2,
+       "why": "Less waiting means more turns."
+      },
+      {
+       "q": "What should a warm-up do?",
+       "options": [
+        "Build gently towards the session's movements",
+        "Tire people out",
+        "Replace the session"
+       ],
+       "answer": 0,
+       "why": "It prepares the body for what follows."
+      }
+     ],
+     "outcome": "Write a session plan with a clear aim, lots of activity and a way to adapt it.",
+     "example": "Twenty children share one ball line and each has 3 turns in ten minutes. The coach makes five groups of four with a ball each, and now each child has about 15 turns in the same time. That is five times the practice, with no more minutes. The 60-minute plan becomes 10 for the warm-up, 20 for the skill, 25 for small games and 5 to finish.",
+     "task": "Write a 45-minute plan for a group you know, with one aim. For each part, write one way to make it easier and one to make it harder. Then watch one person for five minutes in a real session, and time how long they are active."
+    },
+    {
+     "title": "Build load slowly, and respect rest",
+     "ideas": [
+      [
+       "The body adapts to what it can recover from",
+       "Training is the request. Rest, food and sleep are where the answer is built."
+      ],
+      [
+       "Change one thing at a time",
+       "Add distance, speed or days, not all three. If something hurts, you will then know why."
+      ],
+      [
+       "Measure how hard it felt",
+       "Ask for a score from 0 to 10 after the session, and multiply it by the minutes. This simple number lets you compare weeks."
+      ],
+      [
+       "Watch for jumps",
+       "A sudden leap after a holiday or an illness is a common story behind injury. No single percentage is safe for everyone, so go by the person."
+      ],
+      [
+       "Pain is information",
+       "Mild muscle soreness for a day or two is usual. Sharp pain, swelling, or pain that changes how someone moves means stop and get advice."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What is session load in this lesson?",
+       "options": [
+        "Weight lifted",
+        "Calories eaten",
+        "Minutes multiplied by effort score"
+       ],
+       "answer": 2,
+       "why": "It joins how long with how hard."
+      },
+      {
+       "q": "When does the body build fitness?",
+       "options": [
+        "Only during exercise",
+        "During the warm-up",
+        "During recovery after training"
+       ],
+       "answer": 2,
+       "why": "Training asks and rest answers."
+      },
+      {
+       "q": "An athlete returns after three weeks of illness. What is wise?",
+       "options": [
+        "Catch up quickly",
+        "Test the maximum",
+        "Start lower and build up"
+       ],
+       "answer": 2,
+       "why": "A sudden jump raises the risk."
+      }
+     ],
+     "outcome": "Plan several weeks of training that grow with care and leave room to recover.",
+     "example": "Ravi runs three times in a week: 30 minutes at effort 4, 30 at 5 and 40 at 6. His load is 120 plus 150 plus 240, which is 510. The next week he plans a race and an extra run for a total of 900, a rise of about 76%. His coach suggests 560, about 10% more, and a lighter fourth week. Ravi keeps the race and drops the extra run. Chest pain, fainting or severe breathlessness at any time would mean stopping and calling emergency help.",
+     "task": "Record the minutes and effort score of every session for two weeks, for yourself or a willing athlete. Calculate the load for each week. Mark the largest jump, and write how you would smooth it."
+    },
+    {
+     "title": "Teach a skill so that it stays",
+     "ideas": [
+      [
+       "Show, then say little",
+       "One good demonstration and one short cue beat a lecture. \"Push the ground away\" may do more than ten joint angles."
+      ],
+      [
+       "Direct attention outwards",
+       "Many learners do better thinking about the effect, \"hit the top of the net\", than about their elbow."
+      ],
+      [
+       "Let them solve problems",
+       "Games with a changed rule teach decisions as well as movements. A cone never tackles anyone."
+      ],
+      [
+       "Mix the practice",
+       "Doing one thing twenty times looks tidy today. Mixing two or three skills looks messy, and often lasts longer."
+      ],
+      [
+       "Praise what can be repeated",
+       "\"You looked up before you passed\" helps more than \"brilliant!\""
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which praise teaches most?",
+       "options": [
+        "Great!",
+        "You looked up before you passed",
+        "You are talented"
+       ],
+       "answer": 1,
+       "why": "It names something the player can repeat."
+      },
+      {
+       "q": "When should you judge learning?",
+       "options": [
+        "Later, in a real situation",
+        "At the end of the drill",
+        "Before the drill"
+       ],
+       "answer": 0,
+       "why": "Performance today is not the same as learning."
+      },
+      {
+       "q": "How many cues should a beginner get at once?",
+       "options": [
+        "Ten",
+        "None, ever",
+        "One"
+       ],
+       "answer": 2,
+       "why": "Attention is limited."
+      }
+     ],
+     "outcome": "Teach a movement with a clear picture, few words and useful practice.",
+     "example": "Two groups practise serving. Group A makes 30 serves to one spot and hits 18, or 60%. Group B serves to three spots in changing order and hits 13 of 30, about 43%. A looks better. A week later, in a game, the coach counts again: A hits 9 of 30 and B hits 14. This is one invented example, not proof, but it shows why a coach should judge learning later and not only at the end of practice.",
+     "task": "Choose one skill. Write one cue of at most six words. Design a small game where the skill is useful. Teach it, then test it again a week later without a reminder, and note what stayed."
+    },
+    {
+     "title": "Keep people safe and welcome",
+     "ideas": [
+      [
+       "Have an emergency plan",
+       "Know who calls, the exact address, where the first aid kit and nearest defibrillator are, and who meets the ambulance. Practise it once a term."
+      ],
+      [
+       "If the head is hurt, stop",
+       "A player with a suspected concussion leaves the game and does not return that day. A health professional decides about the way back."
+      ],
+      [
+       "Respect the heat",
+       "Move the session to a cooler hour, add shade and drink breaks, and shorten it. Confusion or collapse in the heat is an emergency: call for help and start cooling the person at once."
+      ],
+      [
+       "Protect children always",
+       "Follow your club's safeguarding rules. Avoid being alone with a child out of sight, keep messages open to parents and report concerns to the named person."
+      ],
+      [
+       "Ask who is not here",
+       "Cost, time, clothing, transport, fear of being laughed at. Each is a barrier somebody can lower."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A player may have a concussion but feels fine. What do you do?",
+       "options": [
+        "Take them out for the day and arrange a health check",
+        "Let them play on",
+        "Give them five minutes"
+       ],
+       "answer": 0,
+       "why": "Feeling fine is not a safe test."
+      },
+      {
+       "q": "Someone collapses confused in great heat. What is it?",
+       "options": [
+        "Tiredness",
+        "A reason for a short rest only",
+        "An emergency: call help and cool them at once"
+       ],
+       "answer": 2,
+       "why": "Heat illness can kill quickly."
+      },
+      {
+       "q": "Few women attend. What should a club do first?",
+       "options": [
+        "Decide they are not interested",
+        "Ask what stops them",
+        "Cancel the sessions"
+       ],
+       "answer": 1,
+       "why": "The barrier may be easy to lower."
+      }
+     ],
+     "outcome": "Prepare for an emergency, protect children and remove one barrier to joining.",
+     "example": "A club has 80 members, of whom 12 are women, or 15%. It assumed that women were not interested. It asked 30 women nearby, and 21 said they would come if there was an earlier session and a place to change. The club moved one session to 6 pm, cleaned a changing room and trained two women as leaders. After three months there are 27 women among 95 members, about 28%.",
+     "task": "Write your emergency plan on one page, with the real address and names. Walk through it with a colleague. Then ask three people who do not attend what stops them, and choose one barrier to lower this month."
+    }
+   ],
+   "sums": 13,
+   "title": "Coaching, fitness and sport in practice",
+   "summary": "Four working lessons for coaches, fitness staff and keen volunteers. You will plan a session, build load with care, teach a skill and keep people safe and welcome.",
+   "seo_title": "Sports coaching course: plan sessions, build load, teach skills safely",
+   "seo_description": "Learn practical coaching for sport and fitness. Plan a session, increase training with care, teach a skill step by step and keep everyone safe and welcome.",
+   "sector": "Sport and fitness",
+   "group": "Professional development"
+  },
+  {
+   "code": "cpd-teachers",
+   "careers": [
+    {
+     "role": "Classroom teacher",
+     "does": "Plans, teaches and adjusts for every learner",
+     "proof": "One lesson plan with notes on what changed and why"
+    },
+    {
+     "role": "Vocational trainer",
+     "does": "Turns a job skill into steps people can practise",
+     "proof": "A task breakdown with a practical test"
+    },
+    {
+     "role": "Teacher coach",
+     "does": "Watches, asks and helps a colleague improve one thing",
+     "proof": "A coaching cycle over three visits"
+    },
+    {
+     "role": "Assessment writer",
+     "does": "Writes fair questions and useful mark schemes",
+     "proof": "Ten questions with reasons for each wrong option"
+    }
+   ],
+   "market": [
+    {
+     "name": "Lesson plan review",
+     "kind": "service",
+     "gets": "Written comments on one unit, with a clearer goal, checks and practice"
+    },
+    {
+     "name": "Exit question bank",
+     "kind": "product",
+     "gets": "Short end-of-lesson questions by subject, with common errors explained"
+    },
+    {
+     "name": "Coaching for new teachers",
+     "kind": "service",
+     "gets": "Three observed lessons and three calm conversations"
+    },
+    {
+     "name": "Course conversion",
+     "kind": "project",
+     "gets": "An existing classroom course turned into short lessons with practice and checks"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly look at pupils' work",
+     "result": "One common misunderstanding found and re-taught"
+    },
+    {
+     "job": "Termly review of one unit",
+     "result": "What to keep, cut and change, based on results"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I need a teaching licence to use this?",
+     "a": "Not to study it. To teach in a school you must meet the rules of the place where you work."
+    },
+    {
+     "q": "Does it work for adults and trainers?",
+     "a": "Yes. Clear goals, practice and feedback matter at every age. The examples include both schools and workplaces."
+    },
+    {
+     "q": "I have 45 pupils and no projector. Is it realistic?",
+     "a": "Yes. Every method here works with paper, a board and voices."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Plan from the end backwards",
+     "ideas": [
+      [
+       "What will they do?",
+       "\"Understand fractions\" cannot be seen. \"Put five fractions in order and explain how\" can."
+      ],
+      [
+       "Write the check second",
+       "Decide how you will know before you choose the activities. A lively activity may teach nothing you wanted."
+      ],
+      [
+       "Practice takes most of the time",
+       "People learn what they think about and do. If you talk for 35 of 40 minutes, you have had the practice."
+      ],
+      [
+       "Small steps, then join them",
+       "New ideas fill the mind quickly. Teach one step, let pupils try it, then add the next."
+      ],
+      [
+       "Come back to it",
+       "Something learned once fades. Bring it back next day, next week and next month for a few minutes."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which goal can be seen?",
+       "options": [
+        "Appreciate poetry",
+        "Name two images in a poem and explain their effect",
+        "Know about poems"
+       ],
+       "answer": 1,
+       "why": "You can watch it or read it."
+      },
+      {
+       "q": "When should you write the check?",
+       "options": [
+        "At the end of term",
+        "Before choosing activities",
+        "Only if there is time"
+       ],
+       "answer": 1,
+       "why": "The check tells you which activities matter."
+      },
+      {
+       "q": "What usually deserves most lesson time?",
+       "options": [
+        "The teacher's talk",
+        "Pupils' thinking and practice",
+        "Handing out books"
+       ],
+       "answer": 1,
+       "why": "Learning happens in the learner."
+      }
+     ],
+     "outcome": "Write a goal you can see, the check that proves it and the practice that leads there.",
+     "example": "A 40-minute lesson was planned as 30 minutes of explanation and 10 of exercises. The teacher turns it around: 5 minutes of review, 10 of explanation with one example, 20 of practice in two parts and 5 for a final question. Practice goes from a quarter of the lesson to half of it. The final question is simple: put 1/2, 2/5 and 5/8 in order. In decimals these are 0.5, 0.4 and 0.625, so the right order is 2/5, 1/2, 5/8.",
+     "task": "Take a lesson you will teach soon. Rewrite its goal with a verb you can see. Write the final question. Then remove one activity that does not help pupils to answer it, and give the time to practice."
+    },
+    {
+     "title": "Find out who has understood",
+     "ideas": [
+      [
+       "\"Any questions?\" is not a check",
+       "Silence may mean understanding, confusion or lunch. Ask something that every pupil must answer."
+      ],
+      [
+       "Everyone answers",
+       "Fingers for options A to D, small boards or a scrap of paper. You see 40 minds, not one raised hand."
+      ],
+      [
+       "Wrong options should teach you",
+       "Build each from a real mistake, so the choice tells you what to repair."
+      ],
+      [
+       "Wait",
+       "Count silently to five after a question. More pupils will answer, and the answers get longer."
+      ],
+      [
+       "Decide what you will do with it",
+       "If most are right, move on. If many are wrong, teach it another way, not louder."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What is wrong with \"Does everyone understand?\"",
+       "options": [
+        "It is rude",
+        "It takes too long",
+        "It shows you nothing about their thinking"
+       ],
+       "answer": 2,
+       "why": "Nodding is not evidence."
+      },
+      {
+       "q": "What makes a good wrong option?",
+       "options": [
+        "It is funny",
+        "It comes from a common mistake",
+        "It is very long"
+       ],
+       "answer": 1,
+       "why": "It tells you what to repair."
+      },
+      {
+       "q": "Half the class is wrong. What next?",
+       "options": [
+        "Move on",
+        "Say it again, louder",
+        "Teach it in a different way and check again"
+       ],
+       "answer": 2,
+       "why": "The first explanation did not work for them."
+      }
+     ],
+     "outcome": "Use quick checks that show the thinking of the whole class, not of three volunteers.",
+     "example": "\"Which is larger, 0.35 or 0.4?\" In a class of 40, 22 choose 0.4 and 18 choose 0.35. So 45% are wrong, and probably for the same reason: 35 is larger than 4. The teacher does not repeat the rule. She writes 0.35 and 0.40 as money and asks again. Now 36 are right. The remaining four sit together for five minutes while the rest practise.",
+     "task": "Write one question for your next lesson with three options. Each wrong option must come from a real misunderstanding. Beside it, write what you will do if 90% are right and if only half are right."
+    },
+    {
+     "title": "Teach a class where everyone is different",
+     "ideas": [
+      [
+       "Same goal, different help",
+       "Give some a worked example, some a hint and some none. Do not give a third of the class an easier life and a smaller future."
+      ],
+      [
+       "Remove barriers first",
+       "Small print, difficult language, a noisy seat, hunger. Many \"weak\" pupils are blocked, not unable."
+      ],
+      [
+       "Do not teach to \"learning styles\"",
+       "Sorting children into visual or listening types has not been shown to improve learning. Give everyone words and pictures, and choose what suits the topic."
+      ],
+      [
+       "Groups should change",
+       "Fixed groups become labels. Form them by today's need, and mix them again tomorrow."
+      ],
+      [
+       "Stretch with depth",
+       "Those who finish early need a richer question, not ten more of the same."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "What should stay the same for everyone?",
+       "options": [
+        "The goal",
+        "The help",
+        "The seat"
+       ],
+       "answer": 0,
+       "why": "Support varies and ambition stays."
+      },
+      {
+       "q": "What do quick pupils need?",
+       "options": [
+        "A deeper question",
+        "More of the same",
+        "To wait quietly"
+       ],
+       "answer": 0,
+       "why": "Depth keeps them learning."
+      },
+      {
+       "q": "What does research say about matching teaching to learning styles?",
+       "options": [
+        "It doubles results",
+        "It has not been shown to improve learning",
+        "It is required by law"
+       ],
+       "answer": 1,
+       "why": "The popular idea lacks good support."
+      }
+     ],
+     "outcome": "Keep one goal for all and change the support, not the ambition.",
+     "example": "A trainer teaches invoice checking to 12 people. Four are new to spreadsheets, six are comfortable and two are quick. All have the same goal: find the errors in one set of invoices. The four get a sheet with the first error already explained. The six get the plain sheet. The two must also write a rule that would catch the errors next time. In the end, 11 of 12 find at least eight of the ten errors. The trainer sits with the twelfth, who turns out to need reading glasses.",
+     "task": "Take one exercise from your next lesson. Prepare three forms: with a worked first step, with one hint and with a deeper final question. Keep the goal sentence identical on all three. Then name one barrier you can remove in your room this week."
+    },
+    {
+     "title": "Give feedback that is used",
+     "ideas": [
+      [
+       "Feedback is a recipe, not a verdict",
+       "\"Good effort, 6/10\" ends the conversation. \"Your second paragraph needs one example. Add it now\" begins the work."
+      ],
+      [
+       "One thing at a time",
+       "A page of red ink teaches despair. Choose the point that would improve the work most."
+      ],
+      [
+       "Give time to use it",
+       "If the next lesson does not begin with ten minutes of repair, most comments are read once and forgotten."
+      ],
+      [
+       "Talk to the class about patterns",
+       "When twenty pupils make the same error, do not write the same line twenty times. Teach it once."
+      ],
+      [
+       "Teach them to judge",
+       "Show two pieces of work and ask which is better, and why. Pupils who can see quality can move towards it."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which comment helps most?",
+       "options": [
+        "Well done",
+        "Add one example to paragraph two now",
+        "7/10"
+       ],
+       "answer": 1,
+       "why": "It says what to do next."
+      },
+      {
+       "q": "Twenty pupils make the same error. What is efficient?",
+       "options": [
+        "Write it twenty times",
+        "Ignore it",
+        "Teach it again to the class"
+       ],
+       "answer": 2,
+       "why": "A shared error needs a shared lesson."
+      },
+      {
+       "q": "What must follow feedback?",
+       "options": [
+        "A new topic at once",
+        "Time to use it",
+        "A certificate"
+       ],
+       "answer": 1,
+       "why": "Unused feedback changes nothing."
+      }
+     ],
+     "outcome": "Give feedback that causes better work, without taking your whole evening.",
+     "example": "Marking 40 books at 6 minutes each takes 240 minutes, or 4 hours. The teacher tries another way. She reads all 40 at 1 minute each, making notes on patterns, and finds three common errors. She plans a 15-minute re-teach and writes personal comments for only the 8 who need them, at 3 minutes each. The total is 40 plus 24 plus 15, or 79 minutes. Next morning the class repairs its own work, which rarely happened before.",
+     "task": "Collect one set of work. Read it once without a pen, listing patterns. Write three repair tasks and let pupils choose the one they need. Give ten minutes in class. Compare before and after for five pupils."
+    }
+   ],
+   "sums": 12,
+   "title": "Professional development for teachers and trainers",
+   "summary": "Four working lessons you can try in class the same week. You will plan backwards, find out who has understood, teach a mixed group and give feedback that is used.",
+   "seo_title": "Teacher CPD course: lesson planning, checks, mixed classes, feedback",
+   "seo_description": "Practical professional development for teachers. Plan from the goal, check understanding, teach mixed groups and give feedback that pupils use in class.",
+   "sector": "Teachers",
+   "group": "Professional development"
+  },
+  {
+   "code": "cpe-accounts",
+   "careers": [
+    {
+     "role": "Accounts assistant",
+     "does": "Records and matches transactions accurately",
+     "proof": "A clean month of bank matching with every difference explained"
+    },
+    {
+     "role": "Management accountant",
+     "does": "Turns figures into decisions for managers",
+     "proof": "A one-page monthly report that changed a decision"
+    },
+    {
+     "role": "Internal auditor",
+     "does": "Tests whether controls work in practice",
+     "proof": "A small test with sample, findings and actions"
+    },
+    {
+     "role": "Finance manager",
+     "does": "Protects cash, compliance and the team",
+     "proof": "A 13-week cash view kept up for a quarter"
+    }
+   ],
+   "market": [
+    {
+     "name": "Month-end checklist",
+     "kind": "product",
+     "gets": "Steps, owners, due days and review points for a small team"
+    },
+    {
+     "name": "Bank matching clean-up",
+     "kind": "project",
+     "gets": "Old unmatched items cleared, explained or listed for decision"
+    },
+    {
+     "name": "Cash view set-up",
+     "kind": "service",
+     "gets": "A simple weekly forecast with your own data and a review habit"
+    },
+    {
+     "name": "Control health check",
+     "kind": "service",
+     "gets": "Who can pay, approve and record, with gaps and practical fixes"
+    }
+   ],
+   "work": [
+    {
+     "job": "Weekly bank matching",
+     "result": "Matched balance and a list of open items with ages"
+    },
+    {
+     "job": "Monthly plain-language finance page",
+     "result": "Five figures, what changed and what to decide"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Will this count for my continuing education hours?",
+     "a": "Your institute decides. Check its rules first. We provide a record of study and claim no approval."
+    },
+    {
+     "q": "Which country's tax rules does it teach?",
+     "a": "None. Tax rules differ and change. The course covers skills that hold everywhere, and tells you when to consult local rules or a licensed adviser."
+    },
+    {
+     "q": "Do I need accounting software?",
+     "a": "No. A spreadsheet or paper is enough for every exercise."
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Reconcile until you can explain every difference",
+     "ideas": [
+      [
+       "Two honest records can disagree",
+       "The bank and your books see the same event on different days. A difference is a question, not yet an error."
+      ],
+      [
+       "Sort the differences",
+       "Timing items will clear by themselves. Items missing from the books need an entry. Errors need correcting. Know which is which."
+      ],
+      [
+       "Age the open items",
+       "A cheque from last week is normal. A cheque from last year is a decision waiting for someone."
+      ],
+      [
+       "Never force a balance",
+       "A \"miscellaneous\" entry to make it fit hides exactly what the matching was meant to find."
+      ],
+      [
+       "Have it reviewed",
+       "Someone other than the preparer signs and dates it, after looking at the open items and not only the total."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A cheque you issued has not reached the bank. What is it?",
+       "options": [
+        "A timing difference",
+        "An error",
+        "Income"
+       ],
+       "answer": 0,
+       "why": "It will clear later."
+      },
+      {
+       "q": "The matching is out by 12. What should you do?",
+       "options": [
+        "Post 12 to miscellaneous",
+        "Find the reason",
+        "Ignore it because it is small"
+       ],
+       "answer": 1,
+       "why": "A small net difference can hide two large errors."
+      },
+      {
+       "q": "Who should review the matching?",
+       "options": [
+        "Someone else",
+        "The person who made it",
+        "Nobody if it balances"
+       ],
+       "answer": 0,
+       "why": "A second pair of eyes is the control."
+      }
+     ],
+     "outcome": "Match a bank statement to the books and explain what remains.",
+     "example": "The bank statement shows 48,200 and the books show 46,950. Payments of 3,100 have been recorded but have not yet reached the bank. A deposit of 1,800 is still on its way. The adjusted bank balance is 46,900. In the books, a bank charge of 50 was never recorded, so the adjusted book balance is also 46,900. Both sides now agree, and each difference has a name.",
+     "task": "Take one month of your own or a practice account. Tick each matching item. Sort the rest into timing, missing or error. Write the entry for each missing item, and the age of each timing item."
+    },
+    {
+     "title": "See the cash before it is gone",
+     "ideas": [
+      [
+       "Profit is not cash",
+       "A sale on 60-day terms is profit today and money in two months. Wages do not wait that long."
+      ],
+      [
+       "Forecast in weeks",
+       "Thirteen weeks covers a quarter and shows the bad week inside a good month."
+      ],
+      [
+       "Use real payment habits",
+       "If a customer always pays 20 days late, forecast 20 days late. Hope is not a method."
+      ],
+      [
+       "Look for the lowest point",
+       "The final figure matters less than the deepest dip along the way."
+      ],
+      [
+       "Compare and correct",
+       "Each week set actual beside forecast, and ask why they differ. The forecast improves because you argue with it."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Why can a profitable firm run out of money?",
+       "options": [
+        "Profit is illegal",
+        "Banks dislike profit",
+        "Customers may pay after the bills fall due"
+       ],
+       "answer": 2,
+       "why": "Timing decides cash."
+      },
+      {
+       "q": "Which figure needs the closest attention?",
+       "options": [
+        "The lowest balance on the way",
+        "The final balance",
+        "The largest receipt"
+       ],
+       "answer": 0,
+       "why": "That is where payments fail."
+      },
+      {
+       "q": "A customer usually pays 20 days late. What do you forecast?",
+       "options": [
+        "The due date",
+        "20 days after the due date",
+        "Never"
+       ],
+       "answer": 1,
+       "why": "Use evidence, not hope."
+      }
+     ],
+     "outcome": "Build a short cash forecast and act on it early.",
+     "example": "A firm begins with 20,000. The receipts expected over four weeks are 15,000, 8,000, 6,000 and 30,000. The payments are 12,000, 18,000, 22,000 and 14,000. The balances at each week's end are 23,000, 13,000, minus 3,000 and 13,000. The month ends well, but week three would fail. Knowing this today, the owner asks one customer to pay 5,000 a week earlier, which lifts week three to 2,000. No loan is needed.",
+     "task": "Build a six-week forecast for a business, a club or your own household. Mark the lowest week. List three honest actions that would lift it, with the date by which each must begin."
+    },
+    {
+     "title": "Make fraud and mistakes difficult",
+     "ideas": [
+      [
+       "Divide the chain",
+       "The person who sets up a supplier should not also approve and pay it. In a tiny team, let the owner review what cannot be divided."
+      ],
+      [
+       "Confirm changed bank details by phone",
+       "Use the number you already have, not the one in the message. False \"new account\" emails are a common way to steal."
+      ],
+      [
+       "Look at patterns",
+       "Payments just under a limit, round amounts, suppliers sharing an address with staff and invoices with consecutive numbers all deserve a calm question."
+      ],
+      [
+       "A signature is not a check",
+       "An approver who never says no is a stamp. Now and then, ask to see the goods or the contract."
+      ],
+      [
+       "Protect the person who asks",
+       "Most staff are honest. Controls protect them from suspicion, and a safe way to report protects everyone."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "An email says a supplier has a new bank account. What do you do?",
+       "options": [
+        "Update it quickly",
+        "Reply to the email",
+        "Call the supplier on the number already on file"
+       ],
+       "answer": 2,
+       "why": "The message itself may be false."
+      },
+      {
+       "q": "Four payments sit just under the approval limit. What does it mean?",
+       "options": [
+        "Certain fraud",
+        "A reason to ask for the documents",
+        "Nothing at all"
+       ],
+       "answer": 1,
+       "why": "A pattern is a question, not proof."
+      },
+      {
+       "q": "The team has only two people. What helps most?",
+       "options": [
+        "Regular review by the owner",
+        "No controls",
+        "More passwords"
+       ],
+       "answer": 0,
+       "why": "Review replaces what cannot be divided."
+      }
+     ],
+     "outcome": "Design simple controls for a small team and test that they work.",
+     "example": "Payments above 5,000 need a second approval. A reviewer lists the month's payments to one supplier: 4,900, 4,950, 4,800 and 4,975. Together they come to 19,625. Each is just below the limit. This does not prove fraud. The reviewer asks for the orders and delivery notes, and learns that a manager split one job to avoid the delay of approval. The fix is a faster approval route, plus a rule that adds up payments to each supplier by month.",
+     "task": "Draw the path of one payment from request to bank. Write a name at each step. Circle any name that appears more than once, and suggest a change or a review for it. Then test one month of payments for amounts just under your limit."
+    },
+    {
+     "title": "Explain figures so that people decide",
+     "ideas": [
+      [
+       "Begin with \"so what\"",
+       "\"Sales rose, but we earned less on each one, because freight went up.\" One sentence tells the story."
+      ],
+      [
+       "Choose five figures",
+       "Cash, sales, margin, money owed to us and one figure that drives this business. The rest can wait in an appendix."
+      ],
+      [
+       "Always compare",
+       "A figure alone is silent. Set it beside last month, the plan or the same month last year, and say which."
+      ],
+      [
+       "Separate price from volume",
+       "\"Sales are up 8%\" may mean more customers, or only higher prices. They lead to different decisions."
+      ],
+      [
+       "End with a choice",
+       "\"We can raise the freight charge, change the carrier or accept the lower margin. I suggest the first.\""
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Sales value rose 8% while units fell 10%. What happened?",
+       "options": [
+        "More customers came",
+        "An error, certainly",
+        "Prices rose"
+       ],
+       "answer": 2,
+       "why": "Fewer units at higher prices."
+      },
+      {
+       "q": "What gives a figure meaning?",
+       "options": [
+        "Two decimals",
+        "A bold font",
+        "A fair comparison"
+       ],
+       "answer": 2,
+       "why": "We need to know \"compared with what?\""
+      },
+      {
+       "q": "How should a finance page end?",
+       "options": [
+        "With all the ledgers",
+        "With a greeting",
+        "With a choice and a suggestion"
+       ],
+       "answer": 2,
+       "why": "Figures exist to help people decide."
+      }
+     ],
+     "outcome": "Turn a month of accounts into one page that a non-accountant can use.",
+     "example": "Last month 1,000 units were sold at 50, a total of 50,000. This month 900 were sold at 60, a total of 54,000. The headline says sales rose 8%. But volume fell 10%, while the price rose 20%. The accountant writes: \"The higher price more than made up for fewer sales this month. If customers keep leaving at this rate, it will not do so for long. I suggest we call ten who stopped buying.\"",
+     "task": "Take any set of monthly figures. Write one page: a \"so what\" sentence, five figures with comparisons, the reason for the largest change and one choice with your suggestion. Give it to someone outside finance, and ask what they would decide."
+    }
+   ],
+   "sums": 13,
+   "title": "Continuing education for accountants",
+   "summary": "Four working lessons for accounts and finance staff. You will reconcile with confidence, read a cash position, prevent simple fraud and explain figures to people who do not speak finance.",
+   "seo_title": "Accounting CPE course: reconcile, cash flow, controls, clear reports",
+   "seo_description": "Practical continuing education for accountants. Reconcile a bank account, forecast cash, set simple controls and explain figures clearly, with checked sums.",
+   "sector": "Accountants",
+   "group": "Professional development"
   },
   {
    "code": "data",
