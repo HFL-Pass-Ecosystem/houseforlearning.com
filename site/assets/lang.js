@@ -102,8 +102,8 @@
     acts.appendChild(go); acts.appendChild(back);
     confirmBox.appendChild(note); confirmBox.appendChild(acts);
     /* No one is left out. The list above is what automatic translation covers; every other
-       language, dialect and sign language is added by people. A visitor can ask for theirs: the request opens the
-       visitor's own email app addressed to this site's contact address (nothing is sent or stored by this page). */
+       language, dialect and sign language is added by people. A visitor can ask for theirs: the request goes to the
+       team through the site's message service, with the visitor's email address so that they get an answer. */
     more = el('div', 'lang-more');
     more.appendChild(el('p', 'lang-sub', 'Your language is not in the list?'));
     more.appendChild(el('p', 'lang-more-p', 'The ' + (LANGS.length + 1) + ' languages above come from automatic translation. Every other language, dialect and sign language is added by people: community translators and recorded voices, one at a time. Tell us which one you need. The most-asked go first.'));
@@ -119,6 +119,11 @@
     var rk = el('select');
     ['Written text', 'Spoken, read aloud', 'Sign language video', 'Easy read, simple words'].forEach(function (t) { var o = el('option', null, t); o.value = t; rk.appendChild(o); });
     field('lang-r-kind', 'How you want it', rk);
+    var re = el('input'); re.type = 'email'; re.required = true; re.autocomplete = 'email'; re.maxLength = 200;
+    field('lang-r-email', 'Your email, so we can answer', re);
+    var ra = el('input'); ra.type = 'checkbox'; ra.required = true; ra.id = 'lang-r-agree';
+    var rl = el('label', 'lang-more-p'); rl.setAttribute('for', ra.id); rl.appendChild(ra); rl.appendChild(document.createTextNode(' You may use my email to reply to this request.'));
+    req.appendChild(rl);
     var send = el('button', 'btn btn-sm', 'Send request'); send.type = 'submit';
     var rst = el('p', 'lang-more-p lang-r-status'); rst.setAttribute('role', 'status');
     req.appendChild(send); req.appendChild(rst);
@@ -129,14 +134,19 @@
     });
     req.addEventListener('submit', function (e) {
       e.preventDefault();
+      if (send.disabled) return;
       if (!rn.value.trim()) { rn.focus(); return; }
+      if (!re.value.trim()) { re.focus(); return; }
+      if (!ra.checked) { rst.textContent = 'Please tick the box so that we may reply to you.'; ra.focus(); return; }
       var mm = document.querySelector('meta[name="messages-api"]'), api = mm && mm.getAttribute('content');
       if (!api || !window.fetch) { rst.textContent = 'Please use the Contact page to tell us.'; return; }
       var body = 'Language or dialect: ' + rn.value.trim() + '\nWhere it is spoken: ' + (rw.value.trim() || '-') + '\nHow I want it: ' + rk.value + '\nPage: ' + location.href;
-      rst.textContent = 'Sending...';
-      fetch(api, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name: '', email: '', topic: 'Language request', message: body, page: location.pathname, site: location.hostname, website: '' }) })
-        .then(function (r) { if (!r.ok) throw new Error(r.status); rst.textContent = 'Thank you. Your request has been sent.'; })
-        .catch(function () { rst.textContent = 'We could not send it just now. Please use the Contact page.'; });
+      rst.textContent = 'Sending...'; send.disabled = true;
+      fetch(api, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name: '', email: re.value.trim(), consent: true, topic: 'Language request', message: body, page: location.pathname, site: location.hostname, website: '' }) })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function (d) { req.reset(); rst.textContent = 'Thank you. Your request has been sent' + (d && d.ref ? ' (reference ' + d.ref + ')' : '') + '. We reply by email.'; })
+        .catch(function () { rst.textContent = 'We could not send it just now. Please use the Contact page.'; })
+        .then(function () { send.disabled = false; });
     });
     more.appendChild(el('p', 'lang-sub', 'Other ways to read'));
     more.appendChild(el('p', 'lang-more-p', 'Read aloud, easy read with simple words, larger text, and sign language (Indian, American, British and International Sign) where a signed version exists.'));

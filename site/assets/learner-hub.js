@@ -59,12 +59,22 @@
     var wall = $('lhwall'); get('hfl_wall', []).forEach(function (t) { var li = document.createElement('li'); li.textContent = t; wall.appendChild(li); });
     tb.addEventListener('click', function () { var v = $('lhthanks').value.trim(); if (!v) return; var li = document.createElement('li'); li.textContent = v; wall.appendChild(li); var w = get('hfl_wall', []); w.push(v); put('hfl_wall', w); $('lhthanks').value = ''; });
   }
-  // help: holding reply
-  var sb = $('lhsend');
-  if (sb) sb.addEventListener('click', function () {
-    var v = $('lhmsg').value.trim(); var q = get('hfl_questions', []); q.push({ t: Date.now(), m: v }); put('hfl_questions', q);
-    $('lhreply').textContent = 'Thank you. We are looking into this and will share the best answer shortly. A person replies within 4 working hours. (Test only: nothing was sent.)';
-  });
-  var bb = $('lhbugb');
-  if (bb) bb.addEventListener('click', function () { var v = $('lhbug').value.trim(); if (!v) return; var q = get('hfl_bugs', []); q.push(v); put('hfl_bugs', q); $('lhbugr').textContent = 'Thank you. Your report is saved (test only).'; $('lhbug').value = ''; });
+  // help page: a question or a problem report goes to the team, and the visitor sees the reference
+  function helpForm(formId, boxId, outId, topic) {
+    var f = $(formId); if (!f) return;
+    var out = $(outId), btn = f.querySelector('button[type=submit]');
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (btn.disabled) return;
+      btn.disabled = true; out.textContent = 'Sending...';
+      fetch('/api/messages', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name: f.elements.name.value.trim(), email: f.elements.email.value.trim(), consent: f.elements.consent.checked, topic: topic, message: $(boxId).value.trim(), page: location.pathname, site: location.hostname, website: f.elements.website.value }) })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function (d) { f.reset(); out.textContent = 'Thank you. The team has your message' + (d && d.ref ? ' (reference ' + d.ref + ')' : '') + '. We reply by email.'; })
+        .catch(function () { out.textContent = 'We could not send it just now. Your text is still here. Please try again in a minute.'; })
+        .then(function () { btn.disabled = false; });
+    });
+  }
+  helpForm('lhask', 'lhmsg', 'lhreply', 'Help question');
+  helpForm('lhreport', 'lhbug', 'lhbugr', 'Problem report');
 })();
