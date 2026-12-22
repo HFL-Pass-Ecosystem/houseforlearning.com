@@ -246,7 +246,7 @@ def safety():
 def legal(kind):
     if kind == "privacy":
         sec = [
-            ("collect", "What we collect", "<p>Only what you choose to send us in a form or email: your name, email, organisation, role, country and your message. We do not ask for identity documents, passport details, biometric data, health data or bank details through this website.</p>"),
+            ("collect", "What we collect", "<p>Only what you choose to send us in a form or email: your name, email, organisation, role, country and your message. We do not ask for identity documents, passport details, biometric data, health data or bank details through this website.</p><p><strong>Page counts, only if you say yes.</strong> If you switch on “Help us improve the site” in the privacy choices, our own counter notes that a page was opened: the page address, the website you came from, the campaign name in the link if there is one, and your screen width. Your internet address, browser name and browser language reach our counter with it. The address and browser name are used only to tell visitors apart within one day, and are not kept. We keep totals, not a record of you, and no outside company receives them. If you say no, or do not answer, nothing is counted.</p>"),
             ("why", "Why we use it", "<p>To answer your message, to suggest courses, and to keep a record of our conversation. We do not sell your data, and we do not use it for advertising.</p>"),
             ("records", "Learning records (members area, opening soon)",
              "<p>When you join, you choose what we may learn about you, and every choice starts switched off. If you choose to help us learn, we record how you use our services so we can improve them for you. We do not use sensitive personal data, we never sell your data, and you can switch this off at any time in your settings.</p>"
@@ -255,7 +255,7 @@ def legal(kind):
             ("cookies", "Cookies and storage",
              '<p>This site sets no analytics, advertising or tracking cookies. It stores one item in your browser, and nothing else. <a href="cookies.html">See the full cookies page</a>.</p>'),
             ("who", "Who sees it", "<p>Only the staff who handle your message, and service providers that host our website and email under contract. We share data with authorities only when the law requires it.</p>"),
-            ("keep", "How long we keep it", "<p>As long as needed to answer you and for any learning that follows, and then as the law requires. After that we delete it.</p>"),
+            ("keep", "How long we keep it", "<p>As long as needed to answer you and for any learning that follows, and then as the law requires. After that we delete it. Page count totals are kept for about 13 months.</p>"),
             ("rights", "Your rights", "<p>You can ask to see, correct, download or delete your data, or withdraw your consent, at any time. We follow applicable data protection laws, including India’s Digital Personal Data Protection Act 2023, the EU and UK GDPR, the UAE data protection law and Canada’s PIPEDA, and give the same protection to visitors from other countries.</p>"),
             ("contact", "Contact", '<p><a href="contact.html">Use the contact form</a></p>'),
         ]
@@ -268,7 +268,7 @@ def legal(kind):
         sec = [
             ("none", "What we set", "<p>This site sets no analytics, advertising or tracking cookies, and shares nothing with outside partners. Your browser keeps only your own choices.</p>" + tbl),
             ("fonts", "Typefaces", "<p>Our typefaces are served from this site itself. Nothing is fetched from an outside font service, so no one else learns that you visited.</p>"),
-            ("optional", "If optional cookies are ever added", "<p>They stay off unless you accept, and this page will list them first.</p>"),
+            ("optional", "Optional page counts", "<p>The only optional item is a count of which pages are opened. It is off unless you accept, and it sets no cookie. <a href=\"privacy.html#collect\">See what is counted</a>. If anything else optional is ever added, it will stay off unless you accept, and this page will list it first.</p>"),
             ("choose", "Change your choice", '<p>Use <strong>Manage preferences</strong> in the notice at the foot of the page, or clear this site’s data in your browser to be asked again.</p>'),
             ("more", "More", '<p>Read the <a href="privacy.html">privacy notice</a> for what we collect and your rights, or use the <a href="contact.html">contact form</a>.</p>'),
         ]
