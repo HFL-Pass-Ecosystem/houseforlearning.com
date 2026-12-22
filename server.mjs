@@ -7,6 +7,7 @@ import path from 'node:path';
 import zlib from 'node:zlib';
 import { Readable } from 'node:stream';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { joinCfg, MEMBER_COOKIE, withoutMembers } from './netlify/functions/_joined.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const SITE = path.join(ROOT, 'site');
@@ -53,6 +54,46 @@ async function runFunction(name, req, res, url) {
   return true;
 }
 
+// ---- the shared members pages (/members, /members/...) shown at this site's own address, once the join is switched on
+const MEMBER_PATH = /^\/(members|static|careers|events|channels|umi)(\/|$)/; // the menu of the members pages links to these
+const PASS_ON = ['accept', 'accept-language', 'content-type', 'user-agent', 'range'];
+const DROP = new Set(['connection', 'keep-alive', 'transfer-encoding', 'content-encoding', 'content-length', 'set-cookie']);
+
+async function serveMembers(req, res, url, c) {
+  const p = url.pathname.replace(/\/$/, ''), get = req.method === 'GET' || req.method === 'HEAD';
+  const go = (to, cookies) => { sendHeaders(res, { Location: to, 'Cache-Control': 'no-store' }); if (cookies) res.setHeader('set-cookie', cookies); res.statusCode = 303; res.end(); };
+  // people here sign in with this site's own login; ?own=1 keeps the service's own form for staff
+  if (get && p === '/members/login' && !url.searchParams.has('own') && !url.searchParams.has('note')) return go('/my-spaces.html');
+  if (get && p === '/members/join') return go('/my-spaces.html');
+  if (get && p === '/members/logout') return go('/index.html', ['hfl_session', 'hfl_in'].map((n) => `${n}=; Path=/; Max-Age=0; Secure; SameSite=Lax`).concat(withoutMembers(new Response()).headers.getSetCookie()));
+  if (p === '/members/joined') { res.statusCode = 404; return res.end('Not found'); } // server to server only
+  if (!get && req.method !== 'POST') { res.statusCode = 405; return res.end('Not allowed'); }
+  const origin = req.headers.origin;
+  if (!get && origin && (() => { try { return new URL(origin).host; } catch { return ''; } })() !== req.headers.host) { res.statusCode = 403; return res.end('Forbidden'); }
+  const headers = {};
+  for (const k of PASS_ON) if (req.headers[k]) headers[k] = req.headers[k];
+  const ip = String(req.headers['x-forwarded-for'] || req.socket.remoteAddress || '').split(',')[0].trim();
+  if (ip) headers['x-forwarded-for'] = ip;
+  // only the members cookie goes there; this site's own sign-in never leaves this server
+  const m = String(req.headers.cookie || '').match(new RegExp(`(?:^|; )${MEMBER_COOKIE}=([^;]+)`));
+  if (m) headers.cookie = `${MEMBER_COOKIE}=${m[1]}`;
+  const init = { method: req.method, headers, redirect: 'manual', signal: AbortSignal.timeout(60000) };
+  if (!get) {
+    const parts = []; let n = 0;
+    for await (const b of req) { n += b.length; if (n > 2000000) { res.statusCode = 413; return res.end('Too large'); } parts.push(b); }
+    init.body = Buffer.concat(parts);
+  }
+  let r, body;
+  try { r = await fetch(c.url + url.pathname + url.search, init); body = Buffer.from(await r.arrayBuffer()); } catch {
+    res.statusCode = 502; res.setHeader('Content-Type', 'text/plain; charset=utf-8'); return res.end('The members pages are not answering. Please try again in a minute.');
+  }
+  res.statusCode = r.status;
+  r.headers.forEach((v, k) => { if (!DROP.has(k)) res.setHeader(k, v); });
+  const cookies = r.headers.getSetCookie().filter((v) => v.startsWith(`${MEMBER_COOKIE}=`));
+  if (cookies.length) res.setHeader('set-cookie', cookies);
+  res.end(body);
+}
+
 function serveFile(req, res, file, status = 200) {
   const ext = path.extname(file).toLowerCase();
   const st = fs.statSync(file);
@@ -76,6 +117,8 @@ const server = http.createServer(async (req, res) => {
     let p;
     try { p = decodeURIComponent(url.pathname); } catch { res.statusCode = 400; return res.end('Bad request'); }
     if (p === '/healthz') { res.statusCode = 200; return res.end('ok'); }
+    const join = joinCfg();
+    if (join && MEMBER_PATH.test(p)) return await serveMembers(req, res, url, join);
     // redirects from netlify.toml
     for (const r of REDIRECTS) {
       let to = null;

@@ -26,19 +26,21 @@ async function gotrue(c, path, body, token) {
   return { status: r.status, data };
 }
 
-// Returns { id, email, newCookie? } or null when nobody is logged in.
+const person = (u) => ({ id: u.id, email: u.email, name: String((u.user_metadata || {}).full_name || ''), confirmed: !!(u.email_confirmed_at || u.confirmed_at) });
+
+// Returns { id, email, name, confirmed, newCookie? } or null when nobody is logged in.
 export async function whoIs(req) {
   const c = cfg();
   const s = readCookie(req);
   if (!c || !s) return null;
   let u = await gotrue(c, 'user', null, s.a);
-  if (u.status === 200) return { id: u.data.id, email: u.data.email };
+  if (u.status === 200) return person(u.data);
   if (!s.r) return null;
   const t = await gotrue(c, 'token?grant_type=refresh_token', { refresh_token: s.r });
   if (t.status !== 200) return null;
   u = await gotrue(c, 'user', null, t.data.access_token);
   if (u.status !== 200) return null;
-  return { id: u.data.id, email: u.data.email, newCookie: `${COOKIE}=${pack(t.data)}; Path=/; Max-Age=${MAX_AGE}; HttpOnly; Secure; SameSite=Lax` };
+  return { ...person(u.data), newCookie: `${COOKIE}=${pack(t.data)}; Path=/; Max-Age=${MAX_AGE}; HttpOnly; Secure; SameSite=Lax` };
 }
 
 export function withSession(res, who) {
