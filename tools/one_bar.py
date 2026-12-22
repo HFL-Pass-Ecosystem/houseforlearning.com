@@ -355,7 +355,7 @@ body.has-one-bar { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px))
   body.has-one-bar { --one-room: 168px; }
   #one-bar-all { width: min(1240px, calc(100vw - 190px)); }
 }
-/* Wide screens: the page uses the width it has, and text, pictures and buttons grow with the screen (owner, 22 Dec 2026).
+/* Wide screens: the page uses the width it has, and text, pictures and buttons grow with the screen.
    Nothing here changes a screen narrower than 1500 px, and lines of text stop at a length that is easy to read. */
 @media screen and (min-width: 1500px) {
   body.has-one-bar { --wide: 1; }
