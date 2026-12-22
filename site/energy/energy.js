@@ -34,12 +34,13 @@ const f=()=>{const r=D.work.filter(w=>(!$("wl").value||w.l==$("wl").value)&&(!$(
 ["wl","wp"].forEach(i=>$(i).onchange=f);window.fw=f;f()}
 function misc(){$("av").innerHTML=D.aud.map(a=>`<div class="card"><h4>${E(a[0])}</h4><div class="st">${E(a[1])}</div></div>`).join("");
 $("ht").innerHTML="<tr><th>HCF layer</th><th>Role</th><th>Where</th><th>Rules that apply</th><th>Community</th></tr>"+D.hcf.map(h=>`<tr><td><b>${E(h.l)}</b> ${E(h.layer)}</td><td>${E(h.role)}</td><td>${E(h.where)}</td><td>${E(h.rule)}</td><td>${E(h.community)}</td></tr>`).join("")}
-function save(){try{localStorage.setItem("hflEnergyList",JSON.stringify(LIST))}catch(e){}$("cnt").textContent=LIST.length;$("pl").innerHTML=LIST.map((x,i)=>`<li><span>${E(x[0])} <small>${E(x[1])}</small></span><a href="#" data-act="rm" data-i="${i}">remove</a></li>`).join("")||"<li>Your list is empty.</li>"}
-function add(t,c){LIST.push([t,c]);save();openPanel()}function rm(i){LIST.splice(i,1);save()}function clearList(){LIST=[];save()}
-function openPanel(){$("panel").style.display="block";save()}
-function copyList(){const t="HFL Energy request\n"+LIST.map((x,i)=>(i+1)+". "+x[0]+" ("+x[1]+")").join("\n")+"\nPayment by bank transfer or UPI. Price: [price].";(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>$("pm").textContent="Copied. Paste it into your message to the team.").catch(()=>{$("pm").textContent=t})}
+function save(){try{localStorage.setItem("hflEnergyList",JSON.stringify(LIST))}catch(e){}$("cnt").textContent=LIST.length;$("pl").innerHTML=LIST.map((x,i)=>`<li><span>${E(x[0])} <small>${E(x[1])}</small></span><a href="#" data-act="rm" data-i="${i}">remove</a></li>`).join("")||"<li>Your list is empty.</li>";ListSend.mount($("ls"),{title:"HFL Energy",count:()=>LIST.length,text:reqText,sent:()=>{LIST=[];$("pm").textContent="";save()}})}
+function add(t,c){ListSend.reset();LIST.push([t,c]);save();openPanel()}function rm(i){LIST.splice(i,1);save()}function clearList(){LIST=[];save()}
+function openPanel(){$("panel").style.display="block";save()}function closePanel(){$("panel").style.display="none"}
+function reqText(){return "HFL Energy request\n"+LIST.map((x,i)=>(i+1)+". "+x[0]+" ("+x[1]+")").join("\n")+"\nPlease reply with the price and the next step. Payment by bank transfer or UPI."}
+function copyList(){ListSend.copy(reqText(),$("pm"),$("ls"))}
 $("q").oninput=e=>{Q=e.target.value.toLowerCase().trim();document.querySelectorAll("[data-s]").forEach(el=>{el.style.display=!Q||el.dataset.s.toLowerCase().includes(Q)?"":"none"});window.fm();window.fw()};
 mosaic();guides();tools();paths();market();workp();misc();save();
 
-document.addEventListener("click",e=>{const el=e.target.closest("[data-act]");if(!el)return;const a=el.dataset.act;if(a=="open")openPanel();else if(a=="compare")compare();else if(a=="copy")copyList();else if(a=="clear")clearList();else if(a=="rm"){rm(+el.dataset.i);e.preventDefault()}else if(a=="add")add(el.dataset.t,el.dataset.c)});
+document.addEventListener("click",e=>{const el=e.target.closest("[data-act]");if(!el)return;const a=el.dataset.act;if(a=="open")openPanel();else if(a=="close")closePanel();else if(a=="compare")compare();else if(a=="copy")copyList();else if(a=="clear")clearList();else if(a=="rm"){rm(+el.dataset.i);e.preventDefault()}else if(a=="add")add(el.dataset.t,el.dataset.c)});
 document.addEventListener("input",e=>{const el=e.target;if(el.tagName=="INPUT"&&el.dataset.c!==undefined)calc(+el.dataset.c)});
