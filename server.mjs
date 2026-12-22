@@ -128,3 +128,14 @@ setInterval(async () => {
     console.log('chain seal', day, await r.text());
   } catch (e) { console.error('chain seal failed:', e && e.message); }
 }, 10 * 60 * 1000);
+
+// Records for the owner's back office on HFL-Pass, every 5 minutes. Does nothing until BACKOFFICE_URL and BACKOFFICE_KEY are set.
+const backOffice = async () => {
+  try {
+    const { sendRound } = await import(pathToFileURL(path.join(FUNCS, '_backoffice.mjs')).href);
+    const n = await sendRound();
+    if (n) console.log('back office: sent', n, 'records');
+  } catch (e) { console.error('back office round failed:', e && e.message); }
+};
+setTimeout(backOffice, 20 * 1000);
+setInterval(backOffice, 5 * 60 * 1000);
