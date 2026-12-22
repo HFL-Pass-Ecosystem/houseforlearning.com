@@ -86,4 +86,24 @@ body.has-one-bar { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px))
   body.has-one-bar { --one-room: 168px; }
   #one-bar-all { width: min(1240px, calc(100vw - 190px)); }
 }
+/* Wide screens: the page uses the width it has, and text, pictures and buttons grow with the screen.
+   Nothing here changes a screen narrower than 1500 px, and lines of text stop at a length that is easy to read. */
+@media screen and (min-width: 1500px) {
+  body.has-one-bar { --wide: 1; }
+  body.has-one-bar :is(.wrap, .lx-c, .ly-w, .lp-in, .fhgrid, .hdin, .hdin > ul, .fw-wrap, .svc-in, .pa-wrap, .ylux-in, .lr, .lp, .cat, .mk, .ql):not(.narrow) { max-width: min(1800px, 94%); }
+  body.has-one-bar :is(.wrap, .lx-c) :is(.wrap, .cat, .mk, .ql):not(.narrow) { max-width: 100%; }
+  :where(body.has-one-bar main) :where(p, li, dd):not(:where(nav *, header *)) { max-width: 85ch; }
+}
+@media screen and (min-width: 2200px) { body.has-one-bar { --wide: 1.15; zoom: 1.15; } }
+@media screen and (min-width: 2800px) { body.has-one-bar { --wide: 1.3; zoom: 1.3; } }
+@media screen and (min-width: 3400px) { body.has-one-bar { --wide: 1.5; zoom: 1.5; } }
+/* 100vw does not shrink when the page is enlarged, so sizes that count from it are counted again here. */
+@media screen and (min-width: 2200px) {
+  body.has-one-bar .cookie { padding-inline: max(16px, calc((100% - 1200px) / 2)); }
+  body.has-one-bar :is(.lx-row, .lx-top-in) { margin-inline: max(16px, 3%); }
+  body.has-one-bar .site-nav.open { padding-inline: max(24px, 3%); }
+  body.has-one-bar .op-band { margin-inline: calc(50% - 50vw / var(--wide) + var(--one-room) / 2); padding-inline: calc(50vw / var(--wide) - 50% - var(--one-room) / 2); }
+  body.has-one-bar .ylux-feature.rev .ylux-ftxt { padding-right: 60px; }
+  body.has-one-bar :is(.ylux-feature:not(.rev) .ylux-ftxt, .ylux-roots .ylux-in) { padding-left: 60px; }
+}
 @media print { #one-bar { display: none; } body.has-one-bar { padding-bottom: 0; padding-inline-start: 0 !important; } }
