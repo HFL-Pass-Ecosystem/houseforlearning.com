@@ -35,7 +35,7 @@
   };
 
   var T = Object.assign({
-    received: 'Thank you{name}. We have your message and we are reading it now.',
+    received: 'Thank you{name}. We have your message and a person will read it.',
     working: 'Sending',
     done: 'Received. Your reference is {ref}. A real person reads every message, and we will reply soon.',
     doneNoRef: 'Thank you for reaching out. A real person reads every message that reaches us.',
@@ -44,7 +44,7 @@
     felt: 'Thank you for telling us. We will keep that in mind when we reply.',
     close: 'Close',
     sent: '\u2713 Sent',
-    read: '\u2713\u2713 Read by our team',
+    read: '\u2713\u2713 Received by our team',
     slogan: (window.HEARYOU && window.HEARYOU.slogan) || '',
     sloganEn: (window.HEARYOU && window.HEARYOU.sloganTranslation) || ''
   }, window.WARM_TEXT || {});

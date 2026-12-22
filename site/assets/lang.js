@@ -102,8 +102,8 @@
     acts.appendChild(go); acts.appendChild(back);
     confirmBox.appendChild(note); confirmBox.appendChild(acts);
     /* No one is left out. The list above is what automatic translation covers; every other
-       language, dialect and sign language is added by people. A visitor can ask for theirs: the request opens the
-       visitor's own email app addressed to this site's contact address (nothing is sent or stored by this page). */
+       language, dialect and sign language is added by people. A visitor can ask for theirs: the request goes to the
+       team through the site's message service, with the visitor's email address so that they get an answer. */
     more = el('div', 'lang-more');
     more.appendChild(el('p', 'lang-sub', 'Your language is not in the list?'));
     more.appendChild(el('p', 'lang-more-p', 'The ' + (LANGS.length + 1) + ' languages above come from automatic translation. Every other language, dialect and sign language is added by people: community translators and recorded voices, one at a time. Tell us which one you need. The most-asked go first.'));
@@ -119,6 +119,11 @@
     var rk = el('select');
     ['Written text', 'Spoken, read aloud', 'Sign language video', 'Easy read, simple words'].forEach(function (t) { var o = el('option', null, t); o.value = t; rk.appendChild(o); });
     field('lang-r-kind', 'How you want it', rk);
+    var re = el('input'); re.type = 'email'; re.required = true; re.autocomplete = 'email'; re.maxLength = 200;
+    field('lang-r-email', 'Your email, so we can answer', re);
+    var ra = el('input'); ra.type = 'checkbox'; ra.required = true; ra.id = 'lang-r-agree';
+    var rl = el('label', 'lang-more-p'); rl.setAttribute('for', ra.id); rl.appendChild(ra); rl.appendChild(document.createTextNode(' You may use my email to reply to this request.'));
+    req.appendChild(rl);
     var send = el('button', 'btn btn-sm', 'Send request'); send.type = 'submit';
     var rst = el('p', 'lang-more-p lang-r-status'); rst.setAttribute('role', 'status');
     req.appendChild(send); req.appendChild(rst);
@@ -129,14 +134,19 @@
     });
     req.addEventListener('submit', function (e) {
       e.preventDefault();
+      if (send.disabled) return;
       if (!rn.value.trim()) { rn.focus(); return; }
+      if (!re.value.trim()) { re.focus(); return; }
+      if (!ra.checked) { rst.textContent = 'Please tick the box so that we may reply to you.'; ra.focus(); return; }
       var mm = document.querySelector('meta[name="messages-api"]'), api = mm && mm.getAttribute('content');
       if (!api || !window.fetch) { rst.textContent = 'Please use the Contact page to tell us.'; return; }
       var body = 'Language or dialect: ' + rn.value.trim() + '\nWhere it is spoken: ' + (rw.value.trim() || '-') + '\nHow I want it: ' + rk.value + '\nPage: ' + location.href;
-      rst.textContent = 'Sending...';
-      fetch(api, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name: '', email: '', topic: 'Language request', message: body, page: location.pathname, site: location.hostname, website: '' }) })
-        .then(function (r) { if (!r.ok) throw new Error(r.status); rst.textContent = 'Thank you. Your request has been sent.'; })
-        .catch(function () { rst.textContent = 'We could not send it just now. Please use the Contact page.'; });
+      rst.textContent = 'Sending...'; send.disabled = true;
+      fetch(api, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name: '', email: re.value.trim(), consent: true, topic: 'Language request', message: body, page: location.pathname, site: location.hostname, website: '' }) })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function (d) { req.reset(); rst.textContent = 'Thank you. Your request has been sent' + (d && d.ref ? ' (reference ' + d.ref + ')' : '') + '. We reply by email.'; })
+        .catch(function () { rst.textContent = 'We could not send it just now. Please use the Contact page.'; })
+        .then(function () { send.disabled = false; });
     });
     more.appendChild(el('p', 'lang-sub', 'Other ways to read'));
     more.appendChild(el('p', 'lang-more-p', 'Read aloud, easy read with simple words, larger text, and sign language (Indian, American, British and International Sign) where a signed version exists.'));
@@ -1114,9 +1124,8 @@
 /* ---------- Privacy choices and visitor opinion ----------
    The first-visit notice offers Accept all, Reject all and Manage preferences, all equally easy.
    We share nothing with outside partners. Only the visitor's own choices are kept, in this browser
-   ("site-consent"). The opinion form has no tracking: it opens the visitor's own email, addressed to us.
-   APP: POST /api/v1/opinions {site, audience: "public" | "customer", rating 1-5, comment}
-   (members app; the dashboard shows public and customer opinion separately, weighted by count and recency). */
+   ("site-consent"). The opinion form has no tracking: it goes to the team through the site's message
+   service, and the visitor gets a reference. If that fails, the words stay in the form and an email link is offered. */
 (function () {
   var KEY = 'site-consent';
   var C = { improve: false, decided: '' };
@@ -1191,27 +1200,34 @@
     op.appendChild(fs);
     var cl = el('label', 'consent-label-block', 'Your comment (optional)'), ta = el('textarea'); ta.id = 'opinion-comment'; ta.rows = 3; ta.maxLength = 1000;
     cl.htmlFor = 'opinion-comment'; op.appendChild(cl); op.appendChild(ta);
+    var ml = el('label', 'consent-label-block', 'Your email, so we can answer'), me = el('input'); me.type = 'email'; me.id = 'opinion-email'; me.autocomplete = 'email'; me.maxLength = 200;
+    ml.htmlFor = 'opinion-email'; op.appendChild(ml); op.appendChild(me);
+    var kl = el('label', 'consent-label-block'), ko = el('input'); ko.type = 'checkbox'; ko.id = 'opinion-ok';
+    kl.htmlFor = 'opinion-ok'; kl.appendChild(ko); kl.appendChild(document.createTextNode(' You may contact me about my opinion.')); op.appendChild(kl);
     var st = el('p', 'consent-hint consent-status'); st.setAttribute('role', 'status');
     var send = el('button', 'btn btn-sm', 'Send my opinion'); send.type = 'submit';
     op.appendChild(send); op.appendChild(st);
-    op.appendChild(el('p', 'consent-hint', 'This opens your own email app with your opinion filled in, addressed to us. Nothing is sent until you press send there.'));
+    op.appendChild(el('p', 'consent-hint', 'Your opinion goes to our team. We use your email only to answer you.'));
     op.addEventListener('submit', function (e) {
       e.preventDefault();
       var r = op.querySelector('input[name=opinion-rating]:checked');
       if (!r && !ta.value.trim()) { st.textContent = 'Choose a rating or write a comment first.'; return; }
       var text = 'Site: ' + site + '\nPage: ' + location.pathname + '\nRating: ' + (r ? r.value + ' of 5' : 'not given') + '\nComment: ' + ta.value.trim();
-      var api = b && b.getAttribute('data-api');
-      function byMail() {
-        if (email) location.href = 'mailto:' + email + '?subject=' + encodeURIComponent('Website opinion') + '&body=' + encodeURIComponent(text);
-        st.textContent = 'Thank you. Your email app should open now.';
-      }
-      if (!api || !window.fetch) { byMail(); return; }
-      /* The members app answers with a short reference the visitor can keep. If it cannot be reached, fall back to email. */
-      fetch(api, { method: 'POST', headers: { 'Content-Type': 'application/json' }, credentials: 'include',
-        body: JSON.stringify({ site: location.hostname, audience: 'public', rating: r ? +r.value : null, comment: ta.value.trim(), page: location.pathname }) })
+      if (send.disabled) return;
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(me.value.trim())) { st.textContent = 'Please give an email address we can reply to.'; me.focus(); return; }
+      if (!ko.checked) { st.textContent = 'Please tick that we may contact you about your opinion.'; ko.focus(); return; }
+      send.disabled = true; st.textContent = 'Sending...';
+      fetch('/api/messages', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name: 'Website opinion', email: me.value.trim(), consent: true, topic: 'Website opinion', message: text, page: location.pathname, site: location.hostname, website: '' }) })
         .then(function (res) { if (!res.ok) throw new Error(res.status); return res.json(); })
         .then(function (d) { op.reset(); st.textContent = 'Thank you. We have it' + (d && d.ref ? ': your reference is ' + d.ref + '.' : '.'); })
-        .catch(byMail);
+        .catch(function () {
+          st.textContent = 'We could not save your opinion just now. Your words are still here: please try again';
+          if (!email) { st.appendChild(document.createTextNode('.')); return; }
+          var m = el('a', null, 'send it by email'); m.href = 'mailto:' + email + '?subject=' + encodeURIComponent('Website opinion') + '&body=' + encodeURIComponent(text);
+          st.appendChild(document.createTextNode(', or ')); st.appendChild(m); st.appendChild(document.createTextNode('.'));
+        })
+        .then(function () { send.disabled = false; });
     });
     body.appendChild(op);
     document.body.appendChild(panel);
