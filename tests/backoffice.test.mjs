@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { sendRound, settings, sign } from '../netlify/functions/_backoffice.mjs';
+import { noteFault, sendRound, settings, sign } from '../netlify/functions/_backoffice.mjs';
 
 const KEY = 'test-key-test-key-test-key-1';
 const env = { BACKOFFICE_URL: 'https://members.example/api/backoffice/in', BACKOFFICE_KEY: KEY, SUPABASE_URL: 'https://db.example', SUPABASE_SERVICE_KEY: 'sb_secret_x' };
@@ -46,5 +46,16 @@ test('sends signed lines without personal details, once, and again only when som
     db.messages[3].status = 'closed';
     assert.equal(await sendRound(env), 1);
     assert.equal(posts[2].records[0].status, 'closed');
+    // IC-NFR-05: each fault of ours is sent once, without private parts of the address, and stays waiting while the back office is away
+    for (const [code, address] of [[500, '/api/reset-abc12345?token=hush'], [503, '/api/auth'], [404, '/none'], [502, '/api/lms']]) noteFault(code, address);
+    const good = globalThis.fetch;
+    globalThis.fetch = async (url, o) => (new URL(url).host === 'db.example' ? good(url, o) : new Response('', { status: 500 }));
+    await assert.rejects(sendRound(env));
+    globalThis.fetch = good;
+    assert.equal(await sendRound(env), 2);
+    assert.deepEqual(posts[3].records.map((r) => [r.kind, r.status, r.what]), [['fault', '500', '/api/code'], ['fault', '502', '/api/lms']]);
+    assert.equal(posts[3].faults, true);
+    assert.equal(posts[3].control.fault, undefined);
+    assert.equal(await sendRound(env), 0);
   } finally { globalThis.fetch = oldFetch; }
 });

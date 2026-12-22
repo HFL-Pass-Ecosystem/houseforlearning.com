@@ -70,7 +70,9 @@ function serveFile(req, res, file, status = 200) {
   fs.createReadStream(file).pipe(res);
 }
 
+const { noteFault } = await import(pathToFileURL(path.join(FUNCS, '_backoffice.mjs')).href);
 const server = http.createServer(async (req, res) => {
+  res.on('finish', () => noteFault(res.statusCode, req.url)); // counts our own faults for the owner's back office
   try {
     const url = new URL(req.url, 'http://x');
     let p;
