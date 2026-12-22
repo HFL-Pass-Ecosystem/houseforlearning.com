@@ -8,7 +8,7 @@ const STOP = new Set('the and for with that this from your you are our not but c
 for (const f of fs.readdirSync(SITE)) {
   if (!f.endsWith('.html') || /^(404|index)\.html$/.test(f) && f === '404.html') continue;
   const h = fs.readFileSync(path.join(SITE, f), 'utf8'); if (/name="robots"[^>]*noindex/i.test(h)) continue;
-  const t = dec((h.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || f)).replace(/\s+/g, ' ').trim();
+  const t = dec((h.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || f).replace(/\s+/g, ' ').trim();
   const d = dec((h.match(/<meta name="description" content="([^"]*)"/i) || [])[1] || '').trim().slice(0, 160);
   const body = strip((h.match(/<main[\s\S]*?<\/main>/i) || [h])[0]).slice(0, 3000).toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, ' ');
   const c = {}; for (const w of body.split(/\s+/)) if (w.length > 3 && !STOP.has(w)) c[w] = (c[w] || 0) + 1;
