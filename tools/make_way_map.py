@@ -20,14 +20,14 @@ def build():
     menu = {}
     for key, name in re.findall(r"\['([a-z]+)','[^']+','([^']+)'(?:,\d+)?\]", js[js.index('var MENU=['):js.index('var SYSTEMS=')]):
         if key != 'out':  # signing out is not a place
-            menu.setdefault(BASE if key == 'home' else BASE + ('tools/karma/' if key == 'karma' else '#' + key), name)
+            menu.setdefault(BASE if key == 'home' else BASE + ('tools/karma/' if key == 'karma' else '#/' + key), name)
     names = dict(re.findall(r"^ ([a-z]+):\{t:'([^']+)'", js, re.M))
-    pages = {p: {'n': names.get(p.split('#')[-1], n), 'l': {}} for p, n in menu.items() if 'tools/' not in p}
+    pages = {p: {'n': names.get(p.split('#/')[-1], n), 'l': {}} for p, n in menu.items() if 'tools/' not in p}
     pages[BASE]['n'] = 'Member home'
-    pages[BASE + '#tools']['n'] = 'Tools (from the menu)'
+    pages[BASE + '#/tools']['n'] = 'Tools (from the menu)'
     opens = re.search(r'href="tools/">([^<]+)</a>', js)
     if opens:
-        pages[BASE + '#tools']['l'][BASE + 'tools/'] = opens.group(1)
+        pages[BASE + '#/tools']['l'][BASE + 'tools/'] = opens.group(1)
     hub = read('tools', 'index.html')
     pages[BASE + 'tools/'] = {'n': 'All tools', 'l': {BASE: 'Member home'}}
     for tag, name, href in re.findall(r'<li class="hub-card"><span class="hub-tag">([^<]+)</span><h2>([^<]+)</h2>.*?<a class="hub-open" href="([^"]+)/index\.html"', hub):

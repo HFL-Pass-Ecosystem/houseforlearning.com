@@ -43,13 +43,13 @@ await Promise.all(SCREENS.map(async ([name, width, height, rtl]) => {
   if (rtl) await p.addInitScript(() => document.addEventListener('DOMContentLoaded', () => { document.documentElement.dir = 'rtl'; }));
   p.on('pageerror', e => bad.push(p.url() + ' ' + e));
   p.on('console', m => { if (m.type() === 'error' && /\/way\//.test(m.text() + m.location().url)) bad.push(p.url() + ' ' + m.text()); });
-  for (const u of [...PAGES, MAP, MAP + '?from=' + encodeURIComponent(HOME + 'tools/care-desk/') + '&to=' + encodeURIComponent(HOME + '#live'), MAP + '?q=help', MAP + '?q=zzzz', MAP + '?from=%22%3E%3Cscript%3E&to=//evil.example&q=%3Cimg%20src=x%3E']) {
+  for (const u of [...PAGES, MAP, MAP + '?from=' + encodeURIComponent(HOME + 'tools/care-desk/') + '&to=' + encodeURIComponent(HOME + '#/live'), MAP + '?q=help', MAP + '?q=zzzz', MAP + '?from=%22%3E%3Cscript%3E&to=//evil.example&q=%3Cimg%20src=x%3E']) {
     await go(p, u);
     for (const x of await p.evaluate(look)) bad.push([name, u, x].join(' | ')); n++;
   }
 }));
 // guided by keyboard: from a tool to a screen whose menu group is hidden, and from the home to a tool
-for (const [from, to, width] of [[HOME + 'tools/care-desk/', HOME + '#tms', 1440], [HOME + '#lms', HOME + 'tools/dispatch-desk/', 390], [HOME, HOME + 'tools/karma/', 1440]]) {
+for (const [from, to, width] of [[HOME + 'tools/care-desk/', HOME + '#/tms', 1440], [HOME + '#/lms', HOME + 'tools/dispatch-desk/', 390], [HOME, HOME + 'tools/karma/', 1440]]) {
   const p = await (await b.newContext({ viewport: { width, height: 900 } })).newPage();
   await go(p, from); await p.focus('.wf-find'); await p.keyboard.press('Enter'); await p.waitForSelector('.wf-map');
   await p.focus('a[data-p="' + to + '"]'); await p.keyboard.press('Enter'); await p.waitForSelector('#wf-walk');
@@ -68,7 +68,7 @@ await go(p, HOME); await p.click('.item[data-v=lms]'); await p.click('.item[data
 if (await p.textContent('#content h1') !== 'Learning (LMS)') bad.push('Back did not go back');
 await p.goBack(); if (!await p.$('.hello')) bad.push('Back did not reach the home');
 await p.click('.item[data-v=tools]'); await p.click('.tools-open'); await p.waitForURL(/tools\/$/);
-await p.evaluate(t => sessionStorage.setItem('hfl.way', t), HOME + '#live'); await p.reload(); await p.click('.wf-stop');
+await p.evaluate(t => sessionStorage.setItem('hfl.way', t), HOME + '#/live'); await p.reload(); await p.click('.wf-stop');
 if (await p.$('.is-walking') || !await p.$('.wf-place')) bad.push('Stop did not stop');
 await b.close();
 const seen = [...new Set(bad)];

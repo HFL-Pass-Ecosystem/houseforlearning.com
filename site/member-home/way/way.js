@@ -21,7 +21,7 @@
   }
   function here() {
     var p = location.pathname.replace(/index\.html$/, ''), v = window.HFLHome && window.HFLHome.view();
-    return known(p === BASE && v && v !== 'home' ? BASE + '#' + v : p);
+    return known(p === BASE && v && v !== 'home' ? BASE + '#/' + v : p);
   }
 
   // the shortest way over links that are really there: [[address, words to press, in the menu?], ...]; [] when already there, null when there is none
@@ -68,7 +68,7 @@
       + (follow ? '<a class="wf-go" href="' + to(follow) + '"><span>Next: ' + e(follow.name) + '</span>' + icon('next') + '</a>' : '') + '</div></nav>';
   }
   function target(step) {  // the thing to press, marked where it stands
-    if (step[2]) { window.HFLHome.showAll(); return d.querySelector('.side .item[data-v="' + (step[0] === BASE ? 'home' : step[0].split('#')[1] || step[0].split('/')[3]) + '"]'); }
+    if (step[2]) { window.HFLHome.showAll(); return d.querySelector('.side .item[data-v="' + (step[0] === BASE ? 'home' : step[0].split('#/')[1] || step[0].split('/')[3]) + '"]'); }
     return Array.prototype.filter.call(d.querySelectorAll('body a[href]'), function (a) { return !a.closest('.wf-wrap') && a.href.replace(/index\.html$/, '') === location.origin + step[0]; })[0];
   }
   function guide(at, to) {

@@ -152,8 +152,8 @@ function renderTabs(){
 }
 // Each screen has its own address (#lms), so a link, the Back button and "Find my way" can open it.
 function known(v){return v==='home'||MENU.some(function(g){return g.items.some(function(i){return i[0]===v&&v!=='out'&&v!=='karma'})})}
-function fromAddress(){var v=location.hash.slice(1);return known(v)?v:'home'}
-function address(){var h=state.view==='home'?'':'#'+state.view;if(known(state.view)&&location.hash!==h)history.pushState(null,'',location.pathname+location.search+h)}
+function fromAddress(){var v=location.hash.replace(/^#\/?/,'');return known(v)?v:'home'}
+function address(){var h=state.view==='home'?'':'#/'+state.view;if(known(state.view)&&location.hash!==h)history.pushState(null,'',location.pathname+location.search+h)}
 window.addEventListener('popstate',function(){if(!$('#content').hidden&&fromAddress()!==state.view)go(fromAddress())});
 window.HFLHome={view:function(){return $('#content').hidden?null:state.view},showAll:function(){if(!state.allMenu){state.allMenu=true;renderSide()}}};
 function go(v){

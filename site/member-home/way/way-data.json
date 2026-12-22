@@ -2,25 +2,25 @@
  "about": "Words of Find my way. A new process or step is a new entry; no code changes. at = pages of the step, after /member-home/; the first is where its button goes, and an empty list is a step with no page of its own. who = you or other (say who in by). before = what the page already does by itself, after = what happens next. Then run python3 tools/make_way_map.py.",
  "processes": [
   {"id": "learn", "name": "Learning", "steps": [
-   {"name": "Pick a course", "icon": "learn", "at": ["#lms", "#mylearn"], "who": "you", "do": "Choose the course you want to start.", "after": "You join its live classes and finish its lessons."},
-   {"name": "Join a class", "icon": "calendar", "at": ["#live", "#cal"], "who": "you", "do": "Check your sound and internet, and join on time."},
-   {"name": "Get help", "icon": "ask", "at": ["#coach"], "who": "you", "do": "Book a coach when something is not clear."},
-   {"name": "Certificate", "icon": "award", "at": ["#cert", "#mycerts"], "who": "you", "do": "See the certificates you have earned."}
+   {"name": "Pick a course", "icon": "learn", "at": ["#/lms", "#/mylearn"], "who": "you", "do": "Choose the course you want to start.", "after": "You join its live classes and finish its lessons."},
+   {"name": "Join a class", "icon": "calendar", "at": ["#/live", "#/cal"], "who": "you", "do": "Check your sound and internet, and join on time."},
+   {"name": "Get help", "icon": "ask", "at": ["#/coach"], "who": "you", "do": "Book a coach when something is not clear."},
+   {"name": "Certificate", "icon": "award", "at": ["#/cert", "#/mycerts"], "who": "you", "do": "See the certificates you have earned."}
   ]},
   {"id": "earn", "name": "Earning", "steps": [
-   {"name": "Choose a way to earn", "icon": "list", "at": ["#paths", "#ems"], "who": "you", "do": "Pick one path that fits your skill.", "after": "You look for work or offer something of your own."},
-   {"name": "Find work", "icon": "search", "at": ["#jobs"], "who": "you", "do": "Look for a job or a small piece of work."},
-   {"name": "Offer yours", "icon": "cart", "at": ["#market", "#offers"], "who": "you", "do": "Show what you can sell or do for others."},
-   {"name": "What it costs", "icon": "pay", "at": ["#payg"], "who": "you", "do": "See how pay as you go adds up."}
+   {"name": "Choose a way to earn", "icon": "list", "at": ["#/paths", "#/ems"], "who": "you", "do": "Pick one path that fits your skill.", "after": "You look for work or offer something of your own."},
+   {"name": "Find work", "icon": "search", "at": ["#/jobs"], "who": "you", "do": "Look for a job or a small piece of work."},
+   {"name": "Offer yours", "icon": "cart", "at": ["#/market", "#/offers"], "who": "you", "do": "Show what you can sell or do for others."},
+   {"name": "What it costs", "icon": "pay", "at": ["#/payg"], "who": "you", "do": "See how pay as you go adds up."}
   ]},
   {"id": "author", "name": "Writing a course", "steps": [
-   {"name": "Write", "icon": "pen", "at": ["#ams"], "who": "you", "do": "Continue your draft.", "after": "A reviewer reads it before it is published."},
+   {"name": "Write", "icon": "pen", "at": ["#/ams"], "who": "you", "do": "Continue your draft.", "after": "A reviewer reads it before it is published."},
    {"name": "Review", "icon": "check", "at": [], "who": "other", "do": "A reviewer reads your draft.", "by": "A reviewer"},
-   {"name": "Teach it", "icon": "team", "at": ["#tms"], "who": "you", "do": "Plan your class and answer learner questions."}
+   {"name": "Teach it", "icon": "team", "at": ["#/tms"], "who": "you", "do": "Plan your class and answer learner questions."}
   ]},
   {"id": "career", "name": "Your career", "steps": [
-   {"name": "Choose a road", "icon": "map", "at": ["#careers"], "who": "you", "do": "Pick a sector, an area and a role.", "after": "You see the steps from where you are to where you want to be."},
-   {"name": "Build skills", "icon": "tool", "at": ["#skills"], "who": "you", "do": "Choose the next skill to learn."},
+   {"name": "Choose a road", "icon": "map", "at": ["#/careers"], "who": "you", "do": "Pick a sector, an area and a role.", "after": "You see the steps from where you are to where you want to be."},
+   {"name": "Build skills", "icon": "tool", "at": ["#/skills"], "who": "you", "do": "Choose the next skill to learn."},
    {"name": "Know your level", "icon": "chart", "at": ["tools/skills-matrix/"], "who": "you", "do": "Set your level for each skill.", "after": "Levels 3 and 4 need a sign-off by someone at level 4."}
   ]},
   {"id": "sell", "name": "From offer to delivery", "steps": [
@@ -65,15 +65,15 @@
   ]}
  ],
  "zones": [
-  {"name": "Start", "icon": "home", "at": ["", "#notes", "#kit", "#feed", "#assistant", "#support", "#bug"]},
-  {"name": "Learn", "icon": "learn", "at": ["#lms", "#mylearn", "#live", "#cal", "#coach", "#cert", "#mycerts", "#saved", "#skills", "#careers"]},
-  {"name": "Earn and sell", "icon": "cart", "at": ["#ems", "#market", "#free", "#paths", "#payg", "#offers", "#jobs", "#refer"]},
-  {"name": "Write and teach", "icon": "pen", "at": ["#ams", "#tms", "#agents"]},
-  {"name": "People", "icon": "team", "at": ["#community", "#gallery", "#impact", "#ach", "#posts", "#nets", "#frames", "#phygital", "#work"]},
-  {"name": "My account", "icon": "card", "at": ["#profile", "#devices", "#apps"]},
-  {"name": "Tools for selling", "icon": "truck", "at": ["#tools", "tools/", "tools/marketplace-desk/", "tools/stock-desk/", "tools/dispatch-desk/", "tools/care-desk/", "tools/job-board/"]},
+  {"name": "Start", "icon": "home", "at": ["", "#/notes", "#/kit", "#/feed", "#/assistant", "#/support", "#/bug"]},
+  {"name": "Learn", "icon": "learn", "at": ["#/lms", "#/mylearn", "#/live", "#/cal", "#/coach", "#/cert", "#/mycerts", "#/saved", "#/skills", "#/careers"]},
+  {"name": "Earn and sell", "icon": "cart", "at": ["#/ems", "#/market", "#/free", "#/paths", "#/payg", "#/offers", "#/jobs", "#/refer"]},
+  {"name": "Write and teach", "icon": "pen", "at": ["#/ams", "#/tms", "#/agents"]},
+  {"name": "People", "icon": "team", "at": ["#/community", "#/gallery", "#/impact", "#/ach", "#/posts", "#/nets", "#/frames", "#/phygital", "#/work"]},
+  {"name": "My account", "icon": "card", "at": ["#/profile", "#/devices", "#/apps"]},
+  {"name": "Tools for selling", "icon": "truck", "at": ["#/tools", "tools/", "tools/marketplace-desk/", "tools/stock-desk/", "tools/dispatch-desk/", "tools/care-desk/", "tools/job-board/"]},
   {"name": "Tools for the workplace", "icon": "tool", "at": ["tools/workspace/", "tools/shift-roster/", "tools/workplace-desk/", "tools/meeting-notes/", "tools/visitor-log/", "tools/booking-desk/", "tools/asset-register/", "tools/skills-matrix/", "tools/help-desk/"]},
   {"name": "Tools for ideas and health", "icon": "star", "at": ["tools/notebook/", "tools/mind-map/", "tools/seo-writer/", "tools/script-writer/", "tools/before-after/", "tools/everything-engine/", "tools/maps/", "tools/bridge-standards/", "tools/movement-zones/", "tools/karma/"]}
  ],
- "words": {"#lms": "course lesson study level", "#live": "class join", "#cert": "certificate proof", "#mycerts": "certificate proof", "#jobs": "job work vacancy gig", "#paths": "money income earn", "#support": "help person contact whatsapp ticket", "#devices": "password sign in login passkey", "#profile": "name email language details", "#refer": "invite friend code reward", "#payg": "price cost charge pay", "#notes": "message news alert", "#market": "buy sell shop", "tools/help-desk/": "problem ticket repair broken", "tools/marketplace-desk/": "buy sell shop listing enquiry", "tools/dispatch-desk/": "send ship deliver courier parcel", "tools/care-desk/": "complaint return warranty", "tools/workspace/": "whiteboard project chat", "tools/everything-engine/": "calculate sum", "tools/movement-zones/": "exercise yoga stretch", "tools/karma/": "points thanks good deed"}
+ "words": {"#/lms": "course lesson study level", "#/live": "class join", "#/cert": "certificate proof", "#/mycerts": "certificate proof", "#/jobs": "job work vacancy gig", "#/paths": "money income earn", "#/support": "help person contact whatsapp ticket", "#/devices": "password sign in login passkey", "#/profile": "name email language details", "#/refer": "invite friend code reward", "#/payg": "price cost charge pay", "#/notes": "message news alert", "#/market": "buy sell shop", "tools/help-desk/": "problem ticket repair broken", "tools/marketplace-desk/": "buy sell shop listing enquiry", "tools/dispatch-desk/": "send ship deliver courier parcel", "tools/care-desk/": "complaint return warranty", "tools/workspace/": "whiteboard project chat", "tools/everything-engine/": "calculate sum", "tools/movement-zones/": "exercise yoga stretch", "tools/karma/": "points thanks good deed"}
 }
