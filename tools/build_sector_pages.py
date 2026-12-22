@@ -5,11 +5,12 @@ Sources, all in this repo:
   site/assets/worlds/sectors70.json   name, family, welcome text, scene, Industry 4.0 and 5.0 lines
   data/sector-worlds/library.json     free reading on the Internet Archive, with the reason each item is free to read
   data/sector-worlds/family-NN.json   the depth text for each sector: the work, tasks, tools, standards, first jobs, questions
+  data/sector-lessons/sectors.json    the free lesson linked from each guide, where there is one
   site/sector-worlds.html             the course and career pathway links already shown for each sector
 Each page has its own address, title, description, breadcrumb and question data for search engines, and links to its
 family, its neighbours, the pathways atlas and the 3D world. The overview page gets one link per sector to its guide.
 Deterministic: a second run changes nothing. Run from anywhere:  python3 tools/build_sector_pages.py"""
-import json, re, html, pathlib
+import json, os, re, html, pathlib
 ROOT = pathlib.Path(__file__).resolve().parents[1]; SITE = ROOT / 'site'; BASE = 'https://houseforlearning.com/'
 E_ = lambda s: html.escape(s, quote=True)
 
@@ -31,6 +32,18 @@ def load():
         out.append({**s, **deep[n], 'family': base['families'][(n - 1) // 7], 'fam_n': (n - 1) // 7 + 1, 'file': slug(s['name']), 'paths': paths.get(n, ''), 'library': lib.get(str(n), [])})
     if len(out) != 70 or len({s['file'] for s in out}) != 70: raise SystemExit('Expected 70 sectors with 70 different addresses')
     return out, over
+
+def free_lessons():
+    """Guide page name -> (lesson page, lesson title), from the free sector lessons (tools/build_sector_lessons.py)."""
+    import sys
+    sys.path.insert(0, str(ROOT / 'tools')); os.chdir(ROOT)
+    import build_sector_lessons as L
+    return {slug(L.SAME_AS.get(s['sector'], s['sector'])): (L.name_of(s), s['lessons'][0]['title'])
+            for s in json.loads((ROOT / L.DATA).read_text(encoding='utf-8'))['sectors']}
+
+def lesson_link(f):
+    hit = free_lessons().get(f)
+    return f'<p>Try it now: <a href="{hit[0]}">{E_(hit[1])}</a>, a full free lesson with a worked example and answers.</p>\n' if hit else ''
 
 def title(name):
     for t in (f'{name}: jobs, skills and courses | House for Learning', f'{name}: jobs and skills | House for Learning', f'{name} | House for Learning'):
@@ -116,7 +129,7 @@ def page(s, all_):
 <div class="w70-path">{s['paths'] or '<p>See the <a href="pathways-atlas.html">pathways atlas</a> for the routes into this sector.</p>'}</div>
 <p><a href="pathways-atlas.html">See every pathway in the atlas</a> or <a href="catalogue.html">browse the course catalogue</a>.</p>
 <p>New to working life? Start with the <a href="foundation.html">Foundation course</a>: seven short lessons for any sector, and lesson 1 is free to read.</p>
-<h2>Industry 4.0 and Industry 5.0 here</h2>
+{lesson_link(s['file'])}<h2>Industry 4.0 and Industry 5.0 here</h2>
 <p><b>Industry 4.0:</b> {E_(s['i4'])}</p>
 <p><b>Industry 5.0:</b> {E_(s['i5'])}</p>
 <p><b>In the 3D world:</b> {E_(s['scene'])} <a href="sector-worlds.html#sector-{n}">Step inside from the sector worlds page</a>.</p>
