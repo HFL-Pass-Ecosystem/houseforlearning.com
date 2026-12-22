@@ -34,7 +34,7 @@ const look = () => {
   const items = {}, covered = [], blocked = [];
   for (const e of all) {
     if (e.closest('[aria-hidden=true]')) continue;
-    const k = (e.tagName === 'A' ? 'link' : /^(INPUT|TEXTAREA|SELECT)$/.test(e.tagName) ? 'field' : 'button') + ' "' + name(e) + '"' + (e.tagName === 'A' ? ' to ' + (e.getAttribute('href') || '').replace(/^https?:\/\/[^/]+/, '').slice(0, 80) : '');
+    const k = (e.tagName === 'A' ? 'link' : /^(INPUT|TEXTAREA|SELECT)$/.test(e.tagName) ? 'field' : 'button') + ' "' + name(e) + '"' + (e.tagName === 'A' ? ' to ' + (e.getAttribute('href') || '').replace(/^https?:\/\/[^/]+/, '').replace(/#sec-[a-z0-9]{5,7}$/, '#sec-*').slice(0, 80) : '');
     const s = seen(e) ? 'shown' : 'inside a menu';
     if (items[k] !== 'shown') items[k] = s;
     if (s === 'shown' && under(e)) (asks(e) ? blocked : covered).push(k);
