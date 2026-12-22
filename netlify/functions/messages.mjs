@@ -1,5 +1,5 @@
 // POST /api/messages: the contact form and the "write to us" box on every page.
-import { ok, fail, ref, text, isEmail, readBody, save, notify } from './_lib.mjs';
+import { ok, fail, ref, text, isEmail, readBody, save, notify, toDesk, visitorIp } from './_lib.mjs';
 
 export default async (req) => {
   const { body, error, spam } = await readBody(req);
@@ -16,34 +16,18 @@ export default async (req) => {
   };
   if (!row.message) return fail(400, 'Please write a message');
   if (row.email && !isEmail(row.email)) return fail(400, 'Please check the email address');
-  const s = await save('messages', row);
+  const s = await save('messages', row).catch(() => ({ status: 502 }));
   if (s.status !== 200) {
-    const deskRef = await toDesk(row, body, req.headers.get('x-forwarded-for'));
-    return deskRef ? ok({ ref: deskRef }) : fail(s.status, 'Not saved');
+    // No database, or it did not answer: hand the message to the staff desk so that it is not lost.
+    const d = await toDesk(row, { consent: body.consent === true, organisation: text(body.organisation, 200), mobile: text(body.mobile, 40), ip: visitorIp(req) });
+    if (d.status !== 200) return fail(d.status, d.error || 'Not saved');
+    row.ref = d.ref;
   }
   await notify(`Website message ${row.ref}: ${row.topic || 'no subject'}`,
     [`From: ${row.name} <${row.email}>`, `Page: ${row.page}`, '', row.message]);
   await toCrm(row, body.consent === true);
   return ok({ ref: row.ref });
 };
-
-// If this site's own database did not take the message, save it on the House for Learning staff desk instead
-// (the members app, /admin), so a visitor's message is not lost. The desk needs an email address and the visitor's
-// consent; without both, the visitor still sees that it was not sent. Returns the desk's reference, or ''.
-const DESK = 'https://ahfl-sites-live.onrender.com/_s/hfl/api/help/contact';
-async function toDesk(row, body, forwardedFor) {
-  if (!row.email || body.consent !== true) return '';
-  const message = (row.topic ? `[${row.topic}]\n` : '') + row.message;
-  if (message.length > 4000) return ''; // the desk would cut it short
-  try {
-    const r = await fetch(DESK, { method: 'POST',
-      headers: { 'Content-Type': 'application/json', ...(forwardedFor ? { 'X-Forwarded-For': forwardedFor } : {}) },
-      body: JSON.stringify({ name: row.name, email: row.email, mobile: text(body.mobile, 40), message, consent: true, brand: 'hfl' }),
-      signal: AbortSignal.timeout(20000) });
-    const j = await r.json();
-    return r.ok && j.ok ? text(j.reference, 40) : '';
-  } catch (e) { console.log(`Desk hand-over for ${row.ref} failed: ${String(e).slice(0, 120)}`); return ''; }
-}
 
 // When AHFL_PLATFORM_URL is set (Netlify environment), a consented message is also sent to the HFL-Pass platform,
 // where it opens a lead in the House for Learning CRM. Off by default; a failure never blocks the visitor.
