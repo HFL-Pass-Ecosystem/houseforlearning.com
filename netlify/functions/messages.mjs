@@ -1,5 +1,5 @@
 // POST /api/messages: the contact form and the "write to us" box on every page.
-import { ok, fail, ref, text, isEmail, readBody, save, notify } from './_lib.mjs';
+import { ok, fail, ref, text, isEmail, readBody, save, notify, toDesk, visitorIp } from './_lib.mjs';
 
 export default async (req) => {
   const { body, error, spam } = await readBody(req);
@@ -16,8 +16,13 @@ export default async (req) => {
   };
   if (!row.message) return fail(400, 'Please write a message');
   if (row.email && !isEmail(row.email)) return fail(400, 'Please check the email address');
-  const s = await save('messages', row);
-  if (s.status !== 200) return fail(s.status, 'Not saved');
+  const s = await save('messages', row).catch(() => ({ status: 502 }));
+  if (s.status !== 200) {
+    // No database, or it did not answer: hand the message to the staff desk so that it is not lost.
+    const d = await toDesk(row, { consent: body.consent === true, organisation: text(body.organisation, 200), ip: visitorIp(req) });
+    if (d.status !== 200) return fail(d.status, d.error || 'Not saved');
+    row.ref = d.ref;
+  }
   await notify(`Website message ${row.ref}: ${row.topic || 'no subject'}`,
     [`From: ${row.name} <${row.email}>`, `Page: ${row.page}`, '', row.message]);
   await toCrm(row, body.consent === true);
