@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ajan SNS: talk, type or send a document</title>
+<meta name="description" content="Ajan SNS core: chat or speak to the desk, send a document in almost any format, and get the output you need from a studio.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#14232b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="../../assets/ajan-sns-mark.png">
+<link rel="stylesheet" href="core.css">
+<!-- INTERNAL DRAFT: not public until the founder certifies it. -->
+</head><body>
+<header class="top"><svg class="mark" viewBox="0 0 44 44" aria-hidden="true"><defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e08a1e"/><stop offset="1" stop-color="#0d6670"/></linearGradient></defs><rect x="2" y="4" width="40" height="15" rx="7.5" fill="url(#mg)"/><rect x="2" y="25" width="40" height="15" rx="7.5" fill="url(#mg)" opacity=".7"/></svg>
+<div><h1>Ajan SNS</h1><p id="status">One desk. Talk, type or send a document.</p></div>
+<select id="lang" aria-label="Language for voice"><option value="en-IN">English</option><option value="hi-IN">हिन्दी</option><option value="kn-IN">ಕನ್ನಡ</option><option value="ta-IN">தமிழ்</option><option value="te-IN">తెలుగు</option><option value="mr-IN">मराठी</option><option value="ar-AE">العربية</option><option value="en-GB">English (UK)</option></select></header>
+<main>
+<section id="log" aria-live="polite" aria-label="Conversation"></section>
+<section class="studios" aria-label="Studios"><p class="lbl">What should be made? <small>(optional: the desk picks one if you leave this)</small></p><div id="studios" role="radiogroup"></div></section>
+<ul id="files" class="files" aria-label="Documents added"></ul>
+<form id="f" autocomplete="off">
+<label class="clip" title="Add documents"><input id="pick" type="file" multiple accept=".txt,.md,.csv,.tsv,.json,.html,.htm,.xml,.docx,.xlsx,.pdf"><span aria-hidden="true">＋</span><span class="sr">Add documents</span></label>
+<textarea id="msg" rows="1" placeholder="Ask, or say what you want made…" aria-label="Your message"></textarea>
+<button type="button" id="mic" aria-pressed="false" title="Speak"><span aria-hidden="true">🎙</span><span class="sr">Speak</span></button>
+<button class="send" id="send" type="submit">Send</button>
+</form>
+<p class="foot"><label><input type="checkbox" id="speak" checked> Read answers aloud</label> · AI can be wrong, so check anything important. Please keep sensitive personal details out. <a href="../legal/safety-factuality.html">Safety and factuality</a> · <a href="../legal/data-use.html">Data use</a></p>
+</main>
+<script src="core.js"></script>
+</body></html>

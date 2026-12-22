@@ -1,0 +1,22 @@
+AJAN SNS CORE (draft, internal)
+
+What it is
+One desk that people can talk to, type to, or send documents to. Our own code does the work. No outside AI service is called.
+
+Pieces
+1. Page: site/ajan-sns/core/index.html (chat, microphone, read-aloud, document upload, studio chooser). It installs as an app on iPhone, Android and Windows from the browser (Add to Home Screen or Install).
+2. Door: /api/ajan (netlify/functions/ajan.mjs).
+3. Engine: netlify/functions/_ajan_core.mjs. 13 desks and 52 agents (working titles, to be replaced by the founder's official 52 names), a router, a document reader (txt, md, csv, tsv, json, html, xml, docx, xlsx, and pdf on a best-effort basis), 8 studios (Summary, Action Plan, Facts and Figures, Data, Study Plan, Quote and Proposal, Letter and Email, Checklist and SOP), and our own word-weight search of the site.
+4. Library index: data/ajan-index.json, rebuilt with: node tools/build_ajan_index.mjs (run it after the pages change).
+
+Own model later
+When our own language model is running, set AJAN_MODEL_URL (https address) and optionally AJAN_MODEL_KEY on the host. The door sends it the request, the document text and the studio draft, and expects {"text": "..."} back. If it is missing or fails, the built-in engine answers.
+
+Voice
+The microphone and read-aloud use the speech features inside the visitor's own browser or phone (Chrome, Edge, Safari). On some browsers the browser maker's service turns speech into text. Our own speech engine is a later step.
+
+What is not done yet (needs the founder's decision or a later round)
+- Store apps for iPhone, Android and Windows (App Store, Play Store, Microsoft Store packages). The installable web app works on all three today.
+- Our own speech and language models. Until they run, answers are rule based and retrieval based, not free-form.
+- Linking the page from the seven sites. It is not linked or indexed yet (noindex) until the founder certifies it.
+- Saving conversations. Nothing is stored by this function.

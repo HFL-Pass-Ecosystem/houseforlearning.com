@@ -1,0 +1,23 @@
+:root{--bg:#fbfaf7;--ink:#15191c;--muted:#5d6b70;--line:#d9dfdd;--link:#0d6670;--btn:#14232b;--btn-ink:#fff;--gold:#e08a1e;--card:#fff;--me:#e8f1f1}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1517;--ink:#edf2f2;--muted:#9db0b4;--line:#2b3b40;--link:#6cc5cd;--btn:#edf2f2;--btn-ink:#0e1517;--card:#162125;--me:#1b3036}}
+*{box-sizing:border-box}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans",system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;flex-direction:column;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+a{color:var(--link)}.sr{position:absolute;left:-9999px}
+.top{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.mark{width:36px;height:36px;flex:none}h1{font-size:20px;margin:0}.top p{margin:0;color:var(--muted);font-size:13px}.top select{margin-left:auto;max-width:42%;font:inherit;padding:6px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+main{flex:1;display:flex;flex-direction:column;max-width:860px;width:100%;margin:0 auto;padding:0 16px 12px;min-height:0}
+#log{flex:1;overflow:auto;padding:16px 0;display:flex;flex-direction:column;gap:12px}
+.m{max-width:92%;padding:10px 14px;border-radius:14px;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--card);border:1px solid var(--line)}
+.m.me{align-self:flex-end;background:var(--me)}.m small{display:block;color:var(--muted);margin-top:6px}
+.m .acts{margin-top:8px;display:flex;gap:8px;flex-wrap:wrap}.m .acts button{font:inherit;font-size:13px;padding:4px 10px;border:1px solid var(--line);border-radius:8px;background:none;color:var(--link);cursor:pointer}
+.m ol{margin:8px 0 0;padding-left:18px}
+.lbl{margin:6px 0;color:var(--muted);font-size:13px}#studios{display:flex;gap:8px;overflow:auto;padding-bottom:6px}
+#studios button{flex:none;font:inherit;font-size:13px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+#studios button[aria-checked=true]{background:var(--btn);color:var(--btn-ink);border-color:var(--btn)}
+.files{list-style:none;margin:0;padding:0;display:flex;gap:6px;flex-wrap:wrap}.files li{font-size:13px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:2px 8px}.files button{border:0;background:none;color:var(--muted);cursor:pointer}
+form{display:flex;gap:8px;align-items:flex-end;margin-top:8px}
+textarea{flex:1;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);resize:none;max-height:160px}
+.clip,#mic,.send{flex:none;height:44px;min-width:44px;display:grid;place-items:center;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+#mic[aria-pressed=true]{background:#b3261e;color:#fff;border-color:#b3261e}.send{background:var(--btn);color:var(--btn-ink);padding:0 16px;border-color:var(--btn)}
+.clip input{position:absolute;left:-9999px}.foot{color:var(--muted);font-size:12px;margin:8px 0 0}
+button:focus-visible,textarea:focus-visible,.clip:focus-within,select:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
