@@ -143,6 +143,25 @@ JS = r"""/* Site choices: the language bar and the privacy bar on every page. Ma
     st.setProperty('--sc-bottom', (bar && !bar.hidden ? bar.offsetHeight : 0) + 'px');
     var side = document.body.classList.contains('has-one-bar') && window.matchMedia('(min-width: 1200px)').matches;
     st.setProperty('--sc-over', (!bar || bar.hidden || side ? 0 : -bar.offsetHeight) + 'px');
+    endRoom();
+  }
+  /* While the question is open, a page can be scrolled far enough to show its last links above it. A page that fits the
+     screen and has no links under the bar stays as it is. */
+  var room = 0, watched, spacer;
+  function endRoom() {
+    var root = document.documentElement, n = bar || native(), need = 0;
+    if (n && n !== watched) {
+      watched = n;
+      new MutationObserver(endRoom).observe(n, { attributes: true, attributeFilter: ['hidden', 'class', 'style'] });
+    }
+    var top = n && !n.hidden && n.getClientRects().length && getComputedStyle(n).position === 'fixed' ? n.getBoundingClientRect().top : 0;
+    if (top && (root.scrollHeight - room > window.innerHeight + 2 || [].some.call(document.querySelectorAll('footer a'), function (a) { return a.getBoundingClientRect().bottom > top; })))
+      need = Math.max(0, Math.ceil(window.innerHeight - top)) + 12;
+    if (need === room) return;
+    room = need;
+    if (!spacer) { spacer = el('div', 'sc-room'); spacer.setAttribute('aria-hidden', 'true'); }
+    spacer.style.cssText = 'display:block;flex:0 0 auto;grid-column:1/-1;width:1px;min-height:0;margin:0;padding:0;border:0;height:' + need + 'px';
+    if (need) document.body.appendChild(spacer); else if (spacer.parentNode) spacer.parentNode.removeChild(spacer);
   }
 
   /* ---- the two dialogs ---- */
@@ -300,8 +319,12 @@ JS = r"""/* Site choices: the language bar and the privacy bar on every page. Ma
       var gap = parseFloat(body['margin' + s]) || 0;
       if (gap > 0 && gap < 40) { strip.style['margin' + s] = '-' + gap + 'px'; strip.style.width = 'auto'; }
     });
-    if (native()) privBtn.setAttribute('data-consent-manage', '');
-    else notice();
+    if (native()) {
+      privBtn.setAttribute('data-consent-manage', '');
+      endRoom();
+      window.addEventListener('resize', endRoom);
+    } else notice();
+    window.addEventListener('load', endRoom);
     document.body.classList.add('has-site-choices');
     document.addEventListener('click', function (e) {
       [box, menu].forEach(function (d) { if (d && !d.hidden && !d.contains(e.target) && !strip.contains(e.target) && !(bar && bar.contains(e.target))) hide(d); });
@@ -335,7 +358,9 @@ CSS = """/* Site choices: the language bar and the privacy bar on every page. Ma
   display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 20px; padding: 12px 16px; background: #fff; color: #14202e; border: 0; border-radius: 0;
   border-top: 3px solid #0b66a8; box-shadow: 0 -8px 28px rgba(11, 26, 46, .28); font: 400 14px/1.45 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif; text-align: start; }
 #site-privacy[hidden], .sc-box[hidden], .sc-box [hidden] { display: none !important; }
-.acc-btn, .wd-fab, .pp-print, .pp-note, .pp-badge { translate: 0 var(--sc-over, 0px); }
+/* The "Tools" button of the tool pages stands above the "We're listening" link, not on it. */
+body:has(> .hubbar) .hubbar { bottom: 58px; }
+.acc-btn, .wd-fab, .pp-print, .pp-note, .pp-badge, .hubbar { translate: 0 var(--sc-over, 0px); }
 #site-privacy p { flex: 1 1 320px; max-width: 820px; margin: 0; padding: 0; color: inherit; font: inherit; }
 #site-privacy a, .sc-box a { color: #0a558c; text-decoration: underline; }
 body.has-one-bar #site-privacy { bottom: calc(62px + env(safe-area-inset-bottom, 0px)); }

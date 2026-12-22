@@ -95,6 +95,25 @@
     st.setProperty('--sc-bottom', (bar && !bar.hidden ? bar.offsetHeight : 0) + 'px');
     var side = document.body.classList.contains('has-one-bar') && window.matchMedia('(min-width: 1200px)').matches;
     st.setProperty('--sc-over', (!bar || bar.hidden || side ? 0 : -bar.offsetHeight) + 'px');
+    endRoom();
+  }
+  /* While the question is open, a page can be scrolled far enough to show its last links above it. A page that fits the
+     screen and has no links under the bar stays as it is. */
+  var room = 0, watched, spacer;
+  function endRoom() {
+    var root = document.documentElement, n = bar || native(), need = 0;
+    if (n && n !== watched) {
+      watched = n;
+      new MutationObserver(endRoom).observe(n, { attributes: true, attributeFilter: ['hidden', 'class', 'style'] });
+    }
+    var top = n && !n.hidden && n.getClientRects().length && getComputedStyle(n).position === 'fixed' ? n.getBoundingClientRect().top : 0;
+    if (top && (root.scrollHeight - room > window.innerHeight + 2 || [].some.call(document.querySelectorAll('footer a'), function (a) { return a.getBoundingClientRect().bottom > top; })))
+      need = Math.max(0, Math.ceil(window.innerHeight - top)) + 12;
+    if (need === room) return;
+    room = need;
+    if (!spacer) { spacer = el('div', 'sc-room'); spacer.setAttribute('aria-hidden', 'true'); }
+    spacer.style.cssText = 'display:block;flex:0 0 auto;grid-column:1/-1;width:1px;min-height:0;margin:0;padding:0;border:0;height:' + need + 'px';
+    if (need) document.body.appendChild(spacer); else if (spacer.parentNode) spacer.parentNode.removeChild(spacer);
   }
 
   /* ---- the two dialogs ---- */
@@ -252,8 +271,12 @@
       var gap = parseFloat(body['margin' + s]) || 0;
       if (gap > 0 && gap < 40) { strip.style['margin' + s] = '-' + gap + 'px'; strip.style.width = 'auto'; }
     });
-    if (native()) privBtn.setAttribute('data-consent-manage', '');
-    else notice();
+    if (native()) {
+      privBtn.setAttribute('data-consent-manage', '');
+      endRoom();
+      window.addEventListener('resize', endRoom);
+    } else notice();
+    window.addEventListener('load', endRoom);
     document.body.classList.add('has-site-choices');
     document.addEventListener('click', function (e) {
       [box, menu].forEach(function (d) { if (d && !d.hidden && !d.contains(e.target) && !strip.contains(e.target) && !(bar && bar.contains(e.target))) hide(d); });
