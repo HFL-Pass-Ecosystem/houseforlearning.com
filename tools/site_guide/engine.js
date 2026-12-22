@@ -36,7 +36,10 @@
   function lset(k, v) { try { LS.setItem(k, v); } catch (_) { } }
   function norm(s) { return String(s || '').toLowerCase().replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim(); }
   function path(href) { try { var u = new URL(href, location.href); return u.origin === location.origin ? u.pathname.replace(/\/index\.html$/, '/') : u.href; } catch (_) { return href; } }
-  function here(href) { return path(href) === path(location.href); }
+  function here(href) {  /* a link to one part of a page, such as shop.html?type=service, is this page only with that part open */
+    if (path(href) !== path(location.href)) return false;
+    var q = new URL(href, location.href).search; return !q || q === location.search;
+  }
   function svg(d, cls) { var ns = 'http://www.w3.org/2000/svg', s = document.createElementNS(ns, 'svg'); s.setAttribute('viewBox', '0 0 24 24'); s.setAttribute('aria-hidden', 'true'); if (cls) s.setAttribute('class', cls); d.split('|').forEach(function (p) { var e = document.createElementNS(ns, 'path'); e.setAttribute('d', p); s.appendChild(e); }); return s; }
   var IC = {
     map: 'M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z|M9 4v14|M15 6v14',
@@ -174,7 +177,7 @@
   /* ---------- the "Find my way" button: in the services bar, or on its own where a page has no bar ---------- */
   function addButton() {
     var bar = document.getElementById('one-bar'), away = !MODEL.nav && !CFG.always, b = mk(away ? 'a' : 'button', bar ? 'guide' : 'sg-btn'), name = CFG.barLabel || 'Find my way';
-    if (away) b.href = ME.replace(/assets\/site-guide[^/]*$/, '') + 'index.html' + OPEN;  /* no site menu here to draw a map from */
+    if (away) b.href = (bar.querySelector('a').href).split('#')[0] + OPEN;  /* no site menu here to draw a map from */
     else { b.type = 'button'; b.setAttribute('aria-haspopup', 'dialog'); b.addEventListener('click', function () { open('map'); }); }
     b.setAttribute('aria-label', name + ': a map of this site, help with what you came to do, and a short tour');
     ui.btn = b; ui.inBar = !!bar;
@@ -183,12 +186,19 @@
       b.appendChild(s); b.appendChild(mk('span', 'sg-long', name)); b.appendChild(mk('span', 'sg-short', 'Map'));
       bar.insertBefore(b, bar.querySelector('.more'));
       window.dispatchEvent(new Event('resize'));  /* the bar works out again how many services fit */
+      tight(); addEventListener('resize', tight); addEventListener('load', tight);
     } else {
       b.appendChild(svg(IC.map)); b.appendChild(mk('span', 'sg-btn-t', name)); document.body.appendChild(b);
     }
     placeButton(); lift();
     var n = 0, iv = setInterval(function () { lift(); if (++n > 40) clearInterval(iv); }, 1500);
     addEventListener('resize', lift); document.addEventListener('click', function () { setTimeout(lift, 400); }, true);
+  }
+  /* Long words on a narrow phone (Portuguese, French): "All services" goes on two lines, so that no name in the bar is cut. */
+  function tight() {
+    var bar = document.getElementById('one-bar');
+    bar.classList.remove('tight');
+    if (innerWidth < 840 && $$('#one-bar>a>span,#one-bar>button>span').some(function (s) { return s.offsetWidth && s.scrollWidth > s.offsetWidth; })) bar.classList.add('tight');
   }
   /* Sit above a full-width bar fixed at the bottom of the screen (a cookie notice, for example). */
   function lift() {
@@ -421,10 +431,11 @@
   }
   function crumbs() {
     var m = MODEL, out = [{ label: 'Home', href: CFG.home || '/' }], hit = null;
+    if (here(CFG.home || '/')) return out;
     m.main.forEach(function (i) { if (i.type === 'link' && here(i.href)) hit = [{ label: i.label }]; else if (i.type === 'group') i.cols.forEach(function (c) { c.links.forEach(function (l) { if (!hit && here(l.href)) hit = [{ label: i.label }].concat(c.h && i.cols.length > 1 ? [{ label: c.h }] : []).concat([{ label: l.label }]); }); }); });
     if (!hit) m.actions.concat(m.foot).forEach(function (l) { if (!hit && here(l.href)) hit = [{ label: l.label }]; });
+    if (hit && /^home$/i.test(hit[hit.length - 1].label)) hit = null;  /* the front page of a part of the site with its own menu */
     if (!hit) { var t = (document.title || '').split(/ [|·–-] /)[0].trim(); hit = t ? [{ label: t }] : []; }
-    if (hit.length && /^home$/i.test(hit[hit.length - 1].label)) return out;
     return out.concat(hit);
   }
 

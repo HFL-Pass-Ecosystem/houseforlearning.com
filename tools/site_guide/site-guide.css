@@ -31,6 +31,7 @@ html.sg-open{overflow:hidden}
 
 /* the button in the services bar */
 #one-bar>.guide .sg-long{display:none}
+#one-bar.tight>.more{flex:0 0 min-content;padding:0 3px}#one-bar.tight>.more span{white-space:normal;line-height:1.05}
 @media (min-width:840px){#one-bar>.guide .sg-long{display:block}#one-bar>.guide .sg-short{display:none}}
 @media (min-width:1200px){#one-bar>.guide{order:-1}}
 
