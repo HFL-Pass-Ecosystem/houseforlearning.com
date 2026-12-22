@@ -1,7 +1,7 @@
 /* Find my way on the public pages: the button in the services bar, the map with "You are here", search, the tour and the keyboard.
    Opens one page of every folder and of every course family, at phone, tablet and computer size.
    BASE=http://127.0.0.1:8911 CHROME=/usr/bin/google-chrome node tests/e2e/find-my-way-public.mjs
-   For another site of the family: SITE=<its folder> SKIP=<folders without the bar, a pattern> APP=<addresses the members application answers, a pattern>. */
+   For another site of the family: SITE=<its folder> SKIP=<folders without the bar, a pattern> PAGES=<a list of addresses instead of a folder> APP=<addresses the members application answers, a pattern>. */
 import { createRequire } from 'node:module';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -10,7 +10,7 @@ const BASE = process.env.BASE || 'http://127.0.0.1:8080', SITE = process.env.SIT
 const SKIP = new RegExp(process.env.SKIP || '^(family-story|member-home|tools|studio|drafts|assets)(/|$)'), bad = [], links = new Set();
 
 const kinds = new Map();
-(function walk(d) {
+if (!process.env.PAGES) (function walk(d) {
   for (const f of fs.readdirSync(d, { withFileTypes: true })) {
     const p = path.join(d, f.name), rel = path.relative(SITE, p);
     if (SKIP.test(rel)) continue;
@@ -21,7 +21,7 @@ const kinds = new Map();
     }
   }
 })(SITE);
-const pages = [...new Set(['index.html', 'courses.html', 'support.html', '404.html', ...kinds.values()])].filter(p => fs.existsSync(SITE + p));
+const pages = process.env.PAGES ? process.env.PAGES.split(',') : [...new Set(['index.html', 'courses.html', 'support.html', '404.html', ...kinds.values()])].filter(p => fs.existsSync(SITE + p));
 
 const b = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME } : {});
 let looks = 0, without = new Set(), away = new Set();
@@ -65,7 +65,7 @@ await Promise.all(Array.from({ length: +(process.env.TABS || 5) }).map(async () 
 
 /* The tour: every step at every length, by keyboard, on a phone and a computer. */
 for (const [w, h] of [[390, 844], [1440, 900]]) {
-  const p = await b.newPage({ viewport: { width: w, height: h }, reducedMotion: 'reduce' }); await p.goto(BASE + '/index.html'); await p.waitForSelector('#one-bar > .guide');
+  const p = await b.newPage({ viewport: { width: w, height: h }, reducedMotion: 'reduce' }); await p.goto(BASE + (process.env.PAGES ? '/' : '/index.html')); await p.waitForSelector('#one-bar > .guide');
   for (const n of [30, 60, 90]) {
     await p.evaluate(x => window.SiteGuide.tour(x), n); await p.waitForFunction(() => document.querySelector('.sg-dlg').contains(document.activeElement));
     const steps = await p.locator('.sg-seg').count(); if (steps < 4) bad.push(`tour ${n} at ${w}: only ${steps} steps`);
