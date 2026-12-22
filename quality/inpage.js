@@ -148,6 +148,10 @@
   function top(x, y) { var e = document.elementFromPoint(x, y); while (e) { var r = null; for (var i = 0; i < roots.length; i++) if (roots[i].host === e) r = roots[i]; var d = r && r.elementFromPoint(x, y); if (!d || d === e) break; e = d; } return e; }
   function holds(e, t) { for (var n = t; n; n = n.parentNode || n.host) if (n === e) return true; if (e.labels) for (var i = 0; i < e.labels.length; i++) if (e.labels[i].contains(t)) return true; return false; }
   function tell(e) { if (!e) return 'nothing'; var c = typeof e.className === 'string' && e.className.trim() ? '.' + e.className.trim().split(/\s+/)[0] : ''; return e.tagName.toLowerCase() + (e.id ? '#' + e.id : c); }
+  /* The privacy question covers part of the page until it is answered. That is its job, so what lies under it is not a fault. */
+  function asks(t) { for (var n = t; n; n = n.parentNode || n.host) if (n.nodeType === 1 && /(^|[-_ ])(cookie|consent|site-privacy|privacy-bar)/i.test((typeof n.className === 'string' ? n.className : '') + ' ' + n.id) && n !== document.body && n !== document.documentElement) return true; return false; }
+  /* The window or panel that a covering element belongs to: its outermost ancestor fixed to the screen. */
+  function panel(t) { var p = null; for (var n = t; n && n.nodeType; n = n.parentNode || n.host) if (n.nodeType === 1 && getComputedStyle(n).position === 'fixed') p = n; return p; }
   /* Where can this control be pressed? Returns a point that lands on it, or what lies on top of it. */
   Q.reach = function (sel, scroll) {
     var e = typeof sel === 'string' ? find(sel) : sel;
@@ -156,25 +160,34 @@
     var was = armed; armed = false;
     function inView() { var b = e.getBoundingClientRect(); return b.top >= 0 && b.left >= 0 && b.bottom <= innerHeight && b.right <= innerWidth; }
     if (scroll !== false && !inView()) e.scrollIntoView({ block: 'center', inline: 'center', behavior: 'instant' });
-    var cover = null, res = null, boxes = Array.prototype.slice.call(e.getClientRects()).filter(function (b) { return b.width > 2 && b.height > 2; });
-    if (!boxes.length) boxes = [e.getBoundingClientRect()];
-    var spots = [[.5, .5], [.25, .5], [.75, .5], [.5, .25], [.5, .75], [.1, .5], [.9, .5]];
-    for (var b = 0; b < boxes.length && !res; b++) for (var i = 0; i < spots.length; i++) {
-      var x = boxes[b].left + boxes[b].width * spots[i][0], y = boxes[b].top + boxes[b].height * spots[i][1];
-      if (x < 0 || y < 0 || x >= innerWidth || y >= innerHeight) continue;
-      var t = top(x, y);
-      if (t && holds(e, t)) { res = { x: x, y: y, centre: b === 0 && i === 0, by: cover }; break; }
-      if (!cover) cover = tell(t);
+    var cover = null, over = null, res = null, bar = false;
+    function look() {
+        var boxes = Array.prototype.slice.call(e.getClientRects()).filter(function (b) { return b.width > 2 && b.height > 2; });
+      if (!boxes.length) boxes = [e.getBoundingClientRect()];
+      var spots = [[.5, .5], [.25, .5], [.75, .5], [.5, .25], [.5, .75], [.1, .5], [.9, .5]];
+      for (var b = 0; b < boxes.length && !res; b++) for (var i = 0; i < spots.length; i++) {
+        var x = boxes[b].left + boxes[b].width * spots[i][0], y = boxes[b].top + boxes[b].height * spots[i][1];
+        if (x < 0 || y < 0 || x >= innerWidth || y >= innerHeight) continue;
+        var t = top(x, y);
+        if (t && holds(e, t)) { res = { x: x, y: y, centre: b === 0 && i === 0, by: cover }; break; }
+        if (t && asks(t) && !asks(e)) bar = true;
+        if (!cover) { cover = tell(t); over = t; }
+      }
     }
+    look();
+    /* A bar fixed to the edge of the screen may lie over it here. A person scrolls on, so try the other places before calling it covered. */
+    if (!res && scroll !== false) ['center', 'start', 'end'].some(function (at) { e.scrollIntoView({ block: at, inline: 'center', behavior: 'instant' }); look(); return res; });
     armed = was;
-    return res || { covered: cover || 'the edge of the screen' };
+    return res || { covered: cover || 'the edge of the screen', bar: bar, over: over };
   };
   /* Every visible control, none pressed: which are covered? */
-  Q.reachAll = function () {
+  /* With `from`, what is covered only by the panel that `from` itself sits in is left out: an open panel lies over the page until it is closed. */
+  Q.reachAll = function (from) {
+    var own = from && find(from);
     var sx = scrollX, sy = scrollY, bad = [], n = 0;
     each(function (e) {
       var k = kind(e); if (k === 'focus' || k === 'label' || !visible(e) || e.disabled) return;
-      n++; var r = Q.reach(e); if (r.covered) bad.push({ sel: path(e), name: name(e), by: r.covered });
+      n++; var r = Q.reach(e); if (r.covered && !r.bar && !/^leave this (field )?empty/i.test(name(e))) { var pn = panel(r.over); if (own && pn && holds(pn, own)) return; var b = pn && pn.getBoundingClientRect(); bad.push({ sel: path(e), name: name(e), by: r.covered, full: !!b && b.width > innerWidth * .9 && b.height > innerHeight * .9 }); }
     });
     scrollTo({ left: sx, top: sy, behavior: 'instant' });
     return { n: n, bad: bad };

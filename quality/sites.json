@@ -1,5 +1,15 @@
 {
-  "sites": {
-    "hfl": { "name": "House for Learning", "base": "https://houseforlearning.com", "aliases": ["https://www.houseforlearning.com"] }
+ "sites": {
+  "hfl": {
+   "name": "House for Learning",
+   "base": "https://houseforlearning.com",
+   "aliases": [
+    "https://www.houseforlearning.com"
+   ],
+   "server": [
+    "/app",
+    "/my-pass"
+   ]
   }
+ }
 }
