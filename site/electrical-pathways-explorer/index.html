@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electrical pathways explorer | House for Learning</title>
+<meta name="description" content="Explore electrical engineering course and career pathways from L1 to L7, with marketplace and workplace links for every route.">
+<link rel="icon" href="../assets/brand/favicon.ico" sizes="any">
+<style>
+body{font-family:Arial,sans-serif;margin:0;color:#1f2937;background:#f8fafc}
+header{background:#0b3d66;color:#fff;padding:16px 24px}
+header h1{margin:0;font-size:20px}
+header p{margin:4px 0 0;font-size:13px;opacity:.85}
+header a{color:#fff}
+nav{display:flex;gap:8px;padding:12px 24px;background:#e2e8f0;flex-wrap:wrap}
+nav button{border:0;background:#fff;padding:8px 14px;border-radius:6px;cursor:pointer;font-size:14px}
+nav button.on{background:#0b3d66;color:#fff}
+main{padding:20px 24px;max-width:1100px}
+.banner{background:#fef3c7;border:1px solid #f59e0b;padding:10px 12px;font-size:13px;border-radius:6px;margin-bottom:16px}
+input,select{padding:8px;font-size:14px;margin-right:8px;margin-bottom:8px}
+.card{background:#fff;border:1px solid #cbd5e1;border-radius:8px;padding:12px 14px;margin-bottom:10px;cursor:pointer}
+.card h3{margin:0 0 4px;font-size:16px}
+.card p{margin:0;font-size:13px;color:#475569}
+table{border-collapse:collapse;width:100%;background:#fff;font-size:13px}
+th,td{border:1px solid #cbd5e1;padding:7px;text-align:left;vertical-align:top}
+th{background:#e2e8f0}
+.topbar{position:sticky;top:0;z-index:20}
+table th{position:sticky;top:var(--top-h,118px);z-index:5;box-shadow:0 1px 0 #cbd5e1}
+@media (max-width:600px){header{padding:12px 14px}nav{padding:8px 14px}main{padding:14px}}
+.muted{color:#64748b;font-size:12px}
+.tag{display:inline-block;background:#e0f2fe;color:#0c4a6e;border-radius:4px;padding:2px 6px;margin:2px;font-size:12px}
+</style>
+</head>
+<body>
+<div class="topbar" id="topbar">
+<header>
+  <h1>Electrical pathways explorer</h1>
+  <p><a href="/">House for Learning</a> · <a href="../urja-vidya.html">Urja Vidya (energy knowledge)</a> · <span id="meta"></span></p>
+</header>
+<nav id="tabs"></nav>
+</div>
+<main>
+  <div id="view"></div>
+</main>
+<script src="data.js"></script>
+<script>
+const D = window.PATHWAYS;
+const tabs = [["courses","Course pathways"],["careers","Career pathways"],["levels","L1 to L7 levels"],["sources","Sources"]];
+let state = {tab:"courses", route:null, q:"", lens:""};
+
+document.getElementById("meta").textContent = `Routes: ${D.routes.length}. Courses: ${D.courses.length}. Sources: ${D.sources.length}.`;
+
+function esc(s){return String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+
+function drawTabs(){
+  document.getElementById("tabs").innerHTML = tabs.map(([k,l])=>`<button class="${state.tab===k?"on":""}" onclick="go('${k}')">${l}</button>`).join("");
+}
+function go(t){state.tab=t; state.route=null; render();}
+function openRoute(id){state.tab="courses"; state.route=id; render();}
+
+function courseList(){
+  const q=state.q.toLowerCase(), lens=state.lens;
+  const rs=D.routes.filter(r=>(!lens||r.lens===lens)&&(!q||(r.title+" "+r.case+" "+r.career.join(" ")).toLowerCase().includes(q)));
+  return `<input placeholder="Search routes" value="${esc(state.q)}" oninput="state.q=this.value;render()">
+  <select onchange="state.lens=this.value;render()"><option value="">All lenses</option>${[...new Set(D.routes.map(r=>r.lens))].sort().map(l=>`<option ${l===lens?"selected":""}>${esc(l)}</option>`).join("")}</select>
+  <p class="muted">${rs.length} of ${D.routes.length} routes</p>
+  ${rs.map(r=>`<div class="card" onclick="openRoute('${r.id}')"><h3>${esc(r.id)} · ${esc(r.title)}</h3><p>${esc(r.lens)} · ${esc(r.case)}</p></div>`).join("")}`;
+}
+function routeDetail(id){
+  const r=D.routes.find(x=>x.id===id); const cs=D.courses.filter(c=>c.route===id);
+  return `<p><a href="#" onclick="state.route=null;render();return false">Back to routes</a></p>
+  <h2>${esc(r.id)} · ${esc(r.title)}</h2>
+  <p><strong>Case:</strong> ${esc(r.case)}</p>
+  <p><strong>Career roles:</strong> ${r.career.map(c=>`<span class="tag">${esc(c)}</span>`).join("")}</p>
+  <p><strong>Marketplace:</strong> ${esc(r.marketplace?.id)} ${esc(r.marketplace?.offer)}. Price ${esc(r.marketplace?.price)}. Payment by bank transfer or UPI.</p>
+  <p><strong>Workplace:</strong> ${esc(r.workplace?.id)} ${esc(r.workplace?.assignment)}</p>
+  <table><tr><th>Level</th><th>Course</th><th>Title</th><th>Portfolio</th><th>Assessment</th><th>Role</th><th>Minutes</th></tr>
+  ${cs.map(c=>`<tr><td>${esc(c.level)}</td><td>${esc(c.name)}</td><td>${esc(c.title)}</td><td>${esc(c.portfolio)}</td><td>${esc(c.assessment)}</td><td>${esc(c.role)}</td><td>${esc(c.minutes)} + ${esc(c.practiceMinutes)} practice</td></tr>`).join("")}</table>`;
+}
+function careers(){
+  const roles={};
+  D.routes.forEach(r=>r.career.forEach((c,i)=>{(roles[c]=roles[c]||[]).push(r.id+" (step "+(i+1)+")")}));
+  const names=Object.keys(roles).sort();
+  return `<p class="muted">${names.length} career roles across ${D.routes.length} routes.</p>
+  <table><tr><th>Role</th><th>Routes</th></tr>${names.map(n=>`<tr><td>${esc(n)}</td><td>${roles[n].map(esc).join(", ")}</td></tr>`).join("")}</table>`;
+}
+function levels(){
+  return `<table><tr><th>Level</th><th>Name</th><th>Outcome</th><th>Practice min</th><th>Exercise</th><th>Evidence</th><th>Gate</th></tr>
+  ${D.levels.map(l=>`<tr><td>${esc(l.id)}</td><td>${esc(l.name)}</td><td>${esc(l.outcome)}</td><td>${esc(l.practiceMinutes)}</td><td>${esc(l.exercise)}</td><td>${esc(l.evidence)}</td><td>${esc(l.gate)}</td></tr>`).join("")}</table>
+  <h3>Career identity by level</h3>
+  <table><tr><th>Level</th><th>Career identity</th><th>Evidence</th><th>Commercial bridge</th></tr>
+  ${(D.levelIdentities||[]).map(l=>`<tr><td>${esc(l.level)}</td><td>${esc(l.identity)}</td><td>${esc(l.evidence)}</td><td>${esc(l.bridge)}</td></tr>`).join("")}</table>
+  <h3>Progression rule</h3><p>${esc(D.progression)}</p><h3>Practice rule</h3><p>${esc(D.practice)}</p>`;
+}
+function sources(){
+  return `<table><tr><th>ID</th><th>Name</th><th>Use</th><th>Link</th></tr>${D.sources.map(s=>`<tr><td>${esc(s.id)}</td><td>${esc(s.name)}</td><td>${esc(s.use)}</td><td><a href="${esc(s.url)}" target="_blank" rel="noopener">open</a></td></tr>`).join("")}</table>`;
+}
+function render(){
+  drawTabs();
+  const v=document.getElementById("view");
+  if(state.tab==="courses") v.innerHTML = state.route?routeDetail(state.route):courseList();
+  else if(state.tab==="careers") v.innerHTML=careers();
+  else if(state.tab==="levels") v.innerHTML=levels();
+  else v.innerHTML=sources();
+}
+function setTopH(){document.documentElement.style.setProperty("--top-h",document.getElementById("topbar").offsetHeight+"px")}
+window.addEventListener("resize",setTopH);
+render();
+setTopH();
+</script>
+</body>
+</html>
