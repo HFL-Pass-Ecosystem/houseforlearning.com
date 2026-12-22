@@ -268,7 +268,7 @@ def legal(kind):
         sec = [
             ("none", "What we set", "<p>This site sets no analytics, advertising or tracking cookies, and shares nothing with outside partners. Your browser keeps only your own choices.</p>" + tbl),
             ("fonts", "Typefaces", "<p>Our typefaces are served from this site itself. Nothing is fetched from an outside font service, so no one else learns that you visited.</p>"),
-            ("optional", "Optional page counts", "<p>The only optional item is a count of which pages are opened. It is off unless you accept, and it sets no cookie. <a href=\"privacy.html#collect\">See what is counted</a>. If anything else optional is ever added, it will stay off unless you accept, and this page will list it first.</p>"),
+            ("optional", "If optional cookies are ever added", "<p>The only optional item is a count of which pages are opened. It is off unless you accept, and it sets no cookie. <a href=\"privacy.html#collect\">See what is counted</a>. If anything else optional is ever added, it will stay off unless you accept, and this page will list it first.</p>"),
             ("choose", "Change your choice", '<p>Use <strong>Manage preferences</strong> in the notice at the foot of the page, or clear this site’s data in your browser to be asked again.</p>'),
             ("more", "More", '<p>Read the <a href="privacy.html">privacy notice</a> for what we collect and your rights, or use the <a href="contact.html">contact form</a>.</p>'),
         ]
