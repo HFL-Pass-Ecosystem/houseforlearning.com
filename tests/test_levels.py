@@ -58,8 +58,26 @@ class ImportedData(unittest.TestCase):
             self.assertEqual(L.derive_status(u, [], [], APPROVERS), 'draft')
         status = json.loads((ROOT / 'data/levels/status.json').read_text())
         self.assertEqual(status['counts']['L1'], {'not_drafted': 0, 'draft': 637, 'checked': 0, 'validated': 0, 'approved': 0})
+        # L2-L7 drafts are derived from the course pages (tools/levels_derive.py); a course without that module stays not drafted
+        report = json.loads((ROOT / 'data/levels/levels_derive_report.json').read_text())['not_derived']
         for lvl in L.LEARNER_LEVELS[1:]:
-            self.assertEqual(status['counts'][lvl]['not_drafted'], 637)
+            missing = len(report.get(lvl, []))
+            self.assertEqual(status['counts'][lvl], {'not_drafted': missing, 'draft': 637 - missing, 'checked': 0, 'validated': 0, 'approved': 0})
+
+    def test_derived_levels_are_drafts_that_cannot_be_served(self):
+        """L2-L7 units made from the course pages validate, keep rights pending and are never publishable without records."""
+        seen = 0
+        for lvl in L.LEARNER_LEVELS[1:]:
+            for u in json.loads((ROOT / f'data/levels/units-{lvl}.json').read_text())['units']:
+                L.validate_unit(u)
+                self.assertEqual((u['learner_level'], u['rights_status'], u['author']['kind']), (lvl, 'pending', 'ai'))
+                self.assertEqual(u['source']['module'], int(lvl[1]))
+                self.assertTrue(all(u['body'][k] for k in ('reading_focus', 'hook', 'idea', 'example', 'try_it', 'check', 'answer')))
+                status = L.derive_status(u, [], [], APPROVERS)
+                self.assertEqual(status, 'draft')
+                self.assertFalse(L.can_publish(u, status))
+                seen += 1
+        self.assertEqual(seen, 3805)
 
     def test_imported_rights_are_pending(self):
         """INT-01: imported drafts carry no rights decision yet, so none can be served."""
@@ -342,8 +360,8 @@ class ReportingLMS05(unittest.TestCase):
         self.assertEqual(a['receipt_id'], b['receipt_id'])
         self.assertNotEqual(a['receipt_id'], c['receipt_id'])
         ledger = [json.loads(l) for l in (ROOT / 'data/levels/ledger.jsonl').read_text().splitlines()]
-        self.assertEqual(len(ledger), 637)
-        self.assertEqual(len({r['receipt_id'] for r in ledger}), 637)
+        self.assertEqual(len(ledger), 637 + 3805)  # 637 L1 imports and one receipt per derived L2-L7 draft
+        self.assertEqual(len({r['receipt_id'] for r in ledger}), 637 + 3805)
 
 
 def drop(**kw):
