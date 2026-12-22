@@ -28,6 +28,9 @@
   var watching = null;
   function watchSignIn() {
     clearInterval(watching);
+    // Clear any stale hfl_in from an ended session first; it is only a yes/no UI hint and holds no sign-in.
+    // Otherwise the first poll tick would see the old flag and move this tab away before the code box is used.
+    document.cookie = 'hfl_in=; Max-Age=0; Path=/';
     var n = 0;
     watching = setInterval(function () {
       if (++n > 240) { clearInterval(watching); return; }
