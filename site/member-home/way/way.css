@@ -1,0 +1,91 @@
+/* Find my way (way.js): the strip, the guide and the map. Its own colours, because the tools each have their own styles. */
+.wf-wrap,.way-page{--on:#0b66a8;--ink:#14212b;--soft:#4c5a64;--line:#d8d2bf;--card:#fff;--tint:#e8f3fb}
+.wf-wrap{box-sizing:border-box;flex:none;width:100%;max-width:1600px;margin:0 auto 14px;color:var(--ink);font:400 16px/1.4 Montserrat,"Segoe UI",system-ui,sans-serif;text-align:start}
+body>.wf-wrap{padding:8px 12px 0}
+.wf-wrap *,.way-page main *{box-sizing:border-box}
+.wf{display:block;padding:8px 14px;background:var(--card);border:1px solid var(--line);border-inline-start:5px solid var(--on);border-radius:12px}
+.wf p{margin:0;font-size:16px;color:var(--ink);max-width:none}
+.wf-i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.wf-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.wf-line{display:flex;align-items:center;gap:6px 20px}
+.wf .wf-top{flex:none;display:flex;flex-direction:column}
+.wf-top>span{color:var(--soft);font-size:15px}
+.wf-place{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 16px;padding-block:4px}
+.wf-place .wf-top,.is-walking .wf-top{flex:0 1 auto;flex-direction:row;align-items:center;gap:8px}
+.wf-top svg{color:var(--on)}.wf-top strong{color:var(--ink)}
+.wf .wf-steps{flex:1;min-width:0;list-style:none;margin:0;padding:0;display:flex}
+.wf .wf-steps li{flex:1 1 0;min-width:0;margin:0;padding:0;position:relative}
+.wf-steps li+li::before{content:"";position:absolute;top:21px;inset-inline-end:calc(50% + 18px);width:calc(100% - 36px);border-top:3px dotted #8b949b}
+.wf-steps li.is-past+li::before{border-top:3px solid var(--on)}
+.wf .wf-steps a,.wf-off{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;min-height:44px;padding:4px 2px;border-radius:8px;text-align:center;text-decoration:none;color:var(--ink)}
+.wf .wf-steps a:hover{background:var(--tint)}.wf-steps a:hover .wf-name{text-decoration:underline}
+.wf-dot{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;flex:none;border:2px solid #6d7780;border-radius:50%;background:var(--card);color:var(--ink);font-weight:700}
+.wf-dot svg{width:20px;height:20px}
+.wf-steps a .wf-dot{border-color:var(--on);color:var(--on)}
+.is-other .wf-dot{border-style:dashed}
+.wf .is-now .wf-dot,.is-start .wf-dot,.is-end .wf-dot{background:#1a6b35;border-color:#1a6b35;border-style:solid;color:#fff}
+.is-now .wf-name{font-weight:700}
+.wf-name{font-size:15px;line-height:1.25;overflow-wrap:anywhere}
+.wf-nowname{display:none}
+.wf-more{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;margin-top:6px;padding-top:6px;border-top:1px solid var(--line)}
+.wf-now{display:flex;align-items:center;gap:10px;flex:1 1 280px}
+.wf-now small{color:var(--soft);font-size:14px}
+.wf-who{display:inline-flex;align-items:center;gap:6px;flex:none;padding:3px 10px;border-radius:99px;background:#e3f4e8;color:#14532a;font-weight:700;font-size:15px}
+.wf .wf-side{flex:1 1 190px;color:var(--soft);font-size:15px}.wf-side b{color:var(--ink)}
+.wf-wrap .wf-go,.way-page .wf-go,.wf-wrap .wf-stop,.way-page .wf-stop{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:auto;min-height:44px;margin:0;padding:8px 16px;border:2px solid var(--on);border-radius:10px;background:var(--on);color:#fff;font:600 15px/1.2 Montserrat,"Segoe UI",system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.wf-wrap .wf-stop,.way-page .wf-stop{background:var(--card);color:var(--on)}
+.wf-wrap .wf-go:hover,.way-page .wf-go:hover{background:#084b7c}
+[dir=rtl] .wf-go svg{transform:scaleX(-1)}
+.wf-wrap .wf-find{display:inline-flex;align-items:center;gap:8px;flex:none;min-height:44px;padding:6px 12px;border-radius:10px;background:var(--tint);color:#084b7c;font-weight:700;font-size:15px;text-decoration:none}
+.wf-wrap .wf-find:hover{text-decoration:underline}
+.wf-wrap :focus-visible,.way-page :focus-visible{outline:3px solid #b3470b;outline-offset:2px}
+.wf-wrap .wf-tell{display:none}
+.wf-slim{margin-bottom:0;padding:4px 8px!important}.wf-slim .wf{padding-block:2px}.wf-slim .wf:not(.is-walking) .wf-more{display:none}
+/* while a way is being walked */
+.wf.is-walking{border-color:#1a6b35}.is-walking .wf-more{margin-top:0;padding-top:0;border:0}
+.wf.wf-arrived{display:flex;align-items:center;gap:10px;margin-bottom:8px;border-color:#1a6b35;font-size:17px}.wf-arrived svg{color:#1a6b35}
+[data-wf-target]{outline:4px solid #1a6b35!important;outline-offset:2px;border-radius:10px;scroll-margin:140px}
+.side [data-wf-target]{outline-offset:-3px;font-weight:700}
+@media (prefers-reduced-motion:no-preference){body>:not(.app) [data-wf-target],.main [data-wf-target]{animation:wf-pulse 1.400s ease-in-out 4}@keyframes wf-pulse{50%{outline-offset:8px}}}
+/* the map page */
+body.way-page{margin:0;background:#f2eee2;color:var(--ink);font:400 16px/1.450 Montserrat,"Segoe UI",system-ui,sans-serif}
+.way-page main{max-width:1600px;margin:0 auto;padding:14px 20px 90px}
+.way-head{display:flex;align-items:center;justify-content:space-between;margin:0;color:var(--on)}.way-head a,.wf-acts a:not([class]){display:inline-flex;align-items:center;min-height:44px;color:#084b7c;font-weight:600}
+.way-page h1{margin:4px 0 12px;font-size:30px}
+.wf-search{display:flex;gap:8px;max-width:900px;margin:0 0 20px}
+.wf-search input{flex:1;min-width:0;min-height:52px;padding:8px 14px;border:2px solid #6d7780;border-radius:10px;background:#fff;color:var(--ink);font:inherit;font-size:19px}
+.wf-mic{flex:none;width:52px;min-height:52px;border:2px solid var(--on);border-radius:10px;background:#fff;color:var(--on);cursor:pointer}
+.wf-mic[aria-pressed=true]{background:#1a6b35;border-color:#1a6b35;color:#fff}
+.wf-way{margin:0 0 20px;padding:14px 18px;background:#fff;border:2px solid #1a6b35;border-radius:14px}
+.wf-way h2,.wf-hits h2{margin:0 0 8px;font-size:22px}
+.wf-way ol{list-style:none;margin:0 0 12px;padding:0;display:flex;flex-wrap:wrap;gap:10px 26px}
+.wf-way li{display:flex;align-items:center;gap:10px}
+.wf-way small{display:block;color:var(--soft);font-size:15px}
+.wf-acts{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:0}
+.wf-hits ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}.wf-hits a{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;border:2px solid var(--on);border-radius:10px;background:#fff;color:var(--ink);font-weight:700;text-decoration:none}
+.wf-map{position:relative}
+.wf-zones{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:14px}
+.wf-zone{--c:#0b5fa0;--t:#e3effa;padding:12px;background:var(--t);border:1px solid var(--c);border-top-width:6px;border-radius:14px}
+.wf-c1{--c:#1d6b34;--t:#e2f3e6}.wf-c2{--c:#8a4b00;--t:#fdeed8}.wf-c3{--c:#8b2f6b;--t:#f8e6f1}.wf-c4{--c:#5a3fa0;--t:#ece6f9}.wf-c5{--c:#a3322a;--t:#fce6e3}.wf-c6{--c:#0f5c57;--t:#dff2f0}.wf-c7{--c:#5d5a14;--t:#f4f1d2}
+.wf-zone h2{display:flex;align-items:center;gap:8px;margin:0 0 8px;color:var(--c);font-size:18px}
+.wf-zone ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.wf-zone a{position:relative;z-index:2;display:inline-flex;flex-wrap:wrap;align-items:center;gap:2px 6px;min-height:44px;padding:6px 12px;border:1px solid var(--c);border-radius:10px;background:#fff;color:var(--ink);line-height:1.250;text-decoration:none}
+.wf-zone a:hover{text-decoration:underline;box-shadow:inset 0 0 0 1px var(--c)}
+.wf-zone em{flex-basis:100%;font-style:normal;font-size:14px;font-weight:700}
+.wf-zone a.is-here,.wf-zone a.is-goal{background:#1a6b35;border-color:#1a6b35;color:#fff;font-weight:700}
+.wf-zone a.is-way{border:3px solid #1a6b35;padding:4px 10px;font-weight:700}
+.wf-path{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:1}
+.wf-path path{fill:none;stroke:#1a6b35;stroke-width:5;stroke-linecap:round;stroke-dasharray:1 12}
+.wf-map [hidden]{display:none!important}
+@media print{.wf-wrap{display:none}}
+@media (max-width:900px){
+  .wf{padding:8px 10px}.wf-line{display:flex;flex-wrap:wrap;gap:0 10px}
+  .wf-line .wf-top{flex:1 1 0;min-width:0}.wf .wf-steps{flex:1 1 100%;order:3}
+  .wf-nowname{display:inline}
+  .wf-steps .wf-name{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)} /* still read out; the current name stands beside "Step 2 of 4" */
+  .wf-more{gap:6px;margin-top:2px;padding-top:4px}.wf-now{display:block;flex-basis:100%}.wf-who{padding-block:1px;margin-inline-end:6px;vertical-align:middle}.wf .wf-side{flex-basis:100%}
+  body>.wf-wrap{padding-inline:6px}.wf .wf-go,.wf .wf-stop{flex:1;padding-inline:8px}
+  .wf-wrap .wf-tell{display:inline-flex;flex:0 1 90px}.wf-wrap:not(.wf-told) .wf-side{display:none}
+  .wf-slim .wf:not(.is-walking) .wf-steps{display:none}
+  .way-page main{padding-inline:14px}.wf-way ol{display:grid;gap:12px}
+}

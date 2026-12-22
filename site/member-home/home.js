@@ -150,6 +150,12 @@ function renderTabs(){
  var tabs=[['home','🏠','Home'],[sp.tab[2],sp.tab[1],sp.tab[0]],['feed','✨','Sixth sense'],['tools','🧰','Tools'],['community','👥','Community']];
  t.innerHTML='';tabs.forEach(function(x){var b=el('button','tab'+(state.view===x[0]?' on':''),'<span>'+x[1]+'</span><small>'+esc(x[2])+'</small>');b.type='button';b.onclick=function(){go(x[0])};t.appendChild(b)});
 }
+// Each screen has its own address (#lms), so a link, the Back button and "Find my way" can open it.
+function known(v){return v==='home'||MENU.some(function(g){return g.items.some(function(i){return i[0]===v&&v!=='out'&&v!=='karma'})})}
+function fromAddress(){var v=location.hash.replace(/^#\/?/,'');return known(v)?v:'home'}
+function address(){var h=state.view==='home'?'':'#/'+state.view;if(known(state.view)&&location.hash!==h)history.pushState(null,'',location.pathname+location.search+h)}
+window.addEventListener('popstate',function(){if(!$('#content').hidden&&fromAddress()!==state.view)go(fromAddress())});
+window.HFLHome={view:function(){return $('#content').hidden?null:state.view},showAll:function(){if(!state.allMenu){state.allMenu=true;renderSide()}}};
 function go(v){
  if(v==='karma'){location.href='tools/karma/';return}
  if(v==='out'){if(window.HFLAuth.live){window.HFLAuth.signOut()}else{alert('Demo mode: you would be logged out here.')}return}
@@ -219,7 +225,7 @@ function listView(v){
   tabs='<div class="modes">'+['all'].concat(MODEKEYS).map(function(k){return '<button class="mode'+(f===k?' on':'')+'" data-filter="'+k+'">'+(k==='all'?'All':MODES[k].t)+'</button>'}).join('')+'</div>';
   rows=rows.map(function(r,i){return r.concat([MODEKEYS[i%3]])}).filter(function(r){return f==='all'||r[2]===f});}
  return '<div class="panel"><h1>'+esc(d.t)+'</h1><p class="sub">Demo data. Real items arrive when this is connected.</p>'+tabs+'<div class="list">'
-  +rows.map(function(r){return '<div><span>'+esc(r[0])+(r[2]?' <span class="tag">'+MODES[r[2]].t+'</span>':'')+'</span><span class="tag">'+esc(r[1])+'</span></div>'}).join('')+(rows.length?'':'<div>Nothing here yet in this mode.</div>')+'</div><p><button class="btn o" data-v="home">← Back to home</button></p></div>';
+  +rows.map(function(r){return '<div><span>'+esc(r[0])+(r[2]?' <span class="tag">'+MODES[r[2]].t+'</span>':'')+'</span><span class="tag">'+esc(r[1])+'</span></div>'}).join('')+(rows.length?'':'<div>Nothing here yet in this mode.</div>')+'</div>'+(v==='tools'?'<p><a class="btn tools-open" href="tools/">Open the tools</a></p>':'')+'<p><button class="btn o" data-v="home">← Back to home</button></p></div>';
 }
 function devicesView(){
  var h='<div class="panel"><h1>Devices and sign-in</h1><p class="sub">Demo. Your devices stay in step, and you approve a new one with one tap. No codes to type.</p>';
@@ -277,7 +283,7 @@ function phygitalView(){
 function renderMain(){
  var c=$('#content');
  var h=state.view==='home'?homeView():state.view==='careers'?careersView():state.view==='phygital'?phygitalView():state.view==='devices'?devicesView():state.view==='payg'?paygView():(state.view==='agents'||state.view==='skills')?bankView(state.view):listView(state.view);
- c.innerHTML=h;
+ c.innerHTML=h;address();document.dispatchEvent(new CustomEvent('hfl:view',{detail:state.view}));
  c.querySelectorAll('[data-v]').forEach(function(n){
   n.addEventListener('click',function(e){e.preventDefault();go(n.dataset.v)});
   n.addEventListener('keydown',function(e){if(e.key==='Enter'){go(n.dataset.v)}})});
@@ -313,9 +319,9 @@ document.addEventListener('click',function(e){var sd=$('#side');if(sd.classList.
 $('#bell').onclick=function(){go('notes')};
 function start(user){
  if(user){MEMBER.name=window.HFLAuth.nameOf(user);MEMBER.id='Signed in';MEMBER.emailOk=!!user.email_confirmed_at||!!user.confirmed_at;MEMBER.email=user.email}
- $('#gate').hidden=true;$('#skeleton').hidden=false;$('#content').hidden=true;
+ $('#gate').hidden=true;$('#skeleton').hidden=false;$('#content').hidden=true;state.view=fromAddress();
  renderSide();renderTabs();
- setTimeout(function(){renderMain();$('#skeleton').hidden=true;$('#content').hidden=false},user?200:700);
+ setTimeout(function(){$('#skeleton').hidden=true;$('#content').hidden=false;renderMain()},user?200:700);
 }
 window.HFLAuth.gate(start);
 })();
