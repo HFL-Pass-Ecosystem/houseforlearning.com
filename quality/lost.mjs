@@ -23,18 +23,21 @@ const listOf = d => walk(d).map(f => '/' + path.relative(d, f));
 
 const look = () => {
   const seen = e => { const r = e.getBoundingClientRect(), s = getComputedStyle(e); return r.width > 2 && r.height > 2 && s.visibility !== 'hidden' && s.display !== 'none' && +s.opacity > 0.05; };
-  const hit = e => { const r = e.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2; if (x < 0 || y < 0 || x > innerWidth || y > innerHeight) return null; let t = document.elementFromPoint(x, y); while (t && t.shadowRoot) { const u = t.shadowRoot.elementFromPoint(x, y); if (!u || u === t) break; t = u; } return !!t && (e === t || e.contains(t) || t.contains(e)); };
-  const name = e => (e.getAttribute('aria-label') || e.innerText || e.getAttribute('title') || e.getAttribute('placeholder') || e.getAttribute('name') || e.id || '').replace(/\s+/g, ' ').trim().replace(/\d+/g, '#').slice(0, 70);
+  const asks = e => { for (let n = e; n; n = n.parentElement) if (n !== document.body && n !== document.documentElement && /(^|[-_ ])(cookie|consent|site-privacy|privacy-bar)/i.test((typeof n.className === 'string' ? n.className : '') + ' ' + n.id)) return true; return false; };
+  const hit = e => { const r = e.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2; if (x < 0 || y < 0 || x > innerWidth || y > innerHeight) return null; let t = document.elementFromPoint(x, y); while (t && t.shadowRoot) { const u = t.shadowRoot.elementFromPoint(x, y); if (!u || u === t) break; t = u; } if (t && asks(t) && !asks(e)) return null; return !!t && (e === t || e.contains(t) || t.contains(e)); };
+  // What lies under a fixed bar only until the page is scrolled is not covered. The privacy question covers a part until it is answered.
+  const under = e => { if (hit(e) !== false) return false; if (asks(e)) return true; const x = scrollX, y = scrollY; const r = ['center', 'start', 'end'].every(block => { e.scrollIntoView({ block, behavior: 'instant' }); return hit(e) === false; }); scrollTo({ left: x, top: y, behavior: 'instant' }); return r; };
+  const name = e => (e.getAttribute('aria-label') || e.innerText || e.getAttribute('title') || e.getAttribute('placeholder') || (e.labels && e.labels[0] && e.labels[0].innerText) || e.getAttribute('name') || (/^(input|select|textarea)$/i.test(e.tagName) ? 'without a label' : e.id) || '').replace(/\s+/g, ' ').trim().replace(/\d+/g, '#').slice(0, 70);
   const all = [];
   const go = root => { for (const e of root.querySelectorAll('a[href],button,select,summary,input:not([type=hidden]),textarea,[role=button],[role=switch],[role=tab]')) all.push(e); for (const e of root.querySelectorAll('*')) if (e.shadowRoot) go(e.shadowRoot); };
   go(document);
-  const items = {}, covered = [];
+  const items = {}, covered = [], blocked = [];
   for (const e of all) {
     if (e.closest('[aria-hidden=true]')) continue;
     const k = (e.tagName === 'A' ? 'link' : /^(INPUT|TEXTAREA|SELECT)$/.test(e.tagName) ? 'field' : 'button') + ' "' + name(e) + '"' + (e.tagName === 'A' ? ' to ' + (e.getAttribute('href') || '').replace(/^https?:\/\/[^/]+/, '').slice(0, 80) : '');
     const s = seen(e) ? 'shown' : 'inside a menu';
     if (items[k] !== 'shown') items[k] = s;
-    if (s === 'shown' && hit(e) === false) covered.push(k);
+    if (s === 'shown' && under(e)) (asks(e) ? blocked : covered).push(k);
   }
   const q = (sel, re) => [...document.querySelectorAll(sel)].filter(e => !re || re.test(((typeof e.className === 'string' ? e.className : '') + ' ' + e.id + ' ' + (e.getAttribute('aria-label') || '') + ' ' + (e.innerText || '').slice(0, 60)))).filter(e => !e.closest('#one-bar'));
   const state = list => !list.length ? 'none' : !list.some(seen) ? 'in a menu' : list.filter(seen).some(e => hit(e) !== false) ? 'yes' : 'covered';
@@ -43,7 +46,7 @@ const look = () => {
   return {
     wide: Math.max(0, document.documentElement.scrollWidth - innerWidth),
     words: [...new Set(said.match(/\[(?:price|name|date|amount|phone|email)\]|lorem ipsum|[\w.-]+\.(?:onrender\.com|netlify\.app|vercel\.app)|\bundefined\b|we don.t have it/gi) || [])],
-    items, covered: [...new Set(covered)],
+    items, covered: [...new Set(covered)], blocked: [...new Set(blocked)],
     features: {
       language: state(q('button,a,select,summary', /(^|[-_ ])(auto|h)?lang(s|uage|uages)?([-_ ]|$)|language|العربية/i)),
       privacy: state([...document.querySelectorAll('[class*=cookie],[id*=cookie],[class*=consent],[id*=consent],[class*=privacy-bar],[id*=privacy-bar]')].filter(e => /^(DIV|SECTION|ASIDE|DIALOG)$/.test(e.tagName) && !e.closest('form'))),
@@ -98,6 +101,7 @@ const one = async page => {
     for (const k in a.features) if (rank[z.features[k]] < rank[a.features[k]]) add('feature ' + k + ': ' + a.features[k] + ' before, ' + z.features[k] + ' now');
     for (const k in a.items) if (!z.items[k]) add(k); else if (a.items[k] === 'shown' && z.items[k] !== 'shown') add(k + ' is no longer in view');
     for (const k of z.covered) if (!a.covered.includes(k) && a.items[k] === 'shown') add(k + ' is now covered');
+    for (const k of z.blocked) if (!(a.blocked || []).includes(k)) add('privacy choice ' + k + ' is covered, a visitor cannot press it');
     if (lost.length === had) taken[page + ' ' + size] = z;
     for (const k in z.items) if (!a.items[k]) gained.push({ page, size, what: k });
   }
