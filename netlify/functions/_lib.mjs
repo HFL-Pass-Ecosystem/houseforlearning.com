@@ -64,7 +64,7 @@ export async function save(table, row) {
 const DESK = 'https://ahfl-sites-live.onrender.com/_s/hfl/api/help/contact';
 const DESK_PART = 3900;
 
-export async function toDesk(row, { consent, organisation, ip } = {}) {
+export async function toDesk(row, { consent, organisation, mobile, ip } = {}) {
   const url = process.env.STAFF_DESK_URL || DESK;
   if (url === 'off') return { status: 503 };
   if (!consent) return { status: 422, error: 'Please tick the box so that we may reply to you' };
@@ -78,7 +78,7 @@ export async function toDesk(row, { consent, organisation, ip } = {}) {
     try {
       const r = await fetch(url, {
         method: 'POST', headers, signal: AbortSignal.timeout(20000),
-        body: JSON.stringify({ brand: 'hfl', topic: 'general', name: row.name, email: row.email, organisation: organisation || '', message, consent: true }),
+        body: JSON.stringify({ brand: 'hfl', topic: 'general', name: row.name, email: row.email, organisation: organisation || '', mobile: mobile || '', message, consent: true }),
       });
       const d = await r.json().catch(() => ({}));
       if (!r.ok || !d.ok || !d.reference) {

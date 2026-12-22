@@ -19,7 +19,7 @@ export default async (req) => {
   const s = await save('messages', row).catch(() => ({ status: 502 }));
   if (s.status !== 200) {
     // No database, or it did not answer: hand the message to the staff desk so that it is not lost.
-    const d = await toDesk(row, { consent: body.consent === true, organisation: text(body.organisation, 200), ip: visitorIp(req) });
+    const d = await toDesk(row, { consent: body.consent === true, organisation: text(body.organisation, 200), mobile: text(body.mobile, 40), ip: visitorIp(req) });
     if (d.status !== 200) return fail(d.status, d.error || 'Not saved');
     row.ref = d.ref;
   }

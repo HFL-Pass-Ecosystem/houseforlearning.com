@@ -11,7 +11,7 @@ beforeEach(() => {
 });
 const post = (b) => messages(new Request('https://www.houseforlearning.com/api/messages', { method: 'POST',
   headers: { 'Content-Type': 'application/json', 'X-Forwarded-For': '203.0.113.9, 10.0.0.1' }, body: JSON.stringify(b) }));
-const good = { name: 'Test', email: 'test@example.com', topic: 'Courses', message: 'Hello', page: '/contact.html', consent: true };
+const good = { name: 'Test', email: 'test@example.com', topic: 'Courses', message: 'Hello', mobile: '+971 50 000 0000', page: '/contact.html', consent: true };
 
 test('without a database the message goes to the staff desk and its reference is shown', async () => {
   const r = await post(good);
@@ -19,6 +19,7 @@ test('without a database the message goes to the staff desk and its reference is
   assert.equal((await r.json()).ref, 'HFL-TEST-1');
   assert.match(sent[0].url, /\/_s\/hfl\/api\/help\/contact$/);
   assert.equal(sent[0].headers['X-Forwarded-For'], '203.0.113.9');
+  assert.equal(sent[0].body.mobile, '+971 50 000 0000');
   assert.match(sent[0].body.message, /Topic: Courses[\s\S]*Hello/);
 });
 test('a long message arrives whole, in parts', async () => {
