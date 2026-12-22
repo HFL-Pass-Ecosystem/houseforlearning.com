@@ -36,6 +36,17 @@ export function sign(key, time, body) {
 const sent = new Map(); // what the back office already has; empty after a restart, when everything is sent once more (it never doubles)
 const STEP = 1000;
 
+// Faults of ours that a visitor met: answers of 500 and above (IC-NFR-05). 503 means "switched off" and is not counted. Kept in memory
+// until delivered: time, code and the first two parts of the address, never the visitor, the query or anything typed. A part that could be
+// a private code (8 characters or longer, with a digit) becomes the word "code".
+const faults = [];
+export function noteFault(code, address) {
+  if (code < 500 || code === 503) return;
+  const parts = String(address || '').split(/[?#]/)[0].split('/').filter(Boolean).slice(0, 2).map((p) => (p.length >= 8 && /\d/.test(p) ? 'code' : p.slice(0, 40)));
+  if (faults.length === STEP) faults.shift();
+  faults.push(line('fault', crypto.randomUUID(), new Date().toISOString(), code, { what: '/' + parts.join('/') }));
+}
+
 async function read(s, [table, columns, id, filter]) {
   const rows = [];
   for (;;) {
@@ -50,7 +61,7 @@ async function read(s, [table, columns, id, filter]) {
 }
 
 async function post(s, records, control) {
-  const body = JSON.stringify({ records, control }), time = String(Math.floor(Date.now() / 1000));
+  const body = JSON.stringify({ records, control, faults: true }), time = String(Math.floor(Date.now() / 1000));
   const r = await fetch(s.url, { method: 'POST', body, redirect: 'error', signal: AbortSignal.timeout(30000),
     headers: { 'Content-Type': 'application/json', 'X-BO-Site': 'hfl-web', 'X-BO-Time': time, 'X-BO-Sign': sign(s.key, time, body) } });
   if (!r.ok) throw new Error('the back office answered ' + r.status);
@@ -71,13 +82,17 @@ export async function sendRound(env = process.env) {
       const c = ((control[r.kind] ||= {})[r.currency || ''] ||= [0, 0]);
       c[0] += 1; c[1] += r.amount || 0;
     }
-    const fresh = all.filter((r) => sent.get(r.kind + '|' + r.key) !== JSON.stringify(r));
+    const broke = [...faults]; // sent once and then forgotten here, so faults are not part of the control sums
+    const fresh = broke.concat(all.filter((r) => sent.get(r.kind + '|' + r.key) !== JSON.stringify(r)));
     const now = JSON.stringify(control);
     if (!fresh.length && sent.get('control') === now) return 0;
     for (let i = 0; i < Math.max(fresh.length, 1); i += STEP) {
       const part = fresh.slice(i, i + STEP);
       await post(s, part, control);
-      for (const r of part) sent.set(r.kind + '|' + r.key, JSON.stringify(r));
+      for (const r of part) {
+        if (r.kind !== 'fault') sent.set(r.kind + '|' + r.key, JSON.stringify(r));
+        else if (faults.includes(r)) faults.splice(faults.indexOf(r), 1);
+      }
     }
     sent.set('control', now);
     return fresh.length;
