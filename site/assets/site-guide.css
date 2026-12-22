@@ -19,6 +19,7 @@ html.sg-open{overflow:hidden}
 @keyframes sg-glow{50%{background:var(--sg-a);color:var(--sg-o)}}
 
 /* the offer when a visitor seems lost */
+.sg-dlg,.sg-dlg *,.sg-nudge,.sg-nudge *{box-sizing:border-box}
 .sg-nudge{position:fixed;z-index:2147482995;width:min(330px,calc(100vw - 24px));padding:14px 38px 14px 16px;border:2px solid var(--sg-i);border-radius:var(--sg-r);background:var(--sg-p);color:var(--sg-i);font:14px/1.45 var(--sg-f);box-shadow:0 14px 40px rgba(0,0,0,.22);opacity:0;transform:translateY(8px);transition:opacity .25s,transform .25s}
 .sg-nudge.sg-in{opacity:1;transform:none}
 .sg-nudge b{display:block;font-size:13px;color:var(--sg-a);margin-bottom:2px}.sg-nudge p{margin:0 0 10px}
