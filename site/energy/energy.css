@@ -33,3 +33,4 @@ details{border:1px solid var(--line);border-radius:8px;margin:8px 0;background:#
 .ls-ok{border:1px solid #1a7f4b;border-radius:8px;padding:10px 12px;margin:8px 0}.ls-ok p{margin:4px 0 0;overflow-wrap:anywhere}
 #panel textarea{display:block;width:100%;box-sizing:border-box;margin-top:6px;font:inherit}
 @media(max-width:420px){#panel{left:12px;right:12px;width:auto}}
+select{max-width:100%}
