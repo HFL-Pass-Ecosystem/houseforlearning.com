@@ -205,10 +205,12 @@
 
   /* Keep the button clear of a privacy (cookie) banner while it shows. */
   function lift() {
-    var off = 0;
+    var off = 0, me = fab.getBoundingClientRect(), rest = parseFloat(getComputedStyle(fab).bottom) || 0;
+    /* On phones the services bar stands at the foot of the screen and the privacy banner stands on top of it. */
+    var bar = document.getElementById('one-bar'), b = bar && bar.getBoundingClientRect(), foot = b && b.height < window.innerHeight / 2 ? window.innerHeight - b.top : 0;
     Array.prototype.forEach.call(document.querySelectorAll(CFG.cookie || '.cookie, .cookie-banner, #cookie-banner, .consent, [data-cookie-banner]'), function (c) {
       var r = c.getBoundingClientRect(), cs = getComputedStyle(c);
-      if (!c.hidden && cs.display !== 'none' && cs.visibility !== 'hidden' && r.height && r.bottom >= window.innerHeight - 4 && (cs.position === 'fixed' || cs.position === 'sticky')) off = Math.max(off, r.height + 12);
+      if (!c.hidden && cs.display !== 'none' && cs.visibility !== 'hidden' && r.height && r.bottom >= window.innerHeight - foot - 24 && (cs.position === 'fixed' || cs.position === 'sticky') && r.left < me.right && r.right > me.left) off = Math.max(off, window.innerHeight - r.top - rest + 12);
     });
     var tr = off ? 'translateY(-' + off + 'px)' : 'none'; fab.style.transform = tr; P.style.transform = tr;
   }
