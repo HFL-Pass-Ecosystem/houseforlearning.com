@@ -215,13 +215,11 @@
     });
     var base = innerWidth <= 480 ? 12 : 20;
     if (!ui.inBar) ui.btn.style.bottom = (bar ? bar + 10 : base) + 'px';
-    if (ui.nudge) ui.nudge.style.bottom = ((bar ? bar + 10 : base) + 56) + 'px';
   }
   function placeButton() {
     var s = sideOfAssistant();
     var side = CFG.buttonSide || (s === 'left' ? 'right' : 'left');
     ui.btn.classList.toggle('sg-right', side === 'right'); ui.btn.classList.toggle('sg-left', side !== 'right');
-    if (ui.nudge) { ui.nudge.classList.toggle('sg-right', side === 'right'); ui.nudge.classList.toggle('sg-left', side !== 'right'); }
   }
 
   /* ---------- the dialog ---------- */
@@ -545,8 +543,8 @@
   }
   function later(ms, why) { setTimeout(function () { nudge(why); }, ms); }
   function nudge(why) {
-    if (sget('sg-nudged-' + CFG.site) || (ui.dlg && !ui.dlg.hidden) || lget('sg-nonudge-' + CFG.site)) return;
-    sset('sg-nudged-' + CFG.site, why);
+    if (ui.nudge || sget('sg-nudged-' + CFG.site) || (ui.dlg && !ui.dlg.hidden) || lget('sg-nonudge-' + CFG.site)) return;
+    if (asking()) return holdNudge(why);
     var a = assistantHost(); if (a) { var l = a.root.querySelector('.sg-learn'); if (l) l.classList.add('sg-learn-hot'); }
     var n = mk('div', 'sg-nudge'); n.setAttribute('role', 'status');
     var who = CFG.assistant && a ? CFG.assistant + ' · ' + (CFG.buttonLabel || 'The Way') : (CFG.buttonLabel || 'The Way');
@@ -558,11 +556,64 @@
     var b3 = mk('button', 'sg-nx'); b3.type = 'button'; b3.setAttribute('aria-label', 'No thanks'); b3.appendChild(svg(IC.close));
     b3.addEventListener('click', function () { var k = 'sg-nodis-' + CFG.site, c = +(lget(k) || 0) + 1; lset(k, c); if (c >= 2) lset('sg-nonudge-' + CFG.site, '1'); hideNudge(); });
     row.appendChild(b1); row.appendChild(b2); n.appendChild(row); n.appendChild(b3);
-    document.body.appendChild(n); ui.nudge = n; placeButton(); lift();
+    n.setAttribute('data-one-still', '');  /* the services bar leaves it alone: it finds its own free place */
+    n.style.visibility = 'hidden'; document.body.appendChild(n);
+    if (!settleNudge(n)) { n.remove(); return holdNudge(why); }
+    n.style.visibility = ''; ui.nudge = n; sset('sg-nudged-' + CFG.site, why);
     requestAnimationFrame(function () { n.classList.add('sg-in'); });
     ui.nudgeT = setTimeout(hideNudge, 20000);
+    ui.nudgeI = setInterval(function () { if (asking() || !settleNudge(n)) hideNudge(); }, 500);
   }
-  function hideNudge() { if (ui.nudge) { ui.nudge.remove(); ui.nudge = null; clearTimeout(ui.nudgeT); } }
+  function hideNudge() { if (ui.nudge) { ui.nudge.remove(); ui.nudge = null; clearTimeout(ui.nudgeT); clearInterval(ui.nudgeI); } }
+  /* Not now: the privacy question is open, or there is no free place. Look again every two seconds, for three minutes at most. */
+  function holdNudge(why) {
+    if (ui.hold) return;
+    ui.held = (ui.held || 0) + 1;
+    if (ui.held <= 90) ui.hold = setTimeout(function () { ui.hold = null; nudge(why); }, 2000);
+  }
+  function each(scope, sel) { return [].slice.call(scope.querySelectorAll(sel)); }
+  function shown(e) { var r = e.getBoundingClientRect(), cs = getComputedStyle(e); return r.width > 0 && r.height > 0 && cs.visibility !== 'hidden' && +cs.opacity > 0; }
+  /* Is the cookie or privacy question on the screen? */
+  function asking() {
+    return each(document, '[data-cookie-banner],.cookie,[class*="cookie-"],[id*="cookie"],[class*="consent"],[id*="consent"],[role="dialog"][aria-label*="rivacy"],[role="dialog"][aria-label*="ookie"]').some(function (e) {
+      return getComputedStyle(e).position === 'fixed' && e.querySelector('button') && shown(e) && e.getBoundingClientRect().height > 60;
+    });
+  }
+  /* The places of everything fixed to the screen, also inside the assistant. */
+  function fixedBoxes(own) {
+    var out = [];
+    (function walk(scope) {
+      each(scope, '*').forEach(function (e) {
+        if (e.shadowRoot) walk(e.shadowRoot);
+        if (own.contains(e)) return;
+        var cs = getComputedStyle(e);
+        if ((cs.position !== 'fixed' && cs.position !== 'sticky') || !shown(e)) return;
+        var parts = cs.pointerEvents !== 'none' ? [e] : each(e, 'a,button,input').filter(function (x) { return getComputedStyle(x).pointerEvents !== 'none' && shown(x); });
+        parts.forEach(function (x) { out.push(x.getBoundingClientRect()); });
+      });
+    })(document.body);
+    return out;
+  }
+  /* The lowest place, left or right, where the offer covers nothing fixed: not the bar, the assistant, nor a notice. */
+  function settleNudge(n) {
+    var w = n.offsetWidth, h = n.offsetHeight, gap = 10, boxes = fixedBoxes(n), from = 0, to = innerWidth, best = null;
+    boxes.forEach(function (b) {  /* a sidebar takes its width away */
+      if (b.height < innerHeight * 0.8 || b.width > innerWidth * 0.4) return;
+      if (b.left <= 1) from = Math.max(from, b.right);
+      if (b.right >= innerWidth - 1) to = Math.min(to, b.left);
+    });
+    [from + gap, to - gap - w].forEach(function (x) {
+      var y = innerHeight - gap, inWay = [1];
+      while (inWay.length && y - h > gap) {
+        inWay = boxes.filter(function (b) { return b.left < x + w && b.right > x && b.top < y && b.bottom > y - h; });
+        if (inWay.length) y = Math.min.apply(null, inWay.map(function (b) { return b.top; })) - gap;
+      }
+      if (!inWay.length && (!best || y > best.y)) best = { x: x, y: y };
+    });
+    if (!best) return false;
+    n.style.left = Math.round(best.x) + 'px'; n.style.bottom = Math.round(innerHeight - best.y) + 'px';
+    return true;
+  }
 
   /* ---------- start ---------- */
   function brand() {

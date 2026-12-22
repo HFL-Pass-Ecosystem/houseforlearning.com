@@ -19,15 +19,14 @@ html.sg-open{overflow:hidden}
 @keyframes sg-glow{50%{background:var(--sg-a);color:var(--sg-o)}}
 
 /* the offer when a visitor seems lost */
-.sg-nudge{position:fixed;bottom:76px;z-index:2147482995;width:min(330px,calc(100vw - 24px));padding:14px 38px 14px 16px;border:2px solid var(--sg-i);border-radius:var(--sg-r);background:var(--sg-p);color:var(--sg-i);font:14px/1.45 var(--sg-f);box-shadow:0 14px 40px rgba(0,0,0,.22);opacity:0;transform:translateY(8px);transition:opacity .25s,transform .25s}
-.sg-nudge.sg-in{opacity:1;transform:none}.sg-nudge.sg-left{left:20px}.sg-nudge.sg-right{right:20px}
+.sg-nudge{position:fixed;z-index:2147482995;width:min(330px,calc(100vw - 24px));padding:14px 38px 14px 16px;border:2px solid var(--sg-i);border-radius:var(--sg-r);background:var(--sg-p);color:var(--sg-i);font:14px/1.45 var(--sg-f);box-shadow:0 14px 40px rgba(0,0,0,.22);opacity:0;transform:translateY(8px);transition:opacity .25s,transform .25s}
+.sg-nudge.sg-in{opacity:1;transform:none}
 .sg-nudge b{display:block;font-size:13px;color:var(--sg-a);margin-bottom:2px}.sg-nudge p{margin:0 0 10px}
 .sg-nrow{display:flex;gap:8px;flex-wrap:wrap}
 .sg-nb{min-height:38px;padding:0 14px;border:2px solid var(--sg-i);border-radius:999px;background:var(--sg-i);color:var(--sg-p);font:600 13px var(--sg-f);cursor:pointer}
 .sg-nb2{background:transparent;color:var(--sg-i)}
 .sg-nx{position:absolute;top:8px;right:8px;width:30px;height:30px;display:grid;place-items:center;border:0;background:none;color:var(--sg-i);cursor:pointer;border-radius:50%}
 .sg-nx:hover{background:var(--sg-s)}
-@media (max-width:480px){.sg-nudge{bottom:62px}.sg-nudge.sg-left{left:12px}.sg-nudge.sg-right{right:12px}}
 
 /* the button in the services bar */
 #one-bar>.guide .sg-long{display:none}
