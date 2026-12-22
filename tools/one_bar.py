@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""One bar: the same full-width services bar at the bottom of every page of a family of sites.
+"""One bar: the same services bar on every page of a family of sites.
 
-The bar runs the full width of the screen. First come the main places (Home, Learn, Market, Work and the member's
-door), then the services people ask for most, as many as the screen has room for, then "All services", which opens
-every service of the family in one panel, and the door to the app. Phones show the main places and "All services".
+On a computer (1200 pixels and wider) it is a coloured sidebar that is always in view: "All services" at the top, which
+opens every service of the family in one panel, then the main places (Home, Learn, Market, Work and the member's door),
+the services people ask for most, as many as the height has room for, and the door to the app. The page moves over, so
+the sidebar covers nothing. On phones and tablets it is a bar in the same colour at the foot of the screen.
 
 What the bar offers is not written here: it is in one_bar_services.py beside this file, so the same engine serves any
 family of sites and a service is added or changed in one place.
@@ -31,7 +32,8 @@ LANG_FILE = re.compile(r"^([a-z]{2})-(.+\.html)$")
 SHARED = "assets/site.js"
 KEYS = ("home", "learn", "market", "work", "pass")
 
-JS = r"""/* One bar: the same services bar at the bottom of every page of this family of sites. Made by one_bar.py. */
+JS = r"""/* One bar: the same services bar on every page of this family of sites: a sidebar on computers, a bar at the foot of the
+   screen on phones and small tablets. Made by one_bar.py. */
 (function () {
   'use strict';
   var C = __CONFIG__;
@@ -84,34 +86,85 @@ JS = r"""/* One bar: the same services bar at the bottom of every page of this f
   var css = document.createElement('link');
   css.rel = 'stylesheet';
   css.href = me.src.replace(/\.js(\?.*)?$/, '.css$1');
-  css.onload = function () { styled = true; lift(); };
+  css.onload = function () { styled = true; settle(); };
   document.head.appendChild(css);
 
-  /* Help, chat and notice boxes that sit at the bottom of the screen move up, so the bar never covers them. */
-  function scan(scope, h) {
+  /* The sidebar starts at this width; the style sheet uses the same number. */
+  var wide = window.matchMedia('(min-width: 1200px)');
+  var side = '';  /* the edge the sidebar stands on: left, or right on a right-to-left page */
+
+  /* Menus, chat and notice boxes fixed to the screen make room: up from the bar on phones, sideways from the sidebar. */
+  function move(node, prop, value) {
+    var kept = node.getAttribute('data-one-moved');
+    if (kept === null) {
+      node.setAttribute('data-one-moved', prop + '|' + node.style.getPropertyValue(prop) + '|' + node.style.getPropertyPriority(prop) + '|' + value);
+      kept = node.getAttribute('data-one-moved');
+    }
+    return parseFloat(kept.split('|')[3]);
+  }
+  function scan(scope, room) {
     var all = scope.querySelectorAll('*');
     for (var i = 0; i < all.length; i++) {
       var node = all[i];
       if (node === bar || bar.contains(node)) continue;
-      if (node.shadowRoot) scan(node.shadowRoot, h);
-      var was = node.getAttribute('data-one-lift');
-      if (was !== null) {
-        node.style.setProperty('bottom', (parseFloat(was) + h + 6) + 'px', 'important');
+      if (node.shadowRoot) scan(node.shadowRoot, room);
+      var prop = side || 'bottom';
+      if (node.getAttribute('data-one-moved') !== null) {
+        node.style.setProperty(prop, (move(node) + room) + 'px', 'important');
         continue;
       }
       var cs = window.getComputedStyle(node);
       if (cs.position !== 'fixed' || cs.display === 'none') continue;
-      var b = parseFloat(cs.bottom);
-      if (isNaN(b) || b > 180) continue;
-      if (node.getBoundingClientRect().height > window.innerHeight * 0.6) continue;
-      node.setAttribute('data-one-lift', String(b));
-      node.style.setProperty('bottom', (b + h + 6) + 'px', 'important');
+      var at = parseFloat(cs[prop]);
+      var box = node.getBoundingClientRect();
+      var tall = box.height > window.innerHeight * 0.6;
+      if (isNaN(at)) continue;
+      if (side) {
+        if (at < 0 || at >= Math.max(room, window.innerWidth * 0.25) || (tall && box.width > window.innerWidth * 0.9)) continue;
+      } else if (at > 180 || tall) continue;
+      move(node, prop, at);
+      node.style.setProperty(prop, (at + room) + 'px', 'important');
+      if (side && box.width > window.innerWidth - room) {
+        node.setAttribute('data-one-width', node.style.width);
+        node.style.setProperty('width', 'calc(100% - ' + (at + room) + 'px)', 'important');
+      }
     }
   }
-  function lift() {
-    if (!C.lift || !bar || !styled || window.getComputedStyle(bar).position !== 'fixed') return;
-    var h = bar.offsetHeight;
-    if (h && h < 160) scan(document.body, h);
+  function back(scope) {
+    var all = scope.querySelectorAll('*');
+    for (var i = 0; i < all.length; i++) {
+      var node = all[i];
+      if (node.shadowRoot) back(node.shadowRoot);
+      var kept = node.getAttribute('data-one-moved');
+      if (kept === null) continue;
+      kept = kept.split('|');
+      node.style.removeProperty(kept[0]);
+      if (kept[1]) node.style.setProperty(kept[0], kept[1], kept[2]);
+      node.removeAttribute('data-one-moved');
+      if (node.getAttribute('data-one-width') !== null) {
+        node.style.removeProperty('width');
+        if (node.getAttribute('data-one-width')) node.style.width = node.getAttribute('data-one-width');
+        node.removeAttribute('data-one-width');
+      }
+    }
+  }
+  /* The sidebar shows the services that fit the height of the screen; the rest are in "All services". */
+  function fit() {
+    var links = [].slice.call(bar.children).filter(function (n) { return /^t[2-5]\b/.test(n.className); });
+    links.forEach(function (n) { n.classList.remove('cut'); });
+    if (!wide.matches) return;
+    for (var i = links.length - 1; i >= 0 && bar.scrollHeight > bar.clientHeight; i--) {
+      if (!links[i].classList.contains('on')) links[i].classList.add('cut');
+    }
+  }
+  function settle() {
+    if (!bar || !styled || window.getComputedStyle(bar).position !== 'fixed') return;
+    var now = wide.matches ? (window.getComputedStyle(document.body).direction === 'rtl' ? 'right' : 'left') : '';
+    if (now !== side) { back(document.body); side = now; }
+    fit();
+    if (!C.lift && !side) return;  /* the platform's own style sheet already keeps its boxes above the bar on phones */
+    var room = side ? bar.offsetWidth : bar.offsetHeight + 6;
+    if (room && room < 200) scan(document.body, room);
   }
 
   function show(open, back) {
@@ -198,46 +251,50 @@ JS = r"""/* One bar: the same services bar at the bottom of every page of this f
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) show(false, true); });
     document.addEventListener('click', function (e) {
       if (!panel.hidden && !bar.contains(e.target)) show(false, false);
-      window.setTimeout(lift, 400);
+      window.setTimeout(settle, 400);
     });
     panel.addEventListener('click', function (e) { if (e.target.tagName === 'A') show(false, false); });
 
     document.body.appendChild(bar);
     document.body.classList.add('has-one-bar');
-    lift();
-    window.setTimeout(lift, 1500);
-    window.setTimeout(lift, 4000);
-    window.addEventListener('resize', lift);
+    settle();
+    window.setTimeout(settle, 1500);
+    window.setTimeout(settle, 4000);
+    window.addEventListener('resize', settle);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build); else build();
 })();
 """
 
-CSS = """/* One bar: the full-width services bar shared by this family of sites (see one-bar.js). Made by one_bar.py. */
-#one-bar { --one-accent: #0B6BB0; --one-tint: #d6e6f5; position: fixed; left: 0; right: 0; bottom: 0; z-index: 2147482000;
+CSS = """/* One bar: the services bar shared by this family of sites (see one-bar.js). Made by one_bar.py.
+   Computers: a sidebar that is always in view; the page moves over to make room. Phones and small tablets: a bar at the thumb. */
+#one-bar { --one-accent: #0B6BB0; --one-tint: #d6e6f5; --one-deep: #0b3a63; position: fixed; left: 0; right: 0; bottom: 0; z-index: 2147482000;
   top: auto; width: auto; height: auto; max-width: none; transform: none; float: none; overflow: visible;
   display: flex; flex-direction: row; flex-wrap: nowrap; align-items: stretch; justify-content: space-between;
-  box-sizing: border-box; margin: 0; background: #fff; letter-spacing: normal; text-transform: none;
-  border-top: 1px solid #c9d3df; padding: 4px 4px calc(4px + env(safe-area-inset-bottom, 0px));
-  font: 12px/1.2 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif; box-shadow: 0 -2px 10px rgba(11, 26, 46, .08); }
+  box-sizing: border-box; margin: 0; background: var(--one-deep); letter-spacing: normal; text-transform: none;
+  border: 0 solid rgba(255, 255, 255, .55); border-top-width: 2px; padding: 4px 4px calc(4px + env(safe-area-inset-bottom, 0px));
+  font: 12px/1.2 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif; box-shadow: 0 -4px 16px rgba(11, 26, 46, .3); }
+@supports (color: color-mix(in srgb, red, blue)) { #one-bar { --one-deep: color-mix(in srgb, var(--one-accent) 55%, #071526); } }
 #one-bar.open { z-index: 2147483647; }
 #one-bar > a, #one-bar > button { flex: 1 1 auto; min-width: 0; min-height: 52px; display: flex; flex-direction: column;
-  align-items: center; justify-content: center; gap: 3px; color: #3d4a5c; text-decoration: none; border-radius: 12px;
-  text-align: center; margin: 0; padding: 0; border: 0; background: none; box-shadow: none; width: auto; height: auto;
+  align-items: center; justify-content: center; gap: 3px; color: #fff; text-decoration: none; border-radius: 12px;
+  text-align: center; margin: 0; padding: 0; border: 0; background: none; box-shadow: none; box-sizing: border-box; width: auto; height: auto;
   font: inherit; letter-spacing: normal; text-transform: none; cursor: pointer; }
 #one-bar > a span, #one-bar > button span { display: block; max-width: 100%; overflow: hidden; text-overflow: ellipsis;
   white-space: nowrap; color: inherit; font: inherit; margin: 0; padding: 0; }
 #one-bar > a svg, #one-bar > button svg { width: 24px; height: 24px; fill: currentColor; padding: 2px 8px; border-radius: 14px;
-  box-sizing: content-box; }
-#one-bar > a.on { color: var(--one-accent); font-weight: 600; }
-#one-bar > a.on svg { background: var(--one-tint); }
-#one-bar > a:hover, #one-bar > button:hover { color: var(--one-accent); background: none; }
-#one-bar > button.more[aria-expanded="true"] { color: var(--one-accent); font-weight: 600; }
-#one-bar a:focus-visible, #one-bar button:focus-visible { outline: 3px solid #1a5fd0; outline-offset: -3px; }
+  box-sizing: content-box; flex: 0 0 auto; }
+#one-bar > a:hover, #one-bar > button:hover { color: #fff; background: rgba(255, 255, 255, .16); }
+#one-bar > a.on { font-weight: 600; }
+#one-bar > a.on svg { background: #fff; color: var(--one-deep); }
+#one-bar > button.more { background: #fff; color: var(--one-deep); font-weight: 600; }
+#one-bar > button.more:hover, #one-bar > button.more[aria-expanded="true"] { background: var(--one-tint); color: var(--one-deep); }
+#one-bar > a:focus-visible, #one-bar > button:focus-visible { outline: 3px solid #ffd24a; outline-offset: -3px; }
+#one-bar > button.more:focus-visible, #one-bar-all a:focus-visible, #one-bar-all button:focus-visible { outline: 3px solid #1a5fd0; outline-offset: -3px; }
 #one-bar > a.t2, #one-bar > a.t3, #one-bar > a.t4, #one-bar > a.t5, #one-bar > a.app { display: none; }
 body.has-one-bar { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px)); }
 
-/* Every service, in one panel above the bar. */
+/* Every service, in one panel above the bar or beside the sidebar. */
 #one-bar-all { position: absolute; left: 0; right: 0; bottom: 100%; max-height: calc(100vh - 90px); max-height: calc(100dvh - 90px);
   overflow-y: auto; overscroll-behavior: contain; box-sizing: border-box; margin: 0; padding: 12px 16px 20px; background: #fff; color: #1d2733;
   border-top: 1px solid #c9d3df; box-shadow: 0 -10px 30px rgba(11, 26, 46, .18); font-size: 15px; line-height: 1.35; text-align: left; }
@@ -257,23 +314,46 @@ body.has-one-bar { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px))
   text-decoration: none; font: 400 15px/1.3 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif; }
 #one-bar-all li a:hover { color: var(--one-accent); text-decoration: underline; }
 
-/* Wider screens: more services in the bar as the room grows, and the door to the app. */
+/* Tablets: more services in the bar as the room grows, and the door to the app. */
 @media (min-width: 840px) {
   #one-bar { padding: 4px 16px; font-size: 13px; }
   #one-bar > a, #one-bar > button { padding: 0 4px; }
   #one-bar > a.t2 { display: flex; }
-  #one-bar > a.app, #one-bar > a.app:hover { display: flex; flex: 0 0 auto; flex-direction: row; gap: 6px; padding: 0 16px;
-    margin-inline-start: 8px; background: var(--one-accent); color: #fff; font-weight: 600; }
-  #one-bar > a.app svg { width: 20px; height: 20px; padding: 0; }
+  #one-bar > a.app { display: flex; padding: 0 8px; }
   #one-bar-all { padding: 16px 32px 28px; }
   #one-bar-all .groups { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 20px 28px; }
   body.has-one-bar { padding-bottom: 72px; }
 }
-@media (min-width: 1100px) { #one-bar > a.t3 { display: flex; } }
-@media (min-width: 1360px) { #one-bar > a.t4 { display: flex; } }
-@media (min-width: 1640px) { #one-bar > a.t5 { display: flex; } }
-@media (min-width: 1880px) { #one-bar { font-size: 14px; } }
-@media print { #one-bar { display: none; } body.has-one-bar { padding-bottom: 0; } }
+
+/* Computers: the sidebar. One-bar.js takes away (.cut) the services that do not fit the height of the screen. */
+@media (min-width: 1200px) {
+  #one-bar { --one-side: 92px; top: 0; bottom: 0; left: auto; right: auto; inset-inline-start: 0; width: var(--one-side); flex-direction: column;
+    justify-content: flex-start; gap: 1px; padding: 8px 6px; font-size: 12px; border-top-width: 0; border-inline-end-width: 1px;
+    box-shadow: 0 0 14px rgba(11, 26, 46, .3); }
+  #one-bar > a, #one-bar > button { flex: 0 0 auto; min-height: 44px; padding: 3px 2px; gap: 1px; border-radius: 10px; }
+  #one-bar > a span, #one-bar > button span { white-space: normal; overflow-wrap: break-word; }
+  #one-bar > a svg, #one-bar > button svg { width: 20px; height: 20px; padding: 2px 8px; }
+  #one-bar > a.t2, #one-bar > a.t3, #one-bar > a.t4, #one-bar > a.t5 { display: flex; }
+  #one-bar > a.cut { display: none; }
+  #one-bar > button.more { order: -1; margin-bottom: 6px; min-height: 52px; }
+  #one-bar > a.app { margin-top: auto; border: 1px solid rgba(255, 255, 255, .7); padding: 5px 2px; }
+  body.has-one-bar { --one-room: 92px; padding-bottom: 0; padding-inline-start: var(--one-room) !important; }
+  /* Strips measured on the whole screen (.op-band, #op-list) are measured from the sidebar instead. */
+  body.has-one-bar .op-band { margin-inline: calc(50% - 50vw + var(--one-room) / 2); padding-inline: calc(50vw - 50% - var(--one-room) / 2); }
+  body.has-one-bar #op-list { width: min(1760px, calc(100vw - 48px - var(--one-room))); }
+  #one-bar-all { top: 0; bottom: 0; left: auto; right: auto; inset-inline-start: 100%; width: min(1120px, calc(100vw - 108px)); max-height: none;
+    border-top: 0; box-shadow: 12px 0 34px rgba(11, 26, 46, .28); }
+}
+@media (min-width: 1500px) {
+  #one-bar { --one-side: 168px; padding: 10px 8px; font-size: 14px; }
+  #one-bar > a, #one-bar > button { flex-direction: row; justify-content: flex-start; gap: 8px; min-height: 38px; padding: 2px 8px 2px 4px; text-align: start; }
+  #one-bar > a svg, #one-bar > button svg { padding: 3px 6px; }
+  #one-bar > button.more { min-height: 46px; font-size: 15px; }
+  #one-bar > a.app { min-height: 46px; padding: 2px 8px 2px 4px; }
+  body.has-one-bar { --one-room: 168px; }
+  #one-bar-all { width: min(1240px, calc(100vw - 190px)); }
+}
+@media print { #one-bar { display: none; } body.has-one-bar { padding-bottom: 0; padding-inline-start: 0 !important; } }
 """
 
 

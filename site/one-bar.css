@@ -1,28 +1,32 @@
-/* One bar: the full-width services bar shared by this family of sites (see one-bar.js). Made by one_bar.py. */
-#one-bar { --one-accent: #0B6BB0; --one-tint: #d6e6f5; position: fixed; left: 0; right: 0; bottom: 0; z-index: 2147482000;
+/* One bar: the services bar shared by this family of sites (see one-bar.js). Made by one_bar.py.
+   Computers: a sidebar that is always in view; the page moves over to make room. Phones and small tablets: a bar at the thumb. */
+#one-bar { --one-accent: #0B6BB0; --one-tint: #d6e6f5; --one-deep: #0b3a63; position: fixed; left: 0; right: 0; bottom: 0; z-index: 2147482000;
   top: auto; width: auto; height: auto; max-width: none; transform: none; float: none; overflow: visible;
   display: flex; flex-direction: row; flex-wrap: nowrap; align-items: stretch; justify-content: space-between;
-  box-sizing: border-box; margin: 0; background: #fff; letter-spacing: normal; text-transform: none;
-  border-top: 1px solid #c9d3df; padding: 4px 4px calc(4px + env(safe-area-inset-bottom, 0px));
-  font: 12px/1.2 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif; box-shadow: 0 -2px 10px rgba(11, 26, 46, .08); }
+  box-sizing: border-box; margin: 0; background: var(--one-deep); letter-spacing: normal; text-transform: none;
+  border: 0 solid rgba(255, 255, 255, .55); border-top-width: 2px; padding: 4px 4px calc(4px + env(safe-area-inset-bottom, 0px));
+  font: 12px/1.2 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif; box-shadow: 0 -4px 16px rgba(11, 26, 46, .3); }
+@supports (color: color-mix(in srgb, red, blue)) { #one-bar { --one-deep: color-mix(in srgb, var(--one-accent) 55%, #071526); } }
 #one-bar.open { z-index: 2147483647; }
 #one-bar > a, #one-bar > button { flex: 1 1 auto; min-width: 0; min-height: 52px; display: flex; flex-direction: column;
-  align-items: center; justify-content: center; gap: 3px; color: #3d4a5c; text-decoration: none; border-radius: 12px;
-  text-align: center; margin: 0; padding: 0; border: 0; background: none; box-shadow: none; width: auto; height: auto;
+  align-items: center; justify-content: center; gap: 3px; color: #fff; text-decoration: none; border-radius: 12px;
+  text-align: center; margin: 0; padding: 0; border: 0; background: none; box-shadow: none; box-sizing: border-box; width: auto; height: auto;
   font: inherit; letter-spacing: normal; text-transform: none; cursor: pointer; }
 #one-bar > a span, #one-bar > button span { display: block; max-width: 100%; overflow: hidden; text-overflow: ellipsis;
   white-space: nowrap; color: inherit; font: inherit; margin: 0; padding: 0; }
 #one-bar > a svg, #one-bar > button svg { width: 24px; height: 24px; fill: currentColor; padding: 2px 8px; border-radius: 14px;
-  box-sizing: content-box; }
-#one-bar > a.on { color: var(--one-accent); font-weight: 600; }
-#one-bar > a.on svg { background: var(--one-tint); }
-#one-bar > a:hover, #one-bar > button:hover { color: var(--one-accent); background: none; }
-#one-bar > button.more[aria-expanded="true"] { color: var(--one-accent); font-weight: 600; }
-#one-bar a:focus-visible, #one-bar button:focus-visible { outline: 3px solid #1a5fd0; outline-offset: -3px; }
+  box-sizing: content-box; flex: 0 0 auto; }
+#one-bar > a:hover, #one-bar > button:hover { color: #fff; background: rgba(255, 255, 255, .16); }
+#one-bar > a.on { font-weight: 600; }
+#one-bar > a.on svg { background: #fff; color: var(--one-deep); }
+#one-bar > button.more { background: #fff; color: var(--one-deep); font-weight: 600; }
+#one-bar > button.more:hover, #one-bar > button.more[aria-expanded="true"] { background: var(--one-tint); color: var(--one-deep); }
+#one-bar > a:focus-visible, #one-bar > button:focus-visible { outline: 3px solid #ffd24a; outline-offset: -3px; }
+#one-bar > button.more:focus-visible, #one-bar-all a:focus-visible, #one-bar-all button:focus-visible { outline: 3px solid #1a5fd0; outline-offset: -3px; }
 #one-bar > a.t2, #one-bar > a.t3, #one-bar > a.t4, #one-bar > a.t5, #one-bar > a.app { display: none; }
 body.has-one-bar { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px)); }
 
-/* Every service, in one panel above the bar. */
+/* Every service, in one panel above the bar or beside the sidebar. */
 #one-bar-all { position: absolute; left: 0; right: 0; bottom: 100%; max-height: calc(100vh - 90px); max-height: calc(100dvh - 90px);
   overflow-y: auto; overscroll-behavior: contain; box-sizing: border-box; margin: 0; padding: 12px 16px 20px; background: #fff; color: #1d2733;
   border-top: 1px solid #c9d3df; box-shadow: 0 -10px 30px rgba(11, 26, 46, .18); font-size: 15px; line-height: 1.35; text-align: left; }
@@ -42,20 +46,43 @@ body.has-one-bar { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px))
   text-decoration: none; font: 400 15px/1.3 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif; }
 #one-bar-all li a:hover { color: var(--one-accent); text-decoration: underline; }
 
-/* Wider screens: more services in the bar as the room grows, and the door to the app. */
+/* Tablets: more services in the bar as the room grows, and the door to the app. */
 @media (min-width: 840px) {
   #one-bar { padding: 4px 16px; font-size: 13px; }
   #one-bar > a, #one-bar > button { padding: 0 4px; }
   #one-bar > a.t2 { display: flex; }
-  #one-bar > a.app, #one-bar > a.app:hover { display: flex; flex: 0 0 auto; flex-direction: row; gap: 6px; padding: 0 16px;
-    margin-inline-start: 8px; background: var(--one-accent); color: #fff; font-weight: 600; }
-  #one-bar > a.app svg { width: 20px; height: 20px; padding: 0; }
+  #one-bar > a.app { display: flex; padding: 0 8px; }
   #one-bar-all { padding: 16px 32px 28px; }
   #one-bar-all .groups { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 20px 28px; }
   body.has-one-bar { padding-bottom: 72px; }
 }
-@media (min-width: 1100px) { #one-bar > a.t3 { display: flex; } }
-@media (min-width: 1360px) { #one-bar > a.t4 { display: flex; } }
-@media (min-width: 1640px) { #one-bar > a.t5 { display: flex; } }
-@media (min-width: 1880px) { #one-bar { font-size: 14px; } }
-@media print { #one-bar { display: none; } body.has-one-bar { padding-bottom: 0; } }
+
+/* Computers: the sidebar. One-bar.js takes away (.cut) the services that do not fit the height of the screen. */
+@media (min-width: 1200px) {
+  #one-bar { --one-side: 92px; top: 0; bottom: 0; left: auto; right: auto; inset-inline-start: 0; width: var(--one-side); flex-direction: column;
+    justify-content: flex-start; gap: 1px; padding: 8px 6px; font-size: 12px; border-top-width: 0; border-inline-end-width: 1px;
+    box-shadow: 0 0 14px rgba(11, 26, 46, .3); }
+  #one-bar > a, #one-bar > button { flex: 0 0 auto; min-height: 44px; padding: 3px 2px; gap: 1px; border-radius: 10px; }
+  #one-bar > a span, #one-bar > button span { white-space: normal; overflow-wrap: break-word; }
+  #one-bar > a svg, #one-bar > button svg { width: 20px; height: 20px; padding: 2px 8px; }
+  #one-bar > a.t2, #one-bar > a.t3, #one-bar > a.t4, #one-bar > a.t5 { display: flex; }
+  #one-bar > a.cut { display: none; }
+  #one-bar > button.more { order: -1; margin-bottom: 6px; min-height: 52px; }
+  #one-bar > a.app { margin-top: auto; border: 1px solid rgba(255, 255, 255, .7); padding: 5px 2px; }
+  body.has-one-bar { --one-room: 92px; padding-bottom: 0; padding-inline-start: var(--one-room) !important; }
+  /* Strips measured on the whole screen (.op-band, #op-list) are measured from the sidebar instead. */
+  body.has-one-bar .op-band { margin-inline: calc(50% - 50vw + var(--one-room) / 2); padding-inline: calc(50vw - 50% - var(--one-room) / 2); }
+  body.has-one-bar #op-list { width: min(1760px, calc(100vw - 48px - var(--one-room))); }
+  #one-bar-all { top: 0; bottom: 0; left: auto; right: auto; inset-inline-start: 100%; width: min(1120px, calc(100vw - 108px)); max-height: none;
+    border-top: 0; box-shadow: 12px 0 34px rgba(11, 26, 46, .28); }
+}
+@media (min-width: 1500px) {
+  #one-bar { --one-side: 168px; padding: 10px 8px; font-size: 14px; }
+  #one-bar > a, #one-bar > button { flex-direction: row; justify-content: flex-start; gap: 8px; min-height: 38px; padding: 2px 8px 2px 4px; text-align: start; }
+  #one-bar > a svg, #one-bar > button svg { padding: 3px 6px; }
+  #one-bar > button.more { min-height: 46px; font-size: 15px; }
+  #one-bar > a.app { min-height: 46px; padding: 2px 8px 2px 4px; }
+  body.has-one-bar { --one-room: 168px; }
+  #one-bar-all { width: min(1240px, calc(100vw - 190px)); }
+}
+@media print { #one-bar { display: none; } body.has-one-bar { padding-bottom: 0; padding-inline-start: 0 !important; } }
