@@ -12,7 +12,7 @@ from build_org_pages import SITE, read, hero, split, rows, grid, bullets, cta, b
 
 BASE = 'https://houseforlearning.com/'
 E = html.escape
-DATA = 'data/sector-lessons/sectors.json'
+DATA = 'data/sector-lessons/sectors.json'  # public repository: lesson 1 in full, the paid lessons by title and outcome only
 SAME_AS = {
     'Accountants': 'Accounting and Financial Reporting', 'Agriculture technology': 'Agriculture and Precision Farming',
     'Arts': 'Arts, Design and Creative Production', 'Climate action': 'Climate Adaptation and Sustainability Management',
