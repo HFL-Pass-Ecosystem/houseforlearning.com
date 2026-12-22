@@ -145,6 +145,27 @@ JS = r"""/* Site choices: the language bar and the privacy bar on every page. Ma
     st.setProperty('--sc-over', (!bar || bar.hidden || side ? 0 : -bar.offsetHeight) + 'px');
     endRoom();
   }
+  /* A page's own header or side menu that is pinned to the top of the screen starts below the strip, and moves up to the
+     top as the strip scrolls away. A layer that opens over everything is left alone. */
+  var pinned = [], pinnedAt = 0;
+  function findPinned() {
+    pinned.forEach(function (o) { o.el.style.top = o.top; });
+    pinned = [];
+    pinnedAt = 0;
+    [].forEach.call(document.querySelectorAll('body *'), function (e) {
+      var s = getComputedStyle(e);
+      if (s.position !== 'fixed' || s.top !== '0px' || e.closest('#one-bar, #site-choices, .sc-box, #site-privacy')) return;
+      if (s.display === 'none' || e.offsetHeight > 160 ? (parseInt(s.zIndex, 10) || 0) >= 60 : e.offsetWidth < 2) return;
+      pinned.push({ el: e, top: e.style.top });
+    });
+    movePinned();
+  }
+  function movePinned() {
+    var at = strip ? Math.max(0, Math.round(strip.getBoundingClientRect().bottom)) : 0;
+    if (at === pinnedAt) return;
+    pinnedAt = at;
+    pinned.forEach(function (o) { o.el.style.top = at ? at + 'px' : o.top; });
+  }
   /* While the question is open, a page can be scrolled far enough to show its last links above it. A page that fits the
      screen and has no links under the bar stays as it is. */
   var room = 0, watched, spacer;
@@ -325,6 +346,10 @@ JS = r"""/* Site choices: the language bar and the privacy bar on every page. Ma
       window.addEventListener('resize', endRoom);
     } else notice();
     window.addEventListener('load', endRoom);
+    findPinned();
+    window.addEventListener('load', findPinned);
+    window.addEventListener('resize', findPinned);
+    window.addEventListener('scroll', movePinned, { passive: true });
     document.body.classList.add('has-site-choices');
     document.addEventListener('click', function (e) {
       [box, menu].forEach(function (d) { if (d && !d.hidden && !d.contains(e.target) && !strip.contains(e.target) && !(bar && bar.contains(e.target))) hide(d); });
@@ -360,6 +385,7 @@ CSS = """/* Site choices: the language bar and the privacy bar on every page. Ma
 #site-privacy[hidden], .sc-box[hidden], .sc-box [hidden] { display: none !important; }
 /* The "Tools" button of the tool pages stands above the "We're listening" link, not on it. */
 body:has(> .hubbar) .hubbar { bottom: 58px; }
+@media (max-width: 1023px), (hover: none) and (pointer: coarse) and (max-width: 1400px) { body:has(> nav.tabs) > .hy-presence { bottom: calc(74px + env(safe-area-inset-bottom, 0px)); } }  /* above the member home's own tabs */
 .acc-btn, .wd-fab, .pp-print, .pp-note, .pp-badge, .hubbar { translate: 0 var(--sc-over, 0px); }
 #site-privacy p { flex: 1 1 320px; max-width: 820px; margin: 0; padding: 0; color: inherit; font: inherit; }
 #site-privacy a, .sc-box a { color: #0a558c; text-decoration: underline; }

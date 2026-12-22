@@ -18,6 +18,7 @@
 #site-privacy[hidden], .sc-box[hidden], .sc-box [hidden] { display: none !important; }
 /* The "Tools" button of the tool pages stands above the "We're listening" link, not on it. */
 body:has(> .hubbar) .hubbar { bottom: 58px; }
+@media (max-width: 1023px), (hover: none) and (pointer: coarse) and (max-width: 1400px) { body:has(> nav.tabs) > .hy-presence { bottom: calc(74px + env(safe-area-inset-bottom, 0px)); } }  /* above the member home's own tabs */
 .acc-btn, .wd-fab, .pp-print, .pp-note, .pp-badge, .hubbar { translate: 0 var(--sc-over, 0px); }
 #site-privacy p { flex: 1 1 320px; max-width: 820px; margin: 0; padding: 0; color: inherit; font: inherit; }
 #site-privacy a, .sc-box a { color: #0a558c; text-decoration: underline; }
