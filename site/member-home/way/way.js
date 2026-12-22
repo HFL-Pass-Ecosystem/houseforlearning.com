@@ -163,11 +163,13 @@
     if (Talk) {
       var mic = d.createElement('button');
       mic.type = 'button'; mic.className = 'wf-mic'; mic.innerHTML = icon('mic'); mic.setAttribute('aria-pressed', 'false'); mic.setAttribute('aria-label', 'Say where you want to go'); mic.title = 'Say where you want to go. Your browser turns the speech into text.';
+      var ear = null;  /* listening now: a second press stops it */
       mic.onclick = function () {
+        if (ear) { var was = ear; ear = null; mic.setAttribute('aria-pressed', 'false'); was.abort(); return; }
         var t = new Talk(); t.lang = d.documentElement.lang || 'en';
         t.onresult = function (ev) { input.value = ev.results[0][0].transcript.replace(/[.?!]+$/, ''); input.form.submit(); };
-        t.onend = t.onerror = function () { mic.setAttribute('aria-pressed', 'false'); };
-        mic.setAttribute('aria-pressed', 'true'); t.start();
+        t.onend = t.onerror = function () { if (ear === t) { ear = null; mic.setAttribute('aria-pressed', 'false'); } };
+        ear = t; mic.setAttribute('aria-pressed', 'true'); t.start();
       };
       input.form.insertBefore(mic, input.form.lastElementChild);
     }
