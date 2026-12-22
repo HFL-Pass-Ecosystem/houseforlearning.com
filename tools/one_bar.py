@@ -272,6 +272,11 @@ JS = r"""/* One bar: the same services bar on every page of this family of sites
     window.setTimeout(settle, 1500);
     window.setTimeout(settle, 4000);
     window.addEventListener('resize', settle);
+    if (C.guide) {  /* the map of this site puts its own button in the bar */
+      var guide = document.createElement('script');
+      guide.src = root + C.guide;
+      document.head.appendChild(guide);
+    }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build); else build();
 })();
@@ -383,9 +388,10 @@ def _file(target):
 
 
 def config(site, places=None, accent=None, tint=None, app=None, match=None, skip=None, base=None, lift=True, langs=(), own="",
-           exists=None, bar=None):
+           exists=None, bar=None, guide=None):
     """The bar of one site. `own` is put before an address of this site: "" for a folder of pages, "/" for an application.
-    `bar` is this site's own list of services after the main places, when it differs from the family's (services.BAR)."""
+    `bar` is this site's own list of services after the main places, when it differs from the family's (services.BAR).
+    `guide` is the script of this site's map, "Find my way" (tools/site_guide), which the bar loads on every page."""
     def to(address):
         return own + address[len(site):] if address.startswith(site) else address
 
@@ -408,9 +414,12 @@ def config(site, places=None, accent=None, tint=None, app=None, match=None, skip
                 raise SystemExit("one_bar: page %r is not in this site" % target)
     used = {b["label"] for b in bar} | {"All services", services.APP_LABEL}
     words = {code: {k: v for k, v in table.items() if k in used} for code, table in services.WORDS.items()}
-    return {"bar": bar, "groups": groups, "app": app, "appLabel": services.APP_LABEL, "appIcon": services.ICONS["app"],
+    made = {"bar": bar, "groups": groups, "app": app, "appLabel": services.APP_LABEL, "appIcon": services.ICONS["app"],
             "moreIcon": services.ICONS["more"], "langs": list(langs), "words": words, "accent": accent, "tint": tint,
             "skip": skip, "base": base, "lift": lift}
+    if guide:
+        made["guide"] = guide
+    return made
 
 
 def script(settings):
@@ -422,7 +431,7 @@ def _write(path, text):
         f.write(text)
 
 
-def apply(out, site, places=None, accent=None, tint=None, app=None, skip=(), pages=True, bar=None):
+def apply(out, site, places=None, accent=None, tint=None, app=None, skip=(), pages=True, bar=None, guide=None):
     """Adds the bar to every page under `out`. `skip` holds folder names (relative to out) left alone.
     With pages=False only one-bar.js and one-bar.css are written, for a site whose shared script loads the bar. With
     pages=SHARED the script line goes only on the pages that do not load that shared script (assets/site.js)."""
@@ -432,7 +441,7 @@ def apply(out, site, places=None, accent=None, tint=None, app=None, skip=(), pag
     langs = sorted({m.group(1) for m in (LANG_FILE.match(n) for n in os.listdir(out)) if m})
     langs = [code for code in langs if code in services.WORDS and
              all(os.path.isfile(os.path.join(out, code + "-" + page)) for page in local if "/" not in page)]
-    settings = config(site, places, accent, tint, app, langs=langs, exists=lambda f: os.path.isfile(os.path.join(out, f)), bar=bar)
+    settings = config(site, places, accent, tint, app, langs=langs, exists=lambda f: os.path.isfile(os.path.join(out, f)), bar=bar, guide=guide)
     _write(os.path.join(out, "one-bar.js"), script(settings))
     _write(os.path.join(out, "one-bar.css"), CSS)
     done = 0

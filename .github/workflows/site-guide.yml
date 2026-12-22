@@ -1,0 +1,29 @@
+# Checks the Site guide on every pull request into main: each tour step still points at the menu, the menu has not
+# changed since the tour text was last reviewed, and the services bar loads the guide (tools/site_guide/README.md).
+# Read-only. No deploy, no secrets.
+name: Site guide
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  site-guide:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -I tools/site_guide/check_site_guide.py --js site/assets/site-guide.js --page site/index.html --outline tools/site_guide/hfl-menu.json
+      - name: The services bar loads the guide
+        run: grep -q '"guide":"assets/site-guide.js"' site/one-bar.js
+      - name: The published script is the one made from the settings
+        run: |
+          python3 -I tools/site_guide/gen.py tools/site_guide/hfl.json site/assets/site-guide.js site/assets/site-guide.css
+          git diff --exit-code --stat -- site/assets
