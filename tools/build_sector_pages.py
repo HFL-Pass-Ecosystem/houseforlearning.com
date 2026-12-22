@@ -16,6 +16,10 @@ E_ = lambda s: html.escape(s, quote=True)
 def slug(name):
     return 'sector-' + re.sub(r'[^a-z0-9]+', '-', name.lower().replace('&', 'and')).strip('-') + '.html'
 
+def ladder_page(s):
+    """The companion page from build_sector_worlds70: the value chain, the seven-level ladder and every course of the sector."""
+    return 'sector-world-' + s['file'][len('sector-'):]
+
 def load():
     base = json.loads((SITE / 'assets/worlds/sectors70.json').read_text(encoding='utf-8'))
     deep = {}
@@ -114,7 +118,7 @@ def page(s, all_):
 {ul(s['first_jobs'])}
 <h2>Course and career pathways</h2>
 <div class="w70-path">{s['paths'] or '<p>See the <a href="pathways-atlas.html">pathways atlas</a> for the routes into this sector.</p>'}</div>
-<p><a href="pathways-atlas.html">See every pathway in the atlas</a> or <a href="catalogue.html">browse the course catalogue</a>.</p>
+<p><a href="{ladder_page(s)}">See the seven-level career ladder and every course in this sector</a>, <a href="pathways-atlas.html">see every pathway in the atlas</a> or <a href="catalogue.html">browse the course catalogue</a>.</p>
 <p>New to working life? Start with the <a href="foundation.html">Foundation course</a>: seven short lessons for any sector, and lesson 1 is free to read.</p>
 <h2>Industry 4.0 and Industry 5.0 here</h2>
 <p><b>Industry 4.0:</b> {E_(s['i4'])}</p>
@@ -152,7 +156,7 @@ def main():
     over = re.sub(r'<p class="w70-more">.*?</p>', '', over)
     for s in sectors:
         over = over.replace(f'<button type="button" data-world="{s["n"]}">',
-                            f'<p class="w70-more"><a href="{s["file"]}">Full guide: the work, tools, standards and first jobs</a></p><button type="button" data-world="{s["n"]}">', 1)
+                            f'<p class="w70-more"><a href="{s["file"]}">Full guide: the work, tools, standards and first jobs</a> &middot; <a href="{ladder_page(s)}">Career ladder and every course</a></p><button type="button" data-world="{s["n"]}">', 1)
     write(SITE / 'sector-worlds.html', over)
     print(len(sectors), 'sector guide pages')
 if __name__ == '__main__': main()

@@ -38,6 +38,7 @@ STEPS = [
     'add_hearyou',             # We Hear You: reaction, read ticks, typing and warm reply after a message goes through
     'atle_hfl',                # ATLE(it) ribbon and footer strip on every page, linking to the proofed atle.html
     'build_quizzes',           # final-check questions (assets/quiz) and answer keys (netlify/functions/quizkeys.json)
+    'build_atlas_courses', 'build_sector_worlds70',   # one full page for each of the 70 sectors, linked from sector-worlds.html
     'open_to_search',          # finished course pages listed in data/open-to-search.json lose the draft tag: after every page builder
     'build_sitemap',           # sitemap from the indexable pages: after all page builders
     'build_seo',               # titles at most 70 characters, unique, and real meta descriptions: always last
