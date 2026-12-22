@@ -703,3 +703,13 @@
   s.src = me.src.replace(/assets\/site\.js.*$/, 'one-bar.js');
   document.head.appendChild(s);
 })();
+
+/* Site choices: the language bar and the privacy bar on every page. The bars themselves are ../site-choices.js, written by
+   tools/add_site_choices.py. An upgrade must never remove them. */
+(function () {
+  var me = document.querySelector('script[src*="assets/site.js"]');
+  if (!me || document.querySelector('script[src*="site-choices.js"]')) return;
+  var s = document.createElement('script');
+  s.src = me.src.replace(/assets\/site\.js.*$/, 'site-choices.js');
+  document.head.appendChild(s);
+})();
