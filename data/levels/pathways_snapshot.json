@@ -1,0 +1,2546 @@
+{
+ "source": {
+  "name": "hfl-phygital-markets src/pathways_data.json",
+  "sha256": "54845f0611e8c0e4c159453372f98fa1beb2d24114b17398866a43ed3290d63a",
+  "commit": "cba82f849a0521ba394d7e39f5f0f83efab1170d"
+ },
+ "spine": [
+  {
+   "code": "CP1",
+   "name": "Self and habits",
+   "ref": "LA-00156"
+  },
+  {
+   "code": "CP2",
+   "name": "People leader",
+   "ref": "LA-00157"
+  },
+  {
+   "code": "CP3",
+   "name": "Customer and commercial",
+   "ref": "LA-00158"
+  },
+  {
+   "code": "CP4",
+   "name": "Numbers for managers",
+   "ref": "LA-00159"
+  },
+  {
+   "code": "CP5",
+   "name": "Money habits for life",
+   "ref": "LA-00160"
+  },
+  {
+   "code": "CP6",
+   "name": "ERP, CRM and MIS practitioner",
+   "ref": "LA-00161"
+  },
+  {
+   "code": "CP7",
+   "name": "Marketplace provider",
+   "ref": "LA-00162"
+  },
+  {
+   "code": "CP8",
+   "name": "Workplace team",
+   "ref": "LA-00163"
+  }
+ ],
+ "slugs": {
+  "AI and software (Manav AI)": "ai",
+  "Healthcare and family wellness": "health",
+  "Industry 4.0 and 5.0 consulting": "industry",
+  "Strategy and management consulting": "strategy",
+  "Logistics, supply chain and ports": "logistics",
+  "Energy (renewables and power)": "energy",
+  "NRI and global mobility": "global",
+  "Land, real estate and architecture": "land",
+  "Media and knowledge (Sara Sangraha)": "media",
+  "Construction and project delivery": "build",
+  "Education and EdTech campus": "edtech",
+  "Food and beverage": "food",
+  "Smart city and building automation": "smartcity",
+  "Cybersecurity and digital vault (Kosha)": "cyber",
+  "Girl-child and community programmes (Kanya Kirana)": "community",
+  "Financial services and investment": "finance",
+  "Insurance": "insurance",
+  "Boards and governance": "boards",
+  "Business standards and templates": "standards",
+  "Legal services (Nyaya Kosha)": "legal",
+  "Careers, HR and hybrid teams (Sahakara)": "careers",
+  "Sales and commerce (Phala Vanijya, Vyapara Setu)": "trade",
+  "Quality, testing and certification": "quality",
+  "Marketplace and e-commerce": "shop"
+ },
+ "pathways": [
+  {
+   "code": "PT-SAIS",
+   "name": "Software and IT services",
+   "sector": "AI and software (Manav AI)",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "IT support technician",
+     "Help desk executive"
+    ],
+    "L3 Process owner": [
+     "Low-code builder",
+     "Open source contributor",
+     "System administrator",
+     "Scrum master",
+     "IT sales executive"
+    ],
+    "L4 Specialist": [
+     "Software engineer",
+     "Developer",
+     "Full stack developer",
+     "Frontend developer",
+     "Backend developer",
+     "Mobile app developer",
+     "Java developer",
+     "Python developer",
+     "Web developer",
+     "Game developer",
+     "Embedded software engineer",
+     "DevOps engineer",
+     "Site reliability engineer",
+     "Cloud engineer",
+     "Data engineer",
+     "Database administrator",
+     "AI engineer",
+     "Prompt engineer",
+     "QA engineer",
+     "Test automation engineer",
+     "UX designer",
+     "UI designer",
+     "Product owner",
+     "Business analyst",
+     "Technical writer",
+     "ERP consultant",
+     "CRM consultant",
+     "Implementation consultant",
+     "Pre-sales engineer",
+     "Customer success manager"
+    ],
+    "L5-L6 Leader": [
+     "Product manager",
+     "IT project manager",
+     "Solution architect",
+     "Enterprise architect",
+     "Tech lead"
+    ],
+    "L7 Owner": [
+     "Chief technology officer"
+    ]
+   }
+  },
+  {
+   "code": "PT-HS",
+   "name": "Healthcare services",
+   "sector": "Healthcare and family wellness",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Laboratory technician",
+     "Operation theatre technician",
+     "Anaesthesia technician",
+     "Home health aide",
+     "Care worker",
+     "Elder care worker",
+     "Community health worker",
+     "ASHA community health worker",
+     "Front desk executive (healthcare)"
+    ],
+    "L3 Process owner": [
+     "Nurse",
+     "Staff nurse",
+     "Radiographer",
+     "Sonographer",
+     "Paramedic",
+     "Medical coder",
+     "Medical billing executive",
+     "Patient coordinator"
+    ],
+    "L4 Specialist": [
+     "Doctor",
+     "General practitioner",
+     "Family physician",
+     "Surgeon",
+     "Specialist doctor",
+     "Dentist",
+     "Psychiatrist",
+     "Optometrist",
+     "Audiologist",
+     "Nurse practitioner",
+     "Midwife",
+     "Infection control nurse",
+     "Physiotherapist",
+     "Occupational therapist",
+     "Speech therapist",
+     "Psychologist",
+     "Counsellor",
+     "Dietitian",
+     "Yoga therapist",
+     "Medical social worker",
+     "Pharmacist",
+     "Public health officer",
+     "Telemedicine practitioner",
+     "Ayurveda practitioner",
+     "Homoeopathy practitioner"
+    ],
+    "L5-L6 Leader": [
+     "Clinic manager"
+    ],
+    "L7 Owner": [
+     "Hospital administrator"
+    ]
+   }
+  },
+  {
+   "code": "PT-MAF",
+   "name": "Manufacturing and factories",
+   "sector": "Industry 4.0 and 5.0 consulting",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Machine operator",
+     "CNC operator",
+     "VMC operator",
+     "Fitter",
+     "Turner",
+     "Machinist",
+     "Welder",
+     "Fabricator",
+     "Sheet metal worker",
+     "Foundry worker",
+     "Assembly worker",
+     "Packaging operator",
+     "Forklift operator",
+     "Factory worker",
+     "Quality inspector",
+     "Maintenance technician",
+     "Industrial electrician",
+     "Instrumentation technician",
+     "Robotics technician"
+    ],
+    "L3 Process owner": [
+     "Production supervisor",
+     "Shift in-charge",
+     "Production planner",
+     "Toolmaker",
+     "Mould maker",
+     "Safety officer",
+     "Storekeeper",
+     "Inventory controller",
+     "Purchase officer"
+    ],
+    "L4 Specialist": [
+     "Quality engineer",
+     "Process engineer",
+     "Industrial engineer",
+     "Lean Six Sigma practitioner",
+     "Continuous improvement lead",
+     "Maintenance engineer",
+     "Automation engineer",
+     "PLC programmer",
+     "Industry 4.0 specialist",
+     "Digital twin engineer"
+    ],
+    "L5-L6 Leader": [
+     "Plant manager",
+     "Production manager"
+    ],
+    "L7 Owner": [
+     "Plant head"
+    ]
+   }
+  },
+  {
+   "code": "PT-CABS",
+   "name": "Consulting and business services",
+   "sector": "Strategy and management consulting",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "BPO agent",
+     "Call centre agent",
+     "Customer service executive",
+     "Personal assistant",
+     "Receptionist"
+    ],
+    "L3 Process owner": [
+     "PMO analyst",
+     "Consulting associate",
+     "Recruiter",
+     "Talent acquisition",
+     "Payroll specialist",
+     "Office administrator",
+     "Executive assistant",
+     "Proposal writer"
+    ],
+    "L4 Specialist": [
+     "Management consultant",
+     "Strategy consultant",
+     "Business analyst",
+     "Process consultant",
+     "HR consultant",
+     "Corporate trainer",
+     "Business coach",
+     "Market researcher",
+     "PR consultant",
+     "Brand consultant",
+     "Digital marketing consultant",
+     "SEO specialist",
+     "Tender specialist",
+     "ESG consultant",
+     "Risk consultant",
+     "Quality auditor",
+     "ISO consultant",
+     "Franchise consultant",
+     "Export consultant"
+    ],
+    "L5-L6 Leader": [
+     "Change manager",
+     "HR manager",
+     "Facility manager",
+     "Event manager",
+     "Bid manager"
+    ],
+    "L7 Owner": [
+     "Consulting partner"
+    ]
+   }
+  },
+  {
+   "code": "PT-TAM",
+   "name": "Transport and mobility",
+   "sector": "Logistics, supply chain and ports",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Truck driver",
+     "Bus driver",
+     "Taxi driver",
+     "Ride hail driver",
+     "Auto rickshaw driver",
+     "Delivery rider",
+     "Courier agent",
+     "School bus driver",
+     "Ambulance driver",
+     "Tow truck operator",
+     "Travel desk executive",
+     "Railway staff",
+     "Ground staff",
+     "Seafarer",
+     "Ship crew",
+     "Dock worker",
+     "EV charging operator"
+    ],
+    "L3 Process owner": [
+     "Dispatcher",
+     "Route planner",
+     "Traffic controller",
+     "Loco pilot",
+     "Cabin crew",
+     "Port operator",
+     "Driving instructor",
+     "Vehicle inspector"
+    ],
+    "L4 Specialist": [
+     "Mobility planner",
+     "Public transport planner",
+     "Pilot",
+     "Air traffic controller",
+     "Freight forwarder",
+     "Customs broker"
+    ],
+    "L5-L6 Leader": [
+     "Fleet manager",
+     "Transport manager",
+     "Station master"
+    ]
+   }
+  },
+  {
+   "code": "PT-AAD",
+   "name": "Aerospace and defence",
+   "sector": "Industry 4.0 and 5.0 consulting",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Composite technician",
+     "Aircraft maintenance technician",
+     "Drone technician",
+     "Armed forces personnel",
+     "Radar technician",
+     "Electronics technician"
+    ],
+    "L3 Process owner": [
+     "Drone pilot",
+     "Veteran moving to civilian work",
+     "Defence procurement officer",
+     "Logistics officer"
+    ],
+    "L4 Specialist": [
+     "Aerospace engineer",
+     "Avionics engineer",
+     "Systems engineer",
+     "Test engineer",
+     "Flight test engineer",
+     "Manufacturing engineer",
+     "Aircraft maintenance engineer",
+     "Pilot",
+     "Flight engineer",
+     "Simulator instructor",
+     "Aviation safety officer",
+     "UAV engineer",
+     "Satellite engineer",
+     "Defence cybersecurity specialist",
+     "Quality assurance specialist",
+     "Export compliance officer"
+    ],
+    "L5-L6 Leader": [
+     "Defence officer",
+     "Programme manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-EOGAP",
+   "name": "Energy: oil, gas and power",
+   "sector": "Energy (renewables and power)",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Rig worker",
+     "Roustabout",
+     "Production operator",
+     "Offshore technician",
+     "Refinery operator",
+     "Process operator",
+     "LNG operator",
+     "City gas distribution technician",
+     "Power plant operator",
+     "Maintenance technician",
+     "Substation technician",
+     "Lineworker"
+    ],
+    "L3 Process owner": [
+     "Nuclear plant operator",
+     "Safety officer"
+    ],
+    "L4 Specialist": [
+     "Petroleum engineer",
+     "Drilling engineer",
+     "Reservoir engineer",
+     "Geologist",
+     "Geophysicist",
+     "Pipeline engineer",
+     "Corrosion engineer",
+     "Instrumentation engineer",
+     "Electrical engineer",
+     "Grid engineer",
+     "Project engineer",
+     "Commissioning engineer",
+     "Energy trader",
+     "Energy analyst",
+     "Energy auditor"
+    ],
+    "L5-L6 Leader": [
+     "HSE manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-HTAL",
+   "name": "Hotels, travel and leisure",
+   "sector": "NRI and global mobility",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Front office executive",
+     "Receptionist",
+     "Bellboy",
+     "Housekeeping executive",
+     "Room attendant",
+     "Lifeguard",
+     "Cook",
+     "Steward",
+     "Waiter",
+     "Bartender",
+     "Barista",
+     "Ticketing agent",
+     "Cruise staff",
+     "Theme park staff"
+    ],
+    "L3 Process owner": [
+     "Night auditor",
+     "Concierge",
+     "Guest relations",
+     "Spa therapist",
+     "Tour guide",
+     "Travel agent",
+     "Travel consultant",
+     "Adventure guide",
+     "Trek leader",
+     "Homestay host"
+    ],
+    "L4 Specialist": [
+     "Chef",
+     "Event planner",
+     "Wedding planner",
+     "Tour operator",
+     "Guest house owner"
+    ],
+    "L5-L6 Leader": [
+     "Hotel manager",
+     "Revenue manager",
+     "Hotel sales manager",
+     "Food and beverage manager",
+     "Banquet manager"
+    ],
+    "L7 Owner": [
+     "Resort manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-MDAS",
+   "name": "Medical devices and supplies",
+   "sector": "Healthcare and family wellness",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Manufacturing technician",
+     "Sterilisation technician",
+     "Calibration technician"
+    ],
+    "L3 Process owner": [
+     "Medical device sales",
+     "Tender executive",
+     "Surgical supplies sales",
+     "Field service engineer",
+     "Installation engineer",
+     "Dental technician",
+     "Optical technician"
+    ],
+    "L4 Specialist": [
+     "Biomedical engineer",
+     "Clinical engineer",
+     "R&D engineer",
+     "Design engineer",
+     "Device clinical trials specialist",
+     "Regulatory affairs specialist",
+     "Quality assurance specialist",
+     "Quality management system auditor",
+     "Product specialist",
+     "Application specialist",
+     "Medical distributor",
+     "Hospital procurement",
+     "Market access specialist",
+     "Orthotist",
+     "Prosthetist"
+    ],
+    "L5-L6 Leader": [
+     "Medtech product manager",
+     "Service manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-PAM",
+   "name": "Pharma and medicines",
+   "sector": "Healthcare and family wellness",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Plant operator"
+    ],
+    "L3 Process owner": [
+     "Medical representative",
+     "Drug safety associate",
+     "Production chemist"
+    ],
+    "L4 Specialist": [
+     "Pharmacist",
+     "Retail pharmacist",
+     "Hospital pharmacist",
+     "Chemist and druggist",
+     "Pharma distributor",
+     "Pharma supply chain specialist",
+     "Medical affairs specialist",
+     "Medical science liaison",
+     "Market access specialist",
+     "Medical writer",
+     "Clinical research associate",
+     "Pharmacovigilance specialist",
+     "Biostatistician",
+     "Formulation scientist",
+     "Analytical chemist",
+     "Research scientist",
+     "Microbiologist",
+     "Regulatory affairs specialist",
+     "Quality control analyst",
+     "Quality assurance specialist",
+     "GMP auditor",
+     "Validation engineer",
+     "Drug inspector"
+    ],
+    "L5-L6 Leader": [
+     "Area sales manager (pharma)",
+     "Clinical trial manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-REAP",
+   "name": "Real estate and property",
+   "sector": "Land, real estate and architecture",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "CRM executive"
+    ],
+    "L3 Process owner": [
+     "Real estate agent",
+     "Property broker",
+     "Property consultant",
+     "Channel partner",
+     "Brokerless listing manager",
+     "Property photographer",
+     "Home loan advisor"
+    ],
+    "L4 Specialist": [
+     "Site engineer",
+     "Architect",
+     "Interior designer",
+     "Land aggregator",
+     "Land surveyor",
+     "Landlord",
+     "Valuer",
+     "Property lawyer",
+     "REIT analyst",
+     "Fractional ownership specialist"
+    ],
+    "L5-L6 Leader": [
+     "Sales manager (real estate)",
+     "Leasing manager",
+     "Commercial leasing manager",
+     "Property manager",
+     "Facility manager",
+     "Housing society manager",
+     "Coworking space manager",
+     "Asset manager"
+    ],
+    "L7 Owner": [
+     "Real estate developer"
+    ]
+   }
+  },
+  {
+   "code": "PT-TAN",
+   "name": "Telecom and networks",
+   "sector": "AI and software (Manav AI)",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Fibre technician",
+     "Tower technician",
+     "Broadband installer",
+     "Data centre technician",
+     "Customer care executive (telecom)"
+    ],
+    "L3 Process owner": [
+     "Field engineer",
+     "Site acquisition specialist",
+     "Network operations centre engineer",
+     "Telecom retailer",
+     "SIM distributor"
+    ],
+    "L4 Specialist": [
+     "Telecom engineer",
+     "Network engineer",
+     "RF engineer",
+     "5G engineer",
+     "Network planner",
+     "VoIP engineer",
+     "Satellite communications engineer",
+     "Internet service provider",
+     "Cable operator",
+     "Enterprise sales",
+     "Pre-sales engineer",
+     "Billing analyst",
+     "Revenue assurance analyst",
+     "Regulatory affairs specialist"
+    ],
+    "L5-L6 Leader": [
+     "Spectrum manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-CAM",
+   "name": "Chemicals and materials",
+   "sector": "Industry 4.0 and 5.0 consulting",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Plant operator",
+     "Batch operator",
+     "Laboratory technician",
+     "Fertiliser plant operator"
+    ],
+    "L3 Process owner": [
+     "Production supervisor",
+     "Safety officer",
+     "Hazardous materials logistics coordinator",
+     "Agrochemicals sales executive"
+    ],
+    "L4 Specialist": [
+     "Chemical engineer",
+     "Process engineer",
+     "Maintenance engineer",
+     "Chemist",
+     "Analytical chemist",
+     "Quality control analyst",
+     "R&D scientist",
+     "Polymer scientist",
+     "Materials scientist",
+     "Environmental engineer",
+     "Process safety engineer",
+     "Regulatory affairs specialist",
+     "Paints and coatings specialist",
+     "Specialty chemicals specialist",
+     "Technical sales",
+     "Application engineer"
+    ],
+    "L5-L6 Leader": [
+     "HSE manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-CHAE",
+   "name": "Computer hardware and electronics",
+   "sector": "Industry 4.0 and 5.0 consulting",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Assembly technician",
+     "SMT line operator",
+     "Quality inspector",
+     "Hardware technician",
+     "Computer repair",
+     "Laptop repair",
+     "Mobile repair",
+     "Server technician",
+     "Technical support executive"
+    ],
+    "L3 Process owner": [
+     "Field service engineer",
+     "Components buyer",
+     "IT hardware sales executive",
+     "E-waste recycler"
+    ],
+    "L4 Specialist": [
+     "Hardware engineer",
+     "Electronics engineer",
+     "PCB designer",
+     "VLSI engineer",
+     "Chip designer",
+     "Product engineer",
+     "Embedded engineer",
+     "Firmware engineer",
+     "IoT engineer",
+     "Robotics engineer",
+     "Test engineer",
+     "System integrator"
+    ]
+   }
+  },
+  {
+   "code": "PT-BALS",
+   "name": "Biotech and life sciences",
+   "sector": "Healthcare and family wellness",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Laboratory technician"
+    ],
+    "L3 Process owner": [
+     "Research associate",
+     "Grant writer"
+    ],
+    "L4 Specialist": [
+     "Biotechnologist",
+     "Molecular biologist",
+     "Geneticist",
+     "Research scientist",
+     "Microbiologist",
+     "Immunologist",
+     "Cell biologist",
+     "Plant scientist",
+     "Agricultural biotechnologist",
+     "Bioinformatician",
+     "Computational biologist",
+     "Biostatistician",
+     "Bioprocess engineer",
+     "Fermentation scientist",
+     "Quality control analyst",
+     "Regulatory affairs specialist",
+     "Clinical research specialist",
+     "Patent analyst",
+     "Technology transfer specialist",
+     "Postdoctoral researcher",
+     "Science communicator"
+    ],
+    "L5-L6 Leader": [
+     "Laboratory manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-UPWAG",
+   "name": "Utilities: power, water and gas supply",
+   "sector": "Energy (renewables and power)",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Field technician",
+     "Lineworker",
+     "Meter reader",
+     "Meter installer",
+     "Customer service executive (utility)",
+     "Water treatment operator",
+     "Wastewater operator",
+     "Pipeline technician",
+     "Gas distribution technician"
+    ],
+    "L3 Process owner": [
+     "Grid operator",
+     "Billing officer",
+     "Revenue protection officer",
+     "Safety officer"
+    ],
+    "L4 Specialist": [
+     "Utility engineer",
+     "Distribution engineer",
+     "SCADA engineer",
+     "Smart meter engineer",
+     "Energy efficiency specialist",
+     "Demand response specialist",
+     "Regulatory affairs specialist"
+    ],
+    "L5-L6 Leader": [
+     "Outage manager",
+     "Asset manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-AAEV",
+   "name": "Automotive and electric vehicles",
+   "sector": "Industry 4.0 and 5.0 consulting",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Assembly line worker",
+     "Mechanic",
+     "Auto technician",
+     "EV technician",
+     "Body shop technician",
+     "Car painter",
+     "Auto electrician",
+     "Tyre technician",
+     "Two-wheeler mechanic",
+     "Car detailer"
+    ],
+    "L3 Process owner": [
+     "Test driver",
+     "Car sales consultant",
+     "Auto finance executive",
+     "Service advisor",
+     "Driving instructor"
+    ],
+    "L4 Specialist": [
+     "Automotive engineer",
+     "EV engineer",
+     "Battery engineer",
+     "Design engineer",
+     "Quality engineer",
+     "Used car dealer",
+     "Fleet sales manager",
+     "Garage owner",
+     "Charging infrastructure specialist"
+    ],
+    "L5-L6 Leader": [
+     "Dealership manager",
+     "Showroom manager",
+     "Spare parts manager",
+     "Service manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-MNAC",
+   "name": "Media, news and content",
+   "sector": "Media and knowledge (Sara Sangraha)",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L3 Process owner": [
+     "Reporter",
+     "Sub-editor",
+     "Fact checker",
+     "Camera operator",
+     "Video editor",
+     "Radio jockey",
+     "Podcaster",
+     "Dubbing artist",
+     "Voice-over artist",
+     "Content writer",
+     "Copywriter",
+     "Translator",
+     "Subtitler",
+     "Content creator",
+     "Video channel creator",
+     "Influencer",
+     "Photographer",
+     "Advertising sales executive"
+    ],
+    "L4 Specialist": [
+     "Journalist",
+     "News anchor",
+     "Presenter",
+     "Photojournalist",
+     "Sound engineer",
+     "Scriptwriter",
+     "Book editor",
+     "Social media manager",
+     "Graphic designer",
+     "Motion designer",
+     "Animator",
+     "Media planner",
+     "Media buyer"
+    ],
+    "L5-L6 Leader": [
+     "Editor",
+     "Producer",
+     "Director",
+     "Publisher",
+     "PR manager",
+     "Communications manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-CAB",
+   "name": "Construction and building",
+   "sector": "Construction and project delivery",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "BIM modeller",
+     "Mason",
+     "Bricklayer",
+     "Carpenter",
+     "Plumber",
+     "Electrician",
+     "Painter",
+     "Welder",
+     "Scaffolding worker",
+     "Steel fixer",
+     "Concrete worker",
+     "Tile setter",
+     "HVAC technician",
+     "Heavy equipment operator",
+     "Crane operator",
+     "Labourer"
+    ],
+    "L3 Process owner": [
+     "Draughtsman",
+     "Site supervisor",
+     "Safety officer",
+     "Subcontractor",
+     "Cement sales executive",
+     "Steel sales executive"
+    ],
+    "L4 Specialist": [
+     "Civil engineer",
+     "Structural engineer",
+     "Architect",
+     "Interior designer",
+     "MEP engineer",
+     "Green building consultant",
+     "Site engineer",
+     "Planning engineer",
+     "Contractor",
+     "Quantity surveyor",
+     "Estimator",
+     "Land surveyor",
+     "Building materials dealer"
+    ],
+    "L5-L6 Leader": [
+     "Project manager",
+     "Construction manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-EAT",
+   "name": "Education and training",
+   "sector": "Education and EdTech campus",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Teaching assistant"
+    ],
+    "L3 Process owner": [
+     "School administrator",
+     "Admissions officer",
+     "Librarian",
+     "Tutor",
+     "Home tutor",
+     "Online instructor",
+     "Education technology sales executive"
+    ],
+    "L4 Specialist": [
+     "Teacher",
+     "Preschool teacher",
+     "Primary teacher",
+     "Secondary teacher",
+     "Special educator",
+     "Language teacher",
+     "Lecturer",
+     "Researcher",
+     "Examiner",
+     "Counsellor",
+     "Career counsellor",
+     "Mentor",
+     "Coaching centre owner",
+     "Music teacher",
+     "Dance teacher",
+     "Sports coach",
+     "Corporate trainer",
+     "Vocational trainer",
+     "Skills trainer",
+     "Instructional designer",
+     "E-learning developer",
+     "Curriculum designer",
+     "Continuing professional development provider",
+     "Assessor"
+    ],
+    "L5-L6 Leader": [
+     "Professor"
+    ],
+    "L7 Owner": [
+     "Principal"
+    ]
+   }
+  },
+  {
+   "code": "PT-AFAF",
+   "name": "Agriculture, farming and forestry",
+   "sector": "Food and beverage",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Tractor operator",
+     "Farm worker",
+     "Irrigation technician",
+     "Drone spray operator",
+     "Tea estate worker"
+    ],
+    "L3 Process owner": [
+     "Farmer",
+     "Smallholder farmer",
+     "Organic farmer",
+     "Flower grower",
+     "Dairy farmer",
+     "Poultry farmer",
+     "Fish farmer",
+     "Beekeeper",
+     "Agricultural extension worker",
+     "Forest ranger",
+     "Seed sales executive",
+     "Cold storage operator",
+     "Agri-finance officer",
+     "Agri-insurance officer"
+    ],
+    "L4 Specialist": [
+     "Horticulturist",
+     "Agronomist",
+     "Soil scientist",
+     "Agriculture officer",
+     "Agri-tech specialist",
+     "Forester",
+     "Coffee grower",
+     "Agri-input dealer",
+     "Fertiliser dealer",
+     "Mandi trader"
+    ],
+    "L5-L6 Leader": [
+     "Farm manager",
+     "Greenhouse manager",
+     "Plantation manager",
+     "Farmer producer organisation leader"
+    ]
+   }
+  },
+  {
+   "code": "PT-SRAAH",
+   "name": "Ships, rail, aircraft and handling equipment",
+   "sector": "Logistics, supply chain and ports",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Shipyard worker",
+     "Locomotive technician",
+     "Aircraft manufacturing technician",
+     "Aerostructures technician",
+     "Container manufacturing technician",
+     "Crane technician",
+     "Lift and elevator technician",
+     "Quality inspector",
+     "Welder",
+     "Fitter"
+    ],
+    "L3 Process owner": [
+     "Shipbuilder",
+     "Service engineer",
+     "Cycle mechanic",
+     "E-bike technician"
+    ],
+    "L4 Specialist": [
+     "Naval architect",
+     "Marine engineer",
+     "Rail engineer",
+     "Rolling stock engineer",
+     "Signalling engineer",
+     "Material handling engineer",
+     "Conveyor engineer",
+     "Design engineer",
+     "Maintenance engineer",
+     "Sales engineer"
+    ],
+    "L5-L6 Leader": [
+     "Project manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-SCAUD",
+   "name": "Smart cities and urban development",
+   "sector": "Smart city and building automation",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Command centre operator",
+     "CCTV operator"
+    ],
+    "L3 Process owner": [
+     "Housing officer",
+     "Public safety officer",
+     "Citizen services officer",
+     "Property tax officer"
+    ],
+    "L4 Specialist": [
+     "Urban planner",
+     "Town planner",
+     "Urban designer",
+     "Landscape architect",
+     "Traffic engineer",
+     "Mobility planner",
+     "Street lighting engineer",
+     "City data analyst",
+     "GIS analyst",
+     "IoT engineer",
+     "Municipal engineer",
+     "Project management consultant",
+     "Public-private partnership specialist"
+    ],
+    "L5-L6 Leader": [
+     "Parking manager",
+     "Solid waste manager"
+    ],
+    "L7 Owner": [
+     "Smart city manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-WAS",
+   "name": "Water and sanitation",
+   "sector": "Smart city and building automation",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Water treatment operator",
+     "Desalination operator",
+     "Wastewater operator",
+     "Laboratory technician",
+     "Plumber",
+     "Pipe fitter",
+     "Leak detection technician",
+     "Meter reader",
+     "Borewell driller",
+     "Sanitation worker"
+    ],
+    "L3 Process owner": [
+     "Rainwater harvesting specialist",
+     "Community mobiliser"
+    ],
+    "L4 Specialist": [
+     "Water engineer",
+     "Hydraulic engineer",
+     "Hydrologist",
+     "Public health engineer",
+     "Irrigation engineer",
+     "Smart water engineer",
+     "Water quality analyst",
+     "Water, sanitation and hygiene specialist"
+    ],
+    "L5-L6 Leader": [
+     "Watershed manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-WRACE",
+   "name": "Waste, recycling and circular economy",
+   "sector": "Smart city and building automation",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Collection driver",
+     "Sorting line worker",
+     "Waste picker",
+     "Sanitation worker",
+     "Kabadiwala (scrap collector)",
+     "Recycling operator",
+     "Plastic recycling operator",
+     "Composting technician",
+     "Biogas operator",
+     "Repair technician"
+    ],
+    "L3 Process owner": [
+     "E-waste recycler",
+     "Waste-to-energy operator",
+     "Upcycler",
+     "Second-hand reseller"
+    ],
+    "L4 Specialist": [
+     "Scrap dealer",
+     "Circular economy specialist",
+     "Extended producer responsibility specialist",
+     "Environmental engineer",
+     "Hazardous waste specialist",
+     "Biomedical waste specialist"
+    ],
+    "L5-L6 Leader": [
+     "Waste manager",
+     "Solid waste manager",
+     "Sustainability manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-CAS",
+   "name": "Climate and sustainability",
+   "sector": "Energy (renewables and power)",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L3 Process owner": [
+     "Sustainability reporter"
+    ],
+    "L4 Specialist": [
+     "Net-zero strategist",
+     "ESG analyst",
+     "ESG reporting specialist",
+     "BRSR sustainability reporting specialist",
+     "Carbon accountant",
+     "Carbon credit developer",
+     "Greenhouse gas inventory specialist",
+     "Life cycle analyst",
+     "Climate scientist",
+     "Climate risk analyst",
+     "Meteorologist",
+     "Adaptation planner",
+     "Resilience officer",
+     "Environmental consultant",
+     "Environmental impact assessment specialist",
+     "Green building consultant",
+     "Energy auditor",
+     "Sustainable finance specialist",
+     "Climate educator"
+    ],
+    "L5-L6 Leader": [
+     "Sustainability manager",
+     "CSR manager"
+    ],
+    "L7 Owner": [
+     "Impact investor"
+    ]
+   }
+  },
+  {
+   "code": "PT-CEAR",
+   "name": "Clean energy and renewables",
+   "sector": "Energy (renewables and power)",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Solar installer",
+     "Solar technician",
+     "Wind turbine technician",
+     "Biofuel technician",
+     "EV charging technician",
+     "Operations and maintenance technician"
+    ],
+    "L3 Process owner": [
+     "Solar sales executive"
+    ],
+    "L4 Specialist": [
+     "Solar designer",
+     "Rooftop solar entrepreneur",
+     "Wind engineer",
+     "Hydropower engineer",
+     "Green hydrogen engineer",
+     "Battery storage engineer",
+     "Microgrid engineer",
+     "Power electronics engineer",
+     "Grid integration engineer",
+     "EPC engineer",
+     "Energy consultant",
+     "Renewable energy finance specialist",
+     "Power purchase agreement analyst"
+    ],
+    "L5-L6 Leader": [
+     "Clean-tech founder",
+     "Project developer"
+    ]
+   }
+  },
+  {
+   "code": "PT-NWAA",
+   "name": "Nature, wildlife and animals",
+   "sector": "Education and EdTech campus",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Veterinary technician",
+     "Pet sitter",
+     "Animal carer",
+     "Animal shelter worker",
+     "Animal rescue worker",
+     "Gaushala worker",
+     "Forest guard",
+     "Zookeeper"
+    ],
+    "L3 Process owner": [
+     "Veterinary nurse",
+     "Farrier",
+     "Animal welfare officer",
+     "Dog trainer",
+     "Pet groomer",
+     "Park ranger",
+     "Nature guide",
+     "Wildlife photographer"
+    ],
+    "L4 Specialist": [
+     "Veterinarian",
+     "Animal nutritionist",
+     "Pet shop owner",
+     "Wildlife biologist",
+     "Ecologist",
+     "Conservationist",
+     "Marine biologist",
+     "Ornithologist",
+     "Entomologist",
+     "Biodiversity officer",
+     "Eco-tourism operator",
+     "Naturalist"
+    ]
+   }
+  },
+  {
+   "code": "PT-SAS",
+   "name": "Space and satellites",
+   "sector": "Industry 4.0 and 5.0 consulting",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Ground station operator"
+    ],
+    "L3 Process owner": [
+     "Mission control operator"
+    ],
+    "L4 Specialist": [
+     "Space scientist",
+     "Astrophysicist",
+     "Astronomer",
+     "Planetarium educator",
+     "Space systems engineer",
+     "Satellite engineer",
+     "Payload engineer",
+     "Rocket engineer",
+     "Propulsion engineer",
+     "Orbital analyst",
+     "Satellite communications engineer",
+     "Space data scientist",
+     "Remote sensing analyst",
+     "Earth observation analyst",
+     "GIS analyst",
+     "Space lawyer"
+    ],
+    "L5-L6 Leader": [
+     "Space start-up founder"
+    ]
+   }
+  },
+  {
+   "code": "PT-CADP",
+   "name": "Cybersecurity and data protection",
+   "sector": "Cybersecurity and digital vault (Kosha)",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L3 Process owner": [
+     "Security operations centre analyst",
+     "Bug bounty researcher"
+    ],
+    "L4 Specialist": [
+     "Incident responder",
+     "Threat intelligence analyst",
+     "Digital forensics analyst",
+     "Security analyst",
+     "Fraud analyst",
+     "Penetration tester",
+     "Ethical hacker",
+     "Vulnerability and penetration tester",
+     "Security engineer",
+     "Cloud security engineer",
+     "Network security engineer",
+     "Application security engineer",
+     "Identity and access specialist",
+     "Governance, risk and compliance analyst",
+     "Privacy engineer",
+     "ISO auditor",
+     "Cyber lawyer",
+     "Security trainer"
+    ],
+    "L5-L6 Leader": [
+     "Security architect",
+     "Data protection officer"
+    ],
+    "L7 Owner": [
+     "Chief information security officer"
+    ]
+   }
+  },
+  {
+   "code": "PT-DAAA",
+   "name": "Data, AI and analytics",
+   "sector": "AI and software (Manav AI)",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "MIS executive",
+     "Data annotator",
+     "Data labeller"
+    ],
+    "L3 Process owner": [
+     "Reporting analyst",
+     "AI trainer",
+     "Data steward"
+    ],
+    "L4 Specialist": [
+     "Data analyst",
+     "Business intelligence analyst",
+     "BI developer",
+     "Dashboard developer",
+     "Data scientist",
+     "Statistician",
+     "Quantitative analyst",
+     "Data engineer",
+     "ML engineer",
+     "MLOps engineer",
+     "AI consultant",
+     "AI engineer",
+     "Computer vision engineer",
+     "NLP engineer",
+     "Prompt engineer",
+     "Data governance specialist",
+     "AI ethics specialist"
+    ],
+    "L5-L6 Leader": [
+     "Analytics manager",
+     "Data architect",
+     "AI product manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-DCAC",
+   "name": "Data centres and cloud",
+   "sector": "AI and software (Manav AI)",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Critical power technician",
+     "Data centre technician",
+     "Network operations centre operator"
+    ],
+    "L3 Process owner": [
+     "Backup and recovery specialist"
+    ],
+    "L4 Specialist": [
+     "Facilities engineer",
+     "Cooling engineer",
+     "Platform engineer",
+     "Cloud engineer",
+     "Site reliability engineer",
+     "Virtualisation engineer",
+     "Cloud migration specialist",
+     "Edge computing engineer",
+     "Capacity planner",
+     "Network engineer",
+     "Storage engineer",
+     "Cloud sales manager",
+     "Colocation sales manager",
+     "Cloud cost (FinOps) analyst"
+    ],
+    "L5-L6 Leader": [
+     "Data centre manager",
+     "Cloud architect"
+    ]
+   }
+  },
+  {
+   "code": "PT-EAPS",
+   "name": "Engineering and project services",
+   "sector": "Construction and project delivery",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "CAD technician",
+     "NDT technician"
+    ],
+    "L3 Process owner": [
+     "BIM coordinator",
+     "Draughtsman",
+     "Document controller",
+     "Expediting engineer"
+    ],
+    "L4 Specialist": [
+     "Design engineer",
+     "Mechanical engineer",
+     "Electrical engineer",
+     "Civil engineer",
+     "Instrumentation engineer",
+     "Piping engineer",
+     "Process engineer",
+     "Project controls engineer",
+     "Planning engineer",
+     "Cost engineer",
+     "Project engineer",
+     "Procurement engineer",
+     "Tender engineer",
+     "Proposal engineer",
+     "QA/QC engineer",
+     "Inspection engineer",
+     "HSE engineer",
+     "Commissioning engineer"
+    ],
+    "L5-L6 Leader": [
+     "Chartered engineer",
+     "EPC project manager",
+     "Site manager",
+     "Contracts manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-GAAIM",
+   "name": "Gaming, animation and immersive media",
+   "sector": "Media and knowledge (Sara Sangraha)",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Game tester"
+    ],
+    "L3 Process owner": [
+     "Game artist",
+     "3D modeller",
+     "2D animator",
+     "3D animator",
+     "Rigger",
+     "VFX artist",
+     "Compositor",
+     "Motion capture technician",
+     "Audio-visual integrator",
+     "Esports player",
+     "Streamer"
+    ],
+    "L4 Specialist": [
+     "Game designer",
+     "Game developer",
+     "Level designer",
+     "Narrative designer",
+     "Technical artist",
+     "Concept artist",
+     "Animator",
+     "UI artist",
+     "Metaverse designer",
+     "Phygital experience designer",
+     "XR developer",
+     "AR developer",
+     "VR developer",
+     "Projection mapping artist",
+     "Sound designer"
+    ],
+    "L5-L6 Leader": [
+     "Game producer"
+    ]
+   }
+  },
+  {
+   "code": "PT-ACAH",
+   "name": "Arts, culture and heritage",
+   "sector": "Media and knowledge (Sara Sangraha)",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Weaver",
+     "Handloom artisan"
+    ],
+    "L3 Process owner": [
+     "Artist",
+     "Painter",
+     "Sculptor",
+     "Illustrator",
+     "Calligrapher",
+     "Craftsperson",
+     "Potter",
+     "Folk artist",
+     "Musician",
+     "Singer",
+     "Dancer",
+     "Actor",
+     "Writer",
+     "Poet",
+     "Heritage guide"
+    ],
+    "L4 Specialist": [
+     "Filmmaker",
+     "Composer",
+     "Choreographer",
+     "Classical artist",
+     "Author",
+     "Curator",
+     "Gallery owner",
+     "Conservator",
+     "Archivist",
+     "Museum educator",
+     "Art teacher"
+    ],
+    "L5-L6 Leader": [
+     "Theatre director",
+     "Arts manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-SFAW",
+   "name": "Sport, fitness and wellbeing",
+   "sector": "Healthcare and family wellness",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Gym instructor",
+     "Groundskeeper"
+    ],
+    "L3 Process owner": [
+     "Athlete",
+     "Referee",
+     "Umpire",
+     "Fitness trainer",
+     "Personal trainer",
+     "Swimming coach",
+     "Martial arts instructor",
+     "Pilates instructor",
+     "Wellness coach",
+     "Yoga teacher",
+     "Meditation teacher"
+    ],
+    "L4 Specialist": [
+     "Sports coach",
+     "Strength and conditioning coach",
+     "Sports scientist",
+     "Sports physiotherapist",
+     "Sports nutritionist",
+     "Sports psychologist",
+     "Sports analyst",
+     "Life coach",
+     "Gym owner",
+     "Sports event organiser",
+     "Sports marketing manager",
+     "Sports journalist",
+     "Continuing professional development provider (sport)"
+    ],
+    "L5-L6 Leader": [
+     "Sports manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-SIAC",
+   "name": "Social impact and community",
+   "sector": "Girl-child and community programmes (Kanya Kirana)",
+   "site": "hfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "NGO worker",
+     "Volunteer",
+     "Self-help group member",
+     "Elder care worker",
+     "Village care worker",
+     "Anganwadi worker"
+    ],
+    "L3 Process owner": [
+     "Community organiser",
+     "Field coordinator",
+     "Volunteer coordinator",
+     "Community radio presenter",
+     "Grant writer",
+     "Project officer",
+     "Self-help group leader",
+     "Micro-entrepreneur",
+     "Child welfare officer",
+     "Youth leader"
+    ],
+    "L4 Specialist": [
+     "Social worker",
+     "Faith leader",
+     "Monitoring and evaluation specialist",
+     "Policy advocate",
+     "Fundraiser",
+     "Women leader",
+     "Woman entrepreneur",
+     "Disability inclusion specialist",
+     "Counsellor"
+    ],
+    "L5-L6 Leader": [
+     "Programme manager",
+     "CSR manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-BAFS",
+   "name": "Banking and financial services",
+   "sector": "Financial services and investment",
+   "site": "ahfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Bank teller",
+     "Bank cashier",
+     "Customer support executive (banking)",
+     "Back office executive",
+     "Recovery agent",
+     "KYC executive",
+     "Bank Mitra (banking agent)"
+    ],
+    "L3 Process owner": [
+     "Loan officer",
+     "Home loan advisor",
+     "Collections officer",
+     "Microfinance officer",
+     "Mutual fund distributor",
+     "Business correspondent"
+    ],
+    "L4 Specialist": [
+     "Relationship manager",
+     "Cards specialist",
+     "Credit analyst",
+     "Risk analyst",
+     "Compliance officer",
+     "Anti-money laundering analyst",
+     "Internal auditor",
+     "Financial advisor",
+     "Financial planner",
+     "Investment banker",
+     "Equity research analyst",
+     "Trader",
+     "Forex dealer",
+     "Stock broker",
+     "Financial analyst",
+     "FP&A analyst",
+     "Payments specialist",
+     "Chit fund manager"
+    ],
+    "L5-L6 Leader": [
+     "Branch manager",
+     "Credit manager",
+     "Wealth manager",
+     "Treasury manager",
+     "Digital banking manager",
+     "Fintech product manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-I",
+   "name": "Insurance",
+   "sector": "Insurance",
+   "site": "ahfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "POSP insurance agent",
+     "Claims processor",
+     "Policy servicing executive",
+     "Renewals executive"
+    ],
+    "L3 Process owner": [
+     "Insurance agent",
+     "Insurance advisor",
+     "Bancassurance officer",
+     "Health insurance advisor",
+     "Life insurance advisor",
+     "Motor insurance advisor",
+     "Takaful advisor",
+     "Claims adjuster",
+     "TPA executive (claims administration)"
+    ],
+    "L4 Specialist": [
+     "Insurance broker",
+     "Underwriter",
+     "Medical underwriter",
+     "Actuary",
+     "Actuarial analyst",
+     "Reinsurance specialist",
+     "Surveyor",
+     "Loss assessor",
+     "Fraud investigator",
+     "Compliance officer",
+     "Crop insurance specialist",
+     "Micro-insurance specialist"
+    ],
+    "L5-L6 Leader": [
+     "Sales manager (insurance)",
+     "Branch manager (insurance)",
+     "Risk manager",
+     "Insurtech product manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-GAPS",
+   "name": "Government and public services",
+   "sector": "Boards and governance",
+   "site": "ahfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Government clerk",
+     "Survey enumerator",
+     "Firefighter",
+     "Court clerk",
+     "Anganwadi worker",
+     "Postal worker"
+    ],
+    "L3 Process owner": [
+     "Panchayat secretary",
+     "Tax officer",
+     "Customs officer",
+     "Public procurement officer",
+     "Police officer",
+     "Legal aid worker",
+     "Social welfare officer"
+    ],
+    "L4 Specialist": [
+     "Civil servant",
+     "Administrative officer",
+     "Policy analyst",
+     "Statistics officer",
+     "Regulatory body officer",
+     "Municipal officer",
+     "Public sector engineer",
+     "E-governance officer",
+     "Digital public infrastructure specialist",
+     "Disaster management officer",
+     "Public health officer"
+    ],
+    "L5-L6 Leader": [
+     "Diplomat",
+     "Councillor"
+    ],
+    "L7 Owner": [
+     "Elected representative",
+     "Judge"
+    ]
+   }
+  },
+  {
+   "code": "PT-IAC",
+   "name": "Investment and capital",
+   "sector": "Financial services and investment",
+   "site": "ahfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L3 Process owner": [
+     "Deal sourcing analyst"
+    ],
+    "L4 Specialist": [
+     "Investment advisor",
+     "Investment analyst",
+     "Research analyst",
+     "Due diligence analyst",
+     "Valuation analyst",
+     "Fundraiser",
+     "Crowdfunding manager",
+     "Fractional ownership specialist",
+     "REIT investor"
+    ],
+    "L5-L6 Leader": [
+     "Private equity professional",
+     "Family office manager",
+     "Fund manager",
+     "Portfolio manager",
+     "Wealth manager",
+     "Mergers and acquisitions specialist",
+     "Start-up founder",
+     "Investor relations manager",
+     "Asset manager",
+     "Special purpose vehicle manager",
+     "Company secretary"
+    ],
+    "L7 Owner": [
+     "Investor",
+     "Angel investor",
+     "Venture capitalist",
+     "Impact investor",
+     "Capital partner"
+    ]
+   }
+  },
+  {
+   "code": "PT-AAAT",
+   "name": "Accounting, audit and tax",
+   "sector": "Business standards and templates",
+   "site": "ahfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Bookkeeper",
+     "Accounts payable executive",
+     "Accounts receivable executive",
+     "Accounts assistant"
+    ],
+    "L3 Process owner": [
+     "Payroll accountant",
+     "Tax preparer"
+    ],
+    "L4 Specialist": [
+     "Accountant",
+     "Cost accountant",
+     "Continuing professional development provider (accounts)",
+     "Tax consultant",
+     "GST practitioner",
+     "Internal auditor",
+     "Auditor",
+     "Forensic accountant",
+     "Compliance accountant",
+     "ERP finance consultant"
+    ],
+    "L5-L6 Leader": [
+     "Chartered accountant",
+     "Certified public accountant",
+     "Statutory auditor",
+     "Financial controller",
+     "Finance manager"
+    ],
+    "L7 Owner": [
+     "Chief financial officer"
+    ]
+   }
+  },
+  {
+   "code": "PT-LCAG",
+   "name": "Legal, compliance and governance",
+   "sector": "Legal services (Nyaya Kosha)",
+   "site": "ahfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Legal assistant",
+     "Court clerk"
+    ],
+    "L3 Process owner": [
+     "Legal associate",
+     "Legal researcher",
+     "Paralegal",
+     "Legal aid worker"
+    ],
+    "L4 Specialist": [
+     "Corporate lawyer",
+     "Lawyer",
+     "Advocate",
+     "Solicitor",
+     "Barrister",
+     "Mediator",
+     "Privacy lawyer",
+     "Intellectual property lawyer",
+     "Patent agent",
+     "Trademark agent",
+     "Legal technology specialist",
+     "Notary",
+     "Contract manager",
+     "Compliance officer",
+     "Risk and compliance officer",
+     "Regulatory affairs specialist"
+    ],
+    "L5-L6 Leader": [
+     "In-house counsel",
+     "Arbitrator",
+     "Governance advisor",
+     "Compliance manager",
+     "Company secretary",
+     "Board secretary"
+    ]
+   }
+  },
+  {
+   "code": "PT-GAL",
+   "name": "Governance and leadership",
+   "sector": "Boards and governance",
+   "site": "ahfl",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L5-L6 Leader": [
+     "Programme director",
+     "Engineering lead",
+     "Edge and physical systems lead",
+     "Cybersecurity and AI lead",
+     "Intellectual property and assurance lead",
+     "Solutions and delivery lead",
+     "Remote operations centre head",
+     "Commercial lead",
+     "Partner ecosystem lead",
+     "Finance and programme controller"
+    ],
+    "L7 Owner": [
+     "Product sponsor",
+     "Chief product and platform architect"
+    ]
+   }
+  },
+  {
+   "code": "PT-IGANV",
+   "name": "Independent, gig and new ventures",
+   "sector": "Careers, HR and hybrid teams (Sahakara)",
+   "site": "hfl-pass",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Side-income earner",
+     "Gig worker",
+     "Street vendor",
+     "Beauty worker",
+     "Domestic worker",
+     "Caregiver",
+     "Nanny",
+     "Cleaner",
+     "Gardener",
+     "Security guard",
+     "Data entry operator",
+     "Event helper",
+     "Volunteer"
+    ],
+    "L3 Process owner": [
+     "Solo entrepreneur",
+     "Home-based entrepreneur",
+     "Freelancer",
+     "Home baker",
+     "Home chef",
+     "Artisan",
+     "Craftsperson",
+     "Tailor",
+     "Embroiderer",
+     "Barber",
+     "Hairdresser",
+     "Makeup artist",
+     "Mehendi artist",
+     "Handyman",
+     "Plumber",
+     "Electrician",
+     "Carpenter",
+     "Painter",
+     "Mechanic",
+     "Photographer",
+     "Content creator",
+     "Virtual assistant",
+     "Translator",
+     "Tutor"
+    ],
+    "L5-L6 Leader": [
+     "Start-up founder"
+    ]
+   }
+  },
+  {
+   "code": "PT-STOM",
+   "name": "Seven-tier operating model",
+   "sector": "Strategy and management consulting",
+   "site": "hfl-pass",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Digital operations specialist"
+    ],
+    "L3 Process owner": [
+     "Process owner",
+     "Evidence controller",
+     "Document control specialist"
+    ],
+    "L4 Specialist": [
+     "Specialist, field engineering, testing and execution office",
+     "Process lead, capture and commercial engineering",
+     "Process lead, contract and order management",
+     "Process lead, engineering technical back office",
+     "Process lead, supply chain and procurement",
+     "Process lead, project office and project controls",
+     "Process lead, manufacturing integration and construction control",
+     "Process lead, billing, revenue and treasury",
+     "Process lead, warranty and service operations",
+     "Process lead, lifecycle asset management",
+     "Process lead, recovery and regeneration",
+     "Process lead, digital, data, AI and cyber assurance",
+     "Process lead, academy competence and certification",
+     "Process lead, environmental, social and regeneration evidence",
+     "Domain engineer",
+     "Work instruction author",
+     "Quality assurance and control reviewer",
+     "Process assurance auditor",
+     "Data governance steward",
+     "Customer acceptance evidence lead"
+    ],
+    "L5-L6 Leader": [
+     "Director, project lifecycle engineering delivery centre",
+     "Director, advanced industrial research and technology centre",
+     "Director, partner integration centre",
+     "Director, applied sciences laboratory centre",
+     "Director, global trade house commercial centre",
+     "Director, India global delivery hub",
+     "Sector champion: engineering, procurement, construction and system integration",
+     "Sector champion: low- and medium-voltage systems",
+     "Sector champion: low- and medium-voltage products",
+     "Executive, industrial transformation and operations excellence",
+     "Executive, engineering operations and execution architecture",
+     "Executive, industrial engineering operations governance",
+     "Executive, engineering and technology execution and project controls",
+     "Executive, applied research and technical governance",
+     "Executive, global service quality and technical partner development",
+     "Executive, global service sales and lifecycle commercialisation",
+     "Executive, electronics and circuit-board engineering, manufacturing and trade",
+     "Executive, advanced manufacturing and industrial technology",
+     "Executive, power engineering and vocational capability",
+     "Executive, operations, manufacturing excellence and supply chain",
+     "Executive, network interoperability and strategic partners",
+     "Executive, applied metrology and laboratory operations",
+     "Executive, institutional communications and reputation",
+     "Project, asset and service leader",
+     "Technical authority"
+    ],
+    "L7 Owner": [
+     "Global operations governance lead",
+     "Reputation-to-revenue lead",
+     "Applied sciences governance lead",
+     "Commercial trade-house governance lead",
+     "Academy and enterprise capability lead",
+     "Global engineering operations lead",
+     "Executive governance leader"
+    ]
+   }
+  },
+  {
+   "code": "PT-CH",
+   "name": "Commercial houses",
+   "sector": "Sales and commerce (Phala Vanijya, Vyapara Setu)",
+   "site": "hfl-pass",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Inside sales specialist"
+    ],
+    "L3 Process owner": [
+     "Customer service specialist",
+     "Marketing specialist",
+     "Service engineer",
+     "Technical marketing specialist",
+     "Research analyst, consulting"
+    ],
+    "L4 Specialist": [
+     "Key account manager",
+     "Technical sales engineer",
+     "Product manager",
+     "Procurement manager",
+     "Application engineer",
+     "Technical sales engineer, machines",
+     "Application engineer, machines",
+     "Product manager, machines",
+     "Customer success manager",
+     "Academy faculty member",
+     "Senior consultant",
+     "Process engineer, consulting",
+     "Digital consultant",
+     "Sustainability consultant",
+     "Due diligence specialist",
+     "Business development manager, consulting"
+    ],
+    "L5-L6 Leader": [
+     "National sales director",
+     "Machine sales director",
+     "Regional sales manager",
+     "Practice director",
+     "Principal consultant"
+    ],
+    "L7 Owner": [
+     "Chief commercial officer, trading",
+     "Chief commercial officer, technical services",
+     "Chief consulting officer"
+    ]
+   }
+  },
+  {
+   "code": "PT-ASP",
+   "name": "Applied science platforms",
+   "sector": "Quality, testing and certification",
+   "site": "hfl-pass",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L5-L6 Leader": [
+     "Platform lead, electrical power and high-voltage testing",
+     "Platform lead, electronics, circuit boards and semiconductors",
+     "Platform lead, electromagnetic compatibility, radio and telecom",
+     "Platform lead, materials, mechanical and structural testing",
+     "Platform lead, environmental, climatic and reliability testing",
+     "Platform lead, chemical, water, oil and gas analysis",
+     "Platform lead, advanced manufacturing and non-destructive testing",
+     "Platform lead, metrology and calibration",
+     "Platform lead, software, AI, cybersecurity and control-system assurance",
+     "Platform lead, space, aerospace and mission-critical qualification",
+     "Platform lead, agriculture, food, consumer, sport and tourism product testing",
+     "Platform lead, certification, inspection, homologation and evidence"
+    ]
+   }
+  },
+  {
+   "code": "PT-RAS",
+   "name": "Retail and shops",
+   "sector": "Marketplace and e-commerce",
+   "site": "hpm",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Retail associate",
+     "Sales associate",
+     "Cashier",
+     "Point-of-sale operator",
+     "Stock associate",
+     "Customer service executive (retail)",
+     "Quick-commerce operator"
+    ],
+    "L3 Process owner": [
+     "Shopkeeper",
+     "Store supervisor",
+     "Visual merchandiser",
+     "Merchandiser",
+     "Online seller",
+     "Marketplace seller"
+    ],
+    "L4 Specialist": [
+     "Shop owner",
+     "Kirana store owner",
+     "Franchise owner",
+     "Pharmacy store owner",
+     "Mobile store owner",
+     "Jewellery shop owner",
+     "Garment shop owner",
+     "Retail buyer",
+     "Retail analyst"
+    ],
+    "L5-L6 Leader": [
+     "Store manager",
+     "Area manager",
+     "Category manager",
+     "Loyalty manager",
+     "Ecommerce manager",
+     "Omnichannel manager",
+     "Dark store manager"
+    ],
+    "L7 Owner": [
+     "Mall manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-FABP",
+   "name": "Food and beverage production",
+   "sector": "Food and beverage",
+   "site": "hpm",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Machine operator",
+     "Mill operator",
+     "Packaging operator",
+     "Spice processor",
+     "Dairy technician",
+     "Meat processing technician",
+     "Fish processing technician",
+     "Beverage technician"
+    ],
+    "L3 Process owner": [
+     "Production supervisor",
+     "Baker",
+     "Confectioner",
+     "Brewer",
+     "Food safety officer",
+     "HACCP food safety coordinator",
+     "Farm sourcing executive",
+     "Procurement officer",
+     "Cold chain executive",
+     "Warehouse supervisor",
+     "Food sales executive",
+     "Pickles and papad maker"
+    ],
+    "L4 Specialist": [
+     "Food technologist",
+     "Food scientist",
+     "Food R&D specialist",
+     "Quality control analyst",
+     "Food distributor",
+     "Food exporter",
+     "Home food brand owner"
+    ],
+    "L5-L6 Leader": [
+     "Plant manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-RCAC",
+   "name": "Restaurants, cafes and catering",
+   "sector": "Food and beverage",
+   "site": "hpm",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Line cook",
+     "Cook",
+     "Kitchen helper",
+     "Dishwasher",
+     "Restaurant host",
+     "Waiter",
+     "Server",
+     "Barista",
+     "Bartender",
+     "Cashier",
+     "Delivery partner"
+    ],
+    "L3 Process owner": [
+     "Tandoor chef",
+     "Pastry chef",
+     "Baker",
+     "Restaurant captain",
+     "Food truck operator",
+     "Tiffin service provider",
+     "Home chef",
+     "Food blogger"
+    ],
+    "L4 Specialist": [
+     "Sous chef",
+     "Chef",
+     "Restaurant owner",
+     "Franchise owner",
+     "Dhaba owner",
+     "Canteen operator",
+     "Cloud kitchen operator",
+     "Caterer"
+    ],
+    "L5-L6 Leader": [
+     "Head chef",
+     "Restaurant manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-WAD",
+   "name": "Wholesale and distribution",
+   "sector": "Sales and commerce (Phala Vanijya, Vyapara Setu)",
+   "site": "hpm",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Order processing executive",
+     "Warehouse associate",
+     "Picker",
+     "Packer",
+     "Forklift operator",
+     "Delivery driver"
+    ],
+    "L3 Process owner": [
+     "Sales executive",
+     "Inventory controller",
+     "Logistics coordinator",
+     "Import-export executive",
+     "Procurement officer",
+     "Credit controller",
+     "Collections executive"
+    ],
+    "L4 Specialist": [
+     "Wholesaler",
+     "Distributor",
+     "Stockist",
+     "Super stockist",
+     "Dealer",
+     "Carrying and forwarding agent",
+     "Key account manager",
+     "Customs broker"
+    ],
+    "L5-L6 Leader": [
+     "Trading company owner",
+     "B2B e-commerce manager",
+     "Area sales manager",
+     "Channel sales manager",
+     "Warehouse manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-CPAB",
+   "name": "Consumer products and brands",
+   "sector": "Marketplace and e-commerce",
+   "site": "hpm",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Distributor salesperson",
+     "Customer service executive"
+    ],
+    "L3 Process owner": [
+     "Trade marketing executive",
+     "Sales officer",
+     "Sales representative",
+     "Merchandiser",
+     "Procurement executive"
+    ],
+    "L4 Specialist": [
+     "Product manager",
+     "Consumer insights analyst",
+     "Market research analyst",
+     "Influencer marketing manager",
+     "Key account manager",
+     "Packaging designer",
+     "Product developer",
+     "Quality control analyst",
+     "Supply chain planner",
+     "Demand planner",
+     "Cosmetics brand owner",
+     "Fashion brand owner",
+     "Home decor brand owner"
+    ],
+    "L5-L6 Leader": [
+     "Brand manager",
+     "Marketing manager",
+     "Area sales manager",
+     "Modern trade manager",
+     "Category manager",
+     "Export manager",
+     "Direct-to-consumer brand founder",
+     "Ecommerce manager"
+    ]
+   }
+  },
+  {
+   "code": "PT-LASC",
+   "name": "Logistics and supply chain",
+   "sector": "Logistics, supply chain and ports",
+   "site": "hpm",
+   "levels": "L1 to L7",
+   "careers_by_level": {
+    "L1-L2 Doer": [
+     "Picker",
+     "Packer",
+     "Forklift operator",
+     "Export-import documentation executive",
+     "Delivery rider"
+    ],
+    "L3 Process owner": [
+     "Buyer",
+     "Warehouse supervisor",
+     "Shipping coordinator",
+     "Import-export executive",
+     "Reverse logistics coordinator"
+    ],
+    "L4 Specialist": [
+     "Demand planner",
+     "Supply planner",
+     "Supply chain analyst",
+     "Supply chain control tower analyst",
+     "Freight forwarder",
+     "Customs broker"
+    ],
+    "L5-L6 Leader": [
+     "Supply chain manager",
+     "Procurement manager",
+     "Warehouse manager",
+     "Inventory manager",
+     "Third-party logistics manager",
+     "Logistics manager",
+     "Fleet manager",
+     "Cold chain manager",
+     "Last-mile delivery manager"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,707 @@
+{
+ "_note": "Pathway 1 list ids (the 85-course catalogue another AI proposed, 14 Dec 2026) mapped to our course ids. Ids 1-85 = our 75 Global + 10 Europe courses. 3 titles differ (match 'renamed'); 86-88 repeat 78, 27 and 12 and are dropped. These list ids are not course ids: always join on course_id.",
+ "source": "owner message 14 Dec 2026 (proposal, verified against data/levels/courses.json)",
+ "rows": [
+  {
+   "lx_id": 1,
+   "lx_title": "E-Commerce Inventory Management",
+   "course_id": "learn-flagship-gl-23",
+   "our_title": "E-Commerce Inventory Management",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 2,
+   "lx_title": "Mobile Application Building",
+   "course_id": "learn-flagship-eu-04",
+   "our_title": "Mobile Application Building",
+   "collection": "Europe",
+   "match": "exact"
+  },
+  {
+   "lx_id": 3,
+   "lx_title": "Ghost Kitchens",
+   "course_id": "learn-flagship-gl-27",
+   "our_title": "Ghost Kitchens",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 4,
+   "lx_title": "E-Commerce Growth Marketing",
+   "course_id": "learn-flagship-gl-21",
+   "our_title": "E-Commerce Growth Marketing",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 5,
+   "lx_title": "Virtual Interior Design Consulting",
+   "course_id": "learn-flagship-gl-39",
+   "our_title": "Virtual Interior Design Consulting",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 6,
+   "lx_title": "Business Process Outsourcing Services",
+   "course_id": "learn-flagship-gl-29",
+   "our_title": "Business Process Outsourcing Services",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 7,
+   "lx_title": "Online Tutoring Platform",
+   "course_id": "learn-flagship-gl-34",
+   "our_title": "Online Tutoring Platform",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 8,
+   "lx_title": "Construction and Built Environment",
+   "course_id": "learn-flagship-eu-09",
+   "our_title": "Construction and Built Environment",
+   "collection": "Europe",
+   "match": "exact"
+  },
+  {
+   "lx_id": 9,
+   "lx_title": "Virtual Event Planning",
+   "course_id": "learn-flagship-gl-36",
+   "our_title": "Virtual Event Planning",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 10,
+   "lx_title": "Inclusive and Minority-Owned Business Growth",
+   "course_id": "learn-flagship-gl-25",
+   "our_title": "Inclusive and Minority-Owned Business Growth",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 11,
+   "lx_title": "Crowdfunding Platform Practice",
+   "course_id": "learn-flagship-gl-37",
+   "our_title": "Crowdfunding Platform Practice",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 12,
+   "lx_title": "Online Sales and E-Commerce Operations",
+   "course_id": "learn-flagship-eu-03",
+   "our_title": "Online Sales and E-Commerce Operations",
+   "collection": "Europe",
+   "match": "exact"
+  },
+  {
+   "lx_id": 13,
+   "lx_title": "Trading and Distribution",
+   "course_id": "learn-flagship-eu-07",
+   "our_title": "Trading and Distribution",
+   "collection": "Europe",
+   "match": "exact"
+  },
+  {
+   "lx_id": 14,
+   "lx_title": "Boat and Helicopter Tourism",
+   "course_id": "learn-flagship-gl-69",
+   "our_title": "Boat and Helicopter Tourism",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 15,
+   "lx_title": "Digital Marketing",
+   "course_id": "learn-flagship-gl-33",
+   "our_title": "Digital Marketing",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 16,
+   "lx_title": "Affiliate Marketing",
+   "course_id": "learn-flagship-gl-31",
+   "our_title": "Affiliate Marketing",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 17,
+   "lx_title": "VR Live Events",
+   "course_id": "learn-flagship-gl-72",
+   "our_title": "VR Live Events",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 18,
+   "lx_title": "Online Library Building",
+   "course_id": "learn-flagship-gl-35",
+   "our_title": "Online Library Building",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 19,
+   "lx_title": "Industrial Activity: Machinery, High-Tech and Process",
+   "course_id": "learn-flagship-eu-08",
+   "our_title": "Industrial Activity",
+   "collection": "Europe",
+   "match": "renamed"
+  },
+  {
+   "lx_id": 20,
+   "lx_title": "Space Tourism Awareness",
+   "course_id": "learn-flagship-gl-68",
+   "our_title": "Space Tourism Awareness",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 21,
+   "lx_title": "Nanosatellites and Space Data",
+   "course_id": "learn-flagship-gl-09",
+   "our_title": "Nanosatellites and Space Data",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 22,
+   "lx_title": "Smart Apparel",
+   "course_id": "learn-flagship-gl-75",
+   "our_title": "Smart Apparel",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 23,
+   "lx_title": "Home Sharing and Short-Stay Hosting",
+   "course_id": "learn-flagship-gl-41",
+   "our_title": "Home Sharing and Short-Stay Hosting",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 24,
+   "lx_title": "Business Coaching Practice",
+   "course_id": "learn-flagship-gl-28",
+   "our_title": "Business Coaching Practice",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 25,
+   "lx_title": "Influencer Marketing",
+   "course_id": "learn-flagship-gl-32",
+   "our_title": "Influencer Marketing",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 26,
+   "lx_title": "Holographic and Immersive Theatre",
+   "course_id": "learn-flagship-gl-71",
+   "our_title": "Holographic and Immersive Theatre",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 27,
+   "lx_title": "Handmade Goods and Craft Enterprise",
+   "course_id": "learn-flagship-eu-02",
+   "our_title": "Handmade Goods and Craft Enterprise",
+   "collection": "Europe",
+   "match": "exact"
+  },
+  {
+   "lx_id": 28,
+   "lx_title": "Agriculture and Fisheries",
+   "course_id": "learn-flagship-eu-10",
+   "our_title": "Agriculture and Fisheries",
+   "collection": "Europe",
+   "match": "exact"
+  },
+  {
+   "lx_id": 29,
+   "lx_title": "Childcare Products and Services",
+   "course_id": "learn-flagship-eu-06",
+   "our_title": "Childcare Products and Services",
+   "collection": "Europe",
+   "match": "exact"
+  },
+  {
+   "lx_id": 30,
+   "lx_title": "Podcasting",
+   "course_id": "learn-flagship-gl-70",
+   "our_title": "Podcasting",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 31,
+   "lx_title": "Coworking Space Operations",
+   "course_id": "learn-flagship-gl-30",
+   "our_title": "Coworking Space Operations",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 32,
+   "lx_title": "Selling Personal Protective Equipment",
+   "course_id": "learn-flagship-gl-24",
+   "our_title": "Selling Personal Protective Equipment",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 33,
+   "lx_title": "Artificial Intelligence in Practice",
+   "course_id": "learn-flagship-gl-03",
+   "our_title": "Artificial Intelligence in Practice",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 34,
+   "lx_title": "Online Car Dealership Operations",
+   "course_id": "learn-flagship-gl-40",
+   "our_title": "Online Car Dealership Operations",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 35,
+   "lx_title": "P2P Lending Platform Concepts",
+   "course_id": "learn-flagship-gl-38",
+   "our_title": "P2P Lending Platform Concepts",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 36,
+   "lx_title": "IT Business and Managed Services",
+   "course_id": "learn-flagship-eu-05",
+   "our_title": "IT Business and Managed Services",
+   "collection": "Europe",
+   "match": "exact"
+  },
+  {
+   "lx_id": 37,
+   "lx_title": "Internet Infrastructure Basics",
+   "course_id": "learn-flagship-gl-04",
+   "our_title": "Internet Infrastructure Basics",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 38,
+   "lx_title": "eSports Management",
+   "course_id": "learn-flagship-gl-74",
+   "our_title": "eSports Management",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 39,
+   "lx_title": "360-Degree Photography and Virtual Tours",
+   "course_id": "learn-flagship-gl-07",
+   "our_title": "360-Degree Photography and Virtual Tours",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 40,
+   "lx_title": "Lead Generation for Small Businesses",
+   "course_id": "learn-flagship-gl-01",
+   "our_title": "Lead Generation for Small Businesses",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 41,
+   "lx_title": "Box Subscription Services",
+   "course_id": "learn-flagship-gl-26",
+   "our_title": "Box Subscription Services",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 42,
+   "lx_title": "Chatbots for Business",
+   "course_id": "learn-flagship-gl-06",
+   "our_title": "Chatbots for Business",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 43,
+   "lx_title": "IT Service and Support",
+   "course_id": "learn-flagship-gl-14",
+   "our_title": "IT Service and Support",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 44,
+   "lx_title": "Alternative Protein Food Products",
+   "course_id": "learn-flagship-gl-53",
+   "our_title": "Alternative Protein Food Products",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 45,
+   "lx_title": "Internet of Things (IoT)",
+   "course_id": "learn-flagship-gl-05",
+   "our_title": "Internet of Things",
+   "collection": "Global",
+   "match": "renamed"
+  },
+  {
+   "lx_id": 46,
+   "lx_title": "DDoS and Cyber-Attack Prevention",
+   "course_id": "learn-flagship-gl-12",
+   "our_title": "DDoS and Cyber-Attack Prevention",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 47,
+   "lx_title": "3D Printing",
+   "course_id": "learn-flagship-gl-73",
+   "our_title": "3D Printing",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 48,
+   "lx_title": "Privacy Protection Practice",
+   "course_id": "learn-flagship-gl-13",
+   "our_title": "Privacy Protection Practice",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 49,
+   "lx_title": "Cloud Migration as a Service",
+   "course_id": "learn-flagship-gl-10",
+   "our_title": "Cloud Migration as a Service",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 50,
+   "lx_title": "Online Currency Exchange Concepts",
+   "course_id": "learn-flagship-gl-18",
+   "our_title": "Online Currency Exchange Concepts",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 51,
+   "lx_title": "Mobile Application Testing Services",
+   "course_id": "learn-flagship-gl-16",
+   "our_title": "Mobile Application Testing Services",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 52,
+   "lx_title": "Solar Power Design and Installation Basics",
+   "course_id": "learn-flagship-gl-56",
+   "our_title": "Solar Power Design and Installation Basics",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 53,
+   "lx_title": "Robotics Fundamentals",
+   "course_id": "learn-flagship-gl-02",
+   "our_title": "Robotics Fundamentals",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 54,
+   "lx_title": "Wallet Payment Solutions",
+   "course_id": "learn-flagship-gl-19",
+   "our_title": "Wallet Payment Solutions",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 55,
+   "lx_title": "Biofuel Production Overview",
+   "course_id": "learn-flagship-gl-57",
+   "our_title": "Biofuel Production Overview",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 56,
+   "lx_title": "Wind Energy Fundamentals",
+   "course_id": "learn-flagship-gl-55",
+   "our_title": "Wind Energy Fundamentals",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 57,
+   "lx_title": "Tele and Video Conferencing Operations",
+   "course_id": "learn-flagship-gl-15",
+   "our_title": "Tele and Video Conferencing Operations",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 58,
+   "lx_title": "Blockchain Health-Record Concepts",
+   "course_id": "learn-flagship-gl-17",
+   "our_title": "Blockchain Health-Record Concepts",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 59,
+   "lx_title": "Vertical Farming",
+   "course_id": "learn-flagship-gl-66",
+   "our_title": "Vertical Farming",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 60,
+   "lx_title": "Car Charging Stations",
+   "course_id": "learn-flagship-gl-59",
+   "our_title": "Car Charging Stations",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 61,
+   "lx_title": "Portable and Wireless Charging Solutions",
+   "course_id": "learn-flagship-gl-60",
+   "our_title": "Portable and Wireless Charging Solutions",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 62,
+   "lx_title": "Water Management and Conservation",
+   "course_id": "learn-flagship-gl-64",
+   "our_title": "Water Management and Conservation",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 63,
+   "lx_title": "Online Medical Supply and Equipment",
+   "course_id": "learn-flagship-gl-43",
+   "our_title": "Online Medical Supply and Equipment",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 64,
+   "lx_title": "3D Home Building",
+   "course_id": "learn-flagship-gl-67",
+   "our_title": "3D Home Building",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 65,
+   "lx_title": "Plastic Alternatives",
+   "course_id": "learn-flagship-gl-63",
+   "our_title": "Plastic Alternatives",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 66,
+   "lx_title": "Fitness Technology",
+   "course_id": "learn-flagship-gl-42",
+   "our_title": "Fitness Technology",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 67,
+   "lx_title": "Cryobank Operations (Awareness Level)",
+   "course_id": "learn-flagship-gl-49",
+   "our_title": "Cryobank Operations (Awareness Level)",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 68,
+   "lx_title": "Stem Cell Therapy (Awareness Level)",
+   "course_id": "learn-flagship-gl-47",
+   "our_title": "Stem Cell Therapy (Awareness Level)",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 69,
+   "lx_title": "Virtual Medical Appointment Systems",
+   "course_id": "learn-flagship-gl-45",
+   "our_title": "Virtual Medical Appointment Systems",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 70,
+   "lx_title": "Nanotechnology in Medicine (Awareness Level)",
+   "course_id": "learn-flagship-gl-48",
+   "our_title": "Nanotechnology in Medicine (Awareness Level)",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 71,
+   "lx_title": "DNA Analysis (Awareness Level)",
+   "course_id": "learn-flagship-gl-46",
+   "our_title": "DNA Analysis (Awareness Level)",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 72,
+   "lx_title": "Senior At-Home Care",
+   "course_id": "learn-flagship-gl-51",
+   "our_title": "Senior At-Home Care",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 73,
+   "lx_title": "Skincare Spa and Clinic Management",
+   "course_id": "learn-flagship-gl-50",
+   "our_title": "Skincare Spa and Clinic Management",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 74,
+   "lx_title": "Biometric Sensor and Security Solutions",
+   "course_id": "learn-flagship-gl-11",
+   "our_title": "Biometric Sensor and Security Solutions",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 75,
+   "lx_title": "Social Media Network Building",
+   "course_id": "learn-flagship-gl-20",
+   "our_title": "Social Media Network Building",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 76,
+   "lx_title": "Electric Car and EV Basics",
+   "course_id": "learn-flagship-gl-58",
+   "our_title": "Electric Car and EV Basics",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 77,
+   "lx_title": "Lab-Grown Meat (Awareness Level)",
+   "course_id": "learn-flagship-gl-54",
+   "our_title": "Lab-Grown Meat (Awareness Level)",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 78,
+   "lx_title": "Food Industry and Food Technology",
+   "course_id": "learn-flagship-eu-01",
+   "our_title": "Food Industry and Food Technology",
+   "collection": "Europe",
+   "match": "exact"
+  },
+  {
+   "lx_id": 79,
+   "lx_title": "Car Sharing Business",
+   "course_id": "learn-flagship-gl-62",
+   "our_title": "Car Sharing Business",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 80,
+   "lx_title": "Greenhouse Gas Auditing",
+   "course_id": "learn-flagship-gl-65",
+   "our_title": "Greenhouse Gas Auditing",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 81,
+   "lx_title": "Veterinary and Pet Care Business",
+   "course_id": "learn-flagship-gl-52",
+   "our_title": "Veterinary and Pet Care Business",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 82,
+   "lx_title": "Drones: Operations and Applications",
+   "course_id": "learn-flagship-gl-08",
+   "our_title": "Drones",
+   "collection": "Global",
+   "match": "renamed"
+  },
+  {
+   "lx_id": 83,
+   "lx_title": "Marketplace Fulfilment Selling",
+   "course_id": "learn-flagship-gl-22",
+   "our_title": "Marketplace Fulfilment Selling",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 84,
+   "lx_title": "Micro-Mobility Services",
+   "course_id": "learn-flagship-gl-61",
+   "our_title": "Micro-Mobility Services",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 85,
+   "lx_title": "Online Therapy Support (Awareness Level)",
+   "course_id": "learn-flagship-gl-44",
+   "our_title": "Online Therapy Support (Awareness Level)",
+   "collection": "Global",
+   "match": "exact"
+  },
+  {
+   "lx_id": 86,
+   "lx_title": null,
+   "course_id": null,
+   "duplicate_of": 78,
+   "match": "duplicate"
+  },
+  {
+   "lx_id": 87,
+   "lx_title": null,
+   "course_id": null,
+   "duplicate_of": 27,
+   "match": "duplicate"
+  },
+  {
+   "lx_id": 88,
+   "lx_title": null,
+   "course_id": null,
+   "duplicate_of": 12,
+   "match": "duplicate"
+  }
+ ]
+}
