@@ -49,7 +49,17 @@ const faultsOf = async (dir, tag, pages) => {
 };
 const [after, before] = await Promise.all([faultsOf(opt.after, 'after', pressed), faultsOf(opt.before, 'before', pressed.filter(f => was.has(f)))]);
 // A dead link that sits on many pages is reported once, under the first page that has it, so its page does not count.
-const key = x => [x.rule, x.size === 'all' ? '' : x.page, x.size, x.size === 'all' ? x.name || x.control : x.control].join('|'), known = new Set(before.map(key)), fresh = after.filter(x => !known.has(key(x)));
+// A control is known by its name, because its place in the page can move.
+const key = x => [x.rule, x.size === 'all' ? '' : x.page, x.size, x.name || x.control].join('|'), known = new Set(before.map(key));
+let fresh = after.filter(x => !known.has(key(x)));
+/* Some pages change by themselves, so a fault can show in one visit and not in the next. A new fault counts only when it shows in every
+   visit to the page after the change and in no visit before it: the pages concerned are visited twice more. */
+for (let again = 0; again < 2 && fresh.length; again++) {
+  const pages = [...new Set(fresh.map(x => (x.page.replace(/^\//, '') + (x.page.endsWith('/') ? 'index.html' : ''))))].filter(f => now.has(f));
+  const [a, b] = await Promise.all([faultsOf(opt.after, 'after-again-' + again, pages), faultsOf(opt.before, 'before-again-' + again, pages.filter(f => was.has(f)))]);
+  const seen = new Set(a.map(key)), older = new Set(b.map(key));
+  fresh = fresh.filter(x => (x.size === 'all' || seen.has(key(x))) && !older.has(key(x)));
+}
 const fail = lostPages.length + lost.lost.length + fresh.length + (broken ? 1 : 0);
 const by = new Map(); for (const l of lost.lost) by.set(l.what, [...(by.get(l.what) || []), l.page + ' (' + l.size + ')']);
 const show = (a, n = 40) => a.slice(0, n).map(x => '- ' + x).join('\n') + (a.length > n ? '\n- and ' + (a.length - n) + ' more, see the full report' : '');

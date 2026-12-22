@@ -193,7 +193,7 @@ async function testPage(browser, u, size) {
           if (c.kind === 'file') { result(c, 'not tested', 'asks for a file'); continue; }
           const look = await p.evaluate(() => __qc.look()), sigB = sigAt;
           let h = await hit(c.sel, c);
-          if (!h.eff) { if (h.r.covered && !chain.length) { fault('covered', u, size, c.sel, 'under ' + h.r.covered, c.name); result(c, 'fault', 'covered by ' + h.r.covered); } else result(c, 'not tested', h.r.covered ? 'covered by ' + h.r.covered + ' after opening' : 'not shown any more'); continue; }
+          if (!h.eff) { if (h.r.covered && !h.r.bar && !chain.length) { fault('covered', u, size, c.sel, 'under ' + h.r.covered, c.name); result(c, 'fault', 'covered by ' + h.r.covered); } else result(c, 'not tested', h.r.covered ? 'covered by ' + h.r.covered + ' after opening' : 'not shown any more'); continue; }
           let flips = h.before !== h.after;
           if (!h.eff.length && !flips && c.on) { /* already on: press a neighbour first, then this one again */
             const mate = await p.evaluate(s => { const e = __qc.find(s); for (let b = e.parentElement, i = 0; b && i < 3; b = b.parentElement, i++) { const m = [...b.querySelectorAll('button,a[href^="#"],[role=tab],[role=radio],input[type=radio]')].find(x => x !== e && x.offsetParent && !x.disabled); if (m) { const all = __qc.collect(); for (const k of all) if (__qc.find(k.sel) === m) return k.sel; } } return null; }, c.sel);
@@ -203,7 +203,8 @@ async function testPage(browser, u, size) {
           if (c.kind === 'jump' && !h.eff.length) { const okHere = await p.evaluate(s => { const e = __qc.find(s), i = decodeURIComponent((e.hash || '').slice(1)); if (!i || i === 'top') return (e.getAttribute('href') || '') === '#' ? (e.getAttribute('aria-current') ? 'here' : '') : 'top'; const t = document.getElementById(i); return t ? 'here' : ''; }, c.sel); if (okHere) h.eff = ['already at its target']; }
           if (c.kind === 'jump') { const miss = await p.evaluate(s => { const e = __qc.find(s); if (!e) return ''; const i = decodeURIComponent((e.hash || '').slice(1)); return i && i !== 'top' && !/[\/=!]/.test(i) && !document.getElementById(i) && !document.getElementsByName(i).length ? i : ''; }, c.sel); if (miss && !h.eff.some(e => /page|opens|goes/.test(e))) { fault('dead-jump', u, size, c.sel, '#' + miss, c.name); result(c, 'fault', 'no target #' + miss); await reset(chain); continue; } }
           const only = h.eff.length && h.eff.every(e => e === 'remembers' || e === 'forgets');
-          if (!h.eff.length && !flips) { fault('dead-control', u, size, c.sel, 'pressed, nothing changed', c.name); result(c, 'fault', 'does nothing'); await shot('dead'); }
+          if (!h.eff.length && !flips && !h.r?.gone) { const g = await hit(c.sel, c); if (g.eff?.length || g.r?.covered || g.r?.hidden || g.r?.gone) h.eff = g.eff?.length ? g.eff : ['changed the page']; } // pressed twice before it is called dead: some pages answer late
+          if (!h.eff.length && !flips) { fault(c.kind === 'select' ? 'maybe-dead' : 'dead-control', u, size, c.sel, 'pressed, nothing changed', c.name); result(c, 'fault', 'does nothing'); await shot('dead'); }
           else if (!c.form && (only || (!h.eff.length && flips)) && c.kind !== 'field') { fault('maybe-dead', u, size, c.sel, 'only its own state changed', c.name); result(c, 'look', 'only its own state changed'); }
           else result(c, 'works', [...new Set(h.eff)].slice(0, 3).join(', ') || 'switches');
           await p.evaluate(() => new Promise(x => setTimeout(x, 40)));
@@ -214,8 +215,9 @@ async function testPage(browser, u, size) {
           const modal = [...baseVis].length > 3 && c.kind !== 'field';
           if (modal && (look2 !== look || fresh.length || c.toggle) && !navs.length) {
             const quick = look2 !== look || c.toggle ? true : await p.evaluate(l => { const x = scrollX, y = scrollY; const hid = l.some(s => __qc.reach(s).covered); scrollTo({ left: x, top: y, behavior: 'instant' }); return hid; }, probe.filter(s => nowVis.has(s)));
-            const A = quick ? await p.evaluate(() => __qc.reachAll()) : { n: 0, bad: [] }; const newBad = A.bad.filter(b => baseVis.has(b.sel) && !bad.has(b.sel) && b.sel !== c.sel);
-            const isBox = newBad.length > 0 && newBad.length >= Math.min(5, (A.n || 1) * .3);
+            const A = quick ? await p.evaluate(s => __qc.reachAll(s), c.sel) : { n: 0, bad: [] }; let newBad = A.bad.filter(b => baseVis.has(b.sel) && !bad.has(b.sel) && b.sel !== c.sel);
+            if (newBad.length) { await p.waitForTimeout(450); const B = await p.evaluate(s => __qc.reachAll(s), c.sel); newBad = newBad.filter(b => B.bad.some(x => x.sel === b.sel)); } // seen twice, so not a menu or header that was still moving
+            const isBox = newBad.length > 0 && (newBad.length >= Math.min(5, (A.n || 1) * .3) || newBad.every(b => b.full)); // a window or a full-screen view: it must have a way out
             const f1 = look2 !== look && modes < 6 ? await followers() : [];
             for (const f of f1) { fault('pointer-off', u, size, c.sel, `${f.sel} is drawn ${Math.round(f.off)} px from the true pointer${f.moved ? ' (moved by the services bar)' : ''}`, c.name); result(c, 'fault', 'drawn pointer is off'); await shot('pointer'); }
             if (look2 !== look && !isBox && modes++ < 6) {
@@ -235,8 +237,9 @@ async function testPage(browser, u, size) {
               if (!ok) { fault('mode-trap', u, size, c.sel, `${newBad.length} controls stay covered by ${newBad[0].by}`, c.name); result(c, 'fault', 'no way to close it'); await shot('trap'); }
               else if (esc && size === 'phone') { fault('maybe-dead', u, size, c.sel, 'closes only with the Escape key, which a phone does not have', c.name); }
             } else if (c.toggle && flips) {
-              const o = await hit(c.sel, c); const st = await p.evaluate(s => __qc.state(s), c.sel);
-              if (o.r?.covered || o.r?.hidden || (st === h.after && c.kind !== 'tick')) { const radio = nowInv.find(x => x.sel === c.sel)?.on && !/expanded/.test('') && nowInv.filter(x => x.on && x.vis).length === nowInv.filter(x => x.on && x.vis).length && await p.evaluate(s => { const e = __qc.find(s); return !!(e && e.parentElement && e.getAttribute('aria-pressed') && [...e.parentElement.querySelectorAll('[aria-pressed]')].length > 1); }, c.sel); if (!radio) { fault('stuck-on', u, size, c.sel, o.r?.covered ? 'covered by ' + o.r.covered : 'second press does not switch it back', c.name); result(c, 'fault', 'cannot be switched off'); } }
+              let o = await hit(c.sel, c), st = await p.evaluate(s => __qc.state(s), c.sel);
+              if (st === h.after && c.kind !== 'tick' && !o.r?.covered) { await p.waitForTimeout(450); st = await p.evaluate(s => __qc.state(s), c.sel); if (st === h.after) { o = await hit(c.sel, c); await p.waitForTimeout(300); st = await p.evaluate(s => __qc.state(s), c.sel); } }
+              if ((o.r?.covered && !o.r.bar) || (!o.r?.hidden && st === h.after && c.kind !== 'tick')) { const radio = nowInv.find(x => x.sel === c.sel)?.on && !/expanded/.test('') && nowInv.filter(x => x.on && x.vis).length === nowInv.filter(x => x.on && x.vis).length && await p.evaluate(s => { const e = __qc.find(s); return !!(e && e.parentElement && e.getAttribute('aria-pressed') && [...e.parentElement.querySelectorAll('[aria-pressed]')].length > 1); }, c.sel); if (!radio) { fault('stuck-on', u, size, c.sel, o.r?.covered ? 'covered by ' + o.r.covered : 'second press does not switch it back', c.name); result(c, 'fault', 'cannot be switched off'); } }
             }
           }
           if (fresh.length && chain.length < 3) { const next = [...chain, c.sel]; for (const f of fresh) { if (f.kind === 'link') { if (!done.has(f.sel)) { done.add(f.sel); result(f, 'reached', 'shown after pressing ' + c.name); if (f.href) { if (!linkUse.has(f.href)) linkUse.set(f.href, new Set()); linkUse.get(f.href).add(u); } } } else if (!f.off) { if (rows.get(f.sel)?.result !== 'works') result(f, 'not tested', 'time ran out'); work.unshift({ c: f, chain: next }); } else result(f, 'not tested', 'switched off by the page'); } }
@@ -274,6 +277,7 @@ const outside = [];
 await Promise.all([...linkUse].map(async ([l, where]) => {
   const w = [...where]; const tell = (r, d) => fault(r, w[0], 'all', l.replace(base, ''), d + (w.length > 1 ? `, on ${w.length} pages` : ''), '');
   if (!/^https?:/.test(l)) return; if (!mine(l)) { outside.push([l, w]); return; }
+  if (args.dir && (site.server || []).some(x => new URL(l).pathname === x)) return; // answered by the live server, not by a file
   const r = await follow(home(l)); if (r.outside) return; if (r.status !== 200) { tell('dead-link', r.status || r.error); return; }
   const h = decodeURIComponent((l.split('#')[1] || '')); if (h && h !== 'top' && !/[\/=!:~]/.test(h)) { const ids = idsOf.get(page0(r.url)); if (ids && !ids.has(h) && !w.includes(page0(l))) tell('dead-jump', '#' + h + ' is not on that page'); }
 }));
