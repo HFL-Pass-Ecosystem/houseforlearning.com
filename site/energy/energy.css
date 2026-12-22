@@ -24,3 +24,14 @@ details{border:1px solid var(--line);border-radius:8px;margin:8px 0;background:#
 #drawer{position:fixed;right:16px;bottom:16px;z-index:30}#panel{display:none;position:fixed;right:16px;bottom:64px;width:360px;max-height:70vh;overflow:auto;background:#fff;border:1px solid var(--line);box-shadow:0 8px 30px rgba(0,0,0,.2);border-radius:10px;padding:12px;z-index:30}
 #panel li{font-size:13px;margin:6px 0;display:flex;justify-content:space-between;gap:8px}footer{background:#12202b;color:#cfd8df;padding:22px;font-size:13px}
 @media(max-width:900px){.mos{grid-template-columns:repeat(2,1fr)}}@media(max-width:520px){.mos{grid-template-columns:1fr}.t.h{grid-column:span 1}}
+/* Send to the team (list-send.js) */
+.ls-head{display:flex;justify-content:space-between;align-items:center}
+.ls-form label{display:block;font-size:13px;margin:8px 0}
+.ls-form input{display:block;width:100%;box-sizing:border-box;margin-top:3px;padding:8px 10px;border:1px solid var(--line);border-radius:6px;font:inherit}
+.ls-form .btn{width:100%;margin-bottom:8px}
+.ls-note,.ls-status{font-size:12px;color:var(--mut);margin:6px 0}.ls-status{color:var(--ink)}.ls-status:empty{display:none}
+.ls-ok{border:1px solid #1a7f4b;border-radius:8px;padding:10px 12px;margin:8px 0}.ls-ok p{margin:4px 0 0;overflow-wrap:anywhere}
+#panel textarea{display:block;width:100%;box-sizing:border-box;margin-top:6px;font:inherit}
+@media(max-width:420px){#panel{left:12px;right:12px;width:auto}}
+select{max-width:100%}
+.pr a,footer a{color:inherit}
