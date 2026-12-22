@@ -27,6 +27,7 @@ h1{margin:0;font-size:28px}
 .banner.on{display:flex}
 .banner span{flex:1}
 .btn{background:var(--blue);color:#fff;border:0;border-radius:10px;padding:9px 16px;font:inherit;font-weight:600;cursor:pointer}
+a.btn{display:inline-block;text-decoration:none}
 .btn.g{background:var(--green)}.btn.o{background:#fff;color:var(--ink);border:1px solid var(--line)}
 .dots{display:flex;gap:6px;justify-content:center;margin:8px 0 16px}
 .dots i{width:8px;height:8px;border-radius:50%;background:#c9c3ae;cursor:pointer}.dots i.on{background:var(--blue)}

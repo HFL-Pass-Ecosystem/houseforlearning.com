@@ -24,3 +24,5 @@ jobs:
         run: python3 tools/check_frozen.py
       - name: Founders' story complete (nothing dropped)
         run: python3 tools/check_story.py
+      - name: Find my way matches the member pages
+        run: python3 tools/make_way_map.py --check
