@@ -127,11 +127,22 @@
   /* The sidebar shows the services that fit the height of the screen; the rest are in "All services". */
   function fit() {
     var links = [].slice.call(bar.children).filter(function (n) { return /^t[2-5]\b/.test(n.className); });
-    links.forEach(function (n) { n.classList.remove('cut'); });
-    if (!wide.matches) return;
-    for (var i = links.length - 1; i >= 0 && bar.scrollHeight > bar.clientHeight; i--) {
-      if (!links[i].classList.contains('on')) links[i].classList.add('cut');
+    var extra = bar.querySelector('.guide');
+    function cut() {
+      for (var i = links.length - 1; i >= 0 && bar.scrollHeight > bar.clientHeight; i--) {
+        if (!links[i].classList.contains('on')) links[i].classList.add('cut');
+      }
     }
+    links.forEach(function (n) { n.classList.remove('cut'); });
+    bar.style.removeProperty('--one-snug');
+    if (!wide.matches) return;
+    if (extra) {  /* the map's button takes no service away: the places stand a little closer together instead */
+      extra.style.display = 'none';
+      cut();
+      extra.style.display = '';
+      for (var s = 1; s <= 12 && bar.scrollHeight > bar.clientHeight; s++) bar.style.setProperty('--one-snug', s + 'px');
+    }
+    cut();
   }
   function settle() {
     if (!bar || !styled || window.getComputedStyle(bar).position !== 'fixed') return;
@@ -238,6 +249,7 @@
     window.setTimeout(settle, 1500);
     window.setTimeout(settle, 4000);
     window.addEventListener('resize', settle);
+    bar.addEventListener('one-bar-fit', fit);
     if (C.guide) {  /* the map of this site puts its own button in the bar */
       var guide = document.createElement('script');
       guide.src = root + C.guide;

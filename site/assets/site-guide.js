@@ -185,7 +185,7 @@
       var s = svg(''); s.firstChild.setAttribute('d', 'M20.5 3l-.16.03L15 5.1 9 3 3.36 4.9c-.21.07-.36.25-.36.48V20.5c0 .28.22.5.5.5l.16-.03L9 18.9l6 2.1 5.64-1.9c.21-.07.36-.25.36-.48V3.5c0-.28-.22-.5-.5-.5zM15 19l-6-2.11V5l6 2.11V19z');
       b.appendChild(s); b.appendChild(mk('span', 'sg-long', name)); b.appendChild(mk('span', 'sg-short', 'Map'));
       bar.insertBefore(b, bar.querySelector('.more'));
-      window.dispatchEvent(new Event('resize'));  /* the bar works out again how many services fit */
+      bar.dispatchEvent(new Event('one-bar-fit'));  /* only the bar hears this: it makes room for the button */
       tight(); addEventListener('resize', tight); addEventListener('load', tight);
     } else {
       b.appendChild(svg(IC.map)); b.appendChild(mk('span', 'sg-btn-t', name)); document.body.appendChild(b);
