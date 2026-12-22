@@ -60,6 +60,13 @@ BAR = [
 
 # The "All services" panel.
 GROUPS = [
+    ("Choose your space", [
+        ("House for Learning: learners, partners, staff", HFL + "choose-your-space.html"),
+        ("HFL Global: institutions, partners, staff", AHFL + "choose-your-space.html"),
+        ("HFL-Pass: members, partners, staff", PASS + "for"),
+        ("Phygital Markets: shoppers, sellers, staff", HPM + "choose-your-space.html"),
+        ("Yantra Global: buyers, partners, staff", YG + "for/"),
+    ]),
     ("Learn", [
         ("House for Learning courses", HFL + "catalogue.html"),
         ("Career pathways", HFL + "career-pathways.html"),
