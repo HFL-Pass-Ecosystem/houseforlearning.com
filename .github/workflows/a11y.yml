@@ -26,3 +26,7 @@ jobs:
         run: python3 tools/check_story.py
       - name: Find my way matches the member pages
         run: python3 tools/make_way_map.py --check
+      - name: Language bar and privacy bar on every page (an upgrade must never remove them)
+        run: |
+          python3 -I tools/add_site_choices.py
+          git diff --exit-code --stat -- site || (echo "::error::Run: python3 -I tools/add_site_choices.py, then commit" && exit 1)

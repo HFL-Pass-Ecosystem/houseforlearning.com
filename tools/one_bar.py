@@ -445,7 +445,7 @@ def apply(out, site, places=None, accent=None, tint=None, app=None, skip=(), pag
         if pages is not True and (pages in text or 'http-equiv="refresh"' in text):
             continue
         clean = TAG.sub("", text)
-        at = clean.lower().find("</head>")
+        at = clean.find("</head>")  # never on a lower-cased copy: a Turkish capital I with a dot grows there, and the place shifts
         if at < 0:
             continue
         up = "../" * rel.count("/")

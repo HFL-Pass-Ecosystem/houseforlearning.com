@@ -1,0 +1,67 @@
+# Quality gate: every change to the website is opened in a real browser, before and after, at computer and phone size.
+# It fails when a page loses a feature, link, button or form, when a control stops working or is covered, on a new script error,
+# a new placeholder, or a hosting address in view. See quality/README.md. Read-only: no deploy, no secrets, no form is sent.
+name: Quality gate
+
+on:
+  pull_request:
+    branches: [main]
+    paths: ['site/**', 'quality/**', '.github/workflows/quality-gate.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: quality-gate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  part:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install the browser
+        run: |
+          npm install --no-save --no-audit --no-fund --prefix "$RUNNER_TEMP/pw" playwright@1.63.0
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
+      - name: The site before the change
+        run: |
+          git fetch -q --depth 1 origin "${BASE:-main}"
+          git worktree add -q "$RUNNER_TEMP/before" FETCH_HEAD
+        env:
+          BASE: ${{ github.base_ref }}
+      - name: Compare and press every control
+        run: |
+          allow=(); [ -f quality/allow.json ] && allow=(--allow quality/allow.json)
+          node quality/gate.mjs --site hfl --before "$RUNNER_TEMP/before/site" --after site --shard "$PART/10" --out quality-report --workers 4 "${allow[@]}"
+        env:
+          PART: ${{ matrix.part }}
+          PLAYWRIGHT_DIR: ${{ runner.temp }}/pw/node_modules
+      - name: Show the result on the run page
+        if: always()
+        run: test ! -f quality-report/report.md || cat quality-report/report.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: quality-report-${{ matrix.part }}
+          path: quality-report
+          retention-days: 14
+
+  # One result for the whole change, so that this single name can be made a required check.
+  gate:
+    if: always()
+    needs: part
+    runs-on: ubuntu-latest
+    steps:
+      - run: test "${{ needs.part.result }}" = success
