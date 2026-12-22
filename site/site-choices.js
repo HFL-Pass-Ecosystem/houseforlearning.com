@@ -130,6 +130,8 @@
     var top = n && !n.hidden && n.getClientRects().length && getComputedStyle(n).position === 'fixed' ? n.getBoundingClientRect().top : 0;
     if (top && (root.scrollHeight - room > window.innerHeight + 2 || [].some.call(document.querySelectorAll('footer a'), function (a) { return a.getBoundingClientRect().bottom > top; })))
       need = Math.max(0, Math.ceil(window.innerHeight - top)) + 12;
+    root.style.setProperty('--sc-lift', (top ? -n.offsetHeight - 8 : 0) + 'px');
+    root.style.setProperty('--sc-asks', top ? 1 : 0);
     if (need === room) return;
     room = need;
     if (!spacer) { spacer = el('div', 'sc-room'); spacer.setAttribute('aria-hidden', 'true'); }

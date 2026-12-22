@@ -178,6 +178,8 @@ JS = r"""/* Site choices: the language bar and the privacy bar on every page. Ma
     var top = n && !n.hidden && n.getClientRects().length && getComputedStyle(n).position === 'fixed' ? n.getBoundingClientRect().top : 0;
     if (top && (root.scrollHeight - room > window.innerHeight + 2 || [].some.call(document.querySelectorAll('footer a'), function (a) { return a.getBoundingClientRect().bottom > top; })))
       need = Math.max(0, Math.ceil(window.innerHeight - top)) + 12;
+    root.style.setProperty('--sc-lift', (top ? -n.offsetHeight - 8 : 0) + 'px');
+    root.style.setProperty('--sc-asks', top ? 1 : 0);
     if (need === room) return;
     room = need;
     if (!spacer) { spacer = el('div', 'sc-room'); spacer.setAttribute('aria-hidden', 'true'); }
@@ -383,6 +385,10 @@ CSS = """/* Site choices: the language bar and the privacy bar on every page. Ma
   display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 20px; padding: 12px 16px; background: #fff; color: #14202e; border: 0; border-radius: 0;
   border-top: 3px solid #0b66a8; box-shadow: 0 -8px 28px rgba(11, 26, 46, .28); font: 400 14px/1.45 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif; text-align: start; }
 #site-privacy[hidden], .sc-box[hidden], .sc-box [hidden] { display: none !important; }
+/* "Listen to this page" stands above the privacy question, not on its answers, and above the assistant's button. */
+.a11y-fab { translate: 0 var(--sc-lift, 0px); }
+@media (max-width: 480px) { body:has(#site-assist) .a11y-fab { translate: 0 calc(var(--sc-lift, 0px) - 66px); } }
+@media (min-width: 481px) { body:has(#site-assist) .a11y-fab { translate: 0 calc(var(--sc-lift, 0px) - 84px * var(--sc-asks, 0)); } }
 /* The "Tools" button of the tool pages stands above the "We're listening" link, not on it. */
 body:has(> .hubbar) .hubbar { bottom: 58px; }
 @media (max-width: 1023px), (hover: none) and (pointer: coarse) and (max-width: 1400px) { body:has(> nav.tabs) > .hy-presence { bottom: calc(74px + env(safe-area-inset-bottom, 0px)); } }  /* above the member home's own tabs */
