@@ -89,7 +89,7 @@ write('live-sessions.html', 'Live sessions', 'Weekend live coaching, weekday ope
  sec('ls1', 'next up', 'Your next live session',
   '<div class="c ok"><h3>Live coaching: build your first AI-powered page</h3><p>Sample date shown in your own time zone: <strong data-utc="2026-11-28T14:00:00Z">Saturday 28 November, 14:00 UTC</strong></p>'
   '<p><button class="btn lhgo" id="lhjoin" data-start="2026-11-28T14:00:00Z" data-end="2026-11-28T16:00:00Z" type="button">Opens soon</button></p>'
-  '<p class="note">One button: it says "Join live session" during the session and "Watch recording" afterwards. Notes appear beside it.</p>'
+  '<p class="note">One button: it opens the session or the recording once the team has added the link. Until then it takes you to our team, who can help.</p>'
   '<details class="lux-panel"><summary>Before you join (pre-read)</summary><ul><li>Read the pre-read page the day before</li><li>Check sound and internet</li><li>Keep a notebook ready</li><li>Join five minutes early</li></ul></details>'
   '<details class="lux-panel"><summary>After the session (post-read)</summary><p>Your notes and the recording appear here about a day after class.</p></details></div>') +
  sec('ls2', 'key dates', 'Key dates', table(['What', 'When (your time zone)'], [
