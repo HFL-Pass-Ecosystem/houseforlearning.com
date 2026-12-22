@@ -161,6 +161,7 @@ JS = r"""/* One bar: the same services bar on every page of this family of sites
     if (!bar || !styled || window.getComputedStyle(bar).position !== 'fixed') return;
     var now = wide.matches ? (window.getComputedStyle(document.body).direction === 'rtl' ? 'right' : 'left') : '';
     if (now !== side) { back(document.body); side = now; }
+    bar.classList.toggle('right', side === 'right');
     fit();
     if (!C.lift && !side) return;  /* the platform's own style sheet already keeps its boxes above the bar on phones */
     var room = side ? bar.offsetWidth : bar.offsetHeight + 6;
@@ -337,11 +338,12 @@ body.has-one-bar { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px))
   #one-bar > a.cut { display: none; }
   #one-bar > button.more { order: -1; margin-bottom: 6px; min-height: 52px; }
   #one-bar > a.app { margin-top: auto; border: 1px solid rgba(255, 255, 255, .7); padding: 5px 2px; }
+  #one-bar.right #one-bar-all { left: auto; right: 100%; }  /* the panel itself is always left to right */
   body.has-one-bar { --one-room: 92px; padding-bottom: 0; padding-inline-start: var(--one-room) !important; }
   /* Strips measured on the whole screen (.op-band, #op-list) are measured from the sidebar instead. */
   body.has-one-bar .op-band { margin-inline: calc(50% - 50vw + var(--one-room) / 2); padding-inline: calc(50vw - 50% - var(--one-room) / 2); }
   body.has-one-bar #op-list { width: min(1760px, calc(100vw - 48px - var(--one-room))); }
-  #one-bar-all { top: 0; bottom: 0; left: auto; right: auto; inset-inline-start: 100%; width: min(1120px, calc(100vw - 108px)); max-height: none;
+  #one-bar-all { top: 0; bottom: 0; left: 100%; right: auto; width: min(1120px, calc(100vw - 108px)); max-height: none;
     border-top: 0; box-shadow: 12px 0 34px rgba(11, 26, 46, .28); }
 }
 @media (min-width: 1500px) {

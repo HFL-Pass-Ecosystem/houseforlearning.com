@@ -127,6 +127,7 @@
     if (!bar || !styled || window.getComputedStyle(bar).position !== 'fixed') return;
     var now = wide.matches ? (window.getComputedStyle(document.body).direction === 'rtl' ? 'right' : 'left') : '';
     if (now !== side) { back(document.body); side = now; }
+    bar.classList.toggle('right', side === 'right');
     fit();
     if (!C.lift && !side) return;  /* the platform's own style sheet already keeps its boxes above the bar on phones */
     var room = side ? bar.offsetWidth : bar.offsetHeight + 6;
