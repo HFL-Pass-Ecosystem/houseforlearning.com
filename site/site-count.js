@@ -24,6 +24,8 @@
   }
 
   document.addEventListener('site-consent', count);  /* the visitor answers while the page is open */
+  /* The older privacy notice (.cookie, in assets/site.js) saves the same answer without that event, so look again after a press. */
+  document.addEventListener('click', function () { if (!sent) setTimeout(count, 0); }, true);
   /* the privacy bar script may still be loading */
   var tries = 0, wait = setInterval(function () {
     if (window.SiteChoices || ++tries > 40) { clearInterval(wait); count(); }
