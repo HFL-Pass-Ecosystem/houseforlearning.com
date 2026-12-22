@@ -74,3 +74,6 @@
   .dg-say{padding:12px 14px}.dg-say h2{font-size:20px}
 }
 @media (prefers-reduced-motion:reduce){.dg-layer path,.dg-heart circle{transition:none}}
+.w70-path h4{margin:12px 0 4px;font-size:1rem}
+.w70-path ul{margin:0 0 12px;padding-left:18px}
+.w70-path li{margin:0 0 6px}

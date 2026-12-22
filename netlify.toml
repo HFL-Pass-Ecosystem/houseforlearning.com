@@ -18,6 +18,20 @@
   status = 200
 
 # the yoga chapter's old address
+# The app and the member's account live on the platform; this site gives them its own short addresses.
+[[redirects]]
+  from = "/app"
+  to = "https://ahfl-platform-9iuq.onrender.com/app/"
+  status = 302
+[[redirects]]
+  from = "/app/"
+  to = "https://ahfl-platform-9iuq.onrender.com/app/"
+  status = 302
+[[redirects]]
+  from = "/my-pass"
+  to = "https://ahfl-platform-9iuq.onrender.com/start"
+  status = 302
+
 [[redirects]]
   from = "/learning/yoga"
   to = "/yoga.html"
