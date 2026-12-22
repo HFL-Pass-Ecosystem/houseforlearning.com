@@ -40,19 +40,12 @@ const withCookie = (res, value, age) => {
   return res;
 };
 
-const WAIT = /^[a-f0-9]{32}$/;
-// Pending sign-ins wait in the signin_handoff table (supabase/handoff.sql). Without the table these calls just say "not available".
-async function handoffTable(method, query, body) {
-  const url = process.env.SUPABASE_URL, key = process.env.SUPABASE_SERVICE_KEY;
-  if (!url || !key) return { status: 503, data: null };
-  const r = await fetch(`${url.replace(/\/$/, '')}/rest/v1/signin_handoff${query}`, {
-    method,
-    headers: { apikey: key, Authorization: `Bearer ${key}`, 'Content-Type': 'application/json', Prefer: method === 'POST' ? 'resolution=merge-duplicates,return=minimal' : 'return=representation' },
-    body: body ? JSON.stringify(body) : undefined,
-  });
-  let data = null;
-  try { data = await r.json(); } catch { /* empty body */ }
-  return { status: r.status, data };
+// Email links and one-tap sign-in may return only to our own address, never to one named by the request.
+const OUR_ORIGINS = ['https://houseforlearning.com', 'https://www.houseforlearning.com'];
+function ourOrigin(req) {
+  const main = (process.env.SITE_ORIGIN || '').replace(/\/$/, '');
+  const asked = req.headers.get('origin') || '';
+  return asked && (asked === main || OUR_ORIGINS.includes(asked)) ? asked : main || OUR_ORIGINS[0];
 }
 
 async function profile(c, token) {
@@ -88,28 +81,27 @@ export default async (req) => {
 
   // Which one-tap options are switched on (Netlify variable AUTH_PROVIDERS, for example "google,azure,email").
   const enabled = (process.env.AUTH_PROVIDERS || 'email').split(',').map((v) => v.trim()).filter(Boolean);
-  const origin = req.headers.get('origin') || process.env.SITE_ORIGIN || '';
-  const wait = typeof body.wait === 'string' && WAIT.test(body.wait) ? body.wait : '';
-  const back = `${origin}/auth-callback.html${wait ? `?w=${wait}` : ''}`;
+  const origin = ourOrigin(req);
+  const back = `${origin}/auth-callback.html`;
 
   if (action === 'config') return ok({ providers: enabled });
 
   if (action === 'oauth') {
     const p = text(body.provider, 20);
-    if (!['google', 'azure'].includes(p) || !enabled.includes(p) || !origin) return fail(400, 'Not available');
+    if (!['google', 'azure'].includes(p) || !enabled.includes(p)) return fail(400, 'Not available');
     return ok({ url: `${c.url}/auth/v1/authorize?provider=${p}&redirect_to=${encodeURIComponent(back)}` });
   }
 
   if (action === 'magic') {
     if (!enabled.includes('email')) return fail(400, 'Not available');
-    if (isEmail(email) && origin) {
+    if (isEmail(email)) {
       await fetch(`${c.url}/auth/v1/otp?redirect_to=${encodeURIComponent(back)}`, {
         method: 'POST',
         headers: { apikey: c.key, 'Content-Type': 'application/json' },
         body: JSON.stringify({ email, create_user: true, data: { full_name: text(body.name, 120) } }),
       }).catch(() => {});
     }
-    return ok({ message: 'If this address can be used, we have sent you an email. Tap the "Sign me in" button in it and this page signs you in by itself. If the button does not open, the 6-digit code from the email is filled in below.' });
+    return ok({ message: 'If this address can be used, we have sent you an email. Tap the "Sign me in" button in it on this device, or type the 6-digit code from the email below.' });
   }
 
   // The 6-digit code from the same email: lets a member finish on any device.
@@ -129,32 +121,6 @@ export default async (req) => {
     const u = a ? await gotrue(c, 'user', null, a) : { status: 0 };
     if (u.status !== 200) return fail(401, 'That link has expired. Please try again.');
     return withCookie(ok({ ok: true }), pack({ access_token: a, refresh_token: r }), MAX_AGE);
-  }
-
-  // The device that opened the email link leaves the sign-in here for the screen that is waiting.
-  if (action === 'handoff') {
-    const w = typeof body.wait === 'string' ? body.wait : '';
-    const a = typeof body.access_token === 'string' ? body.access_token.slice(0, 4000) : '';
-    const rt = typeof body.refresh_token === 'string' ? body.refresh_token.slice(0, 500) : '';
-    if (!WAIT.test(w) || !a) return fail(400, 'Bad request');
-    const u = await gotrue(c, 'user', null, a);
-    if (u.status !== 200) return fail(401, 'That link has expired. Please try again.');
-    // Tidy first: anything older than 10 minutes was never picked up, so remove it (its tokens should not sit in the table).
-    await handoffTable('DELETE', `?created_at=lt.${encodeURIComponent(new Date(Date.now() - 10 * 60 * 1000).toISOString())}`);
-    const r = await handoffTable('POST', '', { wait_id: w, access_token: a, refresh_token: rt });
-    return r.status < 300 ? ok({ ok: true }) : fail(503, 'Not available');
-  }
-
-  // The waiting screen asks again every few seconds. A pending sign-in is handed over once, then deleted.
-  if (action === 'poll') {
-    const w = typeof body.wait === 'string' ? body.wait : '';
-    if (!WAIT.test(w)) return fail(400, 'Bad request');
-    const since = new Date(Date.now() - 10 * 60 * 1000).toISOString();
-    const r = await handoffTable('DELETE', `?wait_id=eq.${w}&created_at=gte.${encodeURIComponent(since)}`);
-    if (r.status >= 300) return fail(503, 'Not available');
-    const row = Array.isArray(r.data) ? r.data[0] : null;
-    if (!row) return ok({ pending: true });
-    return withCookie(ok({ ok: true }), pack({ access_token: row.access_token, refresh_token: row.refresh_token }), MAX_AGE);
   }
 
   if (action === 'login') {

@@ -33,11 +33,12 @@ alter table public.messages enable row level security;
 alter table public.opinions enable row level security;
 alter table public.members  enable row level security;
 
--- a member may read and update only their own row
+-- a member may read only their own row; every change goes through the site's own server code (service key)
 drop policy if exists "own row read" on public.members;
 create policy "own row read" on public.members for select using (auth.uid() = id);
 drop policy if exists "own row update" on public.members;
-create policy "own row update" on public.members for update using (auth.uid() = id);
+revoke all on public.members from anon, authenticated;
+grant select on public.members to authenticated;
 
 -- give every new sign-up a members row automatically
 create or replace function public.handle_new_member() returns trigger
