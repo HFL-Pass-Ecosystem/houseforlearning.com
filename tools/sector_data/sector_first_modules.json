@@ -1,0 +1,2653 @@
+[
+ {
+  "n": 1,
+  "name": "Agriculture and Precision Farming",
+  "file": "sector-course-agriculture-and-precision-farming.html",
+  "who": "New growers, farm supervisors, agri-input sellers and career changers who want to run a field by numbers as well as by eye.",
+  "task": "Write a one-season field plan for a plot of your choice",
+  "condition": "One real or sample plot, a soil report, a rainfall record and a calculator; a mentor and a peer review it",
+  "standard": "Plan shows soil results, seed and nutrient quantities, an irrigation schedule, a scouting log and a gross margin, with every figure sourced or marked as an estimate",
+  "module": {
+   "title": "Know your soil",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Soil decides how much water a field can hold and how much of your fertiliser reaches the crop. A test before sowing costs little and prevents the two most common mistakes: feeding what is not short and ignoring what is.",
+   "points": [
+    "Texture is the mix of sand, silt and clay. Sand drains fast and holds little; clay holds much but releases it slowly.",
+    "pH controls nutrient supply. Most field crops do well between about 6.0 and 7.5; outside that band nutrients can be present but locked up.",
+    "Sample in a zigzag: 15 to 20 cores from the root zone of one uniform area, mixed in a clean bucket, then about half a kilogram sent to the laboratory."
+   ],
+   "example": "A 2 hectare field has a sandy upper half and a darker lower half. The grower sends two samples, not one. The upper half reads pH 5.4 and low potassium; the lower half reads pH 6.7 and adequate. Lime is bought for 1 hectare only, which halves the lime bill.",
+   "activity": "Draw your plot, divide it into areas that look and yield alike, and mark where you would take each core.",
+   "standard": "Each area has its own sample, cores avoid gateways and old manure heaps, and the label shows plot, depth and date."
+  },
+  "full": {
+   "id": "sector-agritech",
+   "title": "Agriculture technology in practice",
+   "lessons": [
+    "Know your soil",
+    "Seed, spacing and plant population",
+    "Feeding the crop",
+    "Give water by numbers, not by habit",
+    "See the field as it really is",
+    "Precision tools and field data",
+    "Run a trial you can believe",
+    "Farm money",
+    "Lose less, sell better",
+    "Your season plan and the people in it"
+   ]
+  }
+ },
+ {
+  "n": 2,
+  "name": "Horticulture and Protected Cultivation",
+  "file": "sector-course-horticulture-and-protected-cultivation.html",
+  "who": "Nursery staff, market gardeners, urban growers and anyone planning a small protected-cropping business.",
+  "task": "Design a growing plan for one crop in a small protected structure",
+  "condition": "A sample structure of up to 200 square metres, local climate data and a price survey; reviewed by a mentor and a peer",
+  "standard": "Plan covers climate targets, substrate, feed recipe, crop calendar, hygiene and cost per kilogram, with limits and actions for each reading",
+  "module": {
+   "title": "What protection changes",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "A greenhouse, net house or tunnel changes light, temperature, humidity and wind. You buy control, and you also take on the job of controlling.",
+   "points": [
+    "Covers let sunlight in and slow heat loss, so day temperature rises quickly without ventilation.",
+    "Choose by climate: shade and airflow in hot places, insulation in cold ones, rain cover and insect net in wet ones.",
+    "The cheapest structure that solves your main problem is usually the right first structure."
+   ],
+   "example": "A grower in a hot coastal area compares a closed glasshouse with a shaded net house. The main problem is insects and strong sun, not cold. The net house costs a fraction and solves both, so it is chosen for the first two seasons.",
+   "activity": "Write your site's three hardest months and what makes them hard, then match one structure to them.",
+   "standard": "Choice follows from climate data, not from a brochure."
+  },
+  "full": {
+   "id": "sector-horticulture-and-protec",
+   "title": "Horticulture and protected growing in practice",
+   "lessons": [
+    "What protection changes",
+    "Control heat, air and damp",
+    "Substrates and containers",
+    "Water and feed by measure",
+    "Propagation and transplanting",
+    "Keep pests low with few chemicals",
+    "Harvest, cool and count the money",
+    "The full growing plan"
+   ]
+  }
+ },
+ {
+  "n": 3,
+  "name": "Animal Husbandry and Veterinary Services",
+  "file": "sector-course-animal-husbandry-and-veterinary-services.html",
+  "who": "Stock hands, smallholders, farm supervisors and people preparing for further study in animal care. This course does not train anyone to diagnose or treat; a registered veterinarian does that.",
+  "task": "Prepare a herd or flock care plan for one group of animals",
+  "condition": "A real or sample group of at least 10 animals, a simple shed plan and local feed prices; reviewed by a mentor, with veterinary points marked for a professional",
+  "standard": "Plan covers daily checks, space, water, feed budget, health calendar, biosecurity and a welfare score, and names who calls the veterinarian and when",
+  "module": {
+   "title": "Reading animals",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Good stock people notice change early. Before any instrument, there is a calm daily look at how animals stand, move, eat, breathe and mix.",
+   "points": [
+    "Learn normal first: posture, appetite, dung, coat, voice and the time spent lying down.",
+    "The Five Freedoms remain a useful checklist: from hunger and thirst, from discomfort, from pain and disease, to behave normally, and from fear.",
+    "An animal that leaves the group, stops eating or breathes fast needs attention now, not at the end of the day."
+   ],
+   "example": "At 06:30 one goat stands apart with its head low and has not touched feed. The hand records time and signs, moves it to a quiet pen with water and phones the veterinarian at 06:45. Early contact gives the vet more options.",
+   "activity": "Watch one group for 20 minutes without disturbing it and write ten observations of normal behaviour.",
+   "standard": "Observations describe what was seen, not guesses about causes."
+  },
+  "full": {
+   "id": "sector-animal-welfare",
+   "title": "Animal welfare: kind and safe care",
+   "lessons": [
+    "See how the animal is doing",
+    "Housing, space and air",
+    "Handle without fear",
+    "Water and feed",
+    "Prevent more than you treat",
+    "Biosecurity",
+    "Breeding and young stock",
+    "Welfare scoring and connected monitoring",
+    "Plan for a whole life",
+    "The care plan"
+   ]
+  }
+ },
+ {
+  "n": 4,
+  "name": "Fisheries and Aquaculture",
+  "file": "sector-course-fisheries-and-aquaculture.html",
+  "who": "Future fish farmers, hatchery workers, coastal and inland communities, and feed or equipment sellers.",
+  "task": "Prepare a production plan for one pond, tank or cage cycle",
+  "condition": "A sample site with water test results, one species and local prices; reviewed by a mentor and a peer",
+  "standard": "Plan includes water limits with actions, stocking and feed calculations, a health routine, harvest method and a margin, and lists the permits to check",
+  "module": {
+   "title": "Fisheries and farming",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Capture fisheries harvest wild stock; aquaculture raises it. Both depend on healthy water, and both fail when more is taken or added than the system can bear.",
+   "points": [
+    "Maximum sustainable yield is the largest catch a stock can replace. Fishing near that limit leaves little room for bad years.",
+    "Farm systems range from extensive ponds that use natural food to intensive tanks that need constant oxygen and power.",
+    "Choose species for local water, legal status, seed supply and a buyer, in that order."
+   ],
+   "example": "A group likes a high-price marine species. Their site has fresh water at 18 to 24 degrees Celsius and no nearby hatchery for that species. A local freshwater fish with two hatcheries and a weekly market wins on every practical point.",
+   "activity": "Score three species from 1 to 5 on water, law, seed supply and buyer.",
+   "standard": "Scores have a reason and any species that may not legally be farmed is removed."
+  },
+  "full": {
+   "id": "sector-fisheries-and-aquacultu",
+   "title": "Fisheries and fish farming in practice",
+   "lessons": [
+    "Fisheries and farming",
+    "Read the water before the fish",
+    "Stocking the right number",
+    "Feed for growth, not for the bottom",
+    "Fish health",
+    "Keep the catch cold, clean and honest",
+    "Fish so that there are fish tomorrow",
+    "Production plan and margin"
+   ]
+  }
+ },
+ {
+  "n": 5,
+  "name": "Food Processing and Preservation",
+  "file": "sector-course-food-processing-and-preservation.html",
+  "who": "Food plant operators, home producers moving to a licensed kitchen, quality assistants and small food brands.",
+  "task": "Write a food safety and production plan for one packaged product",
+  "condition": "One simple product, a sample kitchen layout and local label rules; reviewed by a mentor and a peer",
+  "standard": "Plan has a flow diagram, hazards, critical limits, monitoring records, a label draft, yield and unit cost; it is checked by a qualified food-safety person before real sale",
+  "module": {
+   "title": "How food spoils and how it harms",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Spoiled food looks or smells wrong. Unsafe food may look perfect. Processors must control both, and the second is the more serious.",
+   "points": [
+    "Hazards are biological, chemical, physical and allergenic.",
+    "Bacteria grow fastest in moist, low-acid food at roughly 5 to 60 degrees Celsius. Keep food out of that range or pass through it quickly.",
+    "Water activity measures water available to microbes. Drying, salting and sugaring lower it."
+   ],
+   "example": "Two jars stand on a shelf. The chutney has pH 3.6. The bean puree has pH 5.9 and was only boiled. The puree looks fine but is low-acid and sealed, which can allow dangerous bacteria to produce toxin. It must be pressure-processed by a validated method or kept cold, not sold from the shelf.",
+   "activity": "Sort 12 foods into high and lower risk and give the property that decides each.",
+   "standard": "Reasons use pH, water activity, temperature or allergens."
+  },
+  "full": {
+   "id": "sector-food-processing-and-pre",
+   "title": "Food processing and preservation in practice",
+   "lessons": [
+    "Know why food spoils",
+    "Hygiene and layout",
+    "Control the points that matter",
+    "Heat, cold and time",
+    "Preserve by drying, heat, acid and cold",
+    "Packaging and labels",
+    "Scale it, cost it, label it",
+    "Trace, recall and the full plan"
+   ]
+  }
+ },
+ {
+  "n": 6,
+  "name": "Forestry and Biodiversity Management",
+  "file": "sector-course-forestry-and-biodiversity-management.html",
+  "who": "Field assistants, community forest groups, landowners, eco-lodge teams and environmental officers.",
+  "task": "Write a five-year management plan for a small woodland or green area",
+  "condition": "A site of any size you may visit legally, a tape, a map and a phone; reviewed by a mentor and a peer",
+  "standard": "Plan contains a stand table, a species list, three risks with controls, planting numbers with expected survival, community agreements and a monitoring calendar",
+  "module": {
+   "title": "Forests as living systems",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "A forest is soil, water, trees, animals, fungi and people in one system. Managing it means keeping its functions while using some of its products.",
+   "points": [
+    "Layers matter: canopy, understorey, shrubs, ground plants and dead wood each shelter different species.",
+    "Succession is the gradual change from open ground to mature forest. Know the stage before you act.",
+    "Services include timber, water regulation, carbon storage, shade, food, recreation and cultural meaning."
+   ],
+   "example": "A team plans to clear all dead wood to make a park look tidy. The survey finds beetles, fungi and nesting holes in it. They remove only the pieces above paths, for safety, and leave the rest.",
+   "activity": "Sketch the layers of a wooded site and write one species or sign for each layer.",
+   "standard": "Sketch shows at least four layers and separates what was seen from what was assumed."
+  },
+  "full": {
+   "id": "sector-nature",
+   "title": "Nature: restore land, trees and soil",
+   "lessons": [
+    "Read the land before you change it",
+    "Measuring trees and stands",
+    "Surveying biodiversity",
+    "Bring soil back to life",
+    "Plant fewer, keep more alive",
+    "Risk: fire, storms, pests and illegal use",
+    "People, rights and benefit",
+    "Take people outside to learn",
+    "Remote sensing and honest claims",
+    "The five-year plan"
+   ]
+  }
+ },
+ {
+  "n": 7,
+  "name": "Agricultural Supply Chains and Food Security",
+  "file": "sector-course-agricultural-supply-chains-and-food-security.html",
+  "who": "Aggregators, cooperative staff, buyers, warehouse teams, food-aid workers and policy trainees.",
+  "task": "Map one food supply chain and write an improvement plan",
+  "condition": "One product from farm to eater, five interviews or sample data; reviewed by a mentor and a peer",
+  "standard": "Map shows steps, time, temperature, loss, price and power at each stage; plan gives two improvements with cost, benefit and an effect on access to food",
+  "module": {
+   "title": "From field to plate",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "A supply chain moves goods forward, money backward and information both ways. Weak information is often the reason goods or money get stuck.",
+   "points": [
+    "Typical steps: inputs, growing, aggregation, storage, processing, transport, wholesale, retail, eating and waste.",
+    "Food security has four parts: availability, access, use and stability. Full markets do not help families who cannot pay.",
+    "Short chains can raise farm income but are not automatically cheaper or greener."
+   ],
+   "example": "A district has a record maize harvest, yet clinics report thin children. Prices fell for farmers and rose again in town after storage losses. Availability was fine; access and stability failed.",
+   "activity": "Choose a food you ate today and draw its chain back to the field with one unknown at each step.",
+   "standard": "At least seven steps shown, with money and information arrows as well as goods."
+  },
+  "full": {
+   "id": "sector-agricultural-supply-cha",
+   "title": "Food supply chains and food security in practice",
+   "lessons": [
+    "Follow the food",
+    "Demand and planning",
+    "Store and plan so that it lasts",
+    "The cold chain",
+    "Lose less on the way",
+    "Traceability and fair sourcing",
+    "Protect people from hunger",
+    "The improvement plan"
+   ]
+  }
+ },
+ {
+  "n": 8,
+  "name": "Renewable Energy",
+  "file": "sector-course-renewable-energy.html",
+  "who": "Installers in training, site supervisors, small-business owners and career changers from electrical or construction work.",
+  "task": "Prepare a feasibility study for one small solar or wind project",
+  "condition": "One real or sample building, 12 months of bills, a resource map and local prices; electrical design is checked by a licensed electrician",
+  "standard": "Study shows load, resource, size, energy yield, safety plan, permits and payback, with assumptions listed",
+  "module": {
+   "title": "Power, energy and load",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Projects go wrong when power and energy are mixed up. Power is how fast energy flows; energy is how much has flowed.",
+   "points": [
+    "Power is measured in kilowatts, energy in kilowatt-hours. Energy = power x time.",
+    "Reduce demand first. Saving a unit is usually cheaper than producing one.",
+    "A load profile shows when energy is used, which decides how much solar can be used on site."
+   ],
+   "example": "A shop has lights of 0.4 kW for 10 hours, a fridge averaging 0.15 kW for 24 hours and a pump of 1.5 kW for 2 hours. Energy per day = 4.0 + 3.6 + 3.0 = 10.6 kWh.",
+   "activity": "List all loads in one building and calculate daily energy, then name two savings.",
+   "standard": "Fridges and motors use average power, not the plate value, and the total is compared with the bill."
+  },
+  "full": {
+   "id": "sector-entech",
+   "title": "Energy technology in practice",
+   "lessons": [
+    "Read a load like a professional",
+    "The solar resource",
+    "Size a small solar system on paper",
+    "Wind and other resources",
+    "Storage and grid connection",
+    "Work safely and know where your job stops",
+    "Judge the savings and hand over well",
+    "The feasibility study"
+   ]
+  }
+ },
+ {
+  "n": 9,
+  "name": "Conventional Energy and Power Generation",
+  "file": "sector-course-conventional-energy-and-power-generation.html",
+  "who": "Plant trainees, boiler attendants, control-room assistants, maintenance planners and engineers changing sector.",
+  "task": "Produce an operating summary for one generating unit",
+  "condition": "A public or sample data set for one unit with fuel, output and outages; reviewed by a mentor and a peer",
+  "standard": "Summary explains the cycle, calculates efficiency, availability and emissions, gives a permit example and a shift handover, and recommends one improvement",
+  "module": {
+   "title": "How a power station works",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Most stations turn heat into rotation and rotation into electricity. The heat may come from gas, coal, oil, biomass, waste, geothermal or nuclear sources.",
+   "points": [
+    "Steam cycle: pump, boiler, turbine, condenser, and back to the pump.",
+    "Gas turbines compress air, burn fuel and expand hot gas. A combined cycle uses the exhaust to make steam as well.",
+    "A generator produces voltage by turning a magnetic field inside coils. Speed sets frequency."
+   ],
+   "example": "A two-pole generator turning at 3,000 revolutions per minute gives 50 cycles per second: 3,000 / 60 = 50 Hz. A four-pole machine needs only 1,500 revolutions for the same frequency.",
+   "activity": "Draw a steam cycle and mark where heat enters, work leaves and heat is rejected.",
+   "standard": "Four main parts named, flow direction correct, and the condenser's purpose explained."
+  },
+  "full": {
+   "id": "sector-oil-gas",
+   "title": "Oil, gas and power generation",
+   "lessons": [
+    "Follow the barrel and the gas",
+    "How a power station works",
+    "Heat rate and efficiency",
+    "Fuel, combustion and emissions",
+    "Stop losing gas",
+    "Water, steam and pressure safety",
+    "The control room",
+    "Work behind strong barriers",
+    "Reliability and maintenance",
+    "Carry your skills into lower-carbon work"
+   ]
+  }
+ },
+ {
+  "n": 10,
+  "name": "Electrical Grids and Energy Storage",
+  "file": "sector-course-electrical-grids-and-energy-storage.html",
+  "who": "Substation technicians in training, utility trainees, facility electricians and energy planners.",
+  "task": "Write a connection and storage note for one site joining the grid",
+  "condition": "A sample single-line diagram, load data and a tariff; protection and connection design is checked by a licensed engineer",
+  "standard": "Note explains the diagram, calculates current, losses and storage value, states protection and safety steps, and lists questions for the network operator",
+  "module": {
+   "title": "From station to socket",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Networks move electricity at high voltage over distance and at low voltage near people. Transformers make this possible.",
+   "points": [
+    "Transmission carries bulk power; distribution delivers it to users.",
+    "Transformer voltage ratio equals turns ratio. Higher voltage means lower current for the same power.",
+    "A single-line diagram shows a three-phase system with one line per circuit."
+   ],
+   "example": "A transformer has 1,100 turns on the high side and 40 on the low side. An 11,000 V supply gives 11,000 x 40 / 1,100 = 400 V.",
+   "activity": "Read a sample single-line diagram and list every transformer, breaker and busbar.",
+   "standard": "Each symbol is named and the normal power flow is drawn."
+  },
+  "full": {
+   "id": "sector-electrical-grids-and-en",
+   "title": "Power grids and energy storage in practice",
+   "lessons": [
+    "From station to socket",
+    "Move power without wasting it",
+    "Substations and switching",
+    "Protection and faults",
+    "Keep the balance, second by second",
+    "Size a battery for a real job",
+    "Bring in sun, wind and flexible demand",
+    "Battery and electrical safety",
+    "Reliability, data and the note"
+   ]
+  }
+ },
+ {
+  "n": 11,
+  "name": "Water Supply and Wastewater Management",
+  "file": "sector-course-water-supply-and-wastewater-management.html",
+  "who": "Plant operators, utility trainees, facility teams, community water committees and plumbers moving into treatment.",
+  "task": "Write a water safety and service plan for one small supply",
+  "condition": "A village, campus or building supply, sample test results and a sketch map; reviewed by a mentor and a peer, with health limits checked against the local regulator",
+  "standard": "Plan maps source to tap, ranks hazards, sets limits and actions, calculates dose and leakage, and lists the sampling routine",
+  "module": {
+   "title": "From source to tap and back",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Safe water depends on every step between rain and the glass, and on what happens after the sink. A break at any point can undo good treatment.",
+   "points": [
+    "Sources differ: groundwater is often clear but may hold minerals; surface water carries soil and microbes.",
+    "Several barriers protect better than one: source protection, treatment, disinfection, safe storage.",
+    "Wastewater is part of the same cycle, often upstream of somebody else's source."
+   ],
+   "example": "A village borehole tests clean, yet children fall ill. Sampling along the path shows clean water at the pump, contamination in open storage pots. Covered containers with a tap solve the problem without touching the borehole.",
+   "activity": "Draw your own supply from source to glass and mark every place where contamination can enter.",
+   "standard": "At least six points marked, each with an existing or missing barrier."
+  },
+  "full": {
+   "id": "sector-water",
+   "title": "Water: use it well and keep it clean",
+   "lessons": [
+    "Know where the water goes",
+    "Care for the source",
+    "Treatment steps",
+    "Keep drinking water safe",
+    "Pumps, pipes and pressure",
+    "Find the leak nobody sees",
+    "Wastewater treatment",
+    "Sampling, laboratories and safety",
+    "The water safety plan"
+   ]
+  }
+ },
+ {
+  "n": 12,
+  "name": "Waste Management and Circular Economy",
+  "file": "sector-course-waste-management-and-circular-economy.html",
+  "who": "Facility managers, collectors and sorters, municipal trainees, product designers and founders of repair or recycling firms.",
+  "task": "Complete a waste audit and a circular action plan for one site",
+  "condition": "A home, school, shop or workshop, a scale, gloves and one week; reviewed by a mentor and a peer",
+  "standard": "Audit gives weights by type, the plan removes or reuses at least two streams, states cost and saving, and keeps sorters safe",
+  "module": {
+   "title": "The order of priorities",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Waste is a design decision made earlier. The best waste work happens before anything reaches a bin.",
+   "points": [
+    "Priority order: refuse and prevent, reduce, reuse, repair, recycle, recover energy, dispose.",
+    "A circular economy keeps products and materials in use at their highest value.",
+    "Reuse usually beats recycling, because shape, labour and energy are kept."
+   ],
+   "example": "A cafe uses 200 throwaway cups a day. Option one is recyclable cups. Option two is washable cups for guests who sit, 70 percent of sales. The second removes 140 cups a day at the source.",
+   "activity": "Choose one item you throw away often and find a better option at two higher levels of the order.",
+   "standard": "The option avoids moving the burden elsewhere, and any doubt is stated."
+  },
+  "full": {
+   "id": "sector-waste-management-and-ci",
+   "title": "Waste and the circular economy in practice",
+   "lessons": [
+    "Prevent, use again, separate",
+    "Look into the bin",
+    "Collection and sorting",
+    "Recycling metals, plastics, paper and glass",
+    "Organics: compost and biogas",
+    "Handle dangerous waste with respect",
+    "Disposal, rules and fair work",
+    "Build a business from what others discard"
+   ]
+  }
+ },
+ {
+  "n": 13,
+  "name": "Environmental Monitoring and Pollution Control",
+  "file": "sector-course-environmental-monitoring-and-pollution-control.html",
+  "who": "Environmental technicians, site officers, laboratory assistants, inspectors in training and community monitors.",
+  "task": "Design and test a monitoring programme for one local issue",
+  "condition": "One place, one pollutant or noise source, low-cost or borrowed instruments and two weeks; reviewed by a mentor and a peer",
+  "standard": "Programme states the question, method, locations, quality checks and limits, presents results with uncertainty, and proposes one control",
+  "module": {
+   "title": "Ask the right question",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Monitoring without a question fills folders. Start from a decision somebody has to make.",
+   "points": [
+    "Source, pathway and receptor: pollution matters when it can travel from a source to something that can be harmed.",
+    "Baseline is the condition before a change. Without it, change cannot be proved.",
+    "Separate legal compliance from health advice; the numbers and averaging times often differ."
+   ],
+   "example": "Residents ask whether a workshop makes their street dusty. The question becomes: is the 24-hour dust level at three homes higher on working days than on closed days? Now the times, places and comparison are clear.",
+   "activity": "Turn one complaint into a question that can be measured.",
+   "standard": "The question names what, where, when and compared with what."
+  },
+  "full": {
+   "id": "sector-wildlife",
+   "title": "Wildlife protection and environmental monitoring",
+   "lessons": [
+    "Ask the right question",
+    "Designing the sampling",
+    "Count animals fairly",
+    "Air quality",
+    "Water and soil",
+    "Noise, odour and light",
+    "Data quality and honest numbers",
+    "Control options",
+    "Live beside wild animals",
+    "Guide visitors without harm",
+    "See wildlife crime and act safely",
+    "Reporting to people"
+   ]
+  }
+ },
+ {
+  "n": 14,
+  "name": "Climate Adaptation and Sustainability Management",
+  "file": "sector-course-climate-adaptation-and-sustainability-management.html",
+  "who": "Sustainability officers, city and facility staff, supply-chain managers and small-business owners.",
+  "task": "Write a climate and sustainability action plan for one organisation",
+  "condition": "One small organisation or building, one year of energy and travel data and local climate information; reviewed by a mentor and a peer",
+  "standard": "Plan has a risk register, a carbon footprint with method, three adaptation and three reduction actions with cost, owner and date, and no unsupported claims",
+  "module": {
+   "title": "Two jobs: adapt and reduce",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Reducing emissions limits future warming. Adapting prepares for changes already here. A serious plan does both.",
+   "points": [
+    "Risk grows where hazard, exposure and vulnerability overlap.",
+    "Weather is what happens this week; climate is the pattern over about 30 years.",
+    "Some fixes for one job harm the other, such as air conditioning run on polluting power."
+   ],
+   "example": "Two bakeries sit on the same hot street. One has shade, a cool room and flexible hours. The other has a metal roof and no ventilation. The hazard is equal, the vulnerability is not.",
+   "activity": "Describe hazard, exposure and vulnerability for one building you know.",
+   "standard": "The three terms are kept separate and one can be changed within a year."
+  },
+  "full": {
+   "id": "sector-climate",
+   "title": "Climate action in practice",
+   "lessons": [
+    "Two jobs: adapt and reduce",
+    "Reading climate information",
+    "Prepare for heat and flood",
+    "Count what you emit",
+    "Choose cuts that count",
+    "People and fair transition",
+    "Make claims you can defend",
+    "The action plan"
+   ]
+  }
+ },
+ {
+  "n": 15,
+  "name": "Mechanical Engineering and Machinery",
+  "file": "sector-course-mechanical-engineering-and-machinery.html",
+  "who": "Mechanical technicians, workshop trainees, maintenance staff and makers who want sound engineering habits.",
+  "task": "Analyse one machine and propose a justified improvement",
+  "condition": "One simple machine you may inspect when isolated, a sketch, hand tools and data tables; reviewed by a mentor and a peer",
+  "standard": "Report has a dimensioned sketch, force or power calculation, material choice, maintenance plan, risk assessment and a costed improvement",
+  "module": {
+   "title": "How machines work",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Every machine changes force, speed or direction, and loses some energy on the way. Look for the energy path first.",
+   "points": [
+    "Power path: source, transmission, tool, frame.",
+    "Mechanical advantage = output force / input force. What you gain in force you lose in distance.",
+    "Efficiency = useful output / input. The rest becomes heat, noise and wear."
+   ],
+   "example": "A lever has an effort arm of 0.9 m and a load arm of 0.15 m. Advantage = 0.9 / 0.15 = 6. An effort of 100 N lifts about 600 N, but the hand moves six times as far as the load.",
+   "activity": "Trace the energy path of a drill, a bicycle or a mixer and mark losses.",
+   "standard": "At least four elements named, with one place where heat shows a loss."
+  },
+  "full": {
+   "id": "sector-industry",
+   "title": "Industrial operations and machinery",
+   "lessons": [
+    "How machines work",
+    "Forces, stress and safety factors",
+    "Materials and joining",
+    "Power transmission",
+    "Drawings and tolerances",
+    "Plan maintenance instead of waiting for noise",
+    "Control risky work before it starts",
+    "Find the step that sets the pace",
+    "Measure a machine fairly",
+    "The improvement report"
+   ]
+  }
+ },
+ {
+  "n": 16,
+  "name": "Electrical Equipment Manufacturing",
+  "file": "sector-course-electrical-equipment-manufacturing.html",
+  "who": "Assembly operators, test technicians, panel builders, buyers of electrical equipment and production planners.",
+  "task": "Prepare a build and test pack for one simple electrical product",
+  "condition": "One low-voltage product such as an extension panel or small transformer, sample drawings and test sheets; live tests are done only by authorised people",
+  "standard": "Pack has a bill of materials, work steps, torque and crimp checks, a test plan with limits, a defect chart and a cost",
+  "module": {
+   "title": "What the industry makes",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Electrical equipment converts, switches, protects or carries electricity. The factory must build in safety that the buyer cannot see.",
+   "points": [
+    "Families: motors and generators, transformers, switchgear and panels, cables, controls and appliances.",
+    "Ratings describe safe limits: voltage, current, frequency, temperature class and enclosure protection.",
+    "IP codes give protection against solids, first digit, and water, second digit."
+   ],
+   "example": "A buyer orders an IP20 panel for an outdoor wall. IP20 has no protection against water. The sales engineer proposes IP65, dust-tight and protected against water jets, before the order is accepted.",
+   "activity": "Read three rating plates and explain every value in plain words.",
+   "standard": "No value is skipped and unknown ones are looked up, not guessed."
+  },
+  "full": {
+   "id": "sector-electrical-equipment-ma",
+   "title": "Making electrical equipment in practice",
+   "lessons": [
+    "What the industry makes",
+    "Read the drawing before you pick up a tool",
+    "Winding and magnetic parts",
+    "Make joints that stay cool",
+    "Test so that faults stay inside the factory",
+    "Keep quality steady, day after day",
+    "People, line balance and automation",
+    "The build and test pack"
+   ]
+  }
+ },
+ {
+  "n": 17,
+  "name": "Electronics and Semiconductor Manufacturing",
+  "file": "sector-course-electronics-and-semiconductor-manufacturing.html",
+  "who": "New operators, process technicians, quality staff, buyers and engineers moving into electronics.",
+  "task": "Prepare a process and quality note for one electronic assembly",
+  "condition": "A sample board or kit, assembly drawing, sample yield data and a visit or video of a line; reviewed by a mentor and a peer",
+  "standard": "Note shows process flow, static and moisture controls, inspection points, yield calculation, defect causes and one improvement",
+  "module": {
+   "title": "From sand to system",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "A chip begins as very pure silicon and ends inside a product. Different factories do design, wafer making, packaging, board assembly and final test.",
+   "points": [
+    "A semiconductor's conductivity can be changed by adding tiny amounts of other atoms, called doping.",
+    "A transistor is a switch controlled by a voltage or current.",
+    "Printed circuit boards carry and connect parts through copper layers and plated holes."
+   ],
+   "example": "A buyer says the chip factory delivered late, so phones are late. The map shows the wafers were on time; the package substrate was missing. Knowing the chain points to the right supplier.",
+   "activity": "Draw the path of one electronic product from wafer to user.",
+   "standard": "At least seven steps with one possible bottleneck."
+  },
+  "full": {
+   "id": "sector-electronics-and-semicon",
+   "title": "Electronics and chip making explained",
+   "lessons": [
+    "From sand to chip",
+    "Making a wafer",
+    "Clean rooms and behaviour",
+    "Protect parts from static and damp",
+    "Put parts on a board",
+    "Inspection and test",
+    "Read yield and hunt the cause",
+    "Responsible production and the note"
+   ]
+  }
+ },
+ {
+  "n": 18,
+  "name": "Automotive and Electric Mobility Manufacturing",
+  "file": "sector-course-automotive-and-electric-mobility-manufacturing.html",
+  "who": "Assembly workers, service technicians moving to electric vehicles, supplier staff and mobility entrepreneurs.",
+  "task": "Prepare a process and safety plan for one electric vehicle sub-assembly",
+  "condition": "A battery module, axle or charging unit described by sample data; high-voltage work is simulated unless you are certified",
+  "standard": "Plan shows process steps, torque control, high-voltage safety, a failure analysis, line time, cost and an end-of-life route",
+  "module": {
+   "title": "Vehicles and platforms",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Cars, buses, scooters and delivery vans share the same questions: what must it carry, how far, how safely and at what cost.",
+   "points": [
+    "Main systems: body, chassis, drivetrain, energy storage, electronics, interior.",
+    "Electric drivetrains have fewer moving parts, but a heavy and costly battery.",
+    "A platform shares parts among models to spread investment."
+   ],
+   "example": "A delivery firm drives 70 km a day and returns to one yard. It does not need the longest range. A smaller battery saves weight and money, and night charging fits the timetable.",
+   "activity": "Write a short requirements sheet for a vehicle and a user you know.",
+   "standard": "Each requirement has a number and a reason."
+  },
+  "full": {
+   "id": "sector-automotive-and-electric",
+   "title": "Vehicles and electric mobility in practice",
+   "lessons": [
+    "Vehicles and platforms",
+    "Compare drives with facts",
+    "Battery packs",
+    "Respect the high voltage battery",
+    "Build to a steady rhythm",
+    "Preventing failure",
+    "Plan charging that fits the day",
+    "End of life and the final plan"
+   ]
+  }
+ },
+ {
+  "n": 19,
+  "name": "Aerospace and Defence Manufacturing",
+  "file": "sector-course-aerospace-and-defence-manufacturing.html",
+  "who": "Machinists, composite and assembly technicians, inspectors, supplier staff and people exploring aerospace careers. Civil and general manufacturing skills only; no weapons content.",
+  "task": "Prepare a manufacturing and inspection plan for one aircraft-type part",
+  "condition": "A simple bracket or panel from sample drawings, inspection tools and data; reviewed by a mentor and a peer. Real flight parts need approved organisations",
+  "standard": "Plan shows traceability, operations, inspection points, tolerance results, non-conformance handling and a human-factors check",
+  "module": {
+   "title": "Why aerospace is different",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "A small fault at altitude has few second chances. The industry therefore values evidence as highly as the part itself.",
+   "points": [
+    "Airworthiness means a product meets its approved design and is safe to operate.",
+    "Parts without documents are treated as unusable, however good they look.",
+    "Export rules, security and confidentiality may limit what can be shared and with whom."
+   ],
+   "example": "A bolt lies on the bench without a tag. It is the right size and new. It goes into the quarantine bin, not into the aircraft. A new bolt costs 4. An unknown bolt could cost lives.",
+   "activity": "List the documents that should accompany one part from metal to aircraft.",
+   "standard": "Material, process, inspection and release records are all present."
+  },
+  "full": {
+   "id": "sector-aerospace-and-defence-m",
+   "title": "Aerospace manufacturing quality in practice",
+   "lessons": [
+    "Why aerospace is different",
+    "Trace every part, control every change",
+    "Weight, strength and materials",
+    "Measure, and know how much to doubt",
+    "Composites",
+    "Control what you cannot see afterwards",
+    "Assembly and fastening",
+    "Inspection and non-conformance",
+    "Work with human limits",
+    "The manufacturing plan"
+   ]
+  }
+ },
+ {
+  "n": 20,
+  "name": "Chemicals and Advanced Materials",
+  "file": "sector-course-chemicals-and-advanced-materials.html",
+  "who": "Process operators, laboratory assistants, materials testers, quality staff and founders of small formulation businesses.",
+  "task": "Write a safe process and test plan for one low-hazard product",
+  "condition": "A simple product such as a cleaner base, adhesive blend or test material using approved safe ingredients; reviewed by a mentor and a safety person",
+  "standard": "Plan has a hazard review, a mass balance, control limits, a test method with repeatability, waste handling and a cost",
+  "module": {
+   "title": "The industry and its duties",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Chemistry is behind medicines, paints, batteries, food packs and buildings. Its benefits depend on people who respect its hazards.",
+   "points": [
+    "Hazard is what could cause harm; risk includes how likely and how severe under real use.",
+    "Safety data sheets have 16 sections. Read identification, first aid, handling, exposure control and disposal before use.",
+    "Pictograms warn of flammable, corrosive, toxic, oxidising, health and environmental hazards."
+   ],
+   "example": "Two cleaners stand in one cupboard. One contains hypochlorite, the other acid. Mixed, they release toxic chlorine gas. The cupboard is reorganised so that incompatible groups cannot meet, even if a bottle leaks.",
+   "activity": "Read one safety data sheet and write a half-page summary for a new colleague.",
+   "standard": "Summary covers protection, storage, spill, first aid and disposal in plain words."
+  },
+  "full": {
+   "id": "sector-chemicals-and-advanced",
+   "title": "Chemicals and materials in practice",
+   "lessons": [
+    "The industry and its duties",
+    "Read a safety sheet in five minutes",
+    "Follow the mass",
+    "Reactions and control",
+    "Process equipment",
+    "Choose a material for the job",
+    "Know why things break",
+    "Testing and uncertainty",
+    "Exposure, environment and rules",
+    "Scale-up and the plan"
+   ]
+  }
+ },
+ {
+  "n": 21,
+  "name": "Industrial Automation and Robotics",
+  "file": "sector-course-industrial-automation-and-robotics.html",
+  "who": "Operators, maintenance technicians, production engineers and small manufacturers considering their first automated cell.",
+  "task": "Design a safe automation concept for one repetitive task",
+  "condition": "A real or sample task timed ten times, a cell sketch and a free simulator or paper logic; reviewed by a mentor and a peer",
+  "standard": "Concept has cycle time, sensor and actuator list, logic with fault handling, risk assessment, operator role and payback",
+  "module": {
+   "title": "When to automate",
+   "verb": "Evaluate",
+   "hours": 3,
+   "intro": "Automate a good process, not a confused one. First remove waste, then steady the task, then consider machines.",
+   "points": [
+    "Good candidates are repetitive, heavy, hazardous or in need of high consistency.",
+    "Poor candidates change daily, need fine judgement or happen rarely.",
+    "Ask operators where the task varies. They know what the drawing does not."
+   ],
+   "example": "A firm wants a robot to sort returned goods. Every item differs and arrives in random packs. A better first project is the pallet station, where one person lifts 1,200 boxes of 12 kg per shift, 14.4 tonnes in all.",
+   "activity": "Score five tasks for repetition, strain, variation and volume.",
+   "standard": "Choice is supported by observed data and one operator's comments."
+  },
+  "full": {
+   "id": "sector-industrial-automation-a",
+   "title": "Automation and robotics in practice",
+   "lessons": [
+    "Choose the right thing to automate",
+    "Sensors and actuators",
+    "Sense, decide, act",
+    "Robots and grippers",
+    "Keep people safe beside machines",
+    "Commissioning and data",
+    "Find the fault with a method",
+    "People and work",
+    "Business case and concept"
+   ]
+  }
+ },
+ {
+  "n": 22,
+  "name": "Architecture and Urban Planning",
+  "file": "sector-course-architecture-and-urban-planning.html",
+  "who": "Design assistants, drafters, community planners, property staff and students preparing a portfolio.",
+  "task": "Prepare a concept proposal for a small public building or space",
+  "condition": "One real site you may visit, sample rules and three user interviews; reviewed by a mentor and a peer. Building design for permission needs a licensed architect",
+  "standard": "Proposal has a brief, site analysis, area schedule, plan and section, access and climate strategy, and shows how users changed it",
+  "module": {
+   "title": "From need to brief",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Buildings begin with people and activities, not with shapes. A clear brief prevents beautiful answers to the wrong question.",
+   "points": [
+    "List users, activities, times, equipment, money, rules and future change.",
+    "Separate needs from wishes, and note conflicts between users.",
+    "Net area is used space; gross area also includes walls, corridors and services."
+   ],
+   "example": "Clients ask for a library with 40 seats. Interviews show that most visitors need quiet for two hours after school and a place to print. The brief changes to 28 seats, 6 group places, a print corner and longer hours.",
+   "activity": "Interview two users and write a one-page brief.",
+   "standard": "Each requirement is linked to a user or a rule."
+  },
+  "full": {
+   "id": "sector-architecture-and-urban",
+   "title": "Architecture and town planning in practice",
+   "lessons": [
+    "Write a brief that leads to a good building",
+    "Read the site first",
+    "Space, scale and drawings",
+    "Plan for light, heat and every body",
+    "Access for everyone",
+    "Planning rules and density",
+    "Shape streets and decide together",
+    "The proposal"
+   ]
+  }
+ },
+ {
+  "n": 23,
+  "name": "Civil Engineering and Infrastructure",
+  "file": "sector-course-civil-engineering-and-infrastructure.html",
+  "who": "Site technicians, drafters, junior engineers, inspectors, contractors and municipal staff.",
+  "task": "Prepare an outline design and inspection note for one small structure",
+  "condition": "A footpath, culvert or small footbridge, a sketch and sample soil and rainfall data; reviewed by a mentor. Real structures must be designed and signed by a licensed engineer",
+  "standard": "Note gives purpose, loads, ground, drainage, quantities, quality tests, hazards and a maintenance plan",
+  "module": {
+   "title": "Infrastructure serves people",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Roads, bridges, pipes and embankments are judged by the service they give for decades, not by the opening day.",
+   "points": [
+    "Life cycle: need, plan, design, build, use, maintain, renew or remove.",
+    "Design life and return period tell how long and against what event.",
+    "Small failures of drainage cause large failures of roads."
+   ],
+   "example": "A village asks for a wider road. A count shows 90 vehicles and 600 pedestrians a day, and the road floods six times a year. A footpath and a larger culvert serve more people for less money.",
+   "activity": "Observe one piece of infrastructure for an hour and list users, problems and maintenance needs.",
+   "standard": "People on foot are counted as well as vehicles."
+  },
+  "full": {
+   "id": "sector-cpd-engineering",
+   "title": "Professional development for engineers: practice and infrastructure",
+   "lessons": [
+    "Plan your learning like an engineering job",
+    "Infrastructure serves people",
+    "Loads and structural behaviour",
+    "Estimate first, then check",
+    "Soil and foundations",
+    "Concrete and steel",
+    "Water and drainage",
+    "Roads and earthworks",
+    "Quality, safety and inspection",
+    "Learn from failure without blame",
+    "Write so that people can act",
+    "Outline design and maintenance"
+   ]
+  }
+ },
+ {
+  "n": 24,
+  "name": "Construction and Building Technology",
+  "file": "sector-course-construction-and-building-technology.html",
+  "who": "Trades supervisors, site engineers, small contractors, self-builders and career starters.",
+  "task": "Plan the construction of one small building",
+  "condition": "A sample drawing set for a building of up to 100 square metres, price list and calendar; reviewed by a mentor and a peer. Structural and electrical work needs licensed people",
+  "standard": "Plan contains sequence, quantities, programme, quality checks, safety plan, waste plan and budget with contingency",
+  "module": {
+   "title": "People, papers and roles",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Building is teamwork under contract. Know who decides, who designs, who builds and who approves.",
+   "points": [
+    "Typical set: contract, drawings, specification, bill of quantities, programme, permits, safety plan.",
+    "Ask questions in writing before work starts, and record answers.",
+    "Changes need price, time effect and approval before action."
+   ],
+   "example": "The client tells the tiler to use a larger tile. It needs a different base and 3 more days. The supervisor writes a change note: plus 640, plus 3 days. The client signs, and there is no quarrel at the end.",
+   "activity": "Set up a drawing register, a question log and a change form.",
+   "standard": "Each record has number, date, person and status."
+  },
+  "full": {
+   "id": "sector-construction-and-buildi",
+   "title": "Construction in practice",
+   "lessons": [
+    "People, papers and roles",
+    "Plan the order of work",
+    "Structure and envelope",
+    "Work out the quantities",
+    "Prefabrication and digital tools",
+    "Check before it is covered",
+    "Go home healthy",
+    "Programme, budget and handover"
+   ]
+  }
+ },
+ {
+  "n": 25,
+  "name": "Real Estate Development and Management",
+  "file": "sector-course-real-estate-development-and-management.html",
+  "who": "Property managers, brokers in training, small landlords, developers' staff and housing groups. Education only: it is not valuation, tax, legal or investment advice.",
+  "task": "Prepare a feasibility and management plan for one property",
+  "condition": "One real or sample property with public data; reviewed by a mentor and a peer; legal, tax and valuation points marked for licensed professionals",
+  "standard": "Plan contains market evidence, area, income, costs, sensitivity, maintenance calendar, tenant charter and a clear recommendation",
+  "module": {
+   "title": "How property works",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Property is land, buildings and rights. You may own the building, the land, both, or only the right to use them.",
+   "points": [
+    "Rights include ownership, lease, easement, mortgage and planning permission.",
+    "Value comes from use, location, condition, income and rules.",
+    "Never pay a deposit before identity, ownership and claims are checked by a professional."
+   ],
+   "example": "An attractive plot is 30 percent cheaper than its neighbours. The register shows a pipeline easement across the middle, where nothing may be built. Usable area falls by a third, so the price was not a bargain.",
+   "activity": "List the ten documents you would ask for before buying or managing a property.",
+   "standard": "The list separates ownership, planning, building, money and tenants."
+  },
+  "full": {
+   "id": "sector-real-estate-development",
+   "title": "Property development and management in practice",
+   "lessons": [
+    "How property works",
+    "Judge a place and its demand",
+    "Income and value",
+    "Test the numbers honestly",
+    "Check papers and avoid traps",
+    "Leases and fair letting",
+    "Look after tenants and buildings",
+    "Healthy and efficient property",
+    "Recommendation and ethics"
+   ]
+  }
+ },
+ {
+  "n": 26,
+  "name": "Building Services and Facility Management",
+  "file": "sector-course-building-services-and-facility-management.html",
+  "who": "Building technicians, caretakers, office managers, hotel and school facility staff, and service contractors.",
+  "task": "Write an operations plan for one building",
+  "condition": "A real or sample building with asset list and twelve months of bills; reviewed by a mentor and a peer; regulated systems are checked by licensed people",
+  "standard": "Plan has an asset register, maintenance calendar, service levels, energy actions, emergency steps and a yearly budget",
+  "module": {
+   "title": "What a building does all day",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "People notice facilities mainly when something fails. Your work is to make comfort, safety and access ordinary.",
+   "points": [
+    "Hard services keep systems running; soft services include cleaning, security, reception and waste.",
+    "Know the critical users: patients, servers, kitchens, people who cannot use stairs.",
+    "Each asset needs an identity, place, age, condition and responsible person."
+   ],
+   "example": "The clinic's lift stops for a routine service on Tuesday at 10:00, when wheelchair users arrive for therapy. The work is moved to Sunday. The task was right; the time was not.",
+   "activity": "Make an asset register of 20 items for one floor.",
+   "standard": "A stranger can find each asset from the entry."
+  },
+  "full": {
+   "id": "sector-building-services-and-f",
+   "title": "Building services and facility management in practice",
+   "lessons": [
+    "Know what you look after",
+    "Air, heating and cooling",
+    "Power, light and lifts",
+    "Water and hygiene",
+    "Fire and emergency readiness",
+    "Keep people safe and served",
+    "Plan maintenance, do not chase it",
+    "Stop paying for nothing",
+    "Contracts, budget and the plan"
+   ]
+  }
+ },
+ {
+  "n": 27,
+  "name": "Smart Cities and Urban Infrastructure",
+  "file": "sector-course-smart-cities-and-urban-infrastructure.html",
+  "who": "City staff, urban technology suppliers, community groups, students and facility or transport planners.",
+  "task": "Design a pilot for one city service",
+  "condition": "One real local problem, public data and five user interviews; reviewed by a mentor and a peer",
+  "standard": "Pilot states problem, baseline, users, data protection, technology, budget, success and stop criteria, and works for people without a smartphone",
+  "module": {
+   "title": "Start with the city, not the gadget",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "A smart city is one that solves problems well and learns. Technology may help, but it is not the aim.",
+   "points": [
+    "Describe the problem by place, time, people affected and present cost.",
+    "Low-tech answers such as shade, paint and rules may be better.",
+    "Systems are linked: a change in parking changes buses, shops and air."
+   ],
+   "example": "A district plans an app to report broken lamps. A check shows that reports are already known within two days; repair takes 40, because there is no spare-part stock. The stock, not the app, is the first project.",
+   "activity": "Write one problem statement without naming any technology.",
+   "standard": "The statement has a number, a place and affected people."
+  },
+  "full": {
+   "id": "sector-smart-cities",
+   "title": "Smart towns and townships in practice",
+   "lessons": [
+    "Begin with a day in someone's life",
+    "Sensors and networks",
+    "City data",
+    "Join services that residents see as one",
+    "Models and digital twins",
+    "Moving people",
+    "Use street data with care",
+    "Everyone included",
+    "Prove that daily life improved"
+   ]
+  }
+ },
+ {
+  "n": 28,
+  "name": "Surveying, Geospatial Technology and Metrology",
+  "file": "sector-course-surveying-geospatial-technology-and-metrology.html",
+  "who": "Survey assistants, site staff, GIS trainees, inspectors and quality technicians.",
+  "task": "Produce a small survey with a quality statement",
+  "condition": "An open site of up to one hectare, tape and level or phone tools, and free mapping software; reviewed by a mentor and a peer. Legal boundaries need a licensed surveyor",
+  "standard": "Delivery has control points, raw notes, closed levelling, a map with scale and coordinate system, uncertainty and a short report",
+  "module": {
+   "title": "Measurement is a decision",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Every measurement has some doubt. Professionals say how much and whether it is good enough.",
+   "points": [
+    "Accuracy is closeness to the true value; precision is closeness among repeated results.",
+    "Mistakes, systematic errors and random errors need different treatment.",
+    "Choose the method by the tolerance that is needed."
+   ],
+   "example": "Five tape readings are 20.03, 20.02, 20.03, 20.03 and 20.02 m. They are precise. The tape's first 5 cm are cut off and nobody noticed. All are wrong by 5 cm. Repetition cannot reveal this; a check against a known length can.",
+   "activity": "Measure one distance ten times with two methods.",
+   "standard": "Mean, range and possible systematic error are reported."
+  },
+  "full": {
+   "id": "sector-surveying-geospatial-te",
+   "title": "Surveying, maps and measuring in practice",
+   "lessons": [
+    "Measure so that mistakes show themselves",
+    "Distance, angle and slope",
+    "Levelling",
+    "Coordinates and projections",
+    "Understand satellites and coordinates",
+    "Make a map that answers a question",
+    "Say how sure you are",
+    "The survey report"
+   ]
+  }
+ },
+ {
+  "n": 29,
+  "name": "Software Engineering and Application Development",
+  "file": "sector-course-software-engineering-and-application-development.html",
+  "who": "Beginners with basic computer skills, testers, support staff and career changers who want to build reliable software.",
+  "task": "Build and release a small working application",
+  "condition": "A computer, free tools and one real user; any language; reviewed by a mentor and a peer",
+  "standard": "App solves the user's problem, has version history, automated tests, input checks, readable documentation and a way to restore data",
+  "module": {
+   "title": "Understand the user",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Software that nobody needs is a bug in the plan. Begin with a person, a situation and a measure of success.",
+   "points": [
+    "A user story: as a role, I want an action, so that I gain a benefit.",
+    "Acceptance criteria can be tested by yes or no.",
+    "Build the smallest useful version first."
+   ],
+   "example": "A shop asks for an app with loyalty points. Watching for an hour shows that staff cannot find stock. The first version searches stock by name and shelf. It takes one week and saves 40 minutes a day.",
+   "activity": "Interview a user and write three stories with criteria.",
+   "standard": "One story is chosen as first, and the reason is written."
+  },
+  "full": {
+   "id": "sector-software-engineering-an",
+   "title": "Software engineering in practice",
+   "lessons": [
+    "Build the right thing first",
+    "Think in data and steps",
+    "Write code that others can read",
+    "Test where it hurts",
+    "Databases and interfaces",
+    "Security and privacy",
+    "Release small and safely",
+    "Finish, learn, maintain"
+   ]
+  }
+ },
+ {
+  "n": 30,
+  "name": "Artificial Intelligence and Machine Learning",
+  "file": "sector-course-artificial-intelligence-and-machine-learning.html",
+  "who": "Analysts, managers, software staff and domain experts who want to use AI with sound judgement.",
+  "task": "Build and evaluate a small AI solution",
+  "condition": "A public or permitted data set, free tools and one decision to support; reviewed by a mentor and a peer",
+  "standard": "Work includes a baseline, split data, suitable metrics, error analysis, fairness check, model card and a rule for human decisions",
+  "module": {
+   "title": "What AI is and is not",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Machine learning finds patterns in examples and applies them to new cases. It does not understand consequences the way people do.",
+   "points": [
+    "Classification chooses a label, regression a number, clustering finds groups, generation makes text, images or code.",
+    "Use rules when rules are clear. Use learning when patterns are many and examples exist.",
+    "Ask what happens if it is wrong, and who bears the harm."
+   ],
+   "example": "A firm wants AI to calculate tax. The rules are written and exact, so ordinary code is better. Sorting 3,000 free-text requests by topic has no clear rule, and errors are easy to correct. That is the better first use.",
+   "activity": "List five tasks and decide: rule, machine learning or neither.",
+   "standard": "Each decision mentions data, error cost and a person responsible."
+  },
+  "full": {
+   "id": "sector-artificial-intelligence",
+   "title": "Artificial intelligence and machine learning in practice",
+   "lessons": [
+    "See how a machine learns",
+    "Prepare data you can trust",
+    "Baselines and training",
+    "Judge a model without being fooled",
+    "Bias, fairness and rights",
+    "Use text AI with good sense",
+    "Into real use",
+    "Model card and decision"
+   ]
+  }
+ },
+ {
+  "n": 31,
+  "name": "Data Science and Analytics",
+  "file": "sector-course-data-science-and-analytics.html",
+  "who": "Office staff, junior analysts, managers and anyone who works with lists, reports or dashboards.",
+  "task": "Answer one real business or community question with data",
+  "condition": "A permitted data set of at least 200 rows and free tools; reviewed by a mentor and a peer",
+  "standard": "Analysis has a clear question, cleaning log, correct summary, two honest charts, limits, a recommendation and files another person can rerun",
+  "module": {
+   "title": "From question to measure",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Analysis starts with a decision someone must make. If no answer could change that decision, do not start.",
+   "points": [
+    "Turn a vague wish into measure, group, period and comparison.",
+    "Define words: does customer mean registered, paying or active this month?",
+    "Write down what result would lead to which action."
+   ],
+   "example": "'How is the shop doing?' becomes: did average basket value for returning customers change between March and April? If it fell by more than 5 percent, the bundle offer returns. Now the answer is useful.",
+   "activity": "Rewrite three vague questions and define each measure.",
+   "standard": "Every measure can be calculated the same way by two people."
+  },
+  "full": {
+   "id": "sector-data",
+   "title": "Customer experience and data in practice",
+   "lessons": [
+    "Map what the customer lives through",
+    "Ask questions that can be answered honestly",
+    "Clean the data, then read it",
+    "Summaries that tell the truth",
+    "Tables, spreadsheets and SQL",
+    "Charts people can read",
+    "Relationships, tests and causes",
+    "Use data with permission and respect",
+    "The report"
+   ]
+  }
+ },
+ {
+  "n": 32,
+  "name": "Cybersecurity and Digital Trust",
+  "file": "sector-course-cybersecurity-and-digital-trust.html",
+  "who": "Office staff, small-business owners, IT support and beginners aiming for a security role. Defensive skills only.",
+  "task": "Write and test a security plan for a small organisation",
+  "condition": "A real or invented organisation of 5 to 50 people; tests only on systems you own or have written permission for; reviewed by a mentor and a peer",
+  "standard": "Plan has an asset list, five top risks, access rules, tested backup, incident card, supplier check and a 90-day action list",
+  "module": {
+   "title": "What are we protecting?",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Security protects confidentiality, integrity and availability. It exists so that people can work and trust.",
+   "points": [
+    "List data, devices, accounts, services, people and suppliers.",
+    "Rank by the harm if each was exposed, changed or unavailable.",
+    "Know the attacker's likely aims: money, access, information, disruption."
+   ],
+   "example": "A dental clinic fears spies. Its asset list shows that two hours without the appointment system costs more than anything else on an ordinary day. Backup and restore move to the top, before exotic tools.",
+   "activity": "Make a list of 15 assets and choose the five that matter most.",
+   "standard": "Each has an owner and a stated harm."
+  },
+  "full": {
+   "id": "sector-cybersecurity-and-digit",
+   "title": "Cybersecurity and digital trust in practice",
+   "lessons": [
+    "What are we protecting?",
+    "Risk and simple protection",
+    "Lock the accounts that open everything",
+    "See through deception",
+    "Devices, updates and networks",
+    "Be able to come back",
+    "Stay calm in an incident",
+    "Plan and trust"
+   ]
+  }
+ },
+ {
+  "n": 33,
+  "name": "Cloud Computing and Digital Infrastructure",
+  "file": "sector-course-cloud-computing-and-digital-infrastructure.html",
+  "who": "IT support staff, administrators, developers and managers of small organisations moving services online.",
+  "task": "Design and cost a small cloud service",
+  "condition": "A simple web application or file service on paper or in a free account with a spending limit; reviewed by a mentor and a peer",
+  "standard": "Design has a diagram, access rules, backup, monitoring, availability estimate, monthly cost, data location and exit plan",
+  "module": {
+   "title": "What cloud means",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Cloud is computing on demand over a network, measured by use. Someone still owns the buildings, machines and mistakes.",
+   "points": [
+    "Infrastructure as a service gives machines and networks, platform gives a place to run code, software gives a finished application.",
+    "Responsibility is shared: the provider protects the cloud, you protect what you put in it.",
+    "Public, private and hybrid models suit different rules and loads."
+   ],
+   "example": "A firm believes the provider backs up its files in the online office suite. An employee deletes a folder; after the retention period it is gone. The contract had said that customers must keep their own backups.",
+   "activity": "Assign ten duties to provider or customer for each service model.",
+   "standard": "Data, accounts and settings remain with the customer in all three."
+  },
+  "full": {
+   "id": "sector-cloud-computing-and-dig",
+   "title": "Cloud and digital infrastructure in practice",
+   "lessons": [
+    "Know what you are renting",
+    "Regions, networks and names",
+    "Compute choices",
+    "Storage and databases",
+    "Automation as code",
+    "Plan for things to fail",
+    "Keep the bill under control",
+    "Move without chaos"
+   ]
+  }
+ },
+ {
+  "n": 34,
+  "name": "Telecommunications and Connected Systems",
+  "file": "sector-course-telecommunications-and-connected-systems.html",
+  "who": "Field technicians, network trainees, community network founders, sales engineers and IT staff.",
+  "task": "Plan a connection for one small community or site",
+  "condition": "A map, 20 to 200 users, sample equipment data; reviewed by a mentor and a peer; radio licences and tower work need authorised people",
+  "standard": "Plan has demand, link budget, addressing, backup power, service target, safety, cost per user and a local support model",
+  "module": {
+   "title": "How a message travels",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Sound, pictures and data become signals, cross a medium and are rebuilt. Every step can add delay, noise or error.",
+   "points": [
+    "Bandwidth is capacity, throughput what you get, latency the time for the journey.",
+    "Media: copper, fibre, radio and satellite.",
+    "Digital systems check for errors and may send again."
+   ],
+   "example": "A clinic has 100 Mbit per second but video calls stutter. Capacity is not the problem; delay is 640 milliseconds through a distant satellite. A link with 30 Mbit and 40 milliseconds works better for conversation.",
+   "activity": "Measure speed, delay and loss at three times of day.",
+   "standard": "The three measures are explained separately."
+  },
+  "full": {
+   "id": "sector-telecommunications-and",
+   "title": "Telecoms and connected devices in practice",
+   "lessons": [
+    "How a message travels",
+    "Decibels and link budget",
+    "Lay cables you can trust",
+    "Plan wireless that reaches everyone",
+    "IP networks",
+    "Connect sensors that last",
+    "Speed, delay and loss",
+    "Field safety",
+    "A connection that lasts"
+   ]
+  }
+ },
+ {
+  "n": 35,
+  "name": "Digital Product Design and Immersive Technology",
+  "file": "sector-course-digital-product-design-and-immersive-technology.html",
+  "who": "Designers, developers, trainers, marketers and founders shaping an app, website or immersive experience.",
+  "task": "Design and test an interactive prototype",
+  "condition": "One user problem, free design tools and five test participants with consent; reviewed by a mentor and a peer",
+  "standard": "Prototype solves one task, meets basic accessibility, is tested twice with recorded improvements and has a handover pack",
+  "module": {
+   "title": "Finding the real problem",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Design begins with observing people, not with screens. What people do and what they say may differ.",
+   "points": [
+    "Ask about the last time, not about imagined behaviour.",
+    "Note goal, step, workaround, feeling and context.",
+    "Get consent, protect recordings and pay people fairly for time."
+   ],
+   "example": "Users say they want more filters. Watching shows that they do not understand the category names. Four new names help more than ten filters.",
+   "activity": "Observe or interview three people doing one task.",
+   "standard": "Notes separate quotes, observations and your interpretation."
+  },
+  "full": {
+   "id": "sector-digital-product-design",
+   "title": "Digital product design and immersive technology in practice",
+   "lessons": [
+    "Finding the real problem",
+    "Structure and flow",
+    "Arrange a screen so that it speaks",
+    "Design for every body and mind",
+    "Watch people use it",
+    "Use virtual and augmented reality where it helps",
+    "Ethics and well-being",
+    "Handover and improvement"
+   ]
+  }
+ },
+ {
+  "n": 36,
+  "name": "Medicine and Clinical Healthcare",
+  "file": "sector-course-medicine-and-clinical-healthcare.html",
+  "who": "Clinic coordinators, medical assistants, health administrators, students considering medicine and carers who want to understand the system",
+  "task": "Improve one non-clinical step in a patient's journey",
+  "condition": "A simulated clinic with invented patient records; reviewed by a licensed clinician",
+  "standard": "The plan shows the journey, the risk, a safe change, a measure and clear limits on what non-licensed staff may do",
+  "module": {
+   "title": "How clinical care is organised",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Healthcare is a chain of people and handovers. A patient experiences it as one journey, although it may cross ten departments.",
+   "points": [
+    "Primary care is the first contact, secondary care is specialist care, and tertiary care handles complex cases.",
+    "Each role has a legal scope of practice. This course gives awareness and does not qualify anyone to diagnose or treat.",
+    "Delays usually happen between steps, not inside them."
+   ],
+   "example": "A blood test takes 10 minutes and the laboratory 2 hours, yet the patient hears after 6 days. The result waited for a letter to be typed and signed. Mapping the journey shows that 95 percent of the time was waiting.",
+   "activity": "Draw the journey for one invented patient from booking to follow-up and mark each handover.",
+   "standard": "Every step has an owner, a usual time and a known waiting point."
+  },
+  "full": {
+   "id": "sector-cme-medicine",
+   "title": "Learning for doctors: evidence, tests and talk",
+   "lessons": [
+    "How clinical care is organised",
+    "Patient safety basics",
+    "Talk so that people understand",
+    "Records and confidentiality",
+    "Preventing infection",
+    "Read a study without being dazzled",
+    "Reason with test results",
+    "Consent, dignity and ethics",
+    "Improve one thing in your own practice"
+   ]
+  }
+ },
+ {
+  "n": 37,
+  "name": "Nursing and Allied Healthcare",
+  "file": "sector-course-nursing-and-allied-healthcare.html",
+  "who": "Care assistants, family carers, students considering nursing or therapy, and support staff in hospitals, homes and community services",
+  "task": "Plan and hand over safe daily support for one person",
+  "condition": "An invented care plan and a practice partner; checked by a registered nurse or therapist",
+  "standard": "Support respects the plan and the person's wishes, risks are noticed, records are factual and the handover is complete in two minutes",
+  "module": {
+   "title": "The care team and your role",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Nursing and allied health bring many skills to one person. Safe support begins with knowing what you may do and whom to call.",
+   "points": [
+    "Registered nurses, physiotherapists, occupational therapists, dietitians, radiographers and others each have a regulated scope.",
+    "A support worker follows the plan, observes and reports. Tasks are delegated only with training and supervision.",
+    "'I am not trained for that' is a professional answer."
+   ],
+   "example": "A family asks an assistant to change a dressing because the nurse is busy. The assistant explains the limit, makes the person comfortable and calls the nurse, who arrives in 15 minutes. Nobody was put at risk to save time.",
+   "activity": "List ten daily tasks and sort them into yours, delegated only and never yours.",
+   "standard": "A registered professional agrees with every line of your list."
+  },
+  "full": {
+   "id": "sector-cpd-nursing",
+   "title": "Professional development for nurses and care staff",
+   "lessons": [
+    "The care team and your role",
+    "Notice change before it becomes an emergency",
+    "Moving people safely",
+    "Prevent harm in ordinary care",
+    "Food, drink and swallowing",
+    "Supporting independence",
+    "Care for the carers",
+    "Hand over so nothing falls between shifts"
+   ]
+  }
+ },
+ {
+  "n": 38,
+  "name": "Pharmaceuticals and Biotechnology",
+  "file": "sector-course-pharmaceuticals-and-biotechnology.html",
+  "who": "Science students, technicians, quality staff, warehouse and sales teams, and career changers interested in medicines and life sciences",
+  "task": "Prepare a quality and traceability file for one invented product batch",
+  "condition": "Simulated documents only; reviewed by a qualified quality or pharmacy professional",
+  "standard": "Every step can be traced, deviations are assessed, storage evidence is complete and the release decision is left to the authorised person",
+  "module": {
+   "title": "From idea to approved medicine",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "A medicine takes many years from first idea to patient. Most candidates fail, and each stage exists to find failure early.",
+   "points": [
+    "Discovery and laboratory work come before studies in people.",
+    "Early trials look mainly at safety and dose, later ones at benefit in larger groups.",
+    "A regulator reviews quality, safety and benefit before sale."
+   ],
+   "example": "Imagine 5,000 compounds screened, 250 studied further, 5 tested in people and 1 approved. The share approved is 1 of 5,000, or 0.02 percent. This explains both the cost and the need for honest negative results.",
+   "activity": "Draw the stages and write one question that each stage answers.",
+   "standard": "Each stage has a purpose, a decision and a reason to stop."
+  },
+  "full": {
+   "id": "sector-life-sciences",
+   "title": "Life sciences and pharmaceutical practice",
+   "lessons": [
+    "From idea to approved medicine",
+    "Design a fair test",
+    "Biotechnology in plain terms",
+    "Get the lab maths right",
+    "Keep records others can trust",
+    "Clean production and contamination",
+    "Read results with care",
+    "Storage, cold chain and falsified products",
+    "Safety, ethics and honest claims",
+    "The batch file"
+   ]
+  }
+ },
+ {
+  "n": 39,
+  "name": "Medical Devices and Diagnostics",
+  "file": "sector-course-medical-devices-and-diagnostics.html",
+  "who": "Biomedical technicians, engineers, laboratory assistants, purchasing staff and founders with a health device idea",
+  "task": "Build a safety and performance file for a simple non-invasive device concept",
+  "condition": "A paper or bench concept that is never used on patients; reviewed by a biomedical engineer",
+  "standard": "Intended use, risks, controls, test evidence, instructions and service plan agree with one another",
+  "module": {
+   "title": "What counts as a medical device",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "A plaster, a wheelchair, a scanner and a software program can all be medical devices. What matters is the intended purpose.",
+   "points": [
+    "The intended use says what the device does, for whom, by whom and where.",
+    "Higher risk means a higher class and more evidence.",
+    "Rules differ by country, so the class must be confirmed with the local regulator."
+   ],
+   "example": "A wristband counts steps for fitness. The same band is advertised to detect heart disease. The hardware did not change, but the claim did, and with it the likely regulatory duties. Words on a website can create a medical device.",
+   "activity": "Write an intended use statement for your concept in no more than 60 words.",
+   "standard": "User, patient group, place, purpose and one exclusion are stated."
+  },
+  "full": {
+   "id": "sector-healthtech",
+   "title": "Health technology in practice",
+   "lessons": [
+    "What counts as a medical device",
+    "See the journey before you add the tool",
+    "Risk management",
+    "Read a test result without fooling yourself",
+    "Calibration and measurement",
+    "Introduce a tool without causing harm",
+    "Service, records and incident reports",
+    "Protect the record and the person",
+    "The device file"
+   ]
+  }
+ },
+ {
+  "n": 40,
+  "name": "Public Health and Preventive Care",
+  "file": "sector-course-public-health-and-preventive-care.html",
+  "who": "Community workers, teachers, local authority staff, employers, health volunteers and students",
+  "task": "Plan a small prevention project for a real or invented community",
+  "condition": "Public data and voluntary, anonymous input; reviewed by a public health professional",
+  "standard": "The plan identifies need, causes, partners, action, cost, measures, fairness and possible harm",
+  "module": {
+   "title": "Health of a whole population",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Clinical care helps one person at a time. Public health asks why a group becomes ill and what would keep it well.",
+   "points": [
+    "Income, education, housing, work, food and environment shape health.",
+    "Primary prevention stops a problem, secondary finds it early, and tertiary limits damage.",
+    "Small changes for many people can achieve more than large changes for a few."
+   ],
+   "example": "A road has 14 injuries a year. Treatment helps each injured person. A crossing, lower speed and light reduce injuries to 5. Nobody knows which nine people were spared, and that is typical of prevention.",
+   "activity": "Choose one local health problem and name an action at each of the three levels.",
+   "standard": "The three actions differ in timing and target group."
+  },
+  "full": {
+   "id": "sector-public-health-and-preve",
+   "title": "Public health and prevention in practice",
+   "lessons": [
+    "Health of a whole population",
+    "Read health figures fairly",
+    "Break the chain of infection",
+    "Make the healthy choice the easy one",
+    "Screening: benefit and harm",
+    "Water, air, food and heat",
+    "Reach those who are missed",
+    "The community plan"
+   ]
+  }
+ },
+ {
+  "n": 41,
+  "name": "Rehabilitation and Assistive Technology",
+  "file": "sector-course-rehabilitation-and-assistive-technology.html",
+  "who": "Rehabilitation assistants, special educators, carers, designers, technicians and people who use assistive products",
+  "task": "Prepare an assistive solution plan for one everyday goal",
+  "condition": "An invented person or a consenting adult volunteer, with no treatment given; reviewed by a therapist",
+  "standard": "The plan starts with the person's goal, compares three options, includes a safe trial, training, maintenance and a measure of success",
+  "module": {
+   "title": "Ability, disability and participation",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Disability arises when a person's condition meets barriers in the world. Changing the world can be as effective as training the body.",
+   "points": [
+    "Think in three layers: body function, activity and participation in life.",
+    "Use the words the person prefers and speak to the person, not to the companion.",
+    "Two people with the same diagnosis may need very different support."
+   ],
+   "example": "Two people have the same hand weakness. One wants to write by hand, the other wants to cook for the family. The first needs a grip and practice, the second a stable board and light pans. The goal decides, not the diagnosis.",
+   "activity": "Describe one activity through body, activity and participation for an invented person.",
+   "standard": "At least one barrier in the surroundings is named beside the personal factor."
+  },
+  "full": {
+   "id": "sector-rehabilitation-and-assi",
+   "title": "Rehabilitation and assistive technology in practice",
+   "lessons": [
+    "Ability, disability and participation",
+    "Begin with what the person wants",
+    "Measuring function",
+    "Choose and fit an aid",
+    "Change the home and the job",
+    "Seeing, hearing, speaking and digital access",
+    "Follow up and keep it working",
+    "The solution plan"
+   ]
+  }
+ },
+ {
+  "n": 42,
+  "name": "Wellness, Naturopathy and Integrative Health",
+  "file": "sector-course-wellness-naturopathy-and-integrative-health.html",
+  "who": "Wellness coaches, spa and studio staff, yoga practitioners, community leaders and people building healthy routines",
+  "task": "Design a four-week wellness programme for healthy adults",
+  "condition": "Low-risk activities only, no diagnosis or treatment; reviewed by a qualified health professional",
+  "standard": "The programme has screening, clear limits, modest claims, choices, feedback and a referral route",
+  "module": {
+   "title": "What wellness is, and is not",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Wellness helps people build daily habits and a sense of balance. It supports medical care and never replaces it.",
+   "points": [
+    "Wellness, complementary care and medical treatment are different services with different rules.",
+    "Complementary means beside standard care; alternative means instead of it, which can delay needed help.",
+    "Titles, products and practices are regulated differently in each country."
+   ],
+   "example": "A visitor says that a massage might cure her chest pain. The therapist does not begin. Chest pain can be an emergency, so she helps the visitor get medical help at once. Knowing when not to act is a professional skill.",
+   "activity": "Sort twelve services into wellness, complementary care and medical treatment.",
+   "standard": "Each choice is explained and doubtful cases are checked with the local authority."
+  },
+  "full": {
+   "id": "sector-wellness-naturopathy-an",
+   "title": "Wellness and healthy habits in practice",
+   "lessons": [
+    "What wellness is, and is not",
+    "Build habits that stay",
+    "Know your limits and work safely",
+    "Sleep and daily rhythm",
+    "Movement and breath",
+    "Food, herbs and natural claims",
+    "Eat, move, sleep",
+    "Judge health claims",
+    "Stress, listening and boundaries",
+    "The four-week programme"
+   ]
+  }
+ },
+ {
+  "n": 43,
+  "name": "Accounting and Financial Reporting",
+  "file": "sector-course-accounting-and-financial-reporting.html",
+  "who": "Bookkeepers, accounts assistants, small business owners and students starting a finance career",
+  "task": "Close one month for a small invented company",
+  "condition": "A simulated set of 40 transactions; reviewed by a qualified accountant",
+  "standard": "The trial balance agrees, bank is reconciled, adjustments are supported, statements link and three findings are explained",
+  "module": {
+   "title": "What accounts are for",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Accounts tell owners, lenders, staff and authorities what happened, what is owned and what is owed.",
+   "points": [
+    "Assets equal liabilities plus equity.",
+    "Profit is not cash.",
+    "Keep the business separate from the owner's private money."
+   ],
+   "example": "An owner puts 10,000 into a firm and the firm borrows 5,000. Cash is 15,000, the loan 5,000 and equity 10,000. The equation holds: 5,000 + 10,000 = 15,000. Borrowed money increased cash, but it was not income.",
+   "activity": "Show the effect of six events on the accounting equation.",
+   "standard": "The equation balances after every event."
+  },
+  "full": {
+   "id": "sector-cpe-accounts",
+   "title": "Continuing education for accountants",
+   "lessons": [
+    "What accounts are for",
+    "Double entry",
+    "Income, expense and timing",
+    "Stock and long-lived assets",
+    "Reconcile until you can explain every difference",
+    "See the cash before it is gone",
+    "Make fraud and mistakes difficult",
+    "Explain figures so that people decide"
+   ]
+  }
+ },
+ {
+  "n": 44,
+  "name": "Banking and Financial Services",
+  "file": "sector-course-banking-and-financial-services.html",
+  "who": "Bank trainees, payment and customer service staff, small business owners and students of finance",
+  "task": "Prepare a fair service proposal for an invented small business customer",
+  "condition": "Training data and public information only; reviewed by an experienced banker",
+  "standard": "Needs, checks, affordability, costs, risks and next steps are clear, and no product is recommended without a reason",
+  "module": {
+   "title": "What a bank does",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Banks keep money safe, move it, lend it and manage risk. They operate on trust and under supervision.",
+   "points": [
+    "Deposits are a bank's debt to its customers.",
+    "A bank earns interest margin, fees and other income, and must cover losses and costs.",
+    "Capital absorbs losses; liquidity pays obligations on time."
+   ],
+   "example": "A bank receives 1,000,000 in deposits at 2 percent and lends 800,000 at 7 percent. Interest received is 56,000, interest paid 20,000 and the difference 36,000. From this come staff, systems, losses and taxes, so it is not pure profit.",
+   "activity": "Draw how one deposit and one loan affect a simple bank balance sheet.",
+   "standard": "You can explain why a profitable bank can still run short of cash."
+  },
+  "full": {
+   "id": "sector-fintech",
+   "title": "Financial technology in practice",
+   "lessons": [
+    "What a bank does",
+    "Follow the money through one payment",
+    "Reconcile to the last coin",
+    "Interest and the price of money",
+    "Credit judgement",
+    "Knowing the customer",
+    "Stop fraud early and protect people",
+    "Show the full price and treat people fairly",
+    "The customer proposal"
+   ]
+  }
+ },
+ {
+  "n": 45,
+  "name": "Insurance and Risk Management",
+  "file": "sector-course-insurance-and-risk-management.html",
+  "who": "Insurance trainees, brokers' assistants, business owners, project staff and risk coordinators",
+  "task": "Produce a risk and insurance review for a small invented organisation",
+  "condition": "Public or invented information; reviewed by a licensed insurance professional",
+  "standard": "Top risks are ranked, controls come before cover, gaps and exclusions are visible, and the claim and recovery steps are workable",
+  "module": {
+   "title": "Risk in everyday language",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Risk is the effect of uncertainty on what we want to achieve. It is not the same as danger, and not every risk can be insured.",
+   "points": [
+    "Describe cause, event and consequence.",
+    "Risk can be avoided, reduced, shared or accepted.",
+    "Insurance pays money after certain losses. It does not prevent the event."
+   ],
+   "example": "'Fire' is a poor description. Better: because oily cloths are stored near a heater, a fire could start and stop production for six weeks. Now a control is visible at once: a metal bin and a safe place.",
+   "activity": "Describe eight risks of an invented workshop by cause, event and consequence.",
+   "standard": "For each risk at least one cause can be influenced."
+  },
+  "full": {
+   "id": "sector-insurance-and-risk-mana",
+   "title": "Insurance and risk in practice",
+   "lessons": [
+    "Risk in everyday language",
+    "Rank risks and choose an answer",
+    "How insurance works",
+    "Read a policy before you need it",
+    "See how a premium is made",
+    "Handle a claim fairly",
+    "Large losses and continuity",
+    "The risk review"
+   ]
+  }
+ },
+ {
+  "n": 46,
+  "name": "Investment and Enterprise Development",
+  "file": "sector-course-investment-and-enterprise-development.html",
+  "who": "Founders, family business owners, finance staff, development workers and people who want to understand investment decisions",
+  "task": "Prepare an investment memo for one invented enterprise",
+  "condition": "Public or invented figures, no real offer of securities; reviewed by a finance professional",
+  "standard": "The memo shows problem, model, cash need, three scenarios, risks, terms and a reasoned yes, no or not yet",
+  "module": {
+   "title": "Return, risk and time",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Investing means giving up money today for an uncertain benefit later. Every return needs a question about risk and time.",
+   "points": [
+    "Higher possible return usually comes with higher risk or less access to the money.",
+    "Inflation reduces what future money can buy.",
+    "Never invest money that is needed for food, rent or emergencies. Personal advice belongs to a licensed adviser."
+   ],
+   "example": "10,000 grows to 10,600 in one year, a return of 6 percent. Prices rise by 4 percent. The real gain is only about 1.9 percent. Someone who hears '6 percent' without inflation expects too much.",
+   "activity": "Compare three invented offers by return, risk, term and access to money.",
+   "standard": "You can say which information is missing before a decision."
+  },
+  "full": {
+   "id": "sector-commercial",
+   "title": "Business services, shared workplaces and investment",
+   "lessons": [
+    "Return, risk and time",
+    "Finding a real opportunity",
+    "Agree the scope before the work",
+    "Unit economics",
+    "Price space and time",
+    "Run an event without surprises",
+    "Keep clients through service levels",
+    "Cash flow and runway",
+    "Value and scenarios",
+    "Sources of finance",
+    "Due diligence and fraud signs",
+    "The investment memo"
+   ]
+  }
+ },
+ {
+  "n": 47,
+  "name": "Business Management and Entrepreneurship",
+  "file": "sector-course-business-management-and-entrepreneurship.html",
+  "who": "New entrepreneurs, small business owners, freelancers, team leaders and students",
+  "task": "Produce a tested one-page business model and a 90-day plan",
+  "condition": "A lawful, low-cost idea and at least five real conversations; reviewed by an experienced business owner",
+  "standard": "The plan is based on evidence, has price and cash numbers, names an owner for each action and has a clear stop or change rule",
+  "module": {
+   "title": "A problem worth solving",
+   "verb": "Analyse",
+   "hours": 3,
+   "intro": "Businesses do not start with a logo. They start with a person who has a problem often enough and strongly enough to want change.",
+   "points": [
+    "Ask about the past, not about promises for the future.",
+    "Find out who uses, who decides and who pays.",
+    "Look at what people do today, including doing nothing."
+   ],
+   "example": "'Would you buy healthy lunches?' receives nine yeses. 'What did you eat on Tuesday and what did it cost?' shows that seven brought food from home. The second question saves the founder from renting a kitchen.",
+   "activity": "Hold five interviews and note words, frequency, cost and present solution.",
+   "standard": "You can name one pattern and one fact that contradicts your idea."
+  },
+  "full": {
+   "id": "sector-sme",
+   "title": "Running a small business well",
+   "lessons": [
+    "A problem worth solving",
+    "The business model",
+    "Know what you really earn",
+    "Keep cash alive",
+    "Win customers who return",
+    "Write down how the work is done",
+    "People and leadership",
+    "Law, risk and responsibility",
+    "The 90-day plan"
+   ]
+  }
+ },
+ {
+  "n": 48,
+  "name": "Legal, Regulatory and Compliance Services",
+  "file": "sector-course-legal-regulatory-and-compliance-services.html",
+  "who": "Legal assistants, compliance and administration staff, company secretaries, business owners and students",
+  "task": "Build a small compliance file for an invented company",
+  "condition": "Public law and invented facts, with no legal advice given; reviewed by a qualified lawyer",
+  "standard": "Obligations have sources and owners, one contract is analysed, controls are tested, and issues are escalated correctly",
+  "module": {
+   "title": "Law, rules and roles",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Law creates rights and duties. Compliance turns those duties into everyday behaviour.",
+   "points": [
+    "Distinguish constitution, statute, regulation, court decision, contract and internal policy.",
+    "Jurisdiction decides which law and which court or authority applies.",
+    "Legal information is general. Legal advice on a case belongs to a qualified lawyer."
+   ],
+   "example": "A company sells from one country to customers in another. A colleague copies a return policy from a website at home. The first question should be: which consumer rules apply to the buyer? The copied text may be useless or unlawful.",
+   "activity": "Classify ten documents by source, binding effect and territory.",
+   "standard": "You can say who made each rule and whom it binds."
+  },
+  "full": {
+   "id": "sector-legal-regulatory-and-co",
+   "title": "Legal support and compliance in practice",
+   "lessons": [
+    "Law, rules and roles",
+    "Find the rules that apply to you",
+    "Read a contract with a pencil",
+    "The obligations register",
+    "Data protection and confidentiality",
+    "Build compliance people can follow",
+    "Handle a concern fairly",
+    "The compliance file"
+   ]
+  }
+ },
+ {
+  "n": 49,
+  "name": "Human Resources and Organisational Development",
+  "file": "sector-course-human-resources-and-organisational-development.html",
+  "who": "HR assistants, team leaders, recruiters, small business owners and people moving into HR",
+  "task": "Design a fair hiring-to-90-days process for one invented role",
+  "condition": "Invented applicants and local employment law checked; reviewed by an HR professional",
+  "standard": "Criteria are job-related, scoring is consistent, onboarding is practical, data is protected and results are measured",
+  "module": {
+   "title": "Work before people",
+   "verb": "Analyse",
+   "hours": 3,
+   "intro": "Before writing 'we need another person', ask what work must be done, how often and to what standard.",
+   "points": [
+    "Look at demand, time, skills, peaks and tasks that can disappear.",
+    "A role needs purpose, results, tasks, authority and conditions.",
+    "Compare hiring, training, redesign and automation."
+   ],
+   "example": "A team wants three staff for 600 cases a month at 30 minutes each: 300 hours. One person has about 120 productive hours, so the need is 2.5. A simpler form saves 5 minutes per case, or 50 hours, and two people are nearly enough.",
+   "activity": "Calculate the work need for one role and suggest two alternatives to hiring.",
+   "standard": "Assumptions about time, absence and quality are visible."
+  },
+  "full": {
+   "id": "sector-women-leadership",
+   "title": "Women in leadership and people management",
+   "lessons": [
+    "Set a direction and choose what to leave",
+    "Work before people",
+    "Job adverts that attract and include",
+    "Structured selection",
+    "The first 90 days",
+    "Performance and feedback",
+    "Speak, ask and negotiate",
+    "Build support around you",
+    "Pay, rights and wellbeing",
+    "Change the system, not only yourself",
+    "The people process"
+   ]
+  }
+ },
+ {
+  "n": 50,
+  "name": "Retail and Electronic Commerce",
+  "file": "sector-course-retail-and-electronic-commerce.html",
+  "who": "Shop owners and staff, online sellers, makers, category assistants and career starters in commerce",
+  "task": "Launch or improve a small shop offer with ten products",
+  "condition": "A test shop or a real lawful shop with permission; reviewed by an experienced retailer",
+  "standard": "Product facts are correct, all costs are included, ordering works from start to return, and one improvement is measured",
+  "module": {
+   "title": "How a shop earns",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Retail connects makers and buyers. The profit lies in many small decisions about range, price, space, stock and service.",
+   "points": [
+    "Sales equal visitors x conversion x average order.",
+    "Gross margin must pay for people, place, delivery, returns and marketing.",
+    "Shop, website, phone and marketplace should feel like one service."
+   ],
+   "example": "1,000 visitors x 3 percent x 40 = 1,200 in sales. Conversion of 3.5 percent gives 1,400. That is 200 more without a single extra visitor. First the leak, then the tap.",
+   "activity": "Calculate the three factors for an invented week and test one change.",
+   "standard": "You can name the factor with the best chance of improvement."
+  },
+  "full": {
+   "id": "sector-retail",
+   "title": "Retail in practice, in store and online",
+   "lessons": [
+    "How a shop earns",
+    "Customers and range",
+    "Price with margin in mind",
+    "Serve people well on the floor and on the screen",
+    "Keep the right stock",
+    "Orders, payments and safety",
+    "Put things right when they go wrong",
+    "The working shop"
+   ]
+  }
+ },
+ {
+  "n": 51,
+  "name": "Wholesale Trade and Distribution",
+  "file": "sector-course-wholesale-trade-and-distribution.html",
+  "who": "Wholesale buyers, sales staff, distributors, importers, warehouse coordinators and small traders",
+  "task": "Prepare a complete trade offer for one product line",
+  "condition": "Invented supplier and customer or published prices; reviewed by an experienced trader",
+  "standard": "Landed cost, margin, stock, delivery, credit and documents agree and three possible failures have a plan",
+  "module": {
+   "title": "The role of the wholesaler",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "A wholesaler earns by making trade easier: joining many small needs, holding stock, breaking bulk and carrying risk.",
+   "points": [
+    "Customers buy availability, credit, choice and advice, not only goods.",
+    "Without added value producer and retailer will deal directly.",
+    "Margins are often thin, so errors are costly."
+   ],
+   "example": "Ten shops each need 30 boxes, but the factory sells at least 300. The wholesaler buys 300, delivers 30 to each and allows payment after 30 days. Its service is quantity, time and credit.",
+   "activity": "Describe five services of a wholesaler and who would pay for each.",
+   "standard": "Each service solves a specific problem for buyer or supplier."
+  },
+  "full": {
+   "id": "sector-wholesale-trade-and-dis",
+   "title": "Wholesale and distribution in practice",
+   "lessons": [
+    "The role of the wholesaler",
+    "Choose products and suppliers with open eyes",
+    "Price with every cost inside",
+    "Price lists and volume",
+    "Keep stock moving",
+    "Give credit without losing sleep",
+    "Documents and trade rules",
+    "The trade offer"
+   ]
+  }
+ },
+ {
+  "n": 52,
+  "name": "Logistics and Supply Chain Management",
+  "file": "sector-course-logistics-and-supply-chain-management.html",
+  "who": "Logistics coordinators, planners, warehouse and purchasing staff, operations managers and students",
+  "task": "Redesign one supply chain for service, cost and resilience",
+  "condition": "Invented or anonymised data for one product; reviewed by a logistics professional",
+  "standard": "The design shows flow, stock, transport, risk, emissions and cost, and gives a better option with clear assumptions",
+  "module": {
+   "title": "Flow from source to customer",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "A supply chain moves goods, information and money. A problem in one flow quickly appears in the others.",
+   "points": [
+    "Map supplier, making, storage, transport, customer and return.",
+    "Distinguish working time from waiting time.",
+    "Improve the whole chain, not one department at the expense of another."
+   ],
+   "example": "A product needs 6 hours of work but 24 days from order to delivery. If the chain runs around the clock, work is 6 of 576 hours, about 1 percent. The greatest chance lies in waiting, not faster machines.",
+   "activity": "Draw the flows of an everyday product and mark three waiting points.",
+   "standard": "Goods, information and money appear as separate lines."
+  },
+  "full": {
+   "id": "sector-logistics-and-supply-ch",
+   "title": "Logistics and supply chains in practice",
+   "lessons": [
+    "Flow from source to customer",
+    "Estimate demand and admit the error",
+    "Inventory",
+    "Sourcing and partners",
+    "Warehouse design",
+    "Compare transport by total cost",
+    "Measure what the customer feels",
+    "Prepare for the day it breaks",
+    "The better chain"
+   ]
+  }
+ },
+ {
+  "n": 53,
+  "name": "Road and Rail Transportation",
+  "file": "sector-course-road-and-rail-transportation.html",
+  "who": "Transport coordinators, drivers and station staff, technicians, dispatchers, planners and career changers",
+  "task": "Create a safe service plan for one short road or rail connection",
+  "condition": "Invented route and published rules, no operation of vehicles; reviewed by a transport professional",
+  "standard": "Demand, timetable, crew, vehicle, maintenance, access, safety and disruption plan fit together",
+  "module": {
+   "title": "The transport system",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "A journey works when vehicle, way, people, rules, energy and information work together.",
+   "points": [
+    "Road is flexible to the door; rail moves many people and tonnes along fixed ways.",
+    "Capacity is limited at junctions, platforms and turning points.",
+    "Safety and technical rules are set locally and need licensed staff."
+   ],
+   "example": "A full train carries 600 people. With 1.2 people per car the same demand needs 500 cars. Yet the train helps only if people can reach the station safely. The first and last kilometre belong to the plan.",
+   "activity": "Describe one journey from door to door and mark each change.",
+   "standard": "Waiting, walking, information and access are included."
+  },
+  "full": {
+   "id": "sector-road-and-rail-transport",
+   "title": "Road and rail transport in practice",
+   "lessons": [
+    "The transport system",
+    "Plan a trip that ends well",
+    "Demand and timetable",
+    "Drivers, crews and working time",
+    "Maintain, and learn from delays",
+    "Secure the load, protect the road",
+    "Know the cost of a kilometre",
+    "The service plan"
+   ]
+  }
+ },
+ {
+  "n": 54,
+  "name": "Aviation and Airport Services",
+  "file": "sector-course-aviation-and-airport-services.html",
+  "who": "Airport service staff, ground handling trainees, travel staff, students and career changers interested in aviation",
+  "task": "Plan one safe turnaround and disruption response",
+  "condition": "An invented flight and general public information, with no restricted security data; reviewed by an aviation professional",
+  "standard": "Tasks, times, critical path, safety zones, passenger care and handover are clear, and safety never yields to punctuality",
+  "module": {
+   "title": "The aviation team",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Before an aircraft leaves, dozens of organisations have worked together. Each depends on accurate information from the others.",
+   "points": [
+    "Airline, airport, air traffic control, ground handling, maintenance and authorities have different duties.",
+    "The commander is responsible for the aircraft; air traffic control separates and directs traffic.",
+    "Licences, training and local authority rules decide who may do which task."
+   ],
+   "example": "A gate agent sees no fuel vehicle and announces 'fuel problem'. In fact a new load calculation is awaited. The better message is: 'We are waiting for a final check and will update you at 14:20.' It is true and does not guess.",
+   "activity": "Draw the parties involved in one departure and their main information.",
+   "standard": "No safety-critical decision is given to the wrong role."
+  },
+  "full": {
+   "id": "sector-aviation-and-airport-se",
+   "title": "Aviation and airport services in practice",
+   "lessons": [
+    "The aviation team",
+    "Safety and just culture",
+    "Passenger journey",
+    "Stay alive on the apron",
+    "Follow an aircraft on the ground",
+    "Weight, weather and limits",
+    "Handle cargo and baggage correctly",
+    "Security awareness and service",
+    "Serve people in stress"
+   ]
+  }
+ },
+ {
+  "n": 55,
+  "name": "Maritime and Port Services",
+  "file": "sector-course-maritime-and-port-services.html",
+  "who": "Port and shipping office staff, logistics workers, seafaring trainees, surveyors' assistants and coastal communities",
+  "task": "Plan one ship call from arrival notice to departure",
+  "condition": "Invented vessel and terminal, with no navigation use; reviewed by a maritime professional",
+  "standard": "Times, berth, cargo, documents, safety, crew needs, environment and delay plan are connected",
+  "module": {
+   "title": "Ships, ports and people",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "A port is a meeting place of sea, land, cargo, authority and community. The ship is a workplace and also a home.",
+   "points": [
+    "Container, bulk, tanker, roll-on and passenger ships need different terminals.",
+    "The master carries responsibility for the ship; pilot, agent, terminal and authorities have separate roles.",
+    "Licences and international, flag and port rules apply."
+   ],
+   "example": "A small container ship brings 900 boxes. If only 60 lorries an hour can pass the gate, delivering all of them needs 900 / 60 = 15 hours, even with perfect cranes. The port ends in the city, not at the quay.",
+   "activity": "Draw a ship call with eight participants and their questions.",
+   "standard": "Responsibility for ship, terminal and cargo is not mixed up."
+  },
+  "full": {
+   "id": "sector-maritime-and-port-servi",
+   "title": "Shipping and port services in practice",
+   "lessons": [
+    "Understand ships and time in port",
+    "Stability, load and limits",
+    "Plan the berth and the yard",
+    "Get papers right the first time",
+    "Work safely at the water's edge",
+    "Crew welfare and fair work",
+    "Sea, air and community",
+    "The ship call plan"
+   ]
+  }
+ },
+ {
+  "n": 56,
+  "name": "Hospitality, Tourism and Travel",
+  "file": "sector-course-hospitality-tourism-and-travel.html",
+  "who": "Hotel, restaurant and travel staff, guides, hosts, small guesthouse owners and career starters",
+  "task": "Design a two-day guest experience for one place",
+  "condition": "Invented bookings and permitted local information; reviewed by a hospitality professional and a resident",
+  "standard": "The offer is accessible, safe, costed, fair to the community and includes a service recovery plan",
+  "module": {
+   "title": "The guest journey",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Guests remember a few moments, not each task. A journey begins with a search and ends long after the farewell.",
+   "points": [
+    "Map search, booking, arrival, stay, departure and memory.",
+    "Find the moments of doubt, effort and delight.",
+    "Staff behind the scenes shape the experience as much as the front desk."
+   ],
+   "example": "A guest arrives at 23:40 after a delay. The room is excellent, but nobody explains how to enter. A message with door code, light and phone number costs nothing and prevents the worst moment of the stay.",
+   "activity": "Map one stay for a family and one for a person travelling alone.",
+   "standard": "Each journey has three improvements, one of them before arrival."
+  },
+  "full": {
+   "id": "sector-hospitality-tourism-and",
+   "title": "Hospitality and tourism in practice",
+   "lessons": [
+    "The guest journey",
+    "Welcome so that people feel expected",
+    "Rooms and quality",
+    "Food and allergens",
+    "Know the numbers of rooms and menus",
+    "Make tourism that the place can bear",
+    "Turn a complaint into trust",
+    "The two-day offer"
+   ]
+  }
+ },
+ {
+  "n": 57,
+  "name": "Education and Professional Training",
+  "file": "sector-course-education-and-professional-training.html",
+  "who": "New teachers, workplace trainers, tutors, community educators and experts who want to teach",
+  "task": "Plan, teach and improve one 45-minute lesson",
+  "condition": "At least three consenting learners or peers; observed by an experienced educator",
+  "standard": "Outcomes, activities and assessment match, all learners can take part, and evidence leads to one improvement",
+  "module": {
+   "title": "Learning is change",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Teaching is not the same as talking. Learning means that a person can later remember, understand or do something better.",
+   "points": [
+    "New knowledge connects with what a learner already knows.",
+    "Attention and working memory are limited.",
+    "Recalling after some time strengthens learning more than rereading."
+   ],
+   "example": "A trainer shows 60 slides in 60 minutes. The next day participants remember four points. With four short parts, each followed by a question and practice, they solve seven of ten cases one week later.",
+   "activity": "Divide a topic you know into four small steps with a recall question for each.",
+   "standard": "Each step builds on the previous one."
+  },
+  "full": {
+   "id": "sector-cpd-teachers",
+   "title": "Professional development for teachers and trainers",
+   "lessons": [
+    "Learning is change",
+    "Plan from the end backwards",
+    "Teach a class where everyone is different",
+    "Explain and model",
+    "Give feedback that is used",
+    "Find out who has understood",
+    "Inclusion and safeguarding",
+    "Teach, observe, improve"
+   ]
+  }
+ },
+ {
+  "n": 58,
+  "name": "Educational Technology and Learning Design",
+  "file": "sector-course-educational-technology-and-learning-design.html",
+  "who": "Teachers, trainers, instructional designers, content creators, product teams and learning administrators",
+  "task": "Build and test a 15-minute online micro-course",
+  "condition": "Free or approved tools and five consenting testers; reviewed by an educator and an accessibility reviewer",
+  "standard": "One outcome is achieved, course works on phone and keyboard, media has alternatives, data is limited and evidence leads to a revision",
+  "module": {
+   "title": "Choose learning before technology",
+   "verb": "Analyse",
+   "hours": 3,
+   "intro": "Technology is valuable when it solves a learning problem. Sometimes a checklist, conversation or better process is enough.",
+   "points": [
+    "Ask whether the gap is knowledge, skill, motivation, access or environment.",
+    "Define learner, situation, outcome and evidence.",
+    "Compare benefit, cost, access and upkeep."
+   ],
+   "example": "Staff enter the wrong code 40 times a month. A course is requested. Observation shows that two codes look almost the same on screen. A new label reduces errors to 6. The most useful course was the one not built.",
+   "activity": "Investigate one performance problem and choose the smallest useful solution.",
+   "standard": "The decision is supported by at least two pieces of evidence."
+  },
+  "full": {
+   "id": "sector-edtech",
+   "title": "Education technology in practice",
+   "lessons": [
+    "Start with the outcome, not the tool",
+    "Build a short unit that teaches",
+    "Media that helps",
+    "Access by design",
+    "Platforms and connections",
+    "Read learner data honestly and keep it safe",
+    "AI with human judgement",
+    "Run a pilot someone can say yes to"
+   ]
+  }
+ },
+ {
+  "n": 59,
+  "name": "Media, Broadcasting and Journalism",
+  "file": "sector-course-media-broadcasting-and-journalism.html",
+  "who": "Reporters, community media teams, presenters, producers, communication staff and students",
+  "task": "Produce a verified three-minute news story",
+  "condition": "Public interest topic, consent where needed and two independent sources; reviewed by an experienced editor",
+  "standard": "Facts are supported, voices are fair, context is clear, risks are checked and corrections are possible",
+  "module": {
+   "title": "What news is for",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Journalism gives people reliable information about their lives and power. Attention alone is not public value.",
+   "points": [
+    "Ask what is new, important, useful, unusual and close to the audience.",
+    "Separate news, analysis, opinion, advertising and entertainment.",
+    "Editorial independence protects trust."
+   ],
+   "example": "A council changes 14 bus stops. The celebrity opening one may bring clicks. For residents the more important questions are who loses a connection, when it begins and how they can object.",
+   "activity": "Compare three topics by relevance, evidence and possible harm.",
+   "standard": "The choice serves an audience need and is not based only on expected clicks."
+  },
+  "full": {
+   "id": "sector-media-broadcasting-and",
+   "title": "Media and journalism in practice",
+   "lessons": [
+    "Find a story that matters",
+    "Finding and judging sources",
+    "Verify before you publish",
+    "Interviews",
+    "Clear writing and numbers",
+    "Tell it for ear and eye",
+    "Law, ethics and harm",
+    "Earn money and keep trust",
+    "Publish and correct"
+   ]
+  }
+ },
+ {
+  "n": 60,
+  "name": "Film, Animation and Visual Effects",
+  "file": "sector-course-film-animation-and-visual-effects.html",
+  "who": "Beginner filmmakers, animators, editors, designers, content teams and students building a portfolio",
+  "task": "Produce a 60-second film with one animated or composited shot",
+  "condition": "Original or licensed material and consenting participants; reviewed by a working media professional",
+  "standard": "The story is clear, pictures and sound serve it, work is safe, rights are recorded and the final file meets the brief",
+  "module": {
+   "title": "Story in pictures",
+   "verb": "Create",
+   "hours": 3,
+   "intro": "A film is a change made visible. Even one minute can show a person who wants something and meets an obstacle.",
+   "points": [
+    "Write want, obstacle, choice and change.",
+    "Show an action before explaining it in dialogue.",
+    "The limits of time and budget can sharpen an idea."
+   ],
+   "example": "'Loneliness in the city' is a theme. A scene: a woman sets two cups on the table, looks at the clock, puts one away. At the end her neighbour knocks with an empty cup. No sentence is necessary.",
+   "activity": "Write a one-minute story in eight sentences without dialogue.",
+   "standard": "A listener can name the wish, obstacle and change."
+  },
+  "full": {
+   "id": "sector-film-animation-and-visu",
+   "title": "Film, animation and visual effects in practice",
+   "lessons": [
+    "Shape a story in one page",
+    "Plan and shoot in one day",
+    "Camera and light",
+    "Sound first aid",
+    "Editing and rhythm",
+    "Make it move, make it believable",
+    "Effects and compositing",
+    "Finish, deliver and earn"
+   ]
+  }
+ },
+ {
+  "n": 61,
+  "name": "Arts, Design and Creative Production",
+  "file": "sector-course-arts-design-and-creative-production.html",
+  "who": "Artists, craft makers, graphic and product designers, creative assistants and beginners building a portfolio",
+  "task": "Complete one small creative commission from brief to delivery",
+  "condition": "A real consenting client or invented brief; reviewed by a working designer or maker",
+  "standard": "The work answers the brief, choices are explained, rights and cost are clear and files or objects are ready for use",
+  "module": {
+   "title": "From wish to brief",
+   "verb": "Analyse",
+   "hours": 3,
+   "intro": "A client often describes a solution before the problem is understood. A good brief gives freedom inside clear limits.",
+   "points": [
+    "Ask about audience, purpose, place, message, date, budget and success.",
+    "Separate facts, taste and assumptions.",
+    "Confirm scope and number of revisions in writing."
+   ],
+   "example": "'Make the logo bigger' hides the real wish: people cannot find the entrance. The designer observes visitors. An arrow at eye level works better than a logo three times the size.",
+   "activity": "Interview a client for ten minutes and write a one-page brief.",
+   "standard": "The client agrees that problem, limits and success are correctly described."
+  },
+  "full": {
+   "id": "sector-arts",
+   "title": "Arts: make it, finish it and live from it",
+   "lessons": [
+    "From wish to brief",
+    "Research and respectful inspiration",
+    "Many ideas before one",
+    "Build a practice that survives busy weeks",
+    "Composition and hierarchy",
+    "Colour, type and access",
+    "Material and making",
+    "Shape a piece until it is finished",
+    "Show the work so people can meet it",
+    "Earn fairly from your work"
+   ]
+  }
+ },
+ {
+  "n": 62,
+  "name": "Publishing and Digital Content Development",
+  "file": "sector-course-publishing-and-digital-content-development.html",
+  "who": "Writers, editors, content managers, small publishers, documentation teams and subject experts",
+  "task": "Publish a 12-page booklet or equal digital guide",
+  "condition": "Original or properly licensed content; reviewed by a subject expert and an editor",
+  "standard": "The guide meets a reader need, facts are sourced, language is clear, files are accessible and an update plan is included",
+  "module": {
+   "title": "Reader and purpose",
+   "verb": "Analyse",
+   "hours": 3,
+   "intro": "Good content begins before writing. Someone needs to know, decide or do something in a real situation.",
+   "points": [
+    "Describe reader, question, place, time and prior knowledge.",
+    "Choose one main purpose.",
+    "Study existing content and fill a genuine gap."
+   ],
+   "example": "'A guide to moving house for everyone' becomes 'What first-time tenants need to check on moving day'. Now a list of meter readings, photos, keys and contacts is useful, while the history of housing can go.",
+   "activity": "Hold three reader conversations and write a promise in one sentence.",
+   "standard": "Topic, reader and useful result can be recognised in the promise."
+  },
+  "full": {
+   "id": "sector-humanities",
+   "title": "Humanities and publishing: read, write and connect",
+   "lessons": [
+    "Reader and purpose",
+    "Architecture of content",
+    "Write so that a busy reader understands",
+    "Weigh a source before you trust it",
+    "Build an argument that is fair",
+    "Work across languages and cultures",
+    "Search and discovery",
+    "Rights and production",
+    "Publish, measure, renew"
+   ]
+  }
+ },
+ {
+  "n": 63,
+  "name": "Sports, Recreation and Event Management",
+  "file": "sector-course-sports-recreation-and-event-management.html",
+  "who": "Coaches' assistants, club volunteers, recreation staff, event organisers and community leaders",
+  "task": "Plan and run a small inclusive activity event",
+  "condition": "Low-risk activity, permission and suitable qualified support; reviewed by an event or sport professional",
+  "standard": "People know what to do, risks and emergencies are covered, budget works, access is real and results lead to improvement",
+  "module": {
+   "title": "Why people take part",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Winning is only one reason to move. Friendship, health, identity, calm and fun bring many people back.",
+   "points": [
+    "Ask what participants enjoy, fear and need.",
+    "Distinguish competition, learning, play and recreation.",
+    "Notice who is absent."
+   ],
+   "example": "A football evening has 30 boys and two girls. Posters are not the main problem. The route is dark and there are no private changing rooms. Better light, a walking group and a changed room raise participation to 14 girls.",
+   "activity": "Speak with people who take part and those who do not.",
+   "standard": "The design responds to at least one barrier outside the activity itself."
+  },
+  "full": {
+   "id": "sector-cpd-sport",
+   "title": "Coaching, fitness and sport in practice",
+   "lessons": [
+    "Why people take part",
+    "Plan a session people want to come back to",
+    "Build load slowly, and respect rest",
+    "Teach a skill so that it stays",
+    "Facilities and equipment",
+    "Budget and participation",
+    "Crowds, weather and emergency",
+    "Keep people safe and welcome",
+    "Run, learn, continue"
+   ]
+  }
+ },
+ {
+  "n": 64,
+  "name": "Public Administration and Governance",
+  "file": "sector-course-public-administration-and-governance.html",
+  "who": "Public service trainees, local officials, community representatives, civil society staff and students",
+  "task": "Improve one public service with a short policy and delivery brief",
+  "condition": "Public information and an invented or approved case; reviewed by a public administration professional",
+  "standard": "Problem, legal basis, options, fairness, budget, delivery, participation and evaluation are clear and politically neutral",
+  "module": {
+   "title": "Public value and trust",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Public organisations use authority and shared money. They must serve lawfully, fairly and openly, including people who did not choose the government.",
+   "points": [
+    "Separate political decision and professional administration.",
+    "Public value includes result, fairness, rights and trust.",
+    "Declare conflicts and refuse improper gifts."
+   ],
+   "example": "A permit is processed in 5 days for people with contacts and in 40 days for others. The average of 22 days hides the injustice. A visible queue and reasons for exceptions matter more than a faster average.",
+   "activity": "Assess an invented service by result, access, fairness and trust.",
+   "standard": "The judgement includes people who are missing from the statistics."
+  },
+  "full": {
+   "id": "sector-public-administration-a",
+   "title": "Public administration in practice",
+   "lessons": [
+    "Public value and trust",
+    "Law, roles and decisions",
+    "Defining a policy problem",
+    "Options and effects",
+    "Read and explain a budget",
+    "Buy fairly and well",
+    "See the service through the citizen's eyes",
+    "Decide with people, and answer for it",
+    "Deliver, evaluate and report"
+   ]
+  }
+ },
+ {
+  "n": 65,
+  "name": "Social Development and Community Services",
+  "file": "sector-course-social-development-and-community-services.html",
+  "who": "Community workers, volunteers, charity staff, social enterprise teams, local leaders and students",
+  "task": "Design a three-month community project with local people",
+  "condition": "Voluntary participation, protected data and safe scope; reviewed by an experienced social practitioner",
+  "standard": "Need and strengths come from the community, risks are reduced, roles and money are clear and people can judge the result",
+  "module": {
+   "title": "People, power and dignity",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Development should increase people's choices. Good intentions can still remove dignity when outsiders define every need.",
+   "points": [
+    "Ask who decides, benefits, pays and is not heard.",
+    "Use respectful language and avoid saviour stories.",
+    "Consent must be voluntary, informed and reversible."
+   ],
+   "example": "A programme gives sewing machines to 30 women. Only four want to sew. Others ask for childcare and evening transport. If they had been asked first, the same budget could have opened more choices.",
+   "activity": "Examine an invented project for hidden assumptions about people.",
+   "standard": "The new description names agency, strength and choice."
+  },
+  "full": {
+   "id": "sector-social-sciences",
+   "title": "Social sciences: understand people and communities",
+   "lessons": [
+    "People, power and dignity",
+    "Ask a question worth answering",
+    "Listen so that people can speak",
+    "Choose people fairly",
+    "Safeguarding and do no harm",
+    "Goals and theory of change",
+    "Livelihoods and social enterprise",
+    "Partners, money and volunteers",
+    "Turn findings into change",
+    "The project and its future"
+   ]
+  }
+ },
+ {
+  "n": 66,
+  "name": "Safety, Emergency and Disaster Management",
+  "file": "sector-course-safety-emergency-and-disaster-management.html",
+  "who": "Safety coordinators, wardens, facility staff, school and community teams, volunteers and career starters",
+  "task": "Write and test an emergency plan for one small site",
+  "condition": "Tabletop or approved low-risk drill; reviewed by a competent safety professional and local rules checked",
+  "standard": "Hazards, triggers, roles, people needing help, assembly, communication, recovery and lessons are complete",
+  "module": {
+   "title": "Hazard, exposure and disaster",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "A storm is a hazard. It becomes a disaster when people, homes and services are exposed and unable to cope.",
+   "points": [
+    "Risk joins hazard, exposure and vulnerability.",
+    "Prevention, preparation, response and recovery form a cycle.",
+    "Ask who is affected most and why."
+   ],
+   "example": "Two streets receive the same rain. In one, drains are clear and residents receive a warning. In the other, families live in basements and get no message. The water is the same, the disaster is not.",
+   "activity": "Compare two invented places facing the same hazard.",
+   "standard": "At least three factors that people can influence are named."
+  },
+  "full": {
+   "id": "sector-safety-emergency-and-di",
+   "title": "Safety and emergency management in practice",
+   "lessons": [
+    "Hazard, exposure and disaster",
+    "Find the danger before it finds you",
+    "Warning and communication",
+    "Evacuation for everyone",
+    "Lead the first hour",
+    "First minutes and personal safety",
+    "Recover, and come back stronger",
+    "Write a plan that fits on one page"
+   ]
+  }
+ },
+ {
+  "n": 67,
+  "name": "Research, Innovation and Technology Transfer",
+  "file": "sector-course-research-innovation-and-technology-transfer.html",
+  "who": "Student researchers, innovation teams, laboratory staff, founders, research managers and curious professionals",
+  "task": "Take one small idea from question to a transfer decision",
+  "condition": "Low-risk test, ethical approval where needed and invented business figures; reviewed by a researcher",
+  "standard": "Question, method, data, limits, rights, users and next stage are traceable, including a possible decision to stop",
+  "module": {
+   "title": "Curiosity to question",
+   "verb": "Analyse",
+   "hours": 3,
+   "intro": "Research reduces uncertainty in a systematic way. A good question can surprise the person who asks it.",
+   "points": [
+    "Define population, comparison, outcome, setting and time.",
+    "Search existing knowledge before collecting new data.",
+    "Separate exploration from testing a prediction."
+   ],
+   "example": "'Do plants improve offices?' becomes: do three plants in a room change temperature, humidity or reported comfort over four weeks? These are three different outcomes, so one main outcome is chosen beforehand.",
+   "activity": "Turn a broad idea into one main question and two secondary questions.",
+   "standard": "A possible result could contradict your expectation."
+  },
+  "full": {
+   "id": "sector-experts",
+   "title": "Share your expertise: teaching, research and new ideas",
+   "lessons": [
+    "Curiosity to question",
+    "Reading evidence",
+    "Design and measurement",
+    "Ethics and research integrity",
+    "Mentor and review with care",
+    "From result to prototype",
+    "Find what only you can teach",
+    "Explain it to a beginner",
+    "Protecting and sharing ideas",
+    "Offer your expertise on fair terms",
+    "Partners and adoption",
+    "The transfer decision"
+   ]
+  }
+ },
+ {
+  "n": 68,
+  "name": "Space Technology and Satellite Applications",
+  "file": "sector-course-space-technology-and-satellite-applications.html",
+  "who": "Students, geospatial and telecom staff, engineers, planners, data analysts and entrepreneurs",
+  "task": "Design a public-interest service using satellite data",
+  "condition": "Free or licensed data and an invented user; no launch, military targeting or personal surveillance; reviewed by a geospatial professional",
+  "standard": "User need, suitable data, processing, uncertainty, privacy, cost and decision benefit fit together",
+  "module": {
+   "title": "From Earth to orbit",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "A satellite does not stay up because there is no gravity. It falls around Earth while moving sideways fast enough to keep missing the ground.",
+   "points": [
+    "Low, medium and geostationary orbits serve different tasks.",
+    "Height changes view, travel time and coverage.",
+    "Space has limited useful orbits and growing debris."
+   ],
+   "example": "A satellite completes an orbit in 90 minutes. In 24 hours, or 1,440 minutes, that is 1,440 / 90 = 16 orbits. It still does not see every place 16 times, because Earth turns below its path.",
+   "activity": "Compare three orbits for weather, communication and detailed images.",
+   "standard": "The orbit follows the user's task, not only the greatest height."
+  },
+  "full": {
+   "id": "sector-space-technology-and-sa",
+   "title": "Space technology and satellite uses in practice",
+   "lessons": [
+    "Understand orbits",
+    "Build for a place without repair",
+    "Communication and navigation",
+    "Turn images into decisions",
+    "Maps and change",
+    "Services for people",
+    "Law, privacy and responsibility",
+    "Plan a small mission or service"
+   ]
+  }
+ },
+ {
+  "n": 69,
+  "name": "Mining and Mineral Resources",
+  "file": "sector-course-mining-and-mineral-resources.html",
+  "who": "Technicians, supervisors, geology and environment students, equipment suppliers, community liaison staff and career starters",
+  "task": "Review a small invented mineral project from exploration to closure",
+  "condition": "Paper exercise with public information, no site work or explosives; reviewed by a mining professional",
+  "standard": "Geological uncertainty, method, processing, value, safety, water, community and closure are considered together",
+  "module": {
+   "title": "Minerals in everyday life",
+   "verb": "Understand",
+   "hours": 3,
+   "intro": "Phones, homes, roads, medicine and power systems contain minerals. Their benefit must be compared with the effect of obtaining them.",
+   "points": [
+    "Separate mineral, rock, ore, waste and metal.",
+    "Ore depends on technology, price and law, not geology alone.",
+    "Reuse and recycling can reduce but not always replace mining."
+   ],
+   "example": "Rock with 0.8 percent copper contains 8 kg in 1,000 kg. If processing recovers 90 percent, 7.2 kg remain. The other 992.8 kg do not vanish and must be part of the plan.",
+   "activity": "Trace one product back to five mineral materials.",
+   "standard": "Use, extraction, return and at least one alternative are included."
+  },
+  "full": {
+   "id": "sector-mining-and-mineral-reso",
+   "title": "Mining and minerals in practice",
+   "lessons": [
+    "Follow a mineral from rock to product",
+    "Exploration and samples",
+    "Read a grade without fooling yourself",
+    "Mining methods and sequence",
+    "Processing and recovery",
+    "Control the dangers that kill",
+    "Be a good neighbour, before and after",
+    "Value, closure and next use"
+   ]
+  }
+ },
+ {
+  "n": 70,
+  "name": "Advanced Computing and Emerging Technologies",
+  "file": "sector-course-advanced-computing-and-emerging-technologies.html",
+  "who": "IT staff, managers, students, analysts, public service teams and technically curious career changers",
+  "task": "Assess and pilot one emerging technology for a real need",
+  "condition": "A small safe test with invented or permitted data; reviewed by a technical and a business mentor",
+  "standard": "The need, simpler alternative, architecture, measures, risk, cost, human control and stop decision are clear",
+  "module": {
+   "title": "See the task behind the trend",
+   "verb": "Analyse",
+   "hours": 3,
+   "intro": "New technology attracts attention. Value begins when it makes a real task better than the simplest alternative.",
+   "points": [
+    "State the task, user, present result and desired change.",
+    "Compare with a rule, checklist or ordinary software.",
+    "Separate evidence, forecast and advertising."
+   ],
+   "example": "A team wants AI to route 100 emails a day. An ordinary subject menu already solves 72 percent. Only the unclear 28 need further help. The new system becomes smaller, cheaper and easier to check.",
+   "activity": "Examine a technology proposal and find a non-technical alternative.",
+   "standard": "The proposal contains a baseline and a reason for complexity."
+  },
+  "full": {
+   "id": "sector-emtech",
+   "title": "Emerging technology in practice",
+   "lessons": [
+    "Find the use before the technology",
+    "Algorithms and scale",
+    "Cloud, edge and distributed systems",
+    "Machine learning and generative AI",
+    "Test it before you trust it",
+    "Quantum computing without magic",
+    "Connected and immersive systems",
+    "Security, energy and society",
+    "Measure the real time saved",
+    "Keep a human in charge"
+   ]
+  }
+ }
+]
