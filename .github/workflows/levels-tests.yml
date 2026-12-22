@@ -16,6 +16,9 @@ on:
       - 'tests/test_portal.py'
       - 'site/assets/my-courses.*'
       - 'site/assets/portal/**'
+      - 'tools/journey_*.py'
+      - 'tools/run_journey_e2e.py'
+      - 'tests/test_journey.py'
   workflow_dispatch:
 
 permissions:
@@ -37,3 +40,7 @@ jobs:
           git diff --exit-code -- data/levels site/assets/levels data/portal site/assets/portal || (echo "::error::Run python3 tools/build_levels.py (or tools/rebuild_all.py) and commit the result." && exit 1)
       - name: Unit tests
         run: python3 -m unittest tests/test_levels.py tests/test_portal.py -v
+      - name: Course journey end to end (every course, TEST people, no network)
+        run: |
+          python3 -m pip install --quiet cryptography
+          python3 -m unittest tests/test_journey.py -v
