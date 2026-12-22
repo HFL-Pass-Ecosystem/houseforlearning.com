@@ -102,6 +102,25 @@ JS = r"""/* One bar: the same services bar on every page of this family of sites
     }
     return parseFloat(kept.split('|')[3]);
   }
+  /* A thing drawn at a place on the screen (a hand that follows the pointer, a ripple where a tap landed) must stay exactly
+     there: moved aside, it shows people a wrong place to click. A page can also say so itself with data-one-still. */
+  function still(node, cs) {
+    if (node.hasAttribute('data-one-still')) return true;
+    if (cs.pointerEvents !== 'none') return false;
+    if (/translate[^(]*\([^)]*[1-9][^)]*px/.test(node.style.transform)) return true;
+    return node.getAttribute('data-one-moved') === null && /[1-9].*px/.test(node.style.left);
+  }
+  function restore(node) {
+    var kept = node.getAttribute('data-one-moved').split('|');
+    node.style.removeProperty(kept[0]);
+    if (kept[1]) node.style.setProperty(kept[0], kept[1], kept[2]);
+    node.removeAttribute('data-one-moved');
+    if (node.getAttribute('data-one-width') !== null) {
+      node.style.removeProperty('width');
+      if (node.getAttribute('data-one-width')) node.style.width = node.getAttribute('data-one-width');
+      node.removeAttribute('data-one-width');
+    }
+  }
   function scan(scope, room) {
     var all = scope.querySelectorAll('*');
     for (var i = 0; i < all.length; i++) {
@@ -110,11 +129,12 @@ JS = r"""/* One bar: the same services bar on every page of this family of sites
       if (node.shadowRoot) scan(node.shadowRoot, room);
       var prop = side || 'bottom';
       if (node.getAttribute('data-one-moved') !== null) {
+        if (still(node, window.getComputedStyle(node))) { restore(node); continue; }
         node.style.setProperty(prop, (move(node) + room) + 'px', 'important');
         continue;
       }
       var cs = window.getComputedStyle(node);
-      if (cs.position !== 'fixed' || cs.display === 'none') continue;
+      if (cs.position !== 'fixed' || cs.display === 'none' || still(node, cs)) continue;
       var at = parseFloat(cs[prop]);
       var box = node.getBoundingClientRect();
       var tall = box.height > window.innerHeight * 0.6;
@@ -135,17 +155,7 @@ JS = r"""/* One bar: the same services bar on every page of this family of sites
     for (var i = 0; i < all.length; i++) {
       var node = all[i];
       if (node.shadowRoot) back(node.shadowRoot);
-      var kept = node.getAttribute('data-one-moved');
-      if (kept === null) continue;
-      kept = kept.split('|');
-      node.style.removeProperty(kept[0]);
-      if (kept[1]) node.style.setProperty(kept[0], kept[1], kept[2]);
-      node.removeAttribute('data-one-moved');
-      if (node.getAttribute('data-one-width') !== null) {
-        node.style.removeProperty('width');
-        if (node.getAttribute('data-one-width')) node.style.width = node.getAttribute('data-one-width');
-        node.removeAttribute('data-one-width');
-      }
+      if (node.getAttribute('data-one-moved') !== null) restore(node);
     }
   }
   /* The sidebar shows the services that fit the height of the screen; the rest are in "All services". */
@@ -435,7 +445,7 @@ def apply(out, site, places=None, accent=None, tint=None, app=None, skip=(), pag
         if pages is not True and (pages in text or 'http-equiv="refresh"' in text):
             continue
         clean = TAG.sub("", text)
-        at = clean.lower().find("</head>")
+        at = clean.find("</head>")  # never on a lower-cased copy: a Turkish capital I with a dot grows there, and the place shifts
         if at < 0:
             continue
         up = "../" * rel.count("/")

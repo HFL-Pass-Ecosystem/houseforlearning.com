@@ -1,0 +1,269 @@
+/* Site choices: the language bar and the privacy bar on every page. Made by site_choices.py. */
+(function () {
+  'use strict';
+  var C = {"site":"House for Learning","privacy":"privacy.html","key":"learn-cookie-choice","own":false,"outside":["Automatic translation (Google Translate), only when you choose a language.","The voice assistant button, loaded from our own voice server."],"skip":null,"reader":null,"signedIn":"/member-home/","needed":"Your answer to this notice, your language, and what you save yourself, such as a list or a cart, kept in this browser.","words":{"en":["Language","Privacy choices","We set no advertising or tracking cookies. This browser keeps only what the site needs and your own choices. Anything optional waits for your yes.","Privacy statement","Reject all","Accept all","Manage preferences"],"ar":["اللغة","خيارات الخصوصية","لا نستخدم ملفات تعريف ارتباط للإعلانات أو التتبع. يحتفظ هذا المتصفح فقط بما يحتاجه الموقع وباختياراتك. وكل ما هو اختياري ينتظر موافقتك.","بيان الخصوصية","رفض الكل","قبول الكل","إدارة التفضيلات"],"hi":["भाषा","गोपनीयता विकल्प","हम विज्ञापन या ट्रैकिंग कुकी नहीं लगाते। यह ब्राउज़र केवल साइट के लिए ज़रूरी चीज़ें और आपके विकल्प रखता है। जो भी वैकल्पिक है, वह आपकी हाँ के बाद ही शुरू होता है।","गोपनीयता विवरण","सभी अस्वीकार करें","सभी स्वीकार करें","प्राथमिकताएँ चुनें"],"bn":["ভাষা","গোপনীয়তার পছন্দ","আমরা বিজ্ঞাপন বা ট্র্যাকিং কুকি ব্যবহার করি না। এই ব্রাউজার শুধু সাইটের প্রয়োজনীয় তথ্য ও আপনার পছন্দ রাখে। ঐচ্ছিক সবকিছু আপনার সম্মতির অপেক্ষায় থাকে।","গোপনীয়তা বিবৃতি","সব প্রত্যাখ্যান","সব গ্রহণ","পছন্দ ঠিক করুন"],"es":["Idioma","Opciones de privacidad","No usamos cookies de publicidad ni de seguimiento. Este navegador guarda solo lo que el sitio necesita y sus propias elecciones. Todo lo opcional espera su sí.","Declaración de privacidad","Rechazar todo","Aceptar todo","Gestionar preferencias"],"fr":["Langue","Choix de confidentialité","Nous n’utilisons aucun cookie publicitaire ou de suivi. Ce navigateur garde seulement ce dont le site a besoin et vos propres choix. Tout ce qui est facultatif attend votre accord.","Déclaration de confidentialité","Tout refuser","Tout accepter","Gérer les préférences"],"id":["Bahasa","Pilihan privasi","Kami tidak memasang cookie iklan atau pelacakan. Peramban ini hanya menyimpan yang dibutuhkan situs dan pilihan Anda. Semua yang opsional menunggu persetujuan Anda.","Pernyataan privasi","Tolak semua","Terima semua","Atur preferensi"],"pt":["Idioma","Opções de privacidade","Não usamos cookies de publicidade nem de rastreamento. Este navegador guarda apenas o que o site precisa e as suas escolhas. Tudo o que é opcional espera o seu sim.","Declaração de privacidade","Rejeitar tudo","Aceitar tudo","Gerir preferências"],"ru":["Язык","Настройки конфиденциальности","Мы не используем рекламные и отслеживающие файлы cookie. Браузер хранит только то, что нужно сайту, и ваш выбор. Всё необязательное ждёт вашего согласия.","Политика конфиденциальности","Отклонить всё","Принять всё","Настроить"],"sw":["Lugha","Chaguo za faragha","Hatuweki vidakuzi vya matangazo wala vya kufuatilia. Kivinjari hiki huhifadhi tu kile tovuti inachohitaji na chaguo zako. Kila kitu cha hiari husubiri ruhusa yako.","Taarifa ya faragha","Kataa yote","Kubali yote","Simamia mapendeleo"],"ta":["மொழி","தனியுரிமைத் தேர்வுகள்","விளம்பர அல்லது கண்காணிப்பு குக்கீகளை நாங்கள் பயன்படுத்துவதில்லை. தளத்திற்குத் தேவையானதையும் உங்கள் தேர்வுகளையும் மட்டுமே இந்த உலாவி வைத்திருக்கும். விருப்பமான எதுவும் உங்கள் சம்மதத்திற்குக் காத்திருக்கும்.","தனியுரிமை அறிக்கை","அனைத்தையும் நிராகரி","அனைத்தையும் ஏற்கவும்","விருப்பங்களை நிர்வகி"],"tr":["Dil","Gizlilik seçenekleri","Reklam veya izleme çerezi kullanmıyoruz. Bu tarayıcı yalnızca sitenin gerek duyduklarını ve kendi seçimlerinizi saklar. İsteğe bağlı her şey onayınızı bekler.","Gizlilik bildirimi","Tümünü reddet","Tümünü kabul et","Tercihleri yönet"],"ur":["زبان","رازداری کے انتخاب","ہم اشتہاری یا ٹریکنگ کوکیز استعمال نہیں کرتے۔ یہ براؤزر صرف وہی رکھتا ہے جو سائٹ کو درکار ہے اور آپ کے اپنے انتخاب۔ ہر اختیاری چیز آپ کی ہاں کا انتظار کرتی ہے۔","رازداری کا بیان","سب مسترد کریں","سب قبول کریں","ترجیحات منتخب کریں"],"vi":["Ngôn ngữ","Lựa chọn quyền riêng tư","Chúng tôi không dùng cookie quảng cáo hay theo dõi. Trình duyệt này chỉ giữ những gì trang cần và lựa chọn của bạn. Mọi thứ tùy chọn đều chờ bạn đồng ý.","Tuyên bố về quyền riêng tư","Từ chối tất cả","Chấp nhận tất cả","Quản lý tùy chọn"],"zh":["语言","隐私选择","我们不使用广告或跟踪 Cookie。此浏览器只保存网站所需的信息和您自己的选择。任何可选项目都会先征得您的同意。","隐私声明","全部拒绝","全部接受","管理偏好"]}};
+  var me = document.currentScript;
+  if (!me || document.getElementById('site-choices') || window.SiteChoices) return;
+  if (C.skip && new RegExp(C.skip).test(location.pathname)) return;
+  try { if (window.self !== window.top) return; } catch (e) { return; }  /* a page shown inside another page */
+  var root = me.src.replace(/[^\/]*$/, ''), mark = (/\?.*$/.exec(me.src) || [''])[0];
+  var KEY = 'site-consent';
+  var strip, langBtn, privBtn, bar, box, menu, opener, choice = { improve: false, decided: '' };
+
+  try { var kept = JSON.parse(localStorage.getItem(KEY) || '{}'); choice.improve = kept.improve === true; choice.decided = kept.decided || ''; } catch (e) {}
+  function read() {  /* the older notices write the same record */
+    try { var k = JSON.parse(localStorage.getItem(KEY) || '{}'); choice.improve = k.improve === true; choice.decided = k.decided || choice.decided; } catch (e) {}
+    return { improve: choice.improve, decided: choice.decided };
+  }
+  window.SiteChoices = {
+    get: read,
+    allowed: function (what) { return read()[what] === true; },
+    open: function () { openPrivacy(privBtn); },
+    language: function () { openLanguage(langBtn); }
+  };
+
+  function words() {
+    var l = (document.documentElement.lang || 'en').toLowerCase().split('-')[0];
+    return C.words[l] || C.words.en;
+  }
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function icon(d) {
+    var NS = 'http://www.w3.org/2000/svg', s = document.createElementNS(NS, 'svg'), p = document.createElementNS(NS, 'path');
+    s.setAttribute('viewBox', '0 0 24 24'); s.setAttribute('aria-hidden', 'true'); s.setAttribute('focusable', 'false');
+    p.setAttribute('d', d); s.appendChild(p);
+    return s;
+  }
+  function button(cls, text, fn) {
+    var b = el('button', cls, text);
+    b.type = 'button';
+    b.addEventListener('click', fn);
+    return b;
+  }
+
+  /* ---- privacy ---- */
+  function native() { return document.querySelector('.cookie:not(#site-privacy)'); }
+  function decide(improve) {
+    choice = { improve: !!improve, decided: new Date().toISOString().slice(0, 10) };
+    try {
+      localStorage.setItem(KEY, JSON.stringify(choice));
+      if (C.key) localStorage.setItem(C.key, improve ? 'accepted' : 'declined');
+    } catch (e) { /* private window: the answer lasts for this page */ }
+    if (bar) { bar.hidden = true; makeRoom(); }
+    document.dispatchEvent(new CustomEvent('site-consent', { detail: read() }));
+  }
+  function decided() {
+    if (read().decided) return true;
+    try { return !!(C.key && localStorage.getItem(C.key)); } catch (e) { return false; }
+  }
+  function statement() {
+    var a = el('a', '', words()[3]);
+    a.href = C.own ? C.privacy : root + C.privacy;
+    return a;
+  }
+  function notice() {
+    var W = words();
+    bar = el('div', 'cookie');  /* the class the assistants look for, so their button keeps clear of it */
+    bar.id = 'site-privacy';
+    bar.setAttribute('role', 'region');
+    bar.setAttribute('aria-label', W[1]);
+    bar.setAttribute('data-one-still', '');  /* the style sheet places it above or beside the services bar */
+    bar.setAttribute('data-cookie-banner', '');
+    var p = el('p', '', W[2] + ' ');
+    p.appendChild(statement());
+    var row = el('div', 'sc-actions');
+    row.appendChild(button('sc-btn', W[4], function () { decide(false); }));
+    row.appendChild(button('sc-btn', W[5], function () { decide(true); }));
+    row.appendChild(button('sc-btn', W[6], function () { openPrivacy(this); }));
+    bar.appendChild(p);
+    bar.appendChild(row);
+    bar.hidden = decided();
+    document.body.appendChild(bar);
+    makeRoom();
+    window.addEventListener('resize', makeRoom);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(makeRoom);
+  }
+  /* The platform's help, access and print buttons stand on the bar while it asks, never on its answers. Beside the
+     services sidebar (1200 px and wider) that sidebar's own script already moves them. */
+  function makeRoom() {
+    var st = document.documentElement.style;  /* a page as tall as the screen can leave these two heights free */
+    st.setProperty('--sc-top', (strip ? strip.offsetHeight : 0) + 'px');
+    st.setProperty('--sc-bottom', (bar && !bar.hidden ? bar.offsetHeight : 0) + 'px');
+    var side = document.body.classList.contains('has-one-bar') && window.matchMedia('(min-width: 1200px)').matches;
+    st.setProperty('--sc-over', (!bar || bar.hidden || side ? 0 : -bar.offsetHeight) + 'px');
+  }
+
+  /* ---- the two dialogs ---- */
+  function shell(id, title) {
+    var d = el('div', 'sc-box');
+    d.id = id;
+    d.hidden = true;
+    d.setAttribute('role', 'dialog');
+    d.setAttribute('aria-label', title);
+    d.setAttribute('data-one-still', '');
+    var head = el('div', 'sc-head');
+    head.appendChild(el('p', 'sc-title', title));
+    head.appendChild(button('sc-close', 'Close', function () { hide(d, true); }));
+    d.appendChild(head);
+    document.body.appendChild(d);
+    return d;
+  }
+  function show(d, from) {
+    [box, menu].forEach(function (o) { if (o && o !== d) hide(o); });
+    opener = from;
+    d.hidden = false;
+    d.scrollTop = 0;
+    if (from) from.setAttribute('aria-expanded', 'true');
+  }
+  function hide(d, back) {
+    if (!d || d.hidden) return;
+    d.hidden = true;
+    [langBtn, privBtn].forEach(function (b) { if (b) b.setAttribute('aria-expanded', 'false'); });
+    if (back) (opener && opener.offsetParent ? opener : privBtn).focus();
+  }
+
+  function openPrivacy(from) {
+    if (native() && document.querySelector('.cookie [data-consent-manage]')) {
+      if (from !== privBtn) privBtn.click();
+      return;  /* this page's own settings answer the button's data-consent-manage */
+    }
+    if (!box) {
+      box = shell('site-privacy-settings', words()[1]);
+      box.lang = 'en'; box.dir = 'ltr';
+      var need = el('label', 'sc-row'), a = el('input'); a.type = 'checkbox'; a.checked = true; a.disabled = true;
+      need.appendChild(a); need.appendChild(el('span', '', 'Needed for the site to work (always on)'));
+      box.appendChild(need);
+      box.appendChild(el('p', 'sc-hint', C.needed));
+      var opt = el('label', 'sc-row'), b = el('input'); b.type = 'checkbox'; b.id = 'sc-improve';
+      opt.appendChild(b); opt.appendChild(el('span', '', 'Help us improve the site'));
+      box.appendChild(opt);
+      box.appendChild(el('p', 'sc-hint', 'Counts of which pages are read, without your name. Off unless you turn it on.'));
+      if (C.outside.length) {
+        box.appendChild(el('p', 'sc-sub', 'Services outside this site'));
+        var ul = el('ul', 'sc-list');
+        C.outside.forEach(function (t) { ul.appendChild(el('li', '', t)); });
+        box.appendChild(ul);
+      }
+      var p = el('p', 'sc-hint'); p.appendChild(statement()); box.appendChild(p);
+      var row = el('div', 'sc-actions');
+      row.appendChild(button('sc-btn', 'Reject all', function () { decide(false); hide(box, true); }));
+      row.appendChild(button('sc-btn', 'Accept all', function () { decide(true); hide(box, true); }));
+      row.appendChild(button('sc-btn', 'Save my choices', function () { decide(b.checked); hide(box, true); }));
+      box.appendChild(row);
+    }
+    box.querySelector('#sc-improve').checked = read().improve;
+    show(box, from || privBtn);
+    box.querySelector('#sc-improve').focus();
+  }
+
+  /* ---- language ---- */
+  function openLanguage(from) {
+    var open = document.getElementById('lang-panel');
+    if (open && !open.hidden) { if (window.SiteLang) window.SiteLang.close(true); else open.hidden = true; return; }
+    if (window.SiteLang && window.SiteLang.open) { hide(box); hide(menu); window.SiteLang.open(langBtn); return; }
+    var theirs = document.querySelector('[data-lang-toggle]');
+    if (theirs && document.getElementById('lang-panel')) { hide(box); theirs.click(); return; }
+    if (!menu) {
+      menu = shell('site-language-menu', words()[0]);
+      menu.setAttribute('translate', 'no');
+      var own = document.querySelectorAll('#langs a[hreflang], #langs b[lang]');
+      if (own.length) {
+        var mine = el('ul', 'sc-langs');
+        [].forEach.call(own, function (o) {
+          var li = el('li'), c = o.cloneNode(true);
+          if (o.tagName === 'B') c.setAttribute('aria-current', 'true');
+          li.appendChild(c); mine.appendChild(li);
+        });
+        menu.appendChild(mine);
+      }
+      menu.appendChild(el('p', 'sc-hint', C.signedIn && new RegExp(C.signedIn).test(location.pathname) ?
+        'This page is private, so it is never sent to an outside translator. Use Translate in your browser menu to read it in your language.' :
+        'These open this page in an automatic translation by an outside service (Google Translate). The original page is the official version.'));
+      if (!(C.signedIn && new RegExp(C.signedIn).test(location.pathname))) {
+        var q = el('input', 'sc-find'); q.type = 'search'; q.placeholder = 'Type a language name'; q.setAttribute('aria-label', 'Search languages');
+        var ul = el('ul', 'sc-langs');
+        menu.appendChild(q); menu.appendChild(ul);
+        q.addEventListener('input', function () {
+          var v = q.value.toLowerCase();
+          [].forEach.call(ul.children, function (li) { li.hidden = li.textContent.toLowerCase().indexOf(v) < 0; });
+        });
+        fetch(root + 'site-languages.json' + mark).then(function (r) { if (!r.ok) throw r.status; return r.json(); }).then(function (all) {
+          var first = ['en', 'ar', 'hi', 'ur', 'bn', 'ta', 'te', 'ml', 'fr', 'es', 'zh-CN', 'ru', 'pt', 'de', 'tr', 'id', 'sw', 'tl'];
+          all.unshift(['en', 'English', 'English']);
+          function at(l) { var i = first.indexOf(l[0]); return i < 0 ? 99 : i; }
+          all.map(function (l, i) { return [at(l), i, l]; }).sort(function (x, y) { return x[0] - y[0] || x[1] - y[1]; }).forEach(function (x) {
+            var l = x[2], li = el('li'), a = el('a', '', l[1]);
+            a.href = address(l[0]);
+            if (l[3]) a.dir = 'rtl';
+            if (l[2] !== l[1]) a.appendChild(el('small', '', ' ' + l[2]));
+            li.appendChild(a); ul.appendChild(li);
+          });
+        }).catch(function () { menu.appendChild(el('p', 'sc-hint', 'The list did not load. Close this and press Language again, or use Translate in your browser menu.')); menu = null; });
+      }
+    }
+    show(menu, from || langBtn);
+    var f = menu.querySelector('input, a, button'); if (f) f.focus();
+  }
+  function address(code) {
+    var page = location.href, m = /^(.+)\.translate\.goog$/.exec(location.hostname);
+    if (m) {  /* already on the translated copy: go back to the original address */
+      var host = m[1].replace(/--/g, '\u0000').replace(/-/g, '.').replace(/\u0000/g, '-');
+      var qs = location.search.replace(/^\?/, '').split('&').filter(function (s) { return s && s.indexOf('_x_tr_') !== 0; }).join('&');
+      page = 'https://' + host + location.pathname + (qs ? '?' + qs : '');
+    }
+    var is = (document.documentElement.getAttribute('data-page-lang') || document.documentElement.lang || 'en').split('-')[0];
+    if (code === 'en' && (is === 'en' || m)) return page;
+    return 'https://translate.google.com/translate?sl=auto&tl=' + encodeURIComponent(code) + '&u=' + encodeURIComponent(page);
+  }
+
+  function build() {
+    var W = words();
+    strip = el('div');
+    strip.id = 'site-choices';
+    strip.setAttribute('role', 'region');
+    strip.setAttribute('aria-label', W[0] + ', ' + W[1]);
+    langBtn = button('sc-top', '', function (e) {
+      e.stopPropagation();
+      if (menu && !menu.hidden) hide(menu, true); else openLanguage(langBtn);
+    });
+    langBtn.appendChild(icon('M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.9 6h-3a15.7 15.7 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8ZM12 4c.8 1.2 1.5 2.5 1.9 4h-3.8c.4-1.5 1.1-2.8 1.9-4ZM4.3 14a8.2 8.2 0 0 1 0-4h3.4a16.5 16.5 0 0 0 0 4H4.3Zm.8 2h3c.3 1.3.8 2.5 1.4 3.6A8 8 0 0 1 5.1 16Zm3-8h-3a8 8 0 0 1 4.4-3.6C8.9 5.5 8.400 6.700 8.100 8ZM12 20c-.8-1.200-1.500-2.500-1.900-4h3.800c-.4 1.500-1.100 2.800-1.900 4Zm2.300-6H9.700a14.700 14.700 0 0 1 0-4h4.600a14.700 14.700 0 0 1 0 4Zm.3 5.600c.6-1.100 1.100-2.300 1.400-3.600h3a8 8 0 0 1-4.400 3.600ZM16.400 14a16.500 16.500 0 0 0 0-4h3.400a8.200 8.200 0 0 1 0 4h-3.400Z'));
+    langBtn.appendChild(el('span', '', W[0]));
+    privBtn = button('sc-top', '', function () { if (!native()) { if (box && !box.hidden) hide(box, true); else openPrivacy(privBtn); } });
+    privBtn.appendChild(icon('M12 2 4 5v6c0 5 3.400 9.700 8 11 4.600-1.300 8-6 8-11V5l-8-3Zm-1.100 14.200-3.600-3.600 1.400-1.400 2.200 2.200 4.800-4.800 1.400 1.400-6.200 6.200Z'));
+    privBtn.appendChild(el('span', '', W[1]));
+    [langBtn, privBtn].forEach(function (b) { b.setAttribute('aria-haspopup', 'dialog'); b.setAttribute('aria-expanded', 'false'); });
+    var reader = C.reader && document.getElementById('readin');
+    if (C.reader && !/^\/me(\/|$)/.test(location.pathname)) {  /* the platform's own "Read in" list stands in the strip */
+      if (!reader) { reader = el('span'); reader.id = 'readin'; var s = el('script'); s.src = C.reader; document.head.appendChild(s); }
+      reader.removeAttribute('style');
+      strip.appendChild(reader);
+      reader.setAttribute('data-no-translate', '');
+    } else strip.appendChild(langBtn);
+    strip.appendChild(privBtn);
+    document.body.insertBefore(strip, document.body.firstChild);
+    /* A page with its own edges: the strip still reaches them. */
+    var body = window.getComputedStyle(document.body), at = strip.getBoundingClientRect().top + window.pageYOffset;
+    if (at > 0 && at < 80) strip.style.marginTop = '-' + at + 'px';
+    ['Left', 'Right'].forEach(function (s) {
+      var gap = parseFloat(body['margin' + s]) || 0;
+      if (gap > 0 && gap < 40) { strip.style['margin' + s] = '-' + gap + 'px'; strip.style.width = 'auto'; }
+    });
+    if (native()) privBtn.setAttribute('data-consent-manage', '');
+    else notice();
+    document.body.classList.add('has-site-choices');
+    document.addEventListener('click', function (e) {
+      [box, menu].forEach(function (d) { if (d && !d.hidden && !d.contains(e.target) && !strip.contains(e.target) && !(bar && bar.contains(e.target))) hide(d); });
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { hide(box, true); hide(menu, true); } });
+  }
+
+  var css = document.createElement('link');
+  css.rel = 'stylesheet';
+  css.href = root + 'site-choices.css' + mark;
+  css.onload = css.onerror = function () { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build); else build(); };
+  document.head.appendChild(css);
+})();
