@@ -186,21 +186,29 @@ JS = r"""/* Site choices: the language bar and the privacy bar on every page. Ma
   /* At the end of the page every link must have a place where no floating button covers it, such as the assistant,
      "We're listening", "Back to top" or "Listen to this page": the page gets the room to scroll it there. The buttons
      come, go and move by themselves, so they are measured, but only when the visitor is close to the end. */
-  var floatNeed = 0;
+  var floatNeed = 0, floatsUntil = Date.now() + 5000;  /* far from the end, only for five seconds after something new came */
   function floats() {
     var out = [];
+    function add(o, held) {
+      var s = getComputedStyle(o), r = o.getBoundingClientRect();
+      if ((s.position !== 'fixed' && !held) || s.visibility === 'hidden' || s.opacity === '0' || (s.pointerEvents === 'none' && !o.matches('a, button'))) return;
+      if (r.width && r.height && r.height <= 100 && r.width < window.innerWidth * 0.8 && r.top > window.innerHeight / 2) out.push(r);
+    }
     [].forEach.call(document.body.children, function (e) {
       if (e === bar || e === strip) return;
-      var o = (e.shadowRoot && e.shadowRoot.querySelector('.fab')) || e, s = getComputedStyle(o), r = o.getBoundingClientRect();
-      if (s.position !== 'fixed' || s.visibility === 'hidden' || s.opacity === '0' || (s.pointerEvents === 'none' && !o.matches('a, button'))) return;
-      if (r.width && r.height && r.height <= 100 && r.width < window.innerWidth * 0.8 && r.top > window.innerHeight / 2) out.push(r);
+      var fab = e.shadowRoot && e.shadowRoot.querySelector('.fab');
+      add(fab || e);
+      if (fab || e.matches('a, button')) return;
+      var fixed = getComputedStyle(e).position === 'fixed';  /* an empty box, or one that lets presses through, may carry the button */
+      if (fixed ? getComputedStyle(e).pointerEvents === 'none' : !e.offsetHeight)
+        [].forEach.call((e.shadowRoot || e).querySelectorAll('a, button'), function (o) { add(o, fixed); });
     });
     return out;
   }
   function floatRoom() {
     var foot = document.querySelectorAll('footer'), last = foot[foot.length - 1], tall = window.innerHeight;
     var end = document.documentElement.scrollHeight - room - window.pageYOffset;  /* where the page ends, seen from the screen */
-    if (!last || end > tall * 2) return;
+    if (!last || (end > tall * 2 && Date.now() > floatsUntil)) return;
     var asked = noticeRoom(), lift = 0, list = floats().sort(function (a, b) { return b.top - a.top; });
     [].forEach.call(last.querySelectorAll('a, button'), function (a) {
       [].forEach.call(a.getClientRects(), function (r) {
@@ -546,6 +554,7 @@ JS = r"""/* Site choices: the language bar and the privacy bar on every page. Ma
     window.addEventListener('load', findPinned);
     window.addEventListener('resize', findPinned);
     setInterval(function () { placeListen(); floatRoom(); }, 500);
+    if (window.MutationObserver) new MutationObserver(function () { floatsUntil = Date.now() + 5000; }).observe(document.body, { childList: true });
     window.addEventListener('scroll', movePinned, { passive: true });
     document.body.classList.add('has-site-choices');
     document.addEventListener('click', function (e) {
