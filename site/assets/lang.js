@@ -10,6 +10,9 @@
   /* [code used by the service, name in its own language, English name, 1 = right-to-left] */
   var LANGS = [["ab","Аԥсшәа","Abkhaz"],["ace","Bahsa Acèh","Acehnese"],["ach","Lwo","Acholi"],["aa","Qafaraf","Afar"],["af","Afrikaans","Afrikaans"],["sq","Shqip","Albanian"],["alz","Alur","Alur"],["am","አማርኛ","Amharic"],["ar","العربية","Arabic",1],["hy","Հայերեն","Armenian"],["as","অসমীয়া","Assamese"],["av","Авар мацӀ","Avar"],["awa","अवधी","Awadhi"],["ay","Aymar aru","Aymara"],["az","Azərbaycan","Azerbaijani"],["ban","Basa Bali","Balinese"],["bal","بلوچی","Baluchi",1],["bm","Bamanankan","Bambara"],["bci","Wawle","Baoulé"],["ba","Башҡорт теле","Bashkir"],["eu","Euskara","Basque"],["btx","Batak Karo","Batak Karo"],["bts","Batak Simalungun","Batak Simalungun"],["bbc","Batak Toba","Batak Toba"],["be","Беларуская","Belarusian"],["bem","Ichibemba","Bemba"],["bn","বাংলা","Bengali"],["bew","Betawi","Betawi"],["bho","भोजपुरी","Bhojpuri"],["bik","Bikol","Bikol"],["bs","Bosanski","Bosnian"],["br","Brezhoneg","Breton"],["bg","Български","Bulgarian"],["bua","Буряад хэлэн","Buryat"],["yue","粵語","Cantonese"],["ca","Català","Catalan"],["ceb","Sinugbuanong Binisayâ","Cebuano"],["ch","Chamoru","Chamorro"],["ce","Нохчийн","Chechen"],["ny","Chichewa","Chichewa"],["zh-CN","中文（简体）","Chinese (Simplified)"],["zh-TW","中文（繁體）","Chinese (Traditional)"],["chk","Chuuk","Chuukese"],["cv","Чӑваш","Chuvash"],["co","Corsu","Corsican"],["crh","Къырымтатар тили","Crimean Tatar (Cyrillic)"],["crh-Latn","Qırımtatar tili","Crimean Tatar (Latin)"],["hr","Hrvatski","Croatian"],["cs","Čeština","Czech"],["da","Dansk","Danish"],["fa-AF","دری","Dari",1],["dv","ދިވެހި","Dhivehi",1],["din","Thuɔŋjäŋ","Dinka"],["doi","डोगरी","Dogri"],["dov","Dombe","Dombe"],["nl","Nederlands","Dutch"],["dyu","Julakan","Dyula"],["dz","རྫོང་ཁ","Dzongkha"],["eo","Esperanto","Esperanto"],["et","Eesti","Estonian"],["ee","Eʋegbe","Ewe"],["fo","Føroyskt","Faroese"],["fj","Vosa Vakaviti","Fijian"],["tl","Filipino","Filipino"],["fi","Suomi","Finnish"],["fon","Fɔngbè","Fon"],["fr","Français","French"],["fr-CA","Français (Canada)","French (Canada)"],["fy","Frysk","Frisian"],["fur","Furlan","Friulian"],["ff","Fulfulde","Fulani"],["gaa","Gã","Ga"],["gl","Galego","Galician"],["ka","Ქართული","Georgian"],["de","Deutsch","German"],["el","Ελληνικά","Greek"],["gn","Avañeʼẽ","Guarani"],["gu","ગુજરાતી","Gujarati"],["ht","Kreyòl ayisyen","Haitian Creole"],["cnh","Hakha Lai","Hakha Chin"],["ha","Hausa","Hausa"],["haw","ʻŌlelo Hawaiʻi","Hawaiian"],["iw","עברית","Hebrew",1],["hil","Hiligaynon","Hiligaynon"],["hi","हिन्दी","Hindi"],["hmn","Hmoob","Hmong"],["hu","Magyar","Hungarian"],["hrx","Hunsrik","Hunsrik"],["iba","Jaku Iban","Iban"],["is","Íslenska","Icelandic"],["ig","Igbo","Igbo"],["ilo","Ilokano","Ilocano"],["id","Bahasa Indonesia","Indonesian"],["iu-Latn","Inuktut","Inuktut (Latin)"],["iu","ᐃᓄᒃᑎᑐᑦ","Inuktut (Syllabics)"],["ga","Gaeilge","Irish"],["it","Italiano","Italian"],["jam","Patwa","Jamaican Patois"],["ja","日本語","Japanese"],["jw","Basa Jawa","Javanese"],["kac","Jinghpaw","Jingpo"],["kl","Kalaallisut","Kalaallisut"],["kn","ಕನ್ನಡ","Kannada"],["kr","Kanuri","Kanuri"],["pam","Kapampangan","Kapampangan"],["kk","Қазақ тілі","Kazakh"],["kha","Ka Ktien Khasi","Khasi"],["km","ខ្មែរ","Khmer"],["cgg","Rukiga","Kiga"],["kg","Kikongo","Kikongo"],["rw","Ikinyarwanda","Kinyarwanda"],["ktu","Kituba","Kituba"],["trp","Kokborok","Kokborok"],["kv","Коми кыв","Komi"],["gom","कोंकणी","Konkani"],["ko","한국어","Korean"],["kri","Krio","Krio"],["ku","Kurdî (Kurmancî)","Kurdish (Kurmanji)"],["ckb","کوردی (سۆرانی)","Kurdish (Sorani)",1],["ky","Кыргызча","Kyrgyz"],["lo","ລາວ","Lao"],["ltg","Latgaļu","Latgalian"],["la","Latina","Latin"],["lv","Latviešu","Latvian"],["lij","Ligure","Ligurian"],["li","Limburgs","Limburgish"],["ln","Lingála","Lingala"],["lt","Lietuvių","Lithuanian"],["lmo","Lombard","Lombard"],["lg","Luganda","Luganda"],["luo","Dholuo","Luo"],["lb","Lëtzebuergesch","Luxembourgish"],["mk","Македонски","Macedonian"],["mad","Madhura","Madurese"],["mai","मैथिली","Maithili"],["mak","Mangkasara","Makassar"],["mg","Malagasy","Malagasy"],["ms","Bahasa Melayu","Malay"],["ms-Arab","بهاس ملايو (جاوي)","Malay (Jawi)",1],["ml","മലയാളം","Malayalam"],["mt","Malti","Maltese"],["mam","Mam","Mam"],["gv","Gaelg","Manx"],["mi","Māori","Maori"],["mr","मराठी","Marathi"],["mh","Kajin M̧ajeļ","Marshallese"],["mwr","मारवाड़ी","Marwadi"],["mfe","Kreol morisien","Mauritian Creole"],["chm","Олык марий","Meadow Mari"],["mni-Mtei","ꯃꯤꯇꯩꯂꯣꯟ","Meiteilon (Manipuri)"],["min","Baso Minang","Minang"],["lus","Mizo ṭawng","Mizo"],["mn","Монгол","Mongolian"],["my","မြန်မာ","Myanmar (Burmese)"],["nhe","Nāhuatl (Huasteca)","Nahuatl (Eastern Huasteca)"],["ndc-ZW","Cindau","Ndau"],["nr","IsiNdebele","Ndebele (South)"],["new","नेपाल भाषा","Nepalbhasa (Newari)"],["ne","नेपाली","Nepali"],["bm-Nkoo","ߒߞߏ","NKo",1],["no","Norsk","Norwegian"],["nus","Thok Naath","Nuer"],["oc","Occitan","Occitan"],["or","ଓଡ଼ିଆ","Odia (Oriya)"],["om","Oromoo","Oromo"],["os","Ирон","Ossetian"],["pag","Pangasinan","Pangasinan"],["pap","Papiamentu","Papiamento"],["ps","پښتو","Pashto",1],["fa","فارسی","Persian",1],["pl","Polski","Polish"],["pt","Português (Brasil)","Portuguese"],["pt-PT","Português (Portugal)","Portuguese (Portugal)"],["pa","ਪੰਜਾਬੀ","Punjabi"],["pa-Arab","پنجابی (شاہ مکھی)","Punjabi (Shahmukhi)",1],["qu","Runasimi","Quechua"],["kek","Qʼeqchiʼ","Qʼeqchiʼ"],["rom","Romani čhib","Romani"],["ro","Română","Romanian"],["rn","Ikirundi","Rundi"],["ru","Русский","Russian"],["se","Davvisámegiella","Sami (North)"],["sm","Gagana Sāmoa","Samoan"],["sg","Sängö","Sango"],["sa","संस्कृतम्","Sanskrit"],["sat-Latn","Santali (Latin)","Santali (Latin)"],["sat","ᱥᱟᱱᱛᱟᱲᱤ","Santali (Ol Chiki)"],["gd","Gàidhlig","Scots Gaelic"],["nso","Sesotho sa Leboa","Sepedi"],["sr","Српски","Serbian"],["st","Sesotho","Sesotho"],["crs","Kreol Seselwa","Seychellois Creole"],["shn","လိၵ်ႈတႆး","Shan"],["sn","ChiShona","Shona"],["scn","Sicilianu","Sicilian"],["szl","Ślōnski","Silesian"],["sd","سنڌي","Sindhi",1],["si","සිංහල","Sinhala"],["sk","Slovenčina","Slovak"],["sl","Slovenščina","Slovenian"],["so","Soomaali","Somali"],["es","Español","Spanish"],["su","Basa Sunda","Sundanese"],["sus","Sosoxui","Susu"],["sw","Kiswahili","Swahili"],["ss","SiSwati","Swati"],["sv","Svenska","Swedish"],["ty","Reo Tahiti","Tahitian"],["tg","Тоҷикӣ","Tajik"],["ber-Latn","Tamaziɣt","Tamazight"],["ber","ⵜⴰⵎⴰⵣⵉⵖⵜ","Tamazight (Tifinagh)"],["ta","தமிழ்","Tamil"],["tt","Татар","Tatar"],["te","తెలుగు","Telugu"],["tet","Tetun","Tetum"],["th","ไทย","Thai"],["bo","བོད་སྐད།","Tibetan"],["ti","ትግርኛ","Tigrinya"],["tiv","Tiv","Tiv"],["tpi","Tok Pisin","Tok Pisin"],["to","Lea faka-Tonga","Tongan"],["lua","Tshiluba","Tshiluba"],["ts","Xitsonga","Tsonga"],["tn","Setswana","Tswana"],["tcy","ತುಳು","Tulu"],["tum","Chitumbuka","Tumbuka"],["tr","Türkçe","Turkish"],["tk","Türkmen dili","Turkmen"],["tyv","Тыва дыл","Tuvan"],["ak","Twi","Twi"],["udm","Удмурт кыл","Udmurt"],["uk","Українська","Ukrainian"],["ur","اردو","Urdu",1],["ug","ئۇيغۇرچە","Uyghur",1],["uz","O‘zbek","Uzbek"],["ve","Tshivenḓa","Venda"],["vec","Vèneto","Venetian"],["vi","Tiếng Việt","Vietnamese"],["war","Winaray","Waray"],["cy","Cymraeg","Welsh"],["wo","Wolof","Wolof"],["xh","IsiXhosa","Xhosa"],["sah","Саха тыла","Yakut"],["yi","ייִדיש","Yiddish",1],["yo","Èdè Yorùbá","Yoruba"],["yua","Maaya tʼaan","Yucatec Maya"],["zap","Diidxazá","Zapotec"],["zu","IsiZulu","Zulu"]];
   var TAG = {"iw":"he","jw":"jv","zh-CN":"zh-Hans","zh-TW":"zh-Hant","bm-Nkoo":"nqo","ber":"zgh","fa-AF":"prs","tl":"fil","ndc-ZW":"ndc"};
+  /* A sign-in, member or payment page, and any address that carries a sign-in code, is never sent to an outside
+     service. The remembered language at the end of this file keeps the same rule. */
+  var PRIVATE = /^\/(login|auth-callback|members|member-home|pay)(\.html)?(\/|$)/.test(location.pathname) || /[?#&](access_token|refresh_token|token_hash|token|code)=/.test(location.search + location.hash);
   var panel, q, list, none, confirmBox, go, opener, more, req, pick = null;
 
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
@@ -73,7 +76,7 @@
     q.id = 'lang-q'; q.type = 'search'; q.autocomplete = 'off'; q.spellcheck = false;
     q.setAttribute('placeholder', 'Type a language name');
     q.setAttribute('aria-controls', 'lang-list');
-    var hint = el('p', 'lang-hint', 'Most browsers can also translate a page for you: look for Translate in the browser menu.');
+    var hint = el('p', 'lang-hint', PRIVATE ? 'This page is private, so it is never sent to an outside translator. Use Translate in your browser menu to read it in your language.' : 'Most browsers can also translate a page for you: look for Translate in the browser menu.');
     list = el('ul', 'lang-list');
     list.id = 'lang-list';
     list.setAttribute('aria-label', 'Languages');
@@ -82,10 +85,12 @@
     var TOP = ['hi', 'bn', 'ta', 'te', 'mr', 'gu', 'kn', 'ml', 'or', 'pa', 'ur', 'ar', 'fr', 'es', 'zh-CN', 'ms', 'tl', 'pt', 'de', 'ja'];
     var byCode = {}, i;
     for (i = 0; i < LANGS.length; i++) byCode[LANGS[i][0]] = LANGS[i];
-    list.appendChild(section('Most used'));
-    TOP.forEach(function (c) { var L = byCode[c]; if (L) list.appendChild(option(L[0], L[1], L[2], L[3])); });
-    list.appendChild(section('All languages'));
-    for (i = 0; i < LANGS.length; i++) if (TOP.indexOf(LANGS[i][0]) === -1) list.appendChild(option(LANGS[i][0], LANGS[i][1], LANGS[i][2], LANGS[i][3]));
+    if (!PRIVATE) {
+      list.appendChild(section('Most used'));
+      TOP.forEach(function (c) { var L = byCode[c]; if (L) list.appendChild(option(L[0], L[1], L[2], L[3])); });
+      list.appendChild(section('All languages'));
+      for (i = 0; i < LANGS.length; i++) if (TOP.indexOf(LANGS[i][0]) === -1) list.appendChild(option(LANGS[i][0], LANGS[i][1], LANGS[i][2], LANGS[i][3]));
+    }
     none = el('p', 'lang-none', 'No language matches that search. Use “My language is not here” below and we will add it.');
     none.hidden = true;
     var count = el('p', 'lang-count', (LANGS.length + 1) + ' languages');
@@ -102,11 +107,11 @@
     acts.appendChild(go); acts.appendChild(back);
     confirmBox.appendChild(note); confirmBox.appendChild(acts);
     /* No one is left out. The list above is what automatic translation covers; every other
-       language, dialect and sign language is added by people. A visitor can ask for theirs: the request opens the
-       visitor's own email app addressed to this site's contact address (nothing is sent or stored by this page). */
+       language, dialect and sign language is added by people. A visitor can ask for theirs: the request goes to the
+       team through the site's message service, with the visitor's email address so that they get an answer. */
     more = el('div', 'lang-more');
     more.appendChild(el('p', 'lang-sub', 'Your language is not in the list?'));
-    more.appendChild(el('p', 'lang-more-p', 'The ' + (LANGS.length + 1) + ' languages above come from automatic translation. Every other language, dialect and sign language is added by people: community translators and recorded voices, one at a time. Tell us which one you need. The most-asked go first.'));
+    if (!PRIVATE) more.appendChild(el('p', 'lang-more-p', 'The ' + (LANGS.length + 1) + ' languages above come from automatic translation. Every other language, dialect and sign language is added by people: community translators and recorded voices, one at a time. Tell us which one you need. The most-asked go first.'));
     var ask = el('button', 'btn btn-sm lang-ask', 'My language is not here');
     ask.type = 'button'; ask.setAttribute('aria-expanded', 'false'); ask.setAttribute('aria-controls', 'lang-req');
     more.appendChild(ask);
@@ -119,6 +124,11 @@
     var rk = el('select');
     ['Written text', 'Spoken, read aloud', 'Sign language video', 'Easy read, simple words'].forEach(function (t) { var o = el('option', null, t); o.value = t; rk.appendChild(o); });
     field('lang-r-kind', 'How you want it', rk);
+    var re = el('input'); re.type = 'email'; re.required = true; re.autocomplete = 'email'; re.maxLength = 200;
+    field('lang-r-email', 'Your email, so we can answer', re);
+    var ra = el('input'); ra.type = 'checkbox'; ra.required = true; ra.id = 'lang-r-agree';
+    var rl = el('label', 'lang-more-p'); rl.setAttribute('for', ra.id); rl.appendChild(ra); rl.appendChild(document.createTextNode(' You may use my email to reply to this request.'));
+    req.appendChild(rl);
     var send = el('button', 'btn btn-sm', 'Send request'); send.type = 'submit';
     var rst = el('p', 'lang-more-p lang-r-status'); rst.setAttribute('role', 'status');
     req.appendChild(send); req.appendChild(rst);
@@ -129,14 +139,19 @@
     });
     req.addEventListener('submit', function (e) {
       e.preventDefault();
+      if (send.disabled) return;
       if (!rn.value.trim()) { rn.focus(); return; }
+      if (!re.value.trim()) { re.focus(); return; }
+      if (!ra.checked) { rst.textContent = 'Please tick the box so that we may reply to you.'; ra.focus(); return; }
       var mm = document.querySelector('meta[name="messages-api"]'), api = mm && mm.getAttribute('content');
       if (!api || !window.fetch) { rst.textContent = 'Please use the Contact page to tell us.'; return; }
       var body = 'Language or dialect: ' + rn.value.trim() + '\nWhere it is spoken: ' + (rw.value.trim() || '-') + '\nHow I want it: ' + rk.value + '\nPage: ' + location.href;
-      rst.textContent = 'Sending...';
-      fetch(api, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name: '', email: '', topic: 'Language request', message: body, page: location.pathname, site: location.hostname, website: '' }) })
-        .then(function (r) { if (!r.ok) throw new Error(r.status); rst.textContent = 'Thank you. Your request has been sent.'; })
-        .catch(function () { rst.textContent = 'We could not send it just now. Please use the Contact page.'; });
+      rst.textContent = 'Sending...'; send.disabled = true;
+      fetch(api, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name: '', email: re.value.trim(), consent: true, topic: 'Language request', message: body, page: location.pathname, site: location.hostname, website: '' }) })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function (d) { req.reset(); rst.textContent = 'Thank you. Your request has been sent' + (d && d.ref ? ' (reference ' + d.ref + ')' : '') + '. We reply by email.'; })
+        .catch(function () { rst.textContent = 'We could not send it just now. Please use the Contact page.'; })
+        .then(function () { send.disabled = false; });
     });
     more.appendChild(el('p', 'lang-sub', 'Other ways to read'));
     more.appendChild(el('p', 'lang-more-p', 'Read aloud, easy read with simple words, larger text, and sign language (Indian, American, British and International Sign) where a signed version exists.'));
@@ -176,10 +191,10 @@
   }
   function showList() {
     confirmBox.hidden = true;
-    list.hidden = false; q.hidden = false;
-    panel.querySelector('.lang-lab').hidden = false;
+    list.hidden = false; q.hidden = PRIVATE;
+    panel.querySelector('.lang-lab').hidden = PRIVATE;
     panel.querySelector('.lang-hint').hidden = false;
-    panel.querySelector('.lang-count').hidden = false;
+    panel.querySelector('.lang-count').hidden = PRIVATE;
     more.hidden = false;
     filter();
   }
@@ -238,7 +253,7 @@
     for (var j = 0; j < toggles.length; j++) toggles[j].setAttribute('aria-expanded', String(toggles[j] === btn));
     var sel = list.querySelector('[aria-current="true"]');
     if (sel) list.scrollTop = Math.max(0, sel.parentNode.offsetTop - list.offsetTop - 8);
-    q.focus();
+    (PRIVATE ? list.querySelector('.lang-opt') : q).focus();
   }
   /* Wide screens: open just under the button, kept inside the window. Phones: the stylesheet pins it below the header. */
   function place(btn) {
@@ -1114,9 +1129,8 @@
 /* ---------- Privacy choices and visitor opinion ----------
    The first-visit notice offers Accept all, Reject all and Manage preferences, all equally easy.
    We share nothing with outside partners. Only the visitor's own choices are kept, in this browser
-   ("site-consent"). The opinion form has no tracking: it opens the visitor's own email, addressed to us.
-   APP: POST /api/v1/opinions {site, audience: "public" | "customer", rating 1-5, comment}
-   (members app; the dashboard shows public and customer opinion separately, weighted by count and recency). */
+   ("site-consent"). The opinion form has no tracking: it goes to the team through the site's message
+   service, and the visitor gets a reference. If that fails, the words stay in the form and an email link is offered. */
 (function () {
   var KEY = 'site-consent';
   var C = { improve: false, decided: '' };
@@ -1191,27 +1205,34 @@
     op.appendChild(fs);
     var cl = el('label', 'consent-label-block', 'Your comment (optional)'), ta = el('textarea'); ta.id = 'opinion-comment'; ta.rows = 3; ta.maxLength = 1000;
     cl.htmlFor = 'opinion-comment'; op.appendChild(cl); op.appendChild(ta);
+    var ml = el('label', 'consent-label-block', 'Your email, so we can answer'), me = el('input'); me.type = 'email'; me.id = 'opinion-email'; me.autocomplete = 'email'; me.maxLength = 200;
+    ml.htmlFor = 'opinion-email'; op.appendChild(ml); op.appendChild(me);
+    var kl = el('label', 'consent-label-block'), ko = el('input'); ko.type = 'checkbox'; ko.id = 'opinion-ok';
+    kl.htmlFor = 'opinion-ok'; kl.appendChild(ko); kl.appendChild(document.createTextNode(' You may contact me about my opinion.')); op.appendChild(kl);
     var st = el('p', 'consent-hint consent-status'); st.setAttribute('role', 'status');
     var send = el('button', 'btn btn-sm', 'Send my opinion'); send.type = 'submit';
     op.appendChild(send); op.appendChild(st);
-    op.appendChild(el('p', 'consent-hint', 'This opens your own email app with your opinion filled in, addressed to us. Nothing is sent until you press send there.'));
+    op.appendChild(el('p', 'consent-hint', 'Your opinion goes to our team. We use your email only to answer you.'));
     op.addEventListener('submit', function (e) {
       e.preventDefault();
       var r = op.querySelector('input[name=opinion-rating]:checked');
       if (!r && !ta.value.trim()) { st.textContent = 'Choose a rating or write a comment first.'; return; }
       var text = 'Site: ' + site + '\nPage: ' + location.pathname + '\nRating: ' + (r ? r.value + ' of 5' : 'not given') + '\nComment: ' + ta.value.trim();
-      var api = b && b.getAttribute('data-api');
-      function byMail() {
-        if (email) location.href = 'mailto:' + email + '?subject=' + encodeURIComponent('Website opinion') + '&body=' + encodeURIComponent(text);
-        st.textContent = 'Thank you. Your email app should open now.';
-      }
-      if (!api || !window.fetch) { byMail(); return; }
-      /* The members app answers with a short reference the visitor can keep. If it cannot be reached, fall back to email. */
-      fetch(api, { method: 'POST', headers: { 'Content-Type': 'application/json' }, credentials: 'include',
-        body: JSON.stringify({ site: location.hostname, audience: 'public', rating: r ? +r.value : null, comment: ta.value.trim(), page: location.pathname }) })
+      if (send.disabled) return;
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(me.value.trim())) { st.textContent = 'Please give an email address we can reply to.'; me.focus(); return; }
+      if (!ko.checked) { st.textContent = 'Please tick that we may contact you about your opinion.'; ko.focus(); return; }
+      send.disabled = true; st.textContent = 'Sending...';
+      fetch('/api/messages', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name: 'Website opinion', email: me.value.trim(), consent: true, topic: 'Website opinion', message: text, page: location.pathname, site: location.hostname, website: '' }) })
         .then(function (res) { if (!res.ok) throw new Error(res.status); return res.json(); })
         .then(function (d) { op.reset(); st.textContent = 'Thank you. We have it' + (d && d.ref ? ': your reference is ' + d.ref + '.' : '.'); })
-        .catch(byMail);
+        .catch(function () {
+          st.textContent = 'We could not save your opinion just now. Your words are still here: please try again';
+          if (!email) { st.appendChild(document.createTextNode('.')); return; }
+          var m = el('a', null, 'send it by email'); m.href = 'mailto:' + email + '?subject=' + encodeURIComponent('Website opinion') + '&body=' + encodeURIComponent(text);
+          st.appendChild(document.createTextNode(', or ')); st.appendChild(m); st.appendChild(document.createTextNode('.'));
+        })
+        .then(function () { send.disabled = false; });
     });
     body.appendChild(op);
     document.body.appendChild(panel);
@@ -1451,6 +1472,7 @@
    service cannot reach them), and once per page visit so there is never a loop. */
 (function () {
   var KEY = 'site-lang', FLAG = 'site-lang-tried';
+  if (/^\/(login|auth-callback|members|member-home|pay)(\.html)?(\/|$)/.test(location.pathname) || /[?#&](access_token|refresh_token|token_hash|token|code)=/.test(location.search + location.hash)) return;  /* private: never sent out */
   var code; try { code = localStorage.getItem(KEY); } catch (e) { return; }
   if (!code || code === 'en') return;
   var h = location.hostname;
