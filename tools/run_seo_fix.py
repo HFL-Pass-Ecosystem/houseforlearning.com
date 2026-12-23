@@ -6,4 +6,4 @@ import pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import seo_fix
 seo_fix.run(str(pathlib.Path(__file__).resolve().parents[1] / 'site'), 'https://houseforlearning.com', 'House for Learning',
-            'Ajan: timeless learning, rising together.')
+            'Ajan: timeless learning, rising together.', skip_prefixes=('family-story/', 'drafts/'))  # family-story is frozen by the founder

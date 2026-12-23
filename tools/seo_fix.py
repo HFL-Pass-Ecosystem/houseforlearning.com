@@ -249,7 +249,7 @@ def _files(root):
 
 def _read(fp): return open(fp, encoding="utf-8", errors="replace").read()
 
-def fix_dir(root, base, site_name, default_og_image=None, tagline=""):
+def fix_dir(root, base, site_name, default_og_image=None, tagline="", jsonld=True, skip_prefixes=()):
     stats = {"pages": 0, "changed": 0, "canonical": 0, "viewport": 0, "title": 0, "description": 0, "og": 0, "jsonld": 0, "skipped_noindex": 0}
     # pass 1: collect titles/descriptions to find duplicates
     info = {}
@@ -261,7 +261,7 @@ def fix_dir(root, base, site_name, default_og_image=None, tagline=""):
     used_d = set(); used_t = set()
     for fp in info:
         h = _read(fp); orig = h; rel = os.path.relpath(fp, root); stats["pages"] += 1
-        if re.search(r"<meta[^>]+name=[\"']robots[\"'][^>]*noindex", h, re.I) or rel.startswith("404"):
+        if re.search(r"<meta[^>]+name=[\"']robots[\"'][^>]*noindex", h, re.I) or rel.startswith("404") or rel.replace(os.sep, "/").startswith(tuple(skip_prefixes)):
             stats["skipped_noindex"] += 1; continue
         if "</head>" not in h: continue
         p = parse(h); add = []
@@ -305,7 +305,7 @@ def fix_dir(root, base, site_name, default_og_image=None, tagline=""):
         missing = [k for k in og if k not in p.meta and og[k]]
         for k in missing: add.append(f'<meta property="{k}" content="{_esc(og[k])}">')
         if missing: stats["og"] += 1
-        if not p.jsonld:
+        if jsonld and not p.jsonld:
             ld = {"@context": "https://schema.org", "@type": "WebPage", "name": new_t or title, "url": p.canonical or url,
                   "description": new_d or desc, "inLanguage": lang, "isPartOf": {"@type": "WebSite", "name": site_name, "url": base.rstrip("/") + "/"}}
             if rel in ("index.html",): ld = {"@context": "https://schema.org", "@graph": [
@@ -335,7 +335,7 @@ def write_llms(root, base, site_name, tagline="", limit=40):
     with open(path, "w", encoding="utf-8") as f: f.write("\n".join(L) + "\n")
     return True
 
-def run(root, base, site_name, tagline="", default_og_image=None):
+def run(root, base, site_name, tagline="", default_og_image=None, jsonld=True, skip_prefixes=()):
     """Entry point for a site build: python -c / import seo_fix; seo_fix.run(OUT, 'https://x.com', 'Name')"""
-    s = fix_dir(root, base, site_name, default_og_image, tagline); s["llms_txt"] = write_llms(root, base, site_name, tagline)
+    s = fix_dir(root, base, site_name, default_og_image, tagline, jsonld, skip_prefixes); s["llms_txt"] = write_llms(root, base, site_name, tagline)
     print("seo_fix:", s); return s
