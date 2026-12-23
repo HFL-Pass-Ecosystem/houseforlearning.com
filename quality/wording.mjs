@@ -22,14 +22,14 @@ export const RULES = [
   ['coming soon', /\b(?:launching|opening|arriving|available|live) soon\b/i],
   ['planned', /\b(?:credits?|badges?) (?:is|are) planned\b|\b(?:our|these) (?:courses?|lessons?|certificates?|apps?|services?) (?:is|are) (?:still )?planned\b/i],
   ['planned', /\((?:planned)\)|\bplanned, not (?:yet|open)\b|\beverything (?:here|on this page) is planned\b/i],
-  ['test only', /(?:^|[.!?"'] )["']?test only[.:]|\((?:test only)\)|\bin this test\b[^.!?]*\b(?:money|payment)\b|\btest-only\b|\b(?:draft|sample[a-z ]*|certificate|preview) for testing\b|\bnothing (?:here )?is live\b|(?:^|[.!?] )not live\./i],
+  ['test only', /(?:^|[.!?"'] )["']?test only[.:]|\((?:test only)\)|\bin this test\b[^.!?]*\b(?:money|payment)\b|\btest-only\b|\bpayments?\b (?:is|are) [^.!?]{0,12}\bin test mode\b|\b(?:draft|sample[a-z ]*|certificate|preview) for testing\b|\bnothing (?:here )?is live\b|(?:^|[.!?] )not live\./i],
   ['we do not have it', /\bwe (?:do not|don[’']t|cannot|can[’']t) (?:yet )?(?:have|offer|provide|teach|run|deliver) (?:this|that|any|it|these|those)\b/i],
 ];
 // Facts that must stay as they are: safety, law, data, price terms, and lesson text about other people's promises.
 export const FACTS = [
   /\b(?:under construction)\b.*\b(?:founder|building on|bridge|site safety)\b/i,
   /\bpractise within your limits\b/i,
-  /\bno guarantees of income\b|\bwhat you may claim\b|\ba bill is being prepared\b/i,
+  /\bno guarantees of income\b|\bwhat you may claim\b|\ba bill is being prepared\b|\bquotation being prepared\b/i,
   /\bnever promise\b|\bdo not promise (?:results|what|secrecy|delivery|features|cures?)\b/i,
 ];
 
@@ -70,7 +70,7 @@ export const MUST_FAIL = [
   'Learning material, not legal advice, and no job or income is promised.', 'These are examples, not promises of a job.',
   'Work and income are not promised; you build the skill.', 'Our AI guides are coming soon.', 'The HFL Marketplace (Planned)',
   'These systems are being built. They are not yet open to the public.', 'Draft. Not live.', 'Everything on this page is planned.',
-  'Not on sale yet: no payment is taken.', 'Units being prepared', 'Test only. No real money is taken.', 'We do not have this yet.',
+  'Not on sale yet: no payment is taken.', 'Units being prepared', 'Test only. No real money is taken.', 'Online payments are still in test mode.', 'We do not have this yet.',
   'No course can promise that.', 'Pathways are routes, not vacancies.', 'This is not open for payment.',
   'This course cannot get you a job.', 'Enrolment has not started.', 'Launching soon', 'Our course catalogue is opening soon.', 'Sign-up is currently closed.',
   'Paid enrolment is closed.', 'No date has been set for opening.', 'Dates and booking open with the members area.', 'Stacking them into credits is planned.',
