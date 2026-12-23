@@ -100,6 +100,22 @@
   /* A page's own header or side menu that is pinned to the top of the screen starts below the strip, and moves up to the
      top as the strip scrolls away. A layer that opens over everything is left alone. */
   var pinned = [], pinnedAt = 0;
+  /* "Listen to this page" goes to the first free place upwards from its corner: never on the privacy answers, the light and
+     dark buttons, the assistant or "Back to top". They come, go and move by themselves, so the place is measured. */
+  function placeListen() {
+    var f = document.querySelector('.a11y-fab');
+    if (!f || !f.getClientRects().length) return;
+    var left = f.offsetLeft, right = left + f.offsetWidth, base = f.offsetTop, high = f.offsetHeight, y = base, others = [];
+    [].forEach.call(document.body.children, function (e) {
+      var o = (e.shadowRoot && e.shadowRoot.querySelector('.fab')) || e, s = getComputedStyle(o), r = o.getBoundingClientRect();
+      if (e === f || s.position !== 'fixed' || s.visibility === 'hidden' || (s.pointerEvents === 'none' && !o.matches('a, button')) || !r.width || r.height > window.innerHeight / 2) return;
+      if (r.left < right + 8 && r.right > left - 8 && r.top > 60) others.push(r);
+    });
+    others.sort(function (a, b) { return b.bottom - a.bottom; }).forEach(function (r) {
+      if (r.top < y + high + 8 && r.bottom > y - 8) y = r.top - high - 8;
+    });
+    document.documentElement.style.setProperty('--sc-listen', (y < 60 ? 0 : Math.round(y - base)) + 'px');
+  }
   function findPinned() {
     pinned.forEach(function (o) { o.el.style.top = o.top; });
     pinned = [];
@@ -130,8 +146,6 @@
     var top = n && !n.hidden && n.getClientRects().length && getComputedStyle(n).position === 'fixed' ? n.getBoundingClientRect().top : 0;
     if (top && (root.scrollHeight - room > window.innerHeight + 2 || [].some.call(document.querySelectorAll('footer a'), function (a) { return a.getBoundingClientRect().bottom > top; })))
       need = Math.max(0, Math.ceil(window.innerHeight - top)) + 12;
-    root.style.setProperty('--sc-lift', (top ? -n.offsetHeight - 8 : 0) + 'px');
-    root.style.setProperty('--sc-asks', top ? 1 : 0);
     if (need === room) return;
     room = need;
     if (!spacer) { spacer = el('div', 'sc-room'); spacer.setAttribute('aria-hidden', 'true'); }
@@ -303,6 +317,7 @@
     findPinned();
     window.addEventListener('load', findPinned);
     window.addEventListener('resize', findPinned);
+    setInterval(placeListen, 500);
     window.addEventListener('scroll', movePinned, { passive: true });
     document.body.classList.add('has-site-choices');
     document.addEventListener('click', function (e) {
