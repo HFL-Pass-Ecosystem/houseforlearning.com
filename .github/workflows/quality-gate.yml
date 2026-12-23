@@ -23,7 +23,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -44,9 +44,10 @@ jobs:
       - name: Compare and press every control
         run: |
           allow=(); [ -f quality/allow.json ] && allow=(--allow quality/allow.json)
-          node quality/gate.mjs --site hfl --before "$RUNNER_TEMP/before/site" --after site --shard "$PART/10" --out quality-report --workers 4 "${allow[@]}"
+          node quality/gate.mjs --site hfl --before "$RUNNER_TEMP/before/site" --after site --shard "$PART/$PARTS" --out quality-report --workers 4 "${allow[@]}"
         env:
           PART: ${{ matrix.part }}
+          PARTS: ${{ strategy.job-total }}
           PLAYWRIGHT_DIR: ${{ runner.temp }}/pw/node_modules
       - name: Show the result on the run page
         if: always()
