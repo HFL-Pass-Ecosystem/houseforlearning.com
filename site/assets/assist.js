@@ -236,8 +236,11 @@
       var r = c.getBoundingClientRect(), cs = getComputedStyle(c);
       if (!c.hidden && cs.display !== 'none' && cs.visibility !== 'hidden' && r.height && r.bottom >= window.innerHeight - foot - 24 && (cs.position === 'fixed' || cs.position === 'sticky') && r.left < me.right && r.right > me.left) off = Math.max(off, window.innerHeight - r.top - rest + 12);
     });
-    var tr = off ? 'translateY(-' + off + 'px)' : 'none'; fab.style.transform = tr; P.style.transform = tr;
-    P.style.maxHeight = off ? 'calc(100vh - ' + Math.ceil(off + (parseFloat(getComputedStyle(P).bottom) || 0) + 8) + 'px)' : ''; /* its top and its close button stay on the screen */
+    fab.style.transform = off ? 'translateY(-' + off + 'px)' : 'none';
+    /* The window always fits, so that its top and its close button stay on the screen. Where the banner leaves less than 270px, as on a
+       phone held sideways, an open window stands over the banner until it is closed. */
+    var room = window.innerHeight - (parseFloat(getComputedStyle(P).bottom) || 0) - 8, up = Math.max(0, Math.min(off, room - 270));
+    P.style.transform = up ? 'translateY(-' + up + 'px)' : 'none'; P.style.maxHeight = Math.floor(room - up) + 'px';
   }
   setTimeout(lift, 500); setInterval(lift, 1500); window.addEventListener('resize', lift);
 
