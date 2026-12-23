@@ -10,8 +10,11 @@ const OFFER = '(?:courses?|lessons?|pathways?|enrolments?|enrollments?|certifica
 export const RULES = [
   ['talks the job down', /\b(?:do(?:es)? not|don[’']t|doesn[’']t|cannot|can[’']t|never|no) (?:promise|guarantee)s?\b[^.!?]{0,40}\b(?:jobs?|work|income|employment|roles?|entry|positions?)\b/i],
   ['talks the job down', /\b(?:jobs?|work|income|employment|participation)\b[^.!?]{0,30}\b(?:is|are) not (?:promised|guaranteed)\b|\bno (?:job|income)\b[^.!?]{0,20}\bis promised\b|\bnot (?:a )?promises? of (?:a )?(?:job|work|income)\b/i],
+  ['talks the job down', /\bno (?:course|pathway|programme|certificate) (?:can|will|could) (?:promise|guarantee)\b|\bnot vacancies\b|\b(?:not|never|no) promised? (?:partners? )?(?:jobs|earnings)\b/i],
+  ['repeats a legal caution', /\bat your own risk\b/i],
   ['previews', /\b(?:these|courses|they|this) (?:are|is) (?:only |just )?(?:course |a )?previews?\b|\bpreviews? (?:for now|only)\b|\bcourse previews\b/i],
   ['says it is closed', new RegExp(`\\b${OFFER}\\b[^.!?]{0,60}\\b(?:is|are) not (?:yet )?(?:open|live|available|on sale|ready|switched on|offered)\\b`, 'i')],
+  ['says it is closed', /\bnothing (?:here |on this page )?(?:is|can be) (?:listed or )?(?:bookable|booked)\b|\bnot open for (?:payment|booking|enrol?lment|sale)\b/i],
   ['says it is closed', /\bnot yet (?:open|published|offered|available|on sale|live|switched on|for sale|open to)\b|\bnot (?:open|live|offered|on sale) yet\b/i],
   ['coming soon', /\bcoming soon\b|\bunder construction\b|\bbeing prepared\b(?! (?:by|in the (?:lab|kitchen|field)))/i],
   ['planned', /\((?:planned)\)|\bplanned, not (?:yet|open)\b|\beverything (?:here|on this page) is planned\b/i],
@@ -21,6 +24,7 @@ export const RULES = [
 // Facts that must stay as they are: safety, law, data, price terms, and lesson text about other people's promises.
 export const FACTS = [
   /\b(?:under construction)\b.*\b(?:founder|building on|bridge|site safety)\b/i,
+  /\bpractise within your limits\b/i,
   /\bno guarantees of income\b|\bwhat you may claim\b|\ba bill is being prepared\b/i,
   /\bnever promise\b|\bdo not promise (?:results|what|secrecy|delivery|features|cures?)\b/i,
 ];
@@ -53,7 +57,7 @@ function* walk(p) {
     if (/^(?:node_modules|\.git|vendor|tests?|family-story)$/.test(d.name)) continue;
     const q = path.join(p, d.name);
     if (d.isDirectory()) yield* walk(q);
-    else if (/\.(?:html|js|mjs|json|vtt|svg)$/.test(d.name) && !/\.min\.js$|mermaid|supabase\.js/.test(d.name)) yield q;
+    else if (/\.(?:html|js|mjs|json|vtt|svg|txt|py|java)$/.test(d.name) && !/\.min\.js$|mermaid|supabase\.js/.test(d.name)) yield q;
   }
 }
 
@@ -63,12 +67,13 @@ export const MUST_FAIL = [
   'Work and income are not promised; you build the skill.', 'Our AI guides are coming soon.', 'The HFL Marketplace (Planned)',
   'These systems are being built. They are not yet open to the public.', 'Draft. Not live.', 'Everything on this page is planned.',
   'Not on sale yet: no payment is taken.', 'Units being prepared', 'Test only. No real money is taken.', 'We do not have this yet.',
+  'No course can promise that.', 'Pathways are routes, not vacancies.', 'This is not open for payment.', 'Anything arranged elsewhere is at your own risk.',
 ];
 export const MUST_PASS = [
   'A pathway on our platform, in our ecosystem and our communities, is a sure way to an author\'s, a trainer\'s or an earner\'s role.',
   'We do not sell your data, and we do not use it for advertising.', 'You see the price, taxes and fees before you pay.',
   'If you smell gas, leave the building and call the emergency number. Do not use a lift.', 'Test only on systems you own or have written permission to test.',
-  'This is learning material. For medical decisions, ask a qualified professional.', 'Never promise a cure.', 'Pass: no criterion at Not yet.',
+  'This is learning material. For medical decisions, ask a qualified professional.', 'Never promise a cure.', 'Use is at your own risk; practise within your limits and follow your doctor\'s advice.', 'Pass: no criterion at Not yet.',
   'Refunds are paid within 14 days.', 'A degree can only be awarded by a body entitled to award it.', 'The panel is not live when the breaker is locked off.',
   'Explain how events are planned, delivered and reviewed.', 'Under 16? Ask a parent or guardian to sign up with you.', 'Listening is not available in this browser.',
 ];
