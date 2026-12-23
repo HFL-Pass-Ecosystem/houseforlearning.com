@@ -11,7 +11,7 @@ Ready to ask: YES.
 ## Step 2. Make the database tables (Supabase)
 1. Open Supabase, then your HFL project, then SQL editor.
 2. Open the file supabase/schema.sql from our repo. Copy all. Paste. Click Run.
-3. New query. Do the same with supabase/handoff.sql. Click Run.
+3. If these tables were made before 22 Dec 2026: New query. Do the same with supabase/migrations/20261222_member_access.sql. Click Run. The list it shows should hold only your own staff.
 Ready to ask: YES (both files are in the repo).
 
 ## Step 3. Give the site its values (Netlify)
