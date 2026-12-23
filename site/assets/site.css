@@ -225,6 +225,9 @@ form.quiz fieldset.wrong{border-color:#b5592a;border-width:2px}
 .a11y-btn{display:inline-flex;align-items:center;gap:6px}
 .a11y-btn svg{width:16px;height:16px;flex:none;display:block}
 .a11y-panel{overflow:auto}
+.lang-list:not([hidden]){min-height:min(230px,40vh)}
+/* Side panels: always above the assistant's and the voice helper's round buttons. */
+body>#lang-panel,body>#a11y-panel,body>#consent-panel,body>.sc-box{z-index:2147483647!important}
 .a11y-body{display:flex;flex-direction:column;gap:8px;overflow:auto}
 .a11y-group{border:1.5px solid var(--line);border-radius:var(--r);padding:0}
 .a11y-group>summary{cursor:pointer;font-weight:600;padding:10px 12px;min-height:44px;display:flex;align-items:center}

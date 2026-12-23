@@ -1,3 +1,36 @@
+/* ---------------------------------------------------------------------------------------------
+   The side panels: Language, Accessibility, Privacy choices (this file) and Data law (site-choices.js).
+   They all open in the same place, at the right side below the header, one at a time, and nothing lies over them.
+   --------------------------------------------------------------------------------------------- */
+(function () {
+  var IDS = ['lang-panel', 'a11y-panel', 'consent-panel', 'site-law-box', 'site-language-menu', 'site-privacy-settings'];
+  function each(sel, fn) { Array.prototype.forEach.call(document.querySelectorAll(sel), fn); }
+  function alone(panel) {
+    IDS.forEach(function (id) { var p = document.getElementById(id); if (p && p !== panel) p.hidden = true; });
+    each('[data-lang-toggle][aria-expanded="true"],[data-a11y-toggle][aria-expanded="true"],#site-choices button[aria-expanded="true"]', function (b) { b.setAttribute('aria-expanded', 'false'); });
+  }
+  /* Below the pressed button when that button is in the header, so the same button can close the panel again. */
+  function place(panel, btn) {
+    var s = panel.style, h = window.innerHeight, foot = 16, top = 72;
+    s.top = ''; s.maxHeight = '';
+    var bar = document.getElementById('site-privacy'), b = bar && bar.getBoundingClientRect();
+    if (b && b.height && b.top > h / 2 && getComputedStyle(bar).position === 'fixed') foot = h - b.top + 8;   /* the privacy bar's own buttons stay free */
+    if (window.innerWidth <= 640) { if (foot > 16 && h - 64 - foot > 260) s.maxHeight = (h - 64 - foot) + 'px'; return; }
+    var r = btn && btn.getBoundingClientRect ? btn.getBoundingClientRect() : null;
+    if (r && r.height && r.bottom > 64 && r.bottom < h * 0.4) top = Math.round(r.bottom + 8);
+    if (h - top - foot < 260) foot = 16;
+    s.top = top + 'px';
+    s.maxHeight = (h - top - foot) + 'px';
+  }
+  function open(panel, btn) {
+    alone(panel);
+    if (document.body.lastElementChild !== panel) document.body.appendChild(panel);   /* last in the page: above the round buttons */
+    panel.hidden = false;
+    place(panel, btn);
+  }
+  window.SidePanel = { open: open };
+})();
+
 /* Language menu: one click opens this page in an automatic translation, English stays the base and official text.
    Under the site's Content-Security-Policy no outside script runs here: choosing a language is a normal link to the
    public web-page translation service (translate.google.com/translate?sl=en&tl=CODE&u=PAGE). It works once the site
@@ -247,31 +280,20 @@
       var on = bs[i].getAttribute('data-code') === cur;
       if (on) bs[i].setAttribute('aria-current', 'true'); else bs[i].removeAttribute('aria-current');
     }
-    panel.hidden = false;
-    place(btn);
+    window.SidePanel.open(panel, btn);
     var toggles = document.querySelectorAll('[data-lang-toggle]');
     for (var j = 0; j < toggles.length; j++) toggles[j].setAttribute('aria-expanded', String(toggles[j] === btn));
+    if (btn && btn.hasAttribute('aria-expanded')) btn.setAttribute('aria-expanded', 'true');
     var sel = list.querySelector('[aria-current="true"]');
     if (sel) list.scrollTop = Math.max(0, sel.parentNode.offsetTop - list.offsetTop - 8);
     (PRIVATE ? list.querySelector('.lang-opt') : q).focus();
-  }
-  /* Wide screens: open just under the button, kept inside the window. Phones: the stylesheet pins it below the header. */
-  function place(btn) {
-    var s = panel.style;
-    s.top = ''; s.right = ''; s.maxHeight = '';
-    if (window.innerWidth <= 640) return;
-    var r = btn.getBoundingClientRect(), cw = document.documentElement.clientWidth, w = panel.offsetWidth || 380;
-    var top = r.bottom + 8;
-    if (top > window.innerHeight * 0.4) top = 16;   /* button low on the screen, e.g. inside an open menu */
-    s.top = top + 'px';
-    s.maxHeight = (window.innerHeight - top - 16) + 'px';
-    s.right = Math.min(Math.max(16, cw - r.right), Math.max(16, cw - w - 16)) + 'px';
   }
   function close(refocus) {
     if (!panel || panel.hidden) return;
     panel.hidden = true;
     var toggles = document.querySelectorAll('[data-lang-toggle]');
     for (var j = 0; j < toggles.length; j++) toggles[j].setAttribute('aria-expanded', 'false');
+    if (opener && opener.hasAttribute('aria-expanded')) opener.setAttribute('aria-expanded', 'false');
     if (refocus && opener && document.contains(opener)) opener.focus();
   }
 
@@ -1054,10 +1076,8 @@
   }
   function open(from) {
     if (!panel) build();
-    var lp = document.getElementById('lang-panel');
-    if (lp && !lp.hidden) { lp.hidden = true; [].forEach.call(document.querySelectorAll('[data-lang-toggle]'), function (b) { b.setAttribute('aria-expanded', 'false'); }); }
     opener = from || null;
-    panel.hidden = false;
+    window.SidePanel.open(panel, opener);
     [].forEach.call(document.querySelectorAll('[data-a11y-toggle]'), function (b) { b.setAttribute('aria-expanded', 'true'); });
     var f = panel.querySelector('summary'); if (f) f.focus();
   }
@@ -1240,7 +1260,7 @@
   function open(from, toOpinion) {
     if (!panel) build();
     opener = from || null;
-    panel.hidden = false;
+    window.SidePanel.open(panel, opener);
     var f = toOpinion ? panel.querySelector('#site-opinion input') : panel.querySelector('#consent-improve');
     if (f) f.focus();
   }
@@ -1274,7 +1294,12 @@
     load(); footerLinks(); strip();
     document.addEventListener('click', function (e) {
       var m = e.target.closest ? e.target.closest('[data-consent-manage]') : null;
-      if (m) { e.preventDefault(); open(m, m.getAttribute('data-consent-manage') === 'opinion'); return; }
+      if (m) {
+        e.preventDefault();
+        if (panel && !panel.hidden && m === opener) close();   /* the button that opened the panel closes it again */
+        else open(m, m.getAttribute('data-consent-manage') === 'opinion');
+        return;
+      }
       var c = e.target.closest ? e.target.closest('.cookie [data-cookie]') : null;
       if (c) decide(c.getAttribute('data-cookie'));
       if (panel && !panel.hidden && !panel.contains(e.target)) close();
