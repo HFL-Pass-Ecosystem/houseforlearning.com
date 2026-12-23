@@ -122,14 +122,17 @@
     if (y < 60) y = base;
     if (Math.abs(y - listenAt) > 1) { listenAt = y; endRoom(); }
   }
-  /* At the end of the page the last links must be able to scroll clear of "Listen to this page". */
-  function listenRoom() {
+  /* At the end of the page no link may stay under "Listen to this page": then the page gets room to scroll clear of it. */
+  function listenRoom(asked) {  /* asked: the room the privacy notice already takes */
     var f = listenAt && document.querySelector('.a11y-fab'), foot = document.querySelectorAll('footer'), last = foot[foot.length - 1];
     if (!f || !last) return 0;
-    var left = f.offsetLeft, right = left + f.offsetWidth;
-    if (![].some.call(last.querySelectorAll('a, button'), function (a) { var r = a.getBoundingClientRect(); return r.width && r.right > left && r.left < right; })) return 0;
-    var below = document.documentElement.scrollHeight - room - (last.getBoundingClientRect().bottom + window.pageYOffset);
-    return Math.max(0, Math.ceil(window.innerHeight - listenAt + 12 - below));
+    var left = f.offsetLeft, right = left + f.offsetWidth, high = f.offsetHeight, tall = window.innerHeight;
+    var end = document.documentElement.scrollHeight - room - window.pageYOffset;  /* where the page ends, seen from the screen */
+    var under = [].some.call(last.querySelectorAll('a, button'), function (a) {
+      var r = a.getBoundingClientRect(), low = tall - asked - (end - r.bottom);
+      return r.width && r.right > left && r.left < right && low > listenAt && low - r.height < listenAt + high;
+    });
+    return under ? Math.max(0, Math.ceil(tall - listenAt + 12 - (end - last.getBoundingClientRect().bottom))) : 0;
   }
   function findPinned() {
     pinned.forEach(function (o) { o.el.style.top = o.top; });
@@ -161,7 +164,7 @@
     var top = n && !n.hidden && n.getClientRects().length && getComputedStyle(n).position === 'fixed' ? n.getBoundingClientRect().top : 0;
     if (top && (root.scrollHeight - room > window.innerHeight + 2 || [].some.call(document.querySelectorAll('footer a'), function (a) { return a.getBoundingClientRect().bottom > top; })))
       need = Math.max(0, Math.ceil(window.innerHeight - top)) + 12;
-    need = Math.max(need, listenRoom());
+    need = Math.max(need, listenRoom(need));
     if (need === room) return;
     room = need;
     if (!spacer) { spacer = el('div', 'sc-room'); spacer.setAttribute('aria-hidden', 'true'); }
