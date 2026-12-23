@@ -22,6 +22,8 @@
     say.textContent = w[0];
     say.className = 'form-status' + (state === 'wrong' || state === 'down' || state === 'slow' ? ' bad' : '');
     [].forEach.call(box.querySelectorAll('[data-for]'), function (el) { el.hidden = el.getAttribute('data-for') !== w[1]; });
+    /* These addresses exist only while the members pages are switched on, so they become links only when needed. */
+    if (w[1] === 'connect' || w[1] === 'own') [].forEach.call(box.querySelectorAll('[data-members]'), function (el) { el.href = el.getAttribute('data-members'); });
     if (!first) say.focus();
     first = false;
     if (state === 'open') location.replace('/members/layers');
