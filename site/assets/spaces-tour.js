@@ -37,14 +37,25 @@
     else { s.left = 'auto'; s.right = '16px'; s.width = '320px'; s.maxWidth = 'calc(100vw - 32px)'; }
   }
 
+  /* The visitor stays where the guide ended: the keyboard goes on from the part that was shown last. */
+  function stay(at) {
+    if (!at) return;
+    if (at.tabIndex < 0 && !at.hasAttribute('tabindex')) {
+      at.setAttribute('tabindex', '-1');
+      at.addEventListener('blur', function () { at.removeAttribute('tabindex'); }, { once: true });
+    }
+    at.focus({ preventScroll: true });
+    if (document.activeElement !== at) stay(at.parentElement); /* a button that is switched off can't take the keyboard */
+  }
+
   function close() {
+    var at = lit;
     unlight();
     var had = panel && panel.contains(document.activeElement);
     if (panel && panel.parentNode) panel.parentNode.removeChild(panel);
     panel = null;
     markSeen();
-    var a = document.querySelector('.sp-tour-again');
-    if (had && a) a.focus();
+    if (had) stay(at || document.querySelector('.sp-tour-again'));
   }
 
   function show() {
