@@ -88,7 +88,7 @@ const allow = opt.allow ? JSON.parse(fs.readFileSync(opt.allow, 'utf8')).map(x =
 const lost = [], gained = [];
 let done = 0;
 // "courses.html" and "/courses.html" can lead to the same place: links are compared by where they lead, not by how they are written.
-const lead = (k, page) => k.replace(/( to )(?![/#?]|[a-z][a-z0-9+.-]*:)(\S+)/i, (m, to, h) => { const u = new URL(h, opt.origin + page); return to + u.pathname + u.search + u.hash; });
+const lead = (k, page) => k.replace(/^(link ".*" to )(?![/#?]|[a-z][a-z0-9+.-]*:)(.+)$/is, (m, to, h) => { const u = new URL(h, opt.origin + page); return to + u.pathname + u.search + u.hash; });
 const led = (v, page) => {
   if (!v.items) return v;
   const items = {}; for (const k in v.items) { const n = lead(k, page); if (items[n] !== 'shown') items[n] = v.items[k]; }
