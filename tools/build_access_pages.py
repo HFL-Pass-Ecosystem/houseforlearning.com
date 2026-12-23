@@ -26,7 +26,7 @@ mine = ('<div class="wrap"><div id="mycourses"></div></div>'
         'ks.forEach(function(k){var r=d[k],t=r.total||0,c=(r.done||[]).length,card=document.createElement("div");card.className="acc-card";'
         'var l=document.createElement("div"),h=document.createElement("h3"),p=document.createElement("p");h.textContent=r.title||k;p.textContent=t?(c+" of "+t+" modules done"):"Not started";l.appendChild(h);l.appendChild(p);'
         'var a=document.createElement("a");a.className="btn";a.href=k;a.textContent=c?"Continue":"Start";card.appendChild(l);card.appendChild(a);el.appendChild(card)})});</script>')
-B.page('pay.html', 'Join a course (test)', 'Test payment step. No real money is taken.', 'Join this course', 'Test only. No real money is taken.', B.sec('', 'pay', 'test payment', 'Pay and open the course', pay), B.crumb(('Courses', 'courses-hub.html'), ('Join', None)), kicker='Members')
+B.page('pay.html', 'Join a course', 'Ask to join a course. Our team answers by email. Nothing is paid now.', 'Join this course', 'Our team answers by email. Nothing is paid now.', B.sec('', 'pay', 'your request', 'Ask to join', pay), B.crumb(('Courses', 'courses-hub.html'), ('Join', None)), kicker='Members')
 B.page('members-courses.html', 'My courses', 'Courses you have joined in this test', 'My courses', 'Courses you have joined. Test only. Progress is kept in this browser.', B.sec('', 'mc', 'my courses', 'Your courses', mine), B.crumb(('Members', 'members.html'), ('My courses', None)), kicker='Members')
 for f in ('pay.html', 'members-courses.html'):
     p = S / f; t = p.read_text()
