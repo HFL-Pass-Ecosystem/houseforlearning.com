@@ -10,6 +10,9 @@
   /* [code used by the service, name in its own language, English name, 1 = right-to-left] */
   var LANGS = [["ab","Аԥсшәа","Abkhaz"],["ace","Bahsa Acèh","Acehnese"],["ach","Lwo","Acholi"],["aa","Qafaraf","Afar"],["af","Afrikaans","Afrikaans"],["sq","Shqip","Albanian"],["alz","Alur","Alur"],["am","አማርኛ","Amharic"],["ar","العربية","Arabic",1],["hy","Հայերեն","Armenian"],["as","অসমীয়া","Assamese"],["av","Авар мацӀ","Avar"],["awa","अवधी","Awadhi"],["ay","Aymar aru","Aymara"],["az","Azərbaycan","Azerbaijani"],["ban","Basa Bali","Balinese"],["bal","بلوچی","Baluchi",1],["bm","Bamanankan","Bambara"],["bci","Wawle","Baoulé"],["ba","Башҡорт теле","Bashkir"],["eu","Euskara","Basque"],["btx","Batak Karo","Batak Karo"],["bts","Batak Simalungun","Batak Simalungun"],["bbc","Batak Toba","Batak Toba"],["be","Беларуская","Belarusian"],["bem","Ichibemba","Bemba"],["bn","বাংলা","Bengali"],["bew","Betawi","Betawi"],["bho","भोजपुरी","Bhojpuri"],["bik","Bikol","Bikol"],["bs","Bosanski","Bosnian"],["br","Brezhoneg","Breton"],["bg","Български","Bulgarian"],["bua","Буряад хэлэн","Buryat"],["yue","粵語","Cantonese"],["ca","Català","Catalan"],["ceb","Sinugbuanong Binisayâ","Cebuano"],["ch","Chamoru","Chamorro"],["ce","Нохчийн","Chechen"],["ny","Chichewa","Chichewa"],["zh-CN","中文（简体）","Chinese (Simplified)"],["zh-TW","中文（繁體）","Chinese (Traditional)"],["chk","Chuuk","Chuukese"],["cv","Чӑваш","Chuvash"],["co","Corsu","Corsican"],["crh","Къырымтатар тили","Crimean Tatar (Cyrillic)"],["crh-Latn","Qırımtatar tili","Crimean Tatar (Latin)"],["hr","Hrvatski","Croatian"],["cs","Čeština","Czech"],["da","Dansk","Danish"],["fa-AF","دری","Dari",1],["dv","ދިވެހި","Dhivehi",1],["din","Thuɔŋjäŋ","Dinka"],["doi","डोगरी","Dogri"],["dov","Dombe","Dombe"],["nl","Nederlands","Dutch"],["dyu","Julakan","Dyula"],["dz","རྫོང་ཁ","Dzongkha"],["eo","Esperanto","Esperanto"],["et","Eesti","Estonian"],["ee","Eʋegbe","Ewe"],["fo","Føroyskt","Faroese"],["fj","Vosa Vakaviti","Fijian"],["tl","Filipino","Filipino"],["fi","Suomi","Finnish"],["fon","Fɔngbè","Fon"],["fr","Français","French"],["fr-CA","Français (Canada)","French (Canada)"],["fy","Frysk","Frisian"],["fur","Furlan","Friulian"],["ff","Fulfulde","Fulani"],["gaa","Gã","Ga"],["gl","Galego","Galician"],["ka","Ქართული","Georgian"],["de","Deutsch","German"],["el","Ελληνικά","Greek"],["gn","Avañeʼẽ","Guarani"],["gu","ગુજરાતી","Gujarati"],["ht","Kreyòl ayisyen","Haitian Creole"],["cnh","Hakha Lai","Hakha Chin"],["ha","Hausa","Hausa"],["haw","ʻŌlelo Hawaiʻi","Hawaiian"],["iw","עברית","Hebrew",1],["hil","Hiligaynon","Hiligaynon"],["hi","हिन्दी","Hindi"],["hmn","Hmoob","Hmong"],["hu","Magyar","Hungarian"],["hrx","Hunsrik","Hunsrik"],["iba","Jaku Iban","Iban"],["is","Íslenska","Icelandic"],["ig","Igbo","Igbo"],["ilo","Ilokano","Ilocano"],["id","Bahasa Indonesia","Indonesian"],["iu-Latn","Inuktut","Inuktut (Latin)"],["iu","ᐃᓄᒃᑎᑐᑦ","Inuktut (Syllabics)"],["ga","Gaeilge","Irish"],["it","Italiano","Italian"],["jam","Patwa","Jamaican Patois"],["ja","日本語","Japanese"],["jw","Basa Jawa","Javanese"],["kac","Jinghpaw","Jingpo"],["kl","Kalaallisut","Kalaallisut"],["kn","ಕನ್ನಡ","Kannada"],["kr","Kanuri","Kanuri"],["pam","Kapampangan","Kapampangan"],["kk","Қазақ тілі","Kazakh"],["kha","Ka Ktien Khasi","Khasi"],["km","ខ្មែរ","Khmer"],["cgg","Rukiga","Kiga"],["kg","Kikongo","Kikongo"],["rw","Ikinyarwanda","Kinyarwanda"],["ktu","Kituba","Kituba"],["trp","Kokborok","Kokborok"],["kv","Коми кыв","Komi"],["gom","कोंकणी","Konkani"],["ko","한국어","Korean"],["kri","Krio","Krio"],["ku","Kurdî (Kurmancî)","Kurdish (Kurmanji)"],["ckb","کوردی (سۆرانی)","Kurdish (Sorani)",1],["ky","Кыргызча","Kyrgyz"],["lo","ລາວ","Lao"],["ltg","Latgaļu","Latgalian"],["la","Latina","Latin"],["lv","Latviešu","Latvian"],["lij","Ligure","Ligurian"],["li","Limburgs","Limburgish"],["ln","Lingála","Lingala"],["lt","Lietuvių","Lithuanian"],["lmo","Lombard","Lombard"],["lg","Luganda","Luganda"],["luo","Dholuo","Luo"],["lb","Lëtzebuergesch","Luxembourgish"],["mk","Македонски","Macedonian"],["mad","Madhura","Madurese"],["mai","मैथिली","Maithili"],["mak","Mangkasara","Makassar"],["mg","Malagasy","Malagasy"],["ms","Bahasa Melayu","Malay"],["ms-Arab","بهاس ملايو (جاوي)","Malay (Jawi)",1],["ml","മലയാളം","Malayalam"],["mt","Malti","Maltese"],["mam","Mam","Mam"],["gv","Gaelg","Manx"],["mi","Māori","Maori"],["mr","मराठी","Marathi"],["mh","Kajin M̧ajeļ","Marshallese"],["mwr","मारवाड़ी","Marwadi"],["mfe","Kreol morisien","Mauritian Creole"],["chm","Олык марий","Meadow Mari"],["mni-Mtei","ꯃꯤꯇꯩꯂꯣꯟ","Meiteilon (Manipuri)"],["min","Baso Minang","Minang"],["lus","Mizo ṭawng","Mizo"],["mn","Монгол","Mongolian"],["my","မြန်မာ","Myanmar (Burmese)"],["nhe","Nāhuatl (Huasteca)","Nahuatl (Eastern Huasteca)"],["ndc-ZW","Cindau","Ndau"],["nr","IsiNdebele","Ndebele (South)"],["new","नेपाल भाषा","Nepalbhasa (Newari)"],["ne","नेपाली","Nepali"],["bm-Nkoo","ߒߞߏ","NKo",1],["no","Norsk","Norwegian"],["nus","Thok Naath","Nuer"],["oc","Occitan","Occitan"],["or","ଓଡ଼ିଆ","Odia (Oriya)"],["om","Oromoo","Oromo"],["os","Ирон","Ossetian"],["pag","Pangasinan","Pangasinan"],["pap","Papiamentu","Papiamento"],["ps","پښتو","Pashto",1],["fa","فارسی","Persian",1],["pl","Polski","Polish"],["pt","Português (Brasil)","Portuguese"],["pt-PT","Português (Portugal)","Portuguese (Portugal)"],["pa","ਪੰਜਾਬੀ","Punjabi"],["pa-Arab","پنجابی (شاہ مکھی)","Punjabi (Shahmukhi)",1],["qu","Runasimi","Quechua"],["kek","Qʼeqchiʼ","Qʼeqchiʼ"],["rom","Romani čhib","Romani"],["ro","Română","Romanian"],["rn","Ikirundi","Rundi"],["ru","Русский","Russian"],["se","Davvisámegiella","Sami (North)"],["sm","Gagana Sāmoa","Samoan"],["sg","Sängö","Sango"],["sa","संस्कृतम्","Sanskrit"],["sat-Latn","Santali (Latin)","Santali (Latin)"],["sat","ᱥᱟᱱᱛᱟᱲᱤ","Santali (Ol Chiki)"],["gd","Gàidhlig","Scots Gaelic"],["nso","Sesotho sa Leboa","Sepedi"],["sr","Српски","Serbian"],["st","Sesotho","Sesotho"],["crs","Kreol Seselwa","Seychellois Creole"],["shn","လိၵ်ႈတႆး","Shan"],["sn","ChiShona","Shona"],["scn","Sicilianu","Sicilian"],["szl","Ślōnski","Silesian"],["sd","سنڌي","Sindhi",1],["si","සිංහල","Sinhala"],["sk","Slovenčina","Slovak"],["sl","Slovenščina","Slovenian"],["so","Soomaali","Somali"],["es","Español","Spanish"],["su","Basa Sunda","Sundanese"],["sus","Sosoxui","Susu"],["sw","Kiswahili","Swahili"],["ss","SiSwati","Swati"],["sv","Svenska","Swedish"],["ty","Reo Tahiti","Tahitian"],["tg","Тоҷикӣ","Tajik"],["ber-Latn","Tamaziɣt","Tamazight"],["ber","ⵜⴰⵎⴰⵣⵉⵖⵜ","Tamazight (Tifinagh)"],["ta","தமிழ்","Tamil"],["tt","Татар","Tatar"],["te","తెలుగు","Telugu"],["tet","Tetun","Tetum"],["th","ไทย","Thai"],["bo","བོད་སྐད།","Tibetan"],["ti","ትግርኛ","Tigrinya"],["tiv","Tiv","Tiv"],["tpi","Tok Pisin","Tok Pisin"],["to","Lea faka-Tonga","Tongan"],["lua","Tshiluba","Tshiluba"],["ts","Xitsonga","Tsonga"],["tn","Setswana","Tswana"],["tcy","ತುಳು","Tulu"],["tum","Chitumbuka","Tumbuka"],["tr","Türkçe","Turkish"],["tk","Türkmen dili","Turkmen"],["tyv","Тыва дыл","Tuvan"],["ak","Twi","Twi"],["udm","Удмурт кыл","Udmurt"],["uk","Українська","Ukrainian"],["ur","اردو","Urdu",1],["ug","ئۇيغۇرچە","Uyghur",1],["uz","O‘zbek","Uzbek"],["ve","Tshivenḓa","Venda"],["vec","Vèneto","Venetian"],["vi","Tiếng Việt","Vietnamese"],["war","Winaray","Waray"],["cy","Cymraeg","Welsh"],["wo","Wolof","Wolof"],["xh","IsiXhosa","Xhosa"],["sah","Саха тыла","Yakut"],["yi","ייִדיש","Yiddish",1],["yo","Èdè Yorùbá","Yoruba"],["yua","Maaya tʼaan","Yucatec Maya"],["zap","Diidxazá","Zapotec"],["zu","IsiZulu","Zulu"]];
   var TAG = {"iw":"he","jw":"jv","zh-CN":"zh-Hans","zh-TW":"zh-Hant","bm-Nkoo":"nqo","ber":"zgh","fa-AF":"prs","tl":"fil","ndc-ZW":"ndc"};
+  /* A sign-in, member or payment page, and any address that carries a sign-in code, is never sent to an outside
+     service. The remembered language at the end of this file keeps the same rule. */
+  var PRIVATE = /^\/(login|auth-callback|members|member-home|pay)(\.html)?(\/|$)/.test(location.pathname) || /[?#&](access_token|refresh_token|token_hash|token|code)=/.test(location.search + location.hash);
   var panel, q, list, none, confirmBox, go, opener, more, req, pick = null;
 
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
@@ -73,7 +76,7 @@
     q.id = 'lang-q'; q.type = 'search'; q.autocomplete = 'off'; q.spellcheck = false;
     q.setAttribute('placeholder', 'Type a language name');
     q.setAttribute('aria-controls', 'lang-list');
-    var hint = el('p', 'lang-hint', 'Most browsers can also translate a page for you: look for Translate in the browser menu.');
+    var hint = el('p', 'lang-hint', PRIVATE ? 'This page is private, so it is never sent to an outside translator. Use Translate in your browser menu to read it in your language.' : 'Most browsers can also translate a page for you: look for Translate in the browser menu.');
     list = el('ul', 'lang-list');
     list.id = 'lang-list';
     list.setAttribute('aria-label', 'Languages');
@@ -82,10 +85,12 @@
     var TOP = ['hi', 'bn', 'ta', 'te', 'mr', 'gu', 'kn', 'ml', 'or', 'pa', 'ur', 'ar', 'fr', 'es', 'zh-CN', 'ms', 'tl', 'pt', 'de', 'ja'];
     var byCode = {}, i;
     for (i = 0; i < LANGS.length; i++) byCode[LANGS[i][0]] = LANGS[i];
-    list.appendChild(section('Most used'));
-    TOP.forEach(function (c) { var L = byCode[c]; if (L) list.appendChild(option(L[0], L[1], L[2], L[3])); });
-    list.appendChild(section('All languages'));
-    for (i = 0; i < LANGS.length; i++) if (TOP.indexOf(LANGS[i][0]) === -1) list.appendChild(option(LANGS[i][0], LANGS[i][1], LANGS[i][2], LANGS[i][3]));
+    if (!PRIVATE) {
+      list.appendChild(section('Most used'));
+      TOP.forEach(function (c) { var L = byCode[c]; if (L) list.appendChild(option(L[0], L[1], L[2], L[3])); });
+      list.appendChild(section('All languages'));
+      for (i = 0; i < LANGS.length; i++) if (TOP.indexOf(LANGS[i][0]) === -1) list.appendChild(option(LANGS[i][0], LANGS[i][1], LANGS[i][2], LANGS[i][3]));
+    }
     none = el('p', 'lang-none', 'No language matches that search. Use “My language is not here” below and we will add it.');
     none.hidden = true;
     var count = el('p', 'lang-count', (LANGS.length + 1) + ' languages');
@@ -106,7 +111,7 @@
        team through the site's message service, with the visitor's email address so that they get an answer. */
     more = el('div', 'lang-more');
     more.appendChild(el('p', 'lang-sub', 'Your language is not in the list?'));
-    more.appendChild(el('p', 'lang-more-p', 'The ' + (LANGS.length + 1) + ' languages above come from automatic translation. Every other language, dialect and sign language is added by people: community translators and recorded voices, one at a time. Tell us which one you need. The most-asked go first.'));
+    if (!PRIVATE) more.appendChild(el('p', 'lang-more-p', 'The ' + (LANGS.length + 1) + ' languages above come from automatic translation. Every other language, dialect and sign language is added by people: community translators and recorded voices, one at a time. Tell us which one you need. The most-asked go first.'));
     var ask = el('button', 'btn btn-sm lang-ask', 'My language is not here');
     ask.type = 'button'; ask.setAttribute('aria-expanded', 'false'); ask.setAttribute('aria-controls', 'lang-req');
     more.appendChild(ask);
@@ -186,10 +191,10 @@
   }
   function showList() {
     confirmBox.hidden = true;
-    list.hidden = false; q.hidden = false;
-    panel.querySelector('.lang-lab').hidden = false;
+    list.hidden = false; q.hidden = PRIVATE;
+    panel.querySelector('.lang-lab').hidden = PRIVATE;
     panel.querySelector('.lang-hint').hidden = false;
-    panel.querySelector('.lang-count').hidden = false;
+    panel.querySelector('.lang-count').hidden = PRIVATE;
     more.hidden = false;
     filter();
   }
@@ -248,7 +253,7 @@
     for (var j = 0; j < toggles.length; j++) toggles[j].setAttribute('aria-expanded', String(toggles[j] === btn));
     var sel = list.querySelector('[aria-current="true"]');
     if (sel) list.scrollTop = Math.max(0, sel.parentNode.offsetTop - list.offsetTop - 8);
-    q.focus();
+    (PRIVATE ? list.querySelector('.lang-opt') : q).focus();
   }
   /* Wide screens: open just under the button, kept inside the window. Phones: the stylesheet pins it below the header. */
   function place(btn) {
@@ -1467,6 +1472,7 @@
    service cannot reach them), and once per page visit so there is never a loop. */
 (function () {
   var KEY = 'site-lang', FLAG = 'site-lang-tried';
+  if (/^\/(login|auth-callback|members|member-home|pay)(\.html)?(\/|$)/.test(location.pathname) || /[?#&](access_token|refresh_token|token_hash|token|code)=/.test(location.search + location.hash)) return;  /* private: never sent out */
   var code; try { code = localStorage.getItem(KEY); } catch (e) { return; }
   if (!code || code === 'en') return;
   var h = location.hostname;
