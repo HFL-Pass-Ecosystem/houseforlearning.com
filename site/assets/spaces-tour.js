@@ -54,6 +54,7 @@
     var had = panel && panel.contains(document.activeElement);
     if (panel && panel.parentNode) panel.parentNode.removeChild(panel);
     panel = null;
+    document.documentElement.classList.remove('sp-guiding'); /* the chat button comes back */
     markSeen();
     if (had) stay(at || document.querySelector('.sp-tour-again'));
   }
@@ -99,6 +100,7 @@
       row.appendChild(skip); row.appendChild(next);
       panel.appendChild(count); panel.appendChild(text); panel.appendChild(row);
       document.body.appendChild(panel);
+      document.documentElement.classList.add('sp-guiding'); /* see spaces.css */
     }
     idx = 0;
     show();
