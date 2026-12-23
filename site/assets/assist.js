@@ -98,6 +98,7 @@
   }
   function open(o) {
     P.classList.toggle('open', o); fab.setAttribute('aria-expanded', o ? 'true' : 'false');
+    if (o) loadSafe();
     if (o && !started) { started = true; say('bot', CFG.greet); chips(CFG.chips); }
     if (o) q.focus(); else fab.focus();
   }
@@ -150,13 +151,36 @@
     return best;
   }
 
+  /* Somebody may be hurt, in danger or thinking of suicide: safety.js gives the answer here, before anything is sent. Such a
+     message is left out of everything that goes to the desk. */
+  var NET = 'If somebody is hurt or in danger, or you feel you cannot go on, do not wait for us: call your local emergency number now, or go to someone near you.';
+  var care = false, safe = '', waits = [];
+  function safeNow(s) { if (safe !== 'wait') return; safe = s; waits.splice(0).forEach(function (f) { f(); }); }
+  function loadSafe() {
+    if (safe) return; safe = 'wait';
+    if (window.SiteSafety) return safeNow('here');
+    var s = document.createElement('script'); s.charset = 'utf-8'; s.src = ME.replace(/assist\.js.*$/, 'safety.js');
+    s.onload = function () { safeNow('here'); }; s.onerror = function () { safeNow('none'); }; setTimeout(function () { safeNow('none'); }, 6000);
+    document.head.appendChild(s);
+  }
+  function whenSafe(f) { loadSafe(); if (safe === 'wait') waits.push(f); else f(); }
+  function guard(t) {
+    var S = window.SiteSafety, h = S && S.check(t), x = h ? h.text : (S && care ? S.after(t) : '');
+    care = !!h && h.kind !== 'emergency';
+    if (x) { var m = say('bot', x); log.scrollTop = m.offsetTop - log.offsetTop - 8; /* its first line stays in view */ chips([]); }
+    return !!x;
+  }
+
   function send() {
     if (busy) return;
     var t = q.value.trim(); if (!t && !files.length) return;
     var names = files.map(function (f) { return f.name; });
     say('me', t + (names.length ? '\n📎 ' + names.join(', ') : ''));
-    turns.push({ role: 'user', content: t + (names.length ? '\n[Attached: ' + names.join(', ') + ']' : '') });
     q.value = ''; files = []; renderFiles();
+    busy = true; whenSafe(function () { busy = false; if (!guard(t)) pass(t, names); });
+  }
+  function pass(t, names) {
+    turns.push({ role: 'user', content: t + (names.length ? '\n[Attached: ' + names.join(', ') + ']' : '') });
     if (live === null) {
       busy = true;
       fetch(APP + CFG.apiPath + '/ping', { credentials: 'omit' })
@@ -166,7 +190,7 @@
   }
   function route(t, names) {
     if (live) return online(t, names);
-    var a = names.length ? null : local(t);
+    var a = names.length ? null : /(^|[^a-z])iso([^a-z]|$)/i.test(t) ? { a: 'We do not claim an ISO 9001 or other ISO certificate. If you need a standard, a certificate or a test report, name it in your request, and the written answer says which documents come with it.' } : local(t);
     if (a) { var m = say('bot', a.a); links(m, a.links); turns.push({ role: 'assistant', content: a.a }); desk(names, true); return; }
     if (CFG.onAsk && !names.length && CFG.onAsk(t, function (txt, l) { var m2 = say('bot', txt); links(m2, l); turns.push({ role: 'assistant', content: txt }); })) { desk(names, true); return; }
     desk(names, false);
@@ -184,9 +208,9 @@
     var body = 'Desk: ' + PAGE + '\nPage: ' + location.href + '\nLanguage: ' + lg.options[lg.selectedIndex].text + '\n\n' +
       turns.filter(function (x) { return x.role === 'user'; }).map(function (x) { return x.content; }).join('\n\n') +
       (names.length ? '\n\nFiles to attach: ' + names.join(', ') : '') + '\n\nMy name, organisation, country and email:\n';
-    var m = say(small ? 'sys' : 'bot', small ? 'Want a person to follow this up?' :
-      'Thank you, I have noted this. A person from our desk replies within one working day, in your language. Send it with one tap below' +
-      (names.length ? ', and attach your files there' : '') + '.');
+    var m = say(small ? 'sys' : 'bot', small ? 'Want a person to follow this up? Nothing has been sent yet: send it with a button below.' :
+      'I do not have a ready answer here, and nothing has been sent yet. To reach our desk, use a button below and press Send there' +
+      (names.length ? ', with your files attached' : '') + '. We aim to reply within one working day.\n\n' + NET);
     var a = el('div', 'act');
     if (CFG.mail) {
       var mail = el('a', 'solid', 'Email it to our desk');
@@ -212,7 +236,11 @@
       var r = c.getBoundingClientRect(), cs = getComputedStyle(c);
       if (!c.hidden && cs.display !== 'none' && cs.visibility !== 'hidden' && r.height && r.bottom >= window.innerHeight - foot - 24 && (cs.position === 'fixed' || cs.position === 'sticky') && r.left < me.right && r.right > me.left) off = Math.max(off, window.innerHeight - r.top - rest + 12);
     });
-    var tr = off ? 'translateY(-' + off + 'px)' : 'none'; fab.style.transform = tr; P.style.transform = tr;
+    fab.style.transform = off ? 'translateY(-' + off + 'px)' : 'none';
+    /* The window always fits, so that its top and its close button stay on the screen. Where the banner leaves less than 270px, as on a
+       phone held sideways, an open window stands over the banner until it is closed. */
+    var room = window.innerHeight - (parseFloat(getComputedStyle(P).bottom) || 0) - 8, up = Math.max(0, Math.min(off, room - 270));
+    P.style.transform = up ? 'translateY(-' + up + 'px)' : 'none'; P.style.maxHeight = Math.floor(room - up) + 'px';
   }
   setTimeout(lift, 500); setInterval(lift, 1500); window.addEventListener('resize', lift);
 
@@ -255,10 +283,10 @@
     { k: ['sign up', 'join', 'register', 'account', 'member', 'login', 'log in'], a: 'Joining is free. You choose what we may remember about you, and every choice starts switched off.', links: [{ label: 'Members login', href: 'https://hfl-pass.com/members' }] },
     { k: ['yoga', 'wellness', 'health'], a: 'Yoga and wellness courses run at home, in school or at work.', links: [{ label: 'Yoga', href: 'yoga.html' }] },
     { k: ['staff', 'directly', 'outside', 'scam', 'fraud'], a: "Please arrange everything with us through this website and the contact details shown on it. We only recognise what is agreed here, so anything arranged or paid outside the website, with our staff, channels or suppliers, is at your own risk. If someone contacts you claiming to act for us elsewhere, please tell us.", links: [{ label: 'Open the contact page', href: 'contact.html' }] },
-    { k: ['person', 'human', 'someone', 'call me', 'speak to', 'talk to', 'contact'], a: 'Of course. A person from our team takes over. Leave your message with your name, country and email.', links: [{ label: 'Contact', href: 'contact.html' }] }
+    { k: ['person', 'human', 'someone', 'call me', 'speak to', 'talk to', 'contact'], a: 'Of course. Send your message with a button below, with your name, country and email.', links: [{ label: 'Contact', href: 'contact.html' }] }
   ],
   cards: 'li.card, article.card, .course-card, .path-card',
   contact: 'contact.html',
-  foot: 'Ajan Loka is an AI assistant. A person reads every message sent to our desk. No prices or payments in chat.'
+  foot: 'Ajan Loka is an AI assistant. A person reads every message sent to our desk. No prices or payments in chat. In an emergency, call your local emergency number.'
 });
 
