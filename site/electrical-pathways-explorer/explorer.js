@@ -21,13 +21,15 @@ function courseList(){
   <p class="muted">${rs.length} of ${D.routes.length} routes</p>
   ${rs.map(r=>`<div class="card" data-route="${esc(r.id)}"><h3>${esc(r.id)} · ${esc(r.title)}</h3><p>${esc(r.lens)} · ${esc(r.case)}</p></div>`).join("")}`;
 }
+// A price still written as "[...]" in data.js is not set yet: visitors ask for it instead.
+function price(p){return p&&!/^\[.*\]$/.test(p)?`Price ${esc(p)}.`:`<a href="../contact.html#message-form">Ask us for the price</a>.`}
 function routeDetail(id){
   const r=D.routes.find(x=>x.id===id); const cs=D.courses.filter(c=>c.route===id);
   return `<p><a href="#" data-back="1">Back to routes</a></p>
   <h2>${esc(r.id)} · ${esc(r.title)}</h2>
   <p><strong>Case:</strong> ${esc(r.case)}</p>
   <p><strong>Career roles:</strong> ${r.career.map(c=>`<span class="tag">${esc(c)}</span>`).join("")}</p>
-  <p><strong>Marketplace:</strong> ${esc(r.marketplace?.id)} ${esc(r.marketplace?.offer)}. Price ${esc(r.marketplace?.price)}. Payment by bank transfer or UPI.</p>
+  <p><strong>Marketplace:</strong> ${esc(r.marketplace?.id)} ${esc(r.marketplace?.offer)}. ${price(r.marketplace?.price)} Payment by bank transfer or UPI.</p>
   <p><strong>Workplace:</strong> ${esc(r.workplace?.id)} ${esc(r.workplace?.assignment)}</p>
   <table><tr><th>Level</th><th>Course</th><th>Title</th><th>Portfolio</th><th>Assessment</th><th>Role</th><th>Minutes</th></tr>
   ${cs.map(c=>`<tr><td>${esc(c.level)}</td><td>${esc(c.name)}</td><td>${esc(c.title)}</td><td>${esc(c.portfolio)}</td><td>${esc(c.assessment)}</td><td>${esc(c.role)}</td><td>${esc(c.minutes)} + ${esc(c.practiceMinutes)} practice</td></tr>`).join("")}</table>`;
