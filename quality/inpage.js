@@ -163,7 +163,7 @@
     var was = armed; armed = false;
     function inView() { var b = e.getBoundingClientRect(); return b.top >= 0 && b.left >= 0 && b.bottom <= innerHeight && b.right <= innerWidth; }
     if (scroll !== false && !inView()) e.scrollIntoView({ block: 'center', inline: 'center', behavior: 'instant' });
-    var cover = null, over = null, res = null, bar = false;
+    var cover = null, over = null, overs = [], res = null, bar = false;
     function look() {
         var boxes = Array.prototype.slice.call(e.getClientRects()).filter(function (b) { return b.width > 2 && b.height > 2; });
       if (!boxes.length) boxes = [e.getBoundingClientRect()];
@@ -175,13 +175,14 @@
         if (t && holds(e, t)) { res = { x: x, y: y, centre: b === 0 && i === 0, by: cover }; break; }
         if (t && asks(t) && !asks(e)) bar = true;
         if (!cover) { cover = tell(t); over = t; }
+        if (t && overs.indexOf(t) < 0) overs.push(t);
       }
     }
     look();
     /* A bar fixed to the edge of the screen may lie over it here. A person scrolls on, so try the other places before calling it covered. */
     if (!res && scroll !== false) ['center', 'start', 'end'].some(function (at) { e.scrollIntoView({ block: at, inline: 'center', behavior: 'instant' }); look(); return res; });
     armed = was;
-    return res || { covered: cover || 'the edge of the screen', bar: bar, over: over };
+    return res || { covered: cover || 'the edge of the screen', bar: bar, over: over, overs: overs };
   };
   /* Every visible control, none pressed: which are covered? */
   /* With `from`, what is covered only by the panel that `from` itself sits in is left out: an open panel lies over the page until it is closed. */
@@ -190,7 +191,7 @@
     var sx = scrollX, sy = scrollY, bad = [], n = 0;
     each(function (e) {
       var k = kind(e); if (k === 'focus' || k === 'label' || !visible(e) || e.disabled) return;
-      n++; var r = Q.reach(e); if (r.covered && !r.bar && !/^leave this (field )?empty/i.test(name(e))) { var pn = panel(r.over); if (own && pn && holds(pn, own)) return; var b = pn && pn.getBoundingClientRect(); bad.push({ sel: path(e), name: name(e), by: r.covered, full: !!b && b.width > innerWidth * .9 && b.height > innerHeight * .9 }); }
+      n++; var r = Q.reach(e); if (r.covered && !r.bar && !/^leave this (field )?empty/i.test(name(e))) { var pn = panel(r.over); if (own && (r.overs || []).some(function (t) { var q = panel(t); return q && holds(q, own); })) return; /* free again once that panel is closed */ var b = pn && pn.getBoundingClientRect(); bad.push({ sel: path(e), name: name(e), by: r.covered, full: !!b && b.width > innerWidth * .9 && b.height > innerHeight * .9 }); }
     });
     scrollTo({ left: sx, top: sy, behavior: 'instant' });
     return { n: n, bad: bad };
