@@ -130,7 +130,7 @@ def page(s, all_):
 <ul class="sec-fam">{''.join(f'<li><a href="{x["file"]}">{E_(x["name"])}</a></li>' for x in fam)}</ul>
 <p class="sec-nav"><a href="{prev['file']}" rel="prev">Sector {prev['n']}: {E_(prev['name'])}</a><a href="{nxt['file']}" rel="next">Sector {nxt['n']}: {E_(nxt['name'])}</a></p>
 </main>
-<footer>Ajan: timeless learning, rising together. <a href="index.html">See the full site</a></footer>
+<footer>Ajan: timeless learning, rising together. <a href="index.html">See the full site</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="privacy.html">Privacy</a></footer>
 </body>
 </html>
 '''

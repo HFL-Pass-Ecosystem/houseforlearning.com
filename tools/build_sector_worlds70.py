@@ -181,7 +181,7 @@ def page(n, fams, secs, content, mapping, full, slugs):
 <main id="main" class="sw">
 {chr(10).join(main)}
 </main>
-<footer>Ajan: timeless learning, rising together. <a href="index.html">See the full site</a></footer>
+<footer>Ajan: timeless learning, rising together. <a href="index.html">See the full site</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="privacy.html">Privacy</a></footer>
 </body>
 </html>
 '''

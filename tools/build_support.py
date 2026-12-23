@@ -253,7 +253,7 @@ def legal(kind):
              "<p>Organisations see learning insights only at team level, for teams large enough that no one can be singled out, and only for learners who switched sharing on.</p>"
              "<p>Learners under 16, or the age set by local law, need a parent or guardian’s consent before they sign up.</p>"),
             ("cookies", "Cookies and storage",
-             '<p>This site sets no analytics, advertising or tracking cookies. It stores one item in your browser, and nothing else. <a href="cookies.html">See the full cookies page</a>.</p>'),
+             '<p>This site sets no analytics, advertising or tracking cookies. Your browser keeps you signed in and remembers your own choices, such as language and privacy. <a href="cookies.html">See the full cookies page</a>.</p>'),
             ("who", "Who sees it", "<p>Only the staff who handle your message, and service providers that host our website and email under contract. We share data with authorities only when the law requires it.</p>"),
             ("keep", "How long we keep it", "<p>As long as needed to answer you and for any learning that follows, and then as the law requires. After that we delete it.</p>"),
             ("rights", "Your rights", "<p>You can ask to see, correct, download or delete your data, or withdraw your consent, at any time. We follow applicable data protection laws, including India’s Digital Personal Data Protection Act 2023, the EU and UK GDPR, the UAE data protection law and Canada’s PIPEDA, and give the same protection to visitors from other countries.</p>"),
@@ -266,13 +266,13 @@ def legal(kind):
         tbl = ('<div class="table-wrap"><table class="data"><caption>Stored in your browser</caption><thead><tr><th scope="col">Name</th><th scope="col">Purpose</th><th scope="col">How long</th></tr></thead><tbody>'
                '<tr><th scope="row" data-label="Name">learn-cookie-choice</th><td data-label="Purpose">Remembers whether you pressed Accept or Reject on the notice</td><td data-label="How long">Until you clear your browser storage</td></tr><tr><th scope="row" data-label="Name">hfl-exec-programme</th><td data-label="Purpose">On the Executive Programme page, remembers the edition and sector you last chose and whether the pointing hand is shown. It holds no personal details.</td><td data-label="How long">Until you clear your browser storage</td></tr></tbody></table></div>')
         sec = [
-            ("none", "What we set", "<p>This site sets no analytics, advertising or tracking cookies, and shares nothing with outside partners. Your browser keeps only your own choices.</p>" + tbl),
+            ("none", "What we set", "<p>This site sets no analytics, advertising or tracking cookies. Your browser keeps you signed in and remembers your own choices, such as language and privacy. When you use the voice assistant, outside speech and AI services help it to hear and answer you.</p>" + tbl),
             ("fonts", "Typefaces", "<p>Our typefaces are served from this site itself. Nothing is fetched from an outside font service, so no one else learns that you visited.</p>"),
             ("optional", "If optional cookies are ever added", "<p>They stay off unless you accept, and this page will list them first.</p>"),
             ("choose", "Change your choice", '<p>Use <strong>Manage preferences</strong> in the notice at the foot of the page, or clear this site’s data in your browser to be asked again.</p>'),
             ("more", "More", '<p>Read the <a href="privacy.html">privacy notice</a> for what we collect and your rights, or use the <a href="contact.html">contact form</a>.</p>'),
         ]
-        h = hero("cookies", "Cookies and storage", "No tracking, no advertising. One small note in your browser remembers your choice.")
+        h = hero("cookies", "Cookies and storage", "No tracking, no advertising. Your browser remembers your own choices.")
         pg = pager(("privacy.html", "Privacy"), ("terms.html", "Terms"))
     else:
         sec = [
