@@ -1128,7 +1128,7 @@
 
 /* ---------- Privacy choices and visitor opinion ----------
    The first-visit notice offers Accept all, Reject all and Manage preferences, all equally easy.
-   We share nothing with outside partners. Only the visitor's own choices are kept, in this browser
+   We do not sell data, and service providers receive only what their task needs. The visitor's own choices are kept in this browser
    ("site-consent"). The opinion form has no tracking: it goes to the team through the site's message
    service, and the visitor gets a reference. If that fails, the words stay in the form and an email link is offered. */
 (function () {
@@ -1184,7 +1184,7 @@
     body.appendChild(el('h3', 'consent-h', 'What this site keeps'));
     body.appendChild(sw('consent-need', 'Needed for the site to work', 'Your answers to this notice and your language and accessibility settings, kept in this browser only. Always on.', true, true));
     body.appendChild(sw('consent-improve', 'Help us improve the site', 'Anonymous counts of which pages are read, never linked to you. We do not collect these today; this switch decides whether we may when we add them. Off unless you turn it on.', C.improve, false, function (v) { C.improve = v; }));
-    body.appendChild(el('p', 'consent-hint', 'We set no advertising or tracking cookies and we share nothing with outside partners.'));
+    body.appendChild(el('p', 'consent-hint', 'We set no advertising or tracking cookies and we do not sell your data. Service providers that help run this site receive only what their task needs.'));
     body.appendChild(el('p', 'consent-hint', 'Every page carries a light watermark with the site name and the time you viewed it, on screen and on paper. It records nothing about you.'));
     if (priv) { var pl = el('p', 'consent-hint'), a = el('a', null, 'Read our privacy statement'); a.href = priv; pl.appendChild(a); body.appendChild(pl); }
     var row = el('div', 'consent-actions');
