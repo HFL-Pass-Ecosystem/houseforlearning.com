@@ -40,7 +40,7 @@ const look = () => {
     if (s === 'shown' && under(e)) (asks(e) ? blocked : covered).push(k);
   }
   const q = (sel, re) => [...document.querySelectorAll(sel)].filter(e => !re || re.test(((typeof e.className === 'string' ? e.className : '') + ' ' + e.id + ' ' + (e.getAttribute('aria-label') || '') + ' ' + (e.innerText || '').slice(0, 60)))).filter(e => !e.closest('#one-bar'));
-  const state = list => !list.length ? 'none' : !list.some(seen) ? 'in a menu' : list.filter(seen).some(e => hit(e) !== false) ? 'yes' : 'covered';
+  const state = list => !list.length ? 'none' : !list.some(seen) ? 'in a menu' : list.filter(seen).some(e => hit(e) !== false || !under(e)) ? 'yes' : 'covered';
   const bar = [...document.querySelectorAll('#one-bar > a, #one-bar > button')];
   const said = document.body ? document.body.innerText : '';
   return {
@@ -87,10 +87,17 @@ if (opt.shard) { const [i, n] = opt.shard.split('/').map(Number); pages = pages.
 const allow = opt.allow ? JSON.parse(fs.readFileSync(opt.allow, 'utf8')).map(x => x.text || x) : [];
 const lost = [], gained = [];
 let done = 0;
+// "courses.html" and "/courses.html" can lead to the same place: links are compared by where they lead, not by how they are written.
+const lead = (k, page) => k.replace(/( to )(?![/#?]|[a-z][a-z0-9+.-]*:)(\S+)/i, (m, to, h) => { const u = new URL(h, opt.origin + page); return to + u.pathname + u.search + u.hash; });
+const led = (v, page) => {
+  if (!v.items) return v;
+  const items = {}; for (const k in v.items) { const n = lead(k, page); if (items[n] !== 'shown') items[n] = v.items[k]; }
+  return { ...v, items, covered: (v.covered || []).map(k => lead(k, page)), blocked: (v.blocked || []).map(k => lead(k, page)) };
+};
 const one = async page => {
   for (const size of ['computer', 'phone']) {
-    const [a, z] = await Promise.all([visit(opt.before, page, size), visit(opt.after, page, size)]);
-    done++; const had = lost.length;
+    const [a, z] = (await Promise.all([visit(opt.before, page, size), visit(opt.after, page, size)])).map(v => led(v, page));
+    if (++done % 200 === 0) console.error(done + ' of ' + pages.length * 2 + ' comparisons, ' + lost.length + ' lost'); const had = lost.length;
     const add = t => { if (!allow.some(x => t.includes(x))) lost.push({ page, size, what: t }); };
     if (a.gone) { if (!z.gone) taken[page + ' ' + size] = z; continue; }
     if (z.gone) { add('the page itself (' + z.gone + ')'); continue; }
