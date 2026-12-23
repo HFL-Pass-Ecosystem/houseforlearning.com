@@ -5,3 +5,7 @@
 html body,html body.learn{font-family:var(--mont)}
 html body :is(h1,h2,h3,.btn,button,input,select,textarea){font-family:var(--mont)}
 html body :is(h1,h2,h3){font-weight:700;letter-spacing:-.01em}
+/* Montserrat is wider than the system font; trim the top bar so Search is not pushed off the right edge between 1181px and 1300px. */
+@media(min-width:1181px){html body .site-head .head-row :is(a,button,summary){font-size:12.5px;letter-spacing:0}html body .site-head .head-row{gap:6px}}
+@media(min-width:1301px){html body .site-head .head-row :is(a,button,summary){font-size:13.5px}}
+@media(min-width:1181px) and (max-width:1230px){html body .site-head .head-row :is(a,button,summary){font-size:12px}}
