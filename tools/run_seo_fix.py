@@ -7,3 +7,8 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import seo_fix
 seo_fix.run(str(pathlib.Path(__file__).resolve().parents[1] / 'site'), 'https://houseforlearning.com', 'House for Learning',
             'Ajan: timeless learning, rising together.', skip_prefixes=('family-story/', 'drafts/'))  # family-story is frozen by the founder
+
+# The repository's own check expects add_site_choices.py to leave site/ unchanged; it keeps its script as the last item in <head>.
+# Run it after this pass so the committed pages stay in that shape.
+import subprocess
+subprocess.run([sys.executable, '-I', str(pathlib.Path(__file__).resolve().parent / 'add_site_choices.py')], check=True)

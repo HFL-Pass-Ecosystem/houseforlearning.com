@@ -102,9 +102,13 @@
   var pinned = [], pinnedAt = 0;
   /* "Listen to this page" goes to the first free place upwards from its corner: never on the privacy answers, the light and
      dark buttons, the assistant or "Back to top". They come, go and move by themselves, so the place is measured. */
+  var listenAt = 0;
   function placeListen() {
     var f = document.querySelector('.a11y-fab');
-    if (!f || !f.getClientRects().length) return;
+    if (!f || !f.getClientRects().length) {
+      if (listenAt) { listenAt = 0; endRoom(); }
+      return;
+    }
     var left = f.offsetLeft, right = left + f.offsetWidth, base = f.offsetTop, high = f.offsetHeight, y = base, others = [];
     [].forEach.call(document.body.children, function (e) {
       var o = (e.shadowRoot && e.shadowRoot.querySelector('.fab')) || e, s = getComputedStyle(o), r = o.getBoundingClientRect();
@@ -115,38 +119,20 @@
       if (r.top < y + high + 8 && r.bottom > y - 8) y = r.top - high - 8;
     });
     document.documentElement.style.setProperty('--sc-listen', (y < 60 ? 0 : Math.round(y - base)) + 'px');
+    if (y < 60) y = base;
+    if (Math.abs(y - listenAt) > 1) { listenAt = y; endRoom(); }
   }
-  /* At the end of the page every link must have a place where no floating button covers it, such as the assistant,
-     "We're listening", "Back to top" or "Listen to this page": the page gets the room to scroll it there. The buttons
-     come, go and move by themselves, so they are measured, but only when the visitor is close to the end. */
-  var floatNeed = 0;
-  function floats() {
-    var out = [];
-    [].forEach.call(document.body.children, function (e) {
-      if (e === bar || e === strip) return;
-      var o = (e.shadowRoot && e.shadowRoot.querySelector('.fab')) || e, s = getComputedStyle(o), r = o.getBoundingClientRect();
-      if (s.position !== 'fixed' || s.visibility === 'hidden' || s.opacity === '0' || (s.pointerEvents === 'none' && !o.matches('a, button'))) return;
-      if (r.width && r.height && r.height <= 100 && r.width < window.innerWidth * 0.8 && r.top > window.innerHeight / 2) out.push(r);
-    });
-    return out;
-  }
-  function floatRoom() {
-    var foot = document.querySelectorAll('footer'), last = foot[foot.length - 1], tall = window.innerHeight;
+  /* At the end of the page no link may stay under "Listen to this page": then the page gets room to scroll clear of it. */
+  function listenRoom(asked) {  /* asked: the room the privacy notice already takes */
+    var f = listenAt && document.querySelector('.a11y-fab'), foot = document.querySelectorAll('footer'), last = foot[foot.length - 1];
+    if (!f || !last) return 0;
+    var left = f.offsetLeft, right = left + f.offsetWidth, high = f.offsetHeight, tall = window.innerHeight;
     var end = document.documentElement.scrollHeight - room - window.pageYOffset;  /* where the page ends, seen from the screen */
-    if (!last || end > tall * 2) return;
-    var asked = noticeRoom(), lift = 0, list = floats().sort(function (a, b) { return b.top - a.top; });
-    [].forEach.call(last.querySelectorAll('a, button'), function (a) {
-      [].forEach.call(a.getClientRects(), function (r) {
-        var low = tall - asked - (end - r.bottom), y = low;  /* the lower edge of the link at the end of the page */
-        if (!r.width) return;
-        list.forEach(function (o) {
-          if (r.right > o.left && r.left < o.right && y > o.top && y - r.height < o.bottom) y = o.top - 12;
-        });
-        lift = Math.max(lift, low - y);
-      });
+    var under = [].some.call(last.querySelectorAll('a, button'), function (a) {
+      var r = a.getBoundingClientRect(), low = tall - asked - (end - r.bottom);
+      return r.width && r.right > left && r.left < right && low > listenAt && low - r.height < listenAt + high;
     });
-    var need = lift ? Math.ceil(asked + lift) : 0;
-    if (Math.abs(need - floatNeed) > 1) { floatNeed = need; endRoom(); }
+    return under ? Math.max(0, Math.ceil(tall - listenAt + 12 - (end - last.getBoundingClientRect().bottom))) : 0;
   }
   function findPinned() {
     pinned.forEach(function (o) { o.el.style.top = o.top; });
@@ -169,20 +155,16 @@
   /* While the question is open, a page can be scrolled far enough to show its last links above it. A page that fits the
      screen and has no links under the bar stays as it is. */
   var room = 0, watched, spacer;
-  function noticeRoom() {
-    var root = document.documentElement, n = bar || native();
-    var top = n && !n.hidden && n.getClientRects().length && getComputedStyle(n).position === 'fixed' ? n.getBoundingClientRect().top : 0;
-    if (top && (root.scrollHeight - room > window.innerHeight + 2 || [].some.call(document.querySelectorAll('footer a'), function (a) { return a.getBoundingClientRect().bottom > top; })))
-      return Math.max(0, Math.ceil(window.innerHeight - top)) + 12;
-    return 0;
-  }
   function endRoom() {
-    var n = bar || native(), need;
+    var root = document.documentElement, n = bar || native(), need = 0;
     if (n && n !== watched) {
       watched = n;
       new MutationObserver(endRoom).observe(n, { attributes: true, attributeFilter: ['hidden', 'class', 'style'] });
     }
-    need = Math.max(noticeRoom(), floatNeed);
+    var top = n && !n.hidden && n.getClientRects().length && getComputedStyle(n).position === 'fixed' ? n.getBoundingClientRect().top : 0;
+    if (top && (root.scrollHeight - room > window.innerHeight + 2 || [].some.call(document.querySelectorAll('footer a'), function (a) { return a.getBoundingClientRect().bottom > top; })))
+      need = Math.max(0, Math.ceil(window.innerHeight - top)) + 12;
+    need = Math.max(need, listenRoom(need));
     if (need === room) return;
     room = need;
     if (!spacer) { spacer = el('div', 'sc-room'); spacer.setAttribute('aria-hidden', 'true'); }
@@ -354,7 +336,7 @@
     findPinned();
     window.addEventListener('load', findPinned);
     window.addEventListener('resize', findPinned);
-    setInterval(function () { placeListen(); floatRoom(); }, 500);
+    setInterval(placeListen, 500);
     window.addEventListener('scroll', movePinned, { passive: true });
     document.body.classList.add('has-site-choices');
     document.addEventListener('click', function (e) {
