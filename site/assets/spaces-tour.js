@@ -16,12 +16,21 @@
     lab: [['#sp-reviewer', 'Type your name as the checker.'], ['.sp-checklist, .sp-shelves', 'Tick the seven lines.'],
       ['#sp-chain', 'The log shows nothing was changed.']]
   }[SPACE] || [];
-  var panel = null, idx = 0, list = [], lit = null;
+  var timer = 0, panel = null, idx = 0, list = [], lit = null;
 
   function seen() { try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } }
   function markSeen() { try { var s = seen(); s[SPACE] = 1; localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {} }
   function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; }
-  function unlight() { if (lit) { lit.style.outline = ''; lit.style.outlineOffset = ''; lit = null; } }
+  function unlight() { if (lit) { lit.style.outline = ''; lit.style.outlineOffset = lit.style.scrollMarginTop = lit.style.scrollMarginBottom = ''; lit = null; } }
+
+  /* Shows the part that the step is about, in the room between the menus and the guide. */
+  function bring() {
+    if (!lit) return;
+    var top = panel.getBoundingClientRect().top;
+    if (top > 260) { lit.style.scrollMarginTop = '172px'; lit.style.scrollMarginBottom = Math.round(window.innerHeight - top + 8) + 'px'; }
+    else lit.style.scrollMarginTop = lit.style.scrollMarginBottom = '';
+    try { lit.scrollIntoView({ block: lit.offsetHeight > top - 180 && top > 260 ? 'start' : 'center' }); } catch (e) { lit.scrollIntoView(); }
+  }
 
   function place() {
     if (!panel) return;
@@ -32,9 +41,20 @@
       if (r.height) bottom = Math.max(16, window.innerHeight - r.top + 12);
     }
     var s = panel.style;
-    s.bottom = bottom + 'px';
     if (small) { s.left = '8px'; s.right = '8px'; s.width = 'auto'; s.maxWidth = 'none'; }
     else { s.left = 'auto'; s.right = '16px'; s.width = '320px'; s.maxWidth = 'calc(100vw - 32px)'; }
+    /* The chat button and the listening button lie on top of everything: the guide stands above them. */
+    var me = panel.getBoundingClientRect(), host = document.getElementById('site-assist');
+    [host && host.shadowRoot && host.shadowRoot.querySelector('.fab'), document.querySelector('.hy-presence')].forEach(function (b) {
+      var r = b && b.getBoundingClientRect();
+      if (r && r.height && r.left < me.right && r.right > me.left) bottom = Math.max(bottom, window.innerHeight - r.top + 10);
+    });
+    bottom = Math.round(Math.max(16, Math.min(bottom, window.innerHeight - me.height - 8))) + 'px';
+    if (s.bottom === bottom) return;
+    s.bottom = bottom;
+    if (!lit) return;
+    me = panel.getBoundingClientRect(); var l = lit.getBoundingClientRect();
+    if (l.top < me.bottom && l.bottom > me.top && l.left < me.right && l.right > me.left) bring();
   }
 
   /* The visitor stays where the guide ended: the keyboard goes on from the part that was shown last. */
@@ -54,7 +74,7 @@
     var had = panel && panel.contains(document.activeElement);
     if (panel && panel.parentNode) panel.parentNode.removeChild(panel);
     panel = null;
-    document.documentElement.classList.remove('sp-guiding'); /* the chat button comes back */
+    clearInterval(timer);
     markSeen();
     if (had) stay(at || document.querySelector('.sp-tour-again'));
   }
@@ -62,13 +82,14 @@
   function show() {
     unlight();
     var t = document.querySelector(list[idx][0]);
-    if (t) { lit = t; t.style.outline = '3px solid #3CC261'; t.style.outlineOffset = '3px'; try { t.scrollIntoView({ block: 'center' }); } catch (e) { t.scrollIntoView(); } }
+    if (t) { lit = t; t.style.outline = '3px solid #3CC261'; t.style.outlineOffset = '3px'; }
     var last = idx === list.length - 1;
     panel.querySelector('.sp-tour-count').textContent = 'Step ' + (idx + 1) + ' of ' + list.length;
     panel.querySelector('.sp-tour-text').textContent = list[idx][1];
     var nx = panel.querySelector('.sp-tour-next');
     nx.textContent = last ? 'Done' : 'Next';
     place();
+    bring();
     nx.focus();
   }
 
@@ -100,7 +121,7 @@
       row.appendChild(skip); row.appendChild(next);
       panel.appendChild(count); panel.appendChild(text); panel.appendChild(row);
       document.body.appendChild(panel);
-      document.documentElement.classList.add('sp-guiding'); /* see spaces.css */
+      timer = setInterval(place, 400); /* the privacy question and the chat button come, go and move */
     }
     idx = 0;
     show();

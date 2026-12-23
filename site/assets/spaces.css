@@ -65,5 +65,3 @@ button[disabled]{opacity:.55;cursor:not-allowed}
 .sp-f input,.sp-f select,.sp-f textarea{background:#101820;color:#eef2f5;border-color:#3a4a5a}
 .sp-table th,.sp-table td{border-color:#2a3948}
 }
-/* While the first-visit guide is open, the chat and listening buttons step aside: they lay over its text and buttons. */
-.sp-guiding #site-assist,.sp-guiding .hy-presence{visibility:hidden!important}
