@@ -193,6 +193,7 @@ async function testPage(browser, u, size) {
           if (c.kind === 'file') { result(c, 'not tested', 'asks for a file'); continue; }
           const look = await p.evaluate(() => __qc.look()), sigB = sigAt;
           let h = await hit(c.sel, c);
+          if (!h.eff && h.r.covered && !h.r.bar) { await p.waitForTimeout(900); h = await hit(c.sel, c); } // a bar may still be sliding into its place just after the page opened
           if (!h.eff) { if (h.r.covered && !h.r.bar && !chain.length) { fault('covered', u, size, c.sel, 'under ' + h.r.covered, c.name); result(c, 'fault', 'covered by ' + h.r.covered); } else result(c, 'not tested', h.r.covered ? 'covered by ' + h.r.covered + ' after opening' : 'not shown any more'); continue; }
           let flips = h.before !== h.after;
           if (!h.eff.length && !flips && c.on) { /* already on: press a neighbour first, then this one again */
@@ -209,6 +210,9 @@ async function testPage(browser, u, size) {
           else result(c, 'works', [...new Set(h.eff)].slice(0, 3).join(', ') || 'switches');
           await p.evaluate(() => new Promise(x => setTimeout(x, 40)));
           const look2 = await p.evaluate(() => __qc.look()), nowInv = await p.evaluate(() => __qc.collect()), nowVis = new Set(nowInv.filter(x => x.vis).map(x => x.sel));
+          const said = await p.evaluate(h => { const l = __qc.look1(h); return { placeholders: l.placeholders, nulls: l.nulls }; }, HOSTING).catch(() => ({ placeholders: [], nulls: 0 })); // the press may have opened another page
+          for (const x of said.placeholders) if (!L.placeholders.includes(x)) fault('placeholder', u, size, c.sel, 'after a press: ' + x, c.name); // a press may write an empty value on the page
+          if (said.nulls > (L.nulls || 0)) { fault('placeholder', u, size, c.sel, 'after a press the page says "null"', c.name); L.nulls = said.nulls; }
           const fresh = nowInv.filter(x => x.vis && !baseVis.has(x.sel) && !done.has(x.sel));
           for (const f of fresh) { if (!known.has(f.sel)) known.set(f.sel, f); }
           /* A mode was switched on: is everything else still there, and does it switch off? */
@@ -230,7 +234,7 @@ async function testPage(browser, u, size) {
             }
             if (isBox) { /* a box over the page must be closable */
               let ok = false; const again = async () => { const B = await p.evaluate(() => __qc.reachAll()); return B.bad.filter(b => baseVis.has(b.sel) && !bad.has(b.sel)).length < newBad.length * .3; };
-              const closers = nowInv.filter(x => x.vis && (x.sel === c.sel || !baseVis.has(x.sel)) && (x.sel === c.sel || /close|cancel|done|back|dismiss|no thanks|not now|skip|^[×✕✖x]$/i.test(x.name)));
+              const closers = nowInv.filter(x => x.vis && (x.sel === c.sel || !baseVis.has(x.sel)) && (x.sel === c.sel || /close|cancel|done|back|dismiss|no thanks|not now|skip|^[×✕✖x]$/i.test(x.name))).sort((x, y) => /close|^[×✕✖x]$/i.test(y.name) - /close|^[×✕✖x]$/i.test(x.name)); // the box's own Close comes first
               for (const k of closers.slice(0, 3)) { const z = await hit(k.sel, k); if (z.eff && await again()) { ok = true; break; } }
               let esc = false; if (!ok) { await p.keyboard.press('Escape'); await p.waitForTimeout(250); esc = ok = await again(); }
               if (!ok) { await p.mouse.click(S.width - 3, S.height / 2); await p.waitForTimeout(250); ok = await again(); }

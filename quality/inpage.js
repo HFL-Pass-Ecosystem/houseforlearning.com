@@ -219,7 +219,7 @@
     var links = [];
     Array.prototype.forEach.call(document.querySelectorAll('a[href],form[action]'), function (a) { var u = a.href || a.action; if (typeof u === 'string' && hx.test(u)) links.push(u); hx.lastIndex = 0; });
     return { title: document.title, h1: document.querySelectorAll('h1').length, words: text.split(/\s+/).length,
-      over: w.scrollWidth - d.clientWidth, placeholders: ph ? Array.from(new Set(ph)).slice(0, 5) : [], hostText: Array.from(new Set(text.match(hx) || [])).slice(0, 5), hostLinks: Array.from(new Set(links)).slice(0, 5),
+      over: w.scrollWidth - d.clientWidth, placeholders: ph ? Array.from(new Set(ph)).slice(0, 5) : [], nulls: (text.match(/\bnull\b/g) || []).length, hostText: Array.from(new Set(text.match(hx) || [])).slice(0, 5), hostLinks: Array.from(new Set(links)).slice(0, 5),
       bar: bar ? (bb.width > 20 && bb.height > 20 && getComputedStyle(bar).position === 'fixed' ? 'shown' : 'hidden') : 'none',
       ids: Array.prototype.map.call(document.querySelectorAll('[id],a[name]'), function (e) { return e.id || e.name; }),
       links: Array.from(new Set(Array.prototype.map.call(document.querySelectorAll('a[href]'), function (a) { return a.href; }))) };

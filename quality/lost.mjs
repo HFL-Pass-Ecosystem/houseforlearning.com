@@ -81,7 +81,7 @@ const visit = async (from, page, size, rest = 900) => {
     if (x.status() >= 400) return { gone: x.status() };
     await p.waitForTimeout(rest);
     return { ...(await p.evaluate(look)), errs };
-  } catch (e) { return { gone: e.message.slice(0, 90) }; } finally { await c.close(); }
+  } catch (e) { return { gone: e.message.slice(0, 90) }; } finally { await c.close().catch(() => {}); }
 };
 let pages = opt.list ? fs.readFileSync(opt.list, 'utf8').split('\n').filter(Boolean) : typeof opt.pages === 'string' ? opt.pages.split(',') : listOf(opt.before);
 if (opt.shard) { const [i, n] = opt.shard.split('/').map(Number); pages = pages.filter((_, k) => k % n === i); }
@@ -99,7 +99,7 @@ const one = async page => {
   for (const size of ['computer', 'phone']) {
     const [a, z] = (await Promise.all([visit(opt.before, page, size), visit(opt.after, page, size)])).map(v => led(v, page));
     if (++done % 200 === 0) console.error(done + ' of ' + pages.length * 2 + ' comparisons, ' + lost.length + ' lost'); const had = lost.length;
-    const add = t => { if (!allow.some(x => t.includes(x))) lost.push({ page, size, what: t }); };
+    const add = t => { if (!allow.some(x => t.includes(x))) { if (!lost.some(l => l.what === t)) console.error('found ' + t + ' | ' + page + ' ' + size); lost.push({ page, size, what: t }); } };
     if (a.gone) { if (!z.gone) taken[page + ' ' + size] = z; continue; }
     if (z.gone) { add('the page itself (' + z.gone + ')'); continue; }
     if (z.wide > a.wide + 1) add('page is now ' + z.wide + ' px wider than the screen (before ' + a.wide + ')');
