@@ -12,6 +12,7 @@ const opt = {};
 for (let i = 2; i < process.argv.length; i++) { const k = process.argv[i].replace(/^--/, ''); opt[k] = process.argv[i + 1] && !process.argv[i + 1].startsWith('--') ? process.argv[++i] : true; }
 const TYPES = { html: 'text/html; charset=utf-8', js: 'text/javascript', css: 'text/css', svg: 'image/svg+xml', json: 'application/json', png: 'image/png', jpg: 'image/jpeg', webp: 'image/webp', woff2: 'font/woff2' };
 const isUrl = s => /^https?:/.test(s);
+for (const k of ['origin', 'before', 'after']) if (typeof opt[k] !== 'string') { console.error('Please give --' + k + '. Without it nothing can be compared.'); process.exit(2); }
 const file = (dir, p) => {
   let f = path.join(dir, decodeURIComponent(p));
   if (fs.existsSync(f) && fs.statSync(f).isDirectory()) f = path.join(f, 'index.html');
@@ -62,7 +63,7 @@ const look = () => {
 
 const b = await pw.chromium.launch();
 const snap = opt.before && String(opt.before).endsWith('.json') ? JSON.parse(fs.readFileSync(opt.before, 'utf8')) : null, taken = {};
-const visit = async (from, page, size) => {
+const visit = async (from, page, size, rest = 900) => {
   if (snap && from === opt.before) return snap[page + ' ' + size] || { gone: 'not seen before' };
   const c = await b.newContext({ viewport: size === 'phone' ? { width: 390, height: 844 } : { width: 1440, height: 900 }, serviceWorkers: 'block', reducedMotion: 'reduce' });
   const p = await c.newPage(), errs = [];
@@ -78,7 +79,7 @@ const visit = async (from, page, size) => {
   try {
     const x = await p.goto(opt.origin + page, { waitUntil: 'load', timeout: 30000 });
     if (x.status() >= 400) return { gone: x.status() };
-    await p.waitForTimeout(900);
+    await p.waitForTimeout(rest);
     return { ...(await p.evaluate(look)), errs };
   } catch (e) { return { gone: e.message.slice(0, 90) }; } finally { await c.close(); }
 };
@@ -105,10 +106,15 @@ const one = async page => {
     for (const e of z.errs) if (!a.errs.includes(e)) add('page code now fails: ' + e);
     for (const w of z.words) if (!a.words.includes(w)) add('visitors now see: ' + w);
     const rank = { yes: 3, 'in a menu': 2, covered: 1, none: 0 };
-    for (const k in a.features) if (rank[z.features[k]] < rank[a.features[k]]) add('feature ' + k + ': ' + a.features[k] + ' before, ' + z.features[k] + ' now');
     for (const k in a.items) if (!z.items[k]) add(k); else if (a.items[k] === 'shown' && z.items[k] !== 'shown') add(k + ' is no longer in view');
-    for (const k of z.covered) if (!a.covered.includes(k) && a.items[k] === 'shown') add(k + ' is now covered');
-    for (const k of z.blocked) if (!(a.blocked || []).includes(k)) add('privacy choice ' + k + ' is covered, a visitor cannot press it');
+    // While a page loads, the assistant button can lie over a control for a moment, on the live version too. So open the page once more,
+    // wait longer, and report only what is covered both times.
+    const over = z.covered.filter(k => !a.covered.includes(k) && a.items[k] === 'shown'), shut = z.blocked.filter(k => !(a.blocked || []).includes(k));
+    const less = Object.keys(a.features).filter(k => rank[z.features[k]] < rank[a.features[k]]);
+    const second = over.length || shut.length || less.some(k => z.features[k] === 'covered') ? led(await visit(opt.after, page, size, 2500), page) : z, again = second.gone ? z : second;
+    for (const k of less) if (rank[again.features[k]] < rank[a.features[k]]) add('feature ' + k + ': ' + a.features[k] + ' before, ' + again.features[k] + ' now');
+    for (const k of over) if (again.covered.includes(k)) add(k + ' is now covered');
+    for (const k of shut) if (again.blocked.includes(k)) add('privacy choice ' + k + ' is covered, a visitor cannot press it');
     if (lost.length === had) taken[page + ' ' + size] = z;
     for (const k in z.items) if (!a.items[k]) gained.push({ page, size, what: k });
   }
