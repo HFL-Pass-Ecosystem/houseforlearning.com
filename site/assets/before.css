@@ -23,4 +23,6 @@ html.is-member .before-signin{display:none}
 .bs-said summary{cursor:pointer;font-weight:600;padding:10px 0;min-height:44px}
 .bs-words{font-size:1.2rem;max-width:62ch}
 @media print{html.is-member .before-signin{display:none}}
-[dir=rtl] .dk .dk-flip{transform:scaleX(-1)}
+/* right-to-left pages: arrows across turn round, arrows down (phone) stay down */
+[dir=rtl] .dk .dk-flip:not(.dk-turn){transform:scaleX(-1)}
+@container (min-width:760px){[dir=rtl] .dk .dk-path .dk-wire .dk-turn.dk-flip{transform:scaleX(-1)}}
