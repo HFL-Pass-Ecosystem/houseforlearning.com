@@ -15,7 +15,7 @@
   function run() {
     box.textContent = ''; box.classList.add('lr-box');
     if (!A.signedIn()) {
-      box.appendChild(el('p', '', 'Sign in first.'));
+      box.appendChild(el('p', '', 'Sign in to open this page.'));
       box.appendChild(link('login.html?next=record.html', 'Sign in'));
       return;
     }

@@ -14,7 +14,7 @@
   function colorPick() { var s = el('select'); s.setAttribute('aria-label', 'Note colour'); COLORS.forEach(function (c) { var o = el('option', '', c === 'ivory' ? 'Ivory' : c === 'blue' ? 'Blue' : 'Green'); o.value = c; s.appendChild(o); }); return s; }
 
   A.ready.then(function () {
-    if (!A.signedIn()) { box.appendChild(el('p', '', 'Sign in first.')); var a = el('a', 'btn', 'Sign in'); a.href = 'login.html'; box.appendChild(a); return; }
+    if (!A.signedIn()) { box.textContent = ''; box.appendChild(el('p', '', 'Sign in to open this page.')); var a = el('a', 'btn', 'Sign in'); a.href = 'login.html'; box.appendChild(a); return; }
     if (A.mode !== 'server') { box.appendChild(say('Your board is kept in your member account. Please sign in with your member account (this browser is in test mode).', true)); return; }
     load();
   });

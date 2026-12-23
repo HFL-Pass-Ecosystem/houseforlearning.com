@@ -34,7 +34,7 @@
   A.ready.then(function () {
     box.textContent = '';
     if (!A.signedIn()) {
-      box.appendChild(el('p', '', 'Sign in first.'));
+      box.appendChild(el('p', '', 'Sign in to open this page.'));
       var a = el('a', 'btn', 'Sign in'); a.href = 'login.html?next=timelog.html'; box.appendChild(a); return;
     }
     box.appendChild(el('p', '', 'Time is golden. Log the minutes you learn each day and watch your week fill up.'));

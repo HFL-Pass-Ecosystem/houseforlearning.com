@@ -32,7 +32,14 @@
       return fetch(u.upload, { method: 'PUT', headers: { 'Content-Type': file.type, 'x-upsert': 'false' }, body: file }).then(function (r) { if (!r.ok) throw new Error('Upload failed. Please try again.'); return u.path; });
     });
   }
-  function needSignIn(next) { add(box, el('p', '', 'Please sign in with your member account first.'), link('login.html?next=' + encodeURIComponent(next), 'Member sign in')); }
+  function needSignIn(next) {
+    var signIn = link('login.html?next=' + encodeURIComponent(next), 'Member sign in');
+    if (kind === 'join') return add(box, el('p', '', 'Sign in to send your papers and take the safety exam. New here? Send the start form, and we write back with your next step.'), add(el('p', 'ctas'), signIn, link('#start', 'Send the start form', 'btn btn-ghost')));
+    if (kind === 'complaints') return add(box, el('p', '', 'Sign in to open a case and follow it here.'), signIn);
+    if (kind === 'transcript') return add(box, el('p', '', 'Sign in to see your own certificates, credits and badges.'), signIn);
+    add(box, el('p', '', 'Please sign in with your member account first.'), signIn);
+  }
+  function askForTutor() { add(box, el('p', '', 'Tell us what you want to learn, your city and your language. We write back by email about a tutor for you.'), link('contact.html#message-form', 'Ask us for a tutor')); }
   function fail(e) { box.appendChild(say(e.message || String(e), true)); }
 
   /* ---------- tutor sign-up ---------- */
@@ -133,13 +140,13 @@
   function tutors() {
     call('tutors').then(function (r) {
       box.textContent = '';
-      if (!r.tutors.length) { box.appendChild(el('p', '', 'The first tutors are being verified now. Please check again soon.')); return; }
+      if (!r.tutors.length) return askForTutor();
       var tb = el('table', 'vp-table'), h = el('tr');
       ['Tutor', 'Subjects', 'Languages', 'City', 'Home visits', 'Police clearance valid until'].forEach(function (x) { h.appendChild(el('th', '', x)); });
       add(tb, add(el('thead'), h)); var bd = el('tbody');
       r.tutors.forEach(function (t) { var tr = el('tr'); [t.name, t.subjects, t.languages, [t.city, t.country].filter(Boolean).join(', '), t.homeVisits ? 'Yes' : 'No', dt(t.validUntil)].forEach(function (v) { tr.appendChild(el('td', '', v)); }); bd.appendChild(tr); });
       tb.appendChild(bd); box.appendChild(tb);
-    }).catch(function (e) { box.textContent = ''; fail(e); });
+    }).catch(function () { box.textContent = ''; askForTutor(); });
   }
 
   /* ---------- complaints (fixed protocol) ---------- */

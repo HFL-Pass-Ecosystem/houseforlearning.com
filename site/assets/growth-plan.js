@@ -29,7 +29,7 @@
       .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { d.status = r.status; return d; }); });
   }
   A.ready.then(function () {
-    if (!A.signedIn()) { box.appendChild(el('p', '', 'Sign in first.')); var a = el('a', 'btn', 'Sign in'); a.href = 'login.html'; box.appendChild(a); return; }
+    if (!A.signedIn()) { box.textContent = ''; box.appendChild(el('p', '', 'Sign in to open this page.')); var a = el('a', 'btn', 'Sign in'); a.href = 'login.html'; box.appendChild(a); return; }
     box.textContent = '';
     box.appendChild(el('p', '', 'Answer four things. You get a week with one small step a day, sized to the minutes you have.'));
     var f = el('form', 'bd-new'); f.noValidate = true;

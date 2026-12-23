@@ -10,7 +10,7 @@
   function hour() { var h = new Date().getHours(); return h < 12 ? 'Good morning' : h < 18 ? 'Good afternoon' : 'Good evening'; }
 
   A.ready.then(function () {
-    if (!A.signedIn()) { box.appendChild(el('p', '', 'Sign in first.')); box.appendChild(link('login.html', 'Sign in')); return; }
+    if (!A.signedIn()) { box.textContent = ''; box.appendChild(el('p', '', 'Sign in to open this page.')); box.appendChild(link('login.html', 'Sign in')); return; }
     if (A.mode !== 'server') { box.appendChild(say('Your learning home is kept in your member account. Please sign in with your member account (this browser is in test mode).', true)); box.appendChild(link('login.html', 'Member sign in')); return; }
     draw(A.server);
   });

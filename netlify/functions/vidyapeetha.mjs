@@ -108,7 +108,7 @@ export default async (req) => {
   if (spam) return ok({});
   const action = text(body.action, 24);
   const s = svc();
-  if (!s) return fail(503, 'Vidyapeetha is not switched on yet');
+  if (!s) return fail(503, 'Please write to us on the contact page, and our team will help you');
 
   try {
     // ----- public -----
