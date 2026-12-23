@@ -3,7 +3,7 @@
    They all open in the same place, at the right side below the header, one at a time, and nothing lies over them.
    --------------------------------------------------------------------------------------------- */
 (function () {
-  var IDS = ['lang-panel', 'a11y-panel', 'consent-panel', 'site-law-box', 'site-language-menu', 'site-choices-box'];
+  var IDS = ['lang-panel', 'a11y-panel', 'consent-panel', 'site-law-box', 'site-language-menu', 'site-privacy-settings'];
   function each(sel, fn) { Array.prototype.forEach.call(document.querySelectorAll(sel), fn); }
   function alone(panel) {
     IDS.forEach(function (id) { var p = document.getElementById(id); if (p && p !== panel) p.hidden = true; });
