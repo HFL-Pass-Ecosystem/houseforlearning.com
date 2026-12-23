@@ -1294,7 +1294,12 @@
     load(); footerLinks(); strip();
     document.addEventListener('click', function (e) {
       var m = e.target.closest ? e.target.closest('[data-consent-manage]') : null;
-      if (m) { e.preventDefault(); open(m, m.getAttribute('data-consent-manage') === 'opinion'); return; }
+      if (m) {
+        e.preventDefault();
+        if (panel && !panel.hidden && m === opener) close();   /* the button that opened the panel closes it again */
+        else open(m, m.getAttribute('data-consent-manage') === 'opinion');
+        return;
+      }
       var c = e.target.closest ? e.target.closest('.cookie [data-cookie]') : null;
       if (c) decide(c.getAttribute('data-cookie'));
       if (panel && !panel.hidden && !panel.contains(e.target)) close();
