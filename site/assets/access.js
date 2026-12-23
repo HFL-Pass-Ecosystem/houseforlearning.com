@@ -7,6 +7,13 @@
   function lload() { try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } }
   function lsave(d) { try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {} }
   function signedIn() { return /(?:^|; )hfl_in=1/.test(document.cookie); }
+  /* The test payment runs on our own test addresses only. Visitors of the real site ask to join: pay.html then shows a request form to our team. */
+  var TEST = /(^|\.)netlify\.app$|^localhost$|^127\.0\.0\.1$/.test(location.hostname);
+  var NOTE = TEST ? 'Test only. No real money is taken.' : 'You send a request to our team. Nothing is paid now.';
+  function joinLink(a, href) {
+    if (TEST && !signedIn()) { a.href = 'login.html?next=' + encodeURIComponent(file); a.textContent = 'Sign in to join'; return; }
+    a.href = href; a.textContent = TEST ? 'Join this course' : 'Ask to join this course';
+  }
   var file = (location.pathname.split('/').pop() || 'index.html'); if (file.indexOf('.') < 0) file += '.html'; /* Netlify may show /course-eu-01 without .html */
   /* the bar, progress and lock styles live in courses.css: make sure every page that uses this script has them */
   (function () {
@@ -39,7 +46,7 @@
   }
   window.addEventListener('pagehide', function () { if (mode === 'server') { clearTimeout(timer); pushProgress(lload()); } });
   window.HFLAccess = {
-    load: lload, save: save, signedIn: signedIn, call: call,
+    test: TEST, load: lload, save: save, signedIn: signedIn, call: call,
     get mode() { return mode; }, get server() { return S; },
     /* Join a course. Server mode: recorded in the member's account. Local mode: recorded in this browser. Resolves to true when joined. */
     enrol: function (course, title, total, method, ref) {
@@ -74,7 +81,7 @@
     var q = document.createElement('a'); q.className = 'acc-link'; q.href = 'quiz.html?course=' + encodeURIComponent(key); q.textContent = c >= t ? 'Take the final check' : 'Final check'; act.appendChild(q);
     var cert = S && (S.certificates || []).filter(function (x) { return x.course === key; })[0];
     if (cert) { var ce = document.createElement('a'); ce.className = 'acc-link'; ce.href = 'certificate.html?code=' + encodeURIComponent(cert.code); ce.textContent = 'My certificate'; act.appendChild(ce); }
-    if (mode !== 'server') { var n = document.createElement('p'); n.className = 'acc-note'; n.textContent = 'Test mode: your progress is saved in this browser only. Sign in with your member account to keep it in your account.'; act.appendChild(n); }
+    if (mode !== 'server') { var n = document.createElement('p'); n.className = 'acc-note'; n.textContent = TEST ? 'Test mode: your progress is saved in this browser only. Sign in with your member account to keep it in your account.' : 'Your progress is saved in this browser only.'; act.appendChild(n); }
   }
   window.HFLAccess.ready = ready;
   /* The site's security rules (CSP) block style="" written into HTML, so bar widths are set here from data-w. */
@@ -99,9 +106,9 @@
     if (!spaid) {
       sbar.innerHTML = '<div class="wrap acc-in"><div><p class="acc-k">Preview</p><p class="acc-t">' + (sn > 1 ? 'This lesson is part of ' + stitle + '. Join to open all ' + st + ' lessons.' : 'Lesson 1 of ' + st + ' is a free preview. Join ' + stitle + ' to open all ' + st + ' lessons.') + '</p></div><div class="acc-act"></div></div>';
       var sa = document.createElement('a'); sa.className = 'btn';
-      if (signedIn()) { sa.href = 'pay.html?course=' + encodeURIComponent(skey) + '&t=' + encodeURIComponent(stitle) + '&n=' + st; sa.textContent = 'Join this course'; } else { sa.href = 'login.html?next=' + encodeURIComponent(file); sa.textContent = 'Sign in to join'; }
+      joinLink(sa, 'pay.html?course=' + encodeURIComponent(skey) + '&t=' + encodeURIComponent(stitle) + '&n=' + st);
       sbar.querySelector('.acc-act').appendChild(sa);
-      var sno = document.createElement('p'); sno.className = 'acc-note'; sno.textContent = 'Test only. No real money is taken.'; sbar.querySelector('.acc-act').appendChild(sno);
+      var sno = document.createElement('p'); sno.className = 'acc-note'; sno.textContent = NOTE; sbar.querySelector('.acc-act').appendChild(sno);
     } else {
       var sdone = srec.done || [];
       var sdraw = function () {
@@ -135,9 +142,9 @@
         rows.forEach(function (r, i) { if (i < 2) return; r.classList.add('acc-locked'); r.innerHTML = '<th scope="row">' + (i + 1) + '</th><td colspan="4"><span class="acc-lock">Locked</span> Join this course to open this step.</td>'; });
         tbar.innerHTML = '<div class="wrap acc-in"><div><p class="acc-k">Preview</p><p class="acc-t">You can read steps 1 and 2. Join this course to open all ' + T + ' steps and tick them off.</p></div><div class="acc-act"></div></div>';
         var a = document.createElement('a'); a.className = 'btn';
-        if (signedIn()) { a.href = 'pay.html?course=' + encodeURIComponent(file) + '&t=' + encodeURIComponent(ttl) + '&n=' + T; a.textContent = 'Join this course'; } else { a.href = 'login.html?next=' + encodeURIComponent(file); a.textContent = 'Sign in to join'; }
+        joinLink(a, 'pay.html?course=' + encodeURIComponent(file) + '&t=' + encodeURIComponent(ttl) + '&n=' + T);
         tbar.querySelector('.acc-act').appendChild(a);
-        var nn = document.createElement('p'); nn.className = 'acc-note'; nn.textContent = 'Test only. No real money is taken.'; tbar.querySelector('.acc-act').appendChild(nn);
+        var nn = document.createElement('p'); nn.className = 'acc-note'; nn.textContent = NOTE; tbar.querySelector('.acc-act').appendChild(nn);
         return;
       }
       tbar.innerHTML = '<div class="wrap acc-in"><div><p class="acc-k">' + (c ? 'Your course' : 'You are in') + '</p><p class="acc-t">' + c + ' of ' + T + ' steps done.' + (c === T ? ' Course complete.' : ' Tick Done at the end of each step below.') + '</p><div class="acc-prog" role="progressbar" aria-valuemin="0" aria-valuemax="' + T + '" aria-valuenow="' + c + '"><span data-w="' + Math.round(100 * c / T) + '"></span></div></div><div class="acc-act"></div></div>';
@@ -212,10 +219,9 @@
     bar.innerHTML = '<div class="wrap acc-in"><div><p class="acc-k">Preview</p><p class="acc-t">You are reading the outline and Module 1. Join this course to open every module, the checks and the marking table.</p></div><div class="acc-act"></div></div>';
     var act = bar.querySelector('.acc-act'), a = document.createElement('a');
     a.className = 'btn';
-    if (signedIn()) { a.href = joinHref(); a.textContent = 'Join this course'; }
-    else { a.href = 'login.html?next=' + encodeURIComponent(file); a.textContent = 'Sign in to join'; }
+    joinLink(a, joinHref());
     act.appendChild(a);
-    var n = document.createElement('p'); n.className = 'acc-note'; n.textContent = 'Test only. No real money is taken.'; act.appendChild(n);
+    var n = document.createElement('p'); n.className = 'acc-note'; n.textContent = NOTE; act.appendChild(n);
   }
   var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
   var say = document.createElement('p'); say.className = 'acc-sr'; say.setAttribute('role', 'status'); if (bar.parentNode) bar.parentNode.insertBefore(say, bar.nextSibling);
