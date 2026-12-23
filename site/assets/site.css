@@ -1039,3 +1039,6 @@ html.nav-collapsed .site-nav.open .head-actions{order:-1}
 .hero:not(.hero-lux) .hero-grid:has(>.scene){row-gap:clamp(18px,2.4vw,30px)}
 @media (max-width:640px){.scene{aspect-ratio:4/1;object-position:0 50%}}
 @media print{.scene{display:none}}
+
+/* The phone/tablet tab bar is fixed along the bottom edge; keep the open language/reading panel above it so its last controls can be pressed */
+@media (max-width:1199px){body.has-one-bar .lang-panel{max-height:calc(100vh - 64px - 84px - env(safe-area-inset-bottom,0px))}}
