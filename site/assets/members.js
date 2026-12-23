@@ -20,8 +20,21 @@
     s.textContent = msg; s.hidden = false; s.className = 'form-status' + (bad ? ' bad' : ''); s.focus();
   }
   function val(f, n) { var el = f.elements[n]; return el && el.value ? el.value : ''; }
+  /* While this site has no members database of its own (the server answers 503), show the HFL-Pass door in place of the forms. */
+  function openDoor() {
+    var door = document.getElementById('member-door'); if (!door) return false;
+    [].forEach.call(document.querySelectorAll('[data-own-login]'), function (s) { s.hidden = true; });
+    door.hidden = false; syncToc(); return true;
+  }
+  /* The "On this page" bar lists only the parts that are showing. */
+  function syncToc() {
+    [].forEach.call(document.querySelectorAll('.enh-toc a[href^="#"]'), function (a) {
+      var t = document.getElementById(a.getAttribute('href').slice(1)); a.hidden = !!(t && t.closest('[hidden]'));
+    });
+  }
   function offline(f, d) {
-    show(f, d.status === 503 || !d.status ? 'The members area is not switched on yet. Please write to us on the Contact page.' : (d.error || 'Something went wrong. Please try again.'), true);
+    if (d.status === 503 && openDoor()) { document.getElementById('member-door').focus(); return; }
+    show(f, d.status === 503 || !d.status ? 'We could not reach the members area just now. Please try again, or write to us on the Contact page.' : (d.error || 'Something went wrong. Please try again.'), true);
   }
   /* Sign in on one device, finish on the other: this screen waits and signs in as soon as the email link is opened anywhere. */
   function newWait() {
@@ -77,11 +90,13 @@
   var ot = document.getElementById('onetap');
   if (ot) {
     call({ action: 'config' }).then(function (d) {
+      if (d.status === 503 && openDoor() && location.hash === '#signup') document.getElementById('member-door').scrollIntoView();
       var on = d.providers || [], any = false;
       [].forEach.call(ot.querySelectorAll('[data-oauth]'), function (b) { if (on.indexOf(b.getAttribute('data-oauth')) > -1) { b.hidden = false; any = true; } });
       var f = ot.querySelector('[data-email-only]'); if (f && on.indexOf('email') > -1) { f.hidden = false; any = true; }
       if (!any || d.status === 503 || !d.status) ot.hidden = true;
-    }).catch(function () { ot.hidden = true; });
+      syncToc();
+    }).catch(function () { ot.hidden = true; syncToc(); });
     ot.addEventListener('click', function (e) {
       var b = e.target.closest && e.target.closest('[data-oauth]'); if (!b) return;
       call({ action: 'oauth', provider: b.getAttribute('data-oauth') }).then(function (d) {
