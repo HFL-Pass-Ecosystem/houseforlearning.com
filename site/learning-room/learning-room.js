@@ -808,7 +808,7 @@ function viewLearn() {
         <input class="box" id="usearch" data-draft="usearch" type="text" enterkeyhint="search" placeholder="Find a unit: speak or type" value="${esc(Draft.usearch || '')}">${micIcon('usearch', 'Speak the words to find')}<button class="icon-btn" type="submit" aria-label="Find">${ic('search', 'sm')}</button></form></div>
     ${found ? `<div class="row gap-b"><span class="muted">${found.length ? plural(found.length, 'unit', 'units') + ' for “' + esc(q) + '”' : 'No unit matches “' + esc(q) + '”. Try another word.'}</span><button class="cap" type="button" data-clear-search="1">${ic('close', 'sm')}Clear</button></div>`
     : `<div class="caps gap-b" role="group" aria-label="Level">${lv.map(x => `<button class="cap" type="button" data-level="${x.n}" aria-pressed="${x.n === S.level}">${esc(LEVELS[x.n])}${x.n === 1 ? ' · free' : ''}<span class="n">${x.pr.done}/${x.pr.total}</span></button>`).join('')}</div>
-      ${cur.open < cur.total ? `<div class="note gap-b">${ic('lock', 'sm')}<span>${cur.open === 0 ? `The ${esc(LEVELS[S.level])} units open with an edition of the Executive Programme. You can read what each one is about here.` : `${cur.total - cur.open} of these units are not open on this page yet.`}</span></div>` : ''}`}
+      ${cur.open < cur.total ? `<div class="note gap-b">${ic('lock', 'sm')}<span>${cur.open === 0 ? `The ${esc(LEVELS[S.level])} units open with an edition of the Executive Programme. You can read what each one is about here.` : `${cur.total - cur.open} of these units are listed here so you can see what comes next.`}</span></div>` : ''}`}
     <div class="ulist">${list.map(unitCard).join('') || '<p class="muted">No units here.</p>'}</div>
   </section>`;
 }

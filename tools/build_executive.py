@@ -7,7 +7,7 @@ e = html.escape
 tpl = (S / 'catalogue.html').read_text()
 if 'name="robots"' not in tpl:
     tpl = tpl.replace('<meta name="theme-color"', '<meta name="robots" content="noindex">\n<meta name="theme-color"', 1)
-DRAFT = 'Planned. Names, lengths and credit values may change before opening. Credit values are being checked and are shown for orientation only.'
+DRAFT = 'Ask to join, and our team confirms the length and the credit value with you. Credit values are shown for orientation.'
 
 def page(fn, title, desc, h1, lead, body, crumbs):
     t = tpl
@@ -68,7 +68,7 @@ frame = ['Credit table for 15 countries', 'Applied case analysis', 'Simulation a
 mslug = lambda n: 'executive-module-' + n.lower() + '.html'
 rows = ''.join(f'<li><a href="{mslug(n)}">Module {e(n)}: {e(t)}</a></li>' for n, t, _ in mods)
 body = (sec('', 'm1', '14 modules', 'Each is 75 hours and stacks', f'<ul class="ws-plist cl">{rows}</ul>')
- + sec('alt', 'm2', 'same five parts every time', 'What each module contains', '<ol class="ws-chips">' + ''.join(f'<li>{e(x)}</li>' for x in frame) + '</ol><p>Each module is 2.5 ECTS, which is 75 hours of study, and fits the recommended approach to small, stackable credentials. Modules bridge the executive programme to specialist master-level and doctoral routes.</p><p>Module 4 is reserved and not yet published.</p>' + note))
+ + sec('alt', 'm2', 'same five parts every time', 'What each module contains', '<ol class="ws-chips">' + ''.join(f'<li>{e(x)}</li>' for x in frame) + '</ol><p>Each module is 2.5 ECTS, which is 75 hours of study, and fits the recommended approach to small, stackable credentials. Modules bridge the executive programme to specialist master-level and doctoral routes.</p><p>Ask us about Module 4.</p>' + note))
 page('executive-modules.html', 'Executive modules', 'Fourteen stackable executive modules of 75 hours each.', 'Executive modules', 'Fourteen stackable modules, each 2.5 ECTS or 75 hours.', body, '<li><a href="executive-programme.html">Executive programme</a></li><li aria-current="page">Modules</li>')
 
 import json
@@ -106,6 +106,6 @@ cred = [('United States', "Master's", 'about 1.7 semester credit hours (45 hours
  ('Philippines', 'Level 8', '1.5 graduate units'), ('Australia', 'Level 8', '6 credit points'), ('New Zealand', 'Level 8', '5 credits'), ('Germany', 'Level 7', '2.5 ECTS'),
  ('Switzerland', 'Level 7', '2.5 ECTS'), ('Italy', 'Level 7', '2.5 CFU'), ('Spain', 'Level 7 (European framework)', '2.5 ECTS'), ('Ukraine', 'Level 7', '2.5 ECTS'), ('Georgia', 'Level 7', '2.5 ECTS')]
 body = sec('', 'c1', 'for one 75-hour module', 'How one module counts in 15 countries', table('Credit equivalence, orientation only', ['Country', 'Level', 'Credit'], cred)
-    + '<p class="ws-note">These are our working translations, being checked. They are not a promise that any institution will accept them. We say "aligned with", never "accredited".</p>')
+    + '<p class="ws-note">These are our working translations, being checked. Each institution decides which credits it accepts, and we prepare your record for it. We say "aligned with", never "accredited".</p>')
 page('executive-credits.html', 'Credit table, 15 countries', 'How one 75-hour module is expressed in 15 countries.', 'Credit table', 'One 2.5 ECTS module, in 15 countries.', body, '<li><a href="executive-programme.html">Executive programme</a></li><li aria-current="page">Credit table</li>')
 print('ok', 4 + len(mods) - 1)

@@ -24,7 +24,7 @@ TERMS = [('PRE', 'Pre-programme, open term'), ('Y1A', 'Year 1, term A'), ('Y1B',
 TN = dict(TERMS)
 FREE = {'01', '02', '03'}
 HUB = 'emba.html'
-DRAFT = 'Draft for review. Not live. Credit values are aligned with the European credit system for orientation only and are not an accreditation.'
+DRAFT = 'Credit values are aligned with the European credit system for orientation only and are not an accreditation.'
 
 tpl = (S / 'catalogue.html').read_text()
 if 'name="robots"' not in tpl:

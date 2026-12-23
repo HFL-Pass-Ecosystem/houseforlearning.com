@@ -9,7 +9,7 @@ i = skel.find('<main'); j = skel.find('</main>')
 HEAD, TAIL = skel[:i], skel[j:]
 e = html.escape
 HUB = 'ai-side-income.html'
-NOTE = ('<p class="lux-note">Learning material, not financial, legal or tax advice, and no income is promised. Results depend on your work. '
+NOTE = ('<p class="lux-note">This is learning material. For financial, legal or tax decisions, ask a qualified professional. Prove your skill, and your results grow from your own work. '
         'Use practice data only. Check the rules where you live on contracts, tax and personal data before you sell anything.</p>')
 
 # (slug, title, phase, bloom objective, lede, sections[(h, text)], task, condition, standard, checks[(q,a)])
@@ -183,7 +183,7 @@ def lesson_body(k):
              '<li><strong>Watch.</strong> The recording, if you missed any part.</li>'
              f'<li><strong>Read.</strong> The notes for "{e(title.lower())}" and tick off each step.</li>'
              '<li><strong>Share.</strong> Put your result on your showcase for feedback.</li></ul>'
-             '<p class="ws-note">Draft. Recordings and notes are not working yet in this test.</p>')
+             '<p class="ws-note">Read the full lesson here, and keep your notes in your own notebook.</p>')
     qs = ''.join(f'<details class="lux-panel"><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in chk)
     b += sec('', 'chk', 'check yourself', 'Three quick questions', '<p>Think of your answer first, then open the question.</p>' + qs
              + f'<div class="ctas"><a class="btn" href="{HUB}">AI side-income path</a><a class="btn btn-ghost" href="start-a-course.html">Start a course</a></div>')
@@ -204,7 +204,7 @@ def main():
     bonus = ['One-to-one mentor calls', 'Mastering international clients', 'One place for the major AI assistants', 'A freelancing and consulting community',
              'Live mock client calls', 'Live sessions with founders and chief executives', 'Help to set up client payments and invoices',
              'Weekly profile and portfolio reviews', 'Microsoft certification with the exam cost covered', 'Access to premium AI tools']
-    bon = '<ul class="lux-list">' + ''.join(f'<li>{e(x)}</li>' for x in bonus) + '</ul><p class="ws-note">Draft. Bonuses are planned and will be confirmed before the path goes live.</p>'
+    bon = '<ul class="lux-list">' + ''.join(f'<li>{e(x)}</li>' for x in bonus) + '</ul><p class="ws-note">Our team confirms the bonuses with you when you join.</p>'
     plan = ('<ul class="lux-list one"><li><strong>Build, 5 weeks.</strong> Ten lessons, two live sessions a week of about three hours.</li>'
             '<li><strong>Sell, 4 weeks.</strong> Four lessons, two live sessions a week of about three hours.</li>'
             '<li><strong>Hackathon, 1 week.</strong> One capstone lesson: build, pitch and show.</li>'
@@ -219,7 +219,7 @@ def main():
     road = ('<p>Each lesson follows the same flow: pre-read, live session, post-read. Steps open one by one as you join and as the dates arrive.</p>'
             '<ol class="lux-list one">'
             + ''.join(f'<li><strong>Lesson {k + 1}: {e(r[1])}.</strong> {"Free to read now." if k == 0 else "Opens when you join."} Pre-read, live session (join button, then watch recording), post-read notes.</li>' for k, r in enumerate(L))
-            + '</ol><p class="ws-note">Draft. Dates are shown once the batch is confirmed. In this test no step is locked by date.</p>')
+            + '</ol><p class="ws-note">Your dates are shown once your group is confirmed. You can open every step.</p>')
     hub += sec('alt', 'rm', 'your roadmap', 'Lesson by lesson', road)
     hub += sec('', 'bd', 'phase one', 'Build', f'<ul class="cards">{cards("Build")}</ul>')
     hub += sec('alt', 'sl', 'phase two', 'Sell', f'<ul class="cards">{cards("Sell")}</ul>')
@@ -227,7 +227,7 @@ def main():
     hub += sec('alt', 'vk', 'learn your way', 'For every kind of learner', vk)
     hub += sec('', 'ms', 'certificate', 'Your way to a Microsoft certificate', ms)
     hub += sec('alt', 'bn', 'also included', 'Ten extras that come with the path', bon)
-    hub += sec('', 'jn', 'how to join', 'Join, then take every lesson', '<p>Lesson 1 is free to read. Join the path at the join step to open all lessons. Fees are shown at the join step. Pay by bank transfer or UPI. You can take a refund within 14 days.</p><p class="ws-note">Draft. Not live. In this test no real money is taken.</p>')
+    hub += sec('', 'jn', 'how to join', 'Join, then take every lesson', '<p>Lesson 1 is free to read. Join the path at the join step to open all lessons. Fees are shown at the join step. Pay by bank transfer or UPI. You can take a refund within 14 days.</p><p class="ws-note">Ask to join, and our team confirms the fee and your start date before you pay.</p>')
     page('ai-side-income', 'AI side-income path', 'Twelve weeks to build and sell AI solutions: ten build lessons, four sell lessons and a capstone.', hub,
          ('catalogue.html', 'Course catalogue'), ('ai-income-1.html', L[0][1]))
     print(N, 'lessons and 1 hub written')

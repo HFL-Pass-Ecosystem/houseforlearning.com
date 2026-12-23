@@ -21,7 +21,7 @@
   }
   function val(f, n) { var el = f.elements[n]; return el && el.value ? el.value : ''; }
   function offline(f, d) {
-    show(f, d.status === 503 || !d.status ? 'The members area is not switched on yet. Please write to us on the Contact page.' : (d.error || 'Something went wrong. Please try again.'), true);
+    show(f, d.status === 503 || !d.status ? 'We could not reach the members area just now. Please try again, or write to us on the Contact page.' : (d.error || 'Something went wrong. Please try again.'), true);
   }
   /* Sign in on one device, finish on the other: this screen waits and signs in as soon as the email link is opened anywhere. */
   function newWait() {

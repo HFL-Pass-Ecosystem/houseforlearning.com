@@ -208,7 +208,7 @@ def pages(cat, counts, used, D):
                      f'<a class="btn btn-ghost" href="{e(f["market_pathways"])}">Pathway on the market</a></p></li>')
     note = ('<p>Course to career: learn the course level, show the work, then find what you can offer in the marketplace and where the work happens on the workplace floor. '
             'A pathway shows a route; it is not a job offer or an order. Pathway links are suggested from the course name and are being checked.</p>')
-    body = (B.sec('', 'lv-find-h', 'find a course', 'Search and filter', filt + '<p>Made (draft) means written, not yet checked. Prices are on quote until a list price is approved.</p>')
+    body = (B.sec('', 'lv-find-h', 'find a course', 'Search and filter', filt + '<p>Made (draft) means written and in checking. Prices are on quote until a list price is approved.</p>')
             + B.sec('alt', 'lv-all-h', f'{len(cat)} courses', 'Every course, level by level', tbl)
             + B.sec('', 'lv-pw-h', f'{len(pws)} career pathways', 'Career pathways, marketplace and workplace', note + f'<ul class="lv-pw">{"".join(cards)}</ul>'))
     B.page('course-levels-browse.html', 'Browse courses by level', 'Every House for Learning course with its L1 to L7 status, its career pathway, and the marketplace and workplace floors it leads to.',

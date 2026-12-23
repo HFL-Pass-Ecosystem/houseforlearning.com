@@ -119,7 +119,7 @@
       box.appendChild(field('m' + o.id, 'How you paid', how)); box.appendChild(field('r' + o.id, 'Payment reference (never a card or account number)', pr)); box.appendChild(field('w' + o.id, 'Your name', nm));
       box.appendChild(K.btn('Add payment proof', function () {
         var r = clean(pr.value, 30); if (!/^[A-Za-z0-9-]{6,30}$/.test(r) || /^\d{12,}$/.test(r)) { K.say('Please type the payment reference only: 6 to 30 letters or digits, never a full account or card number.'); pr.focus(); return; }
-        var w = need(nm, 'your name'); if (w) go(w, 'Payment proof added: ' + how.value + ', reference ' + r + ' (test only)', function () { o.maker = w.toLowerCase(); });
+        var w = need(nm, 'your name'); if (w) go(w, 'Payment proof added: ' + how.value + ', reference ' + r + ' (practice)’, function () { o.maker = w.toLowerCase(); });
       }, 'k-small'));
     } else if (o.step === 3) {
       box.appendChild(field('c' + o.id, 'Checker name (a different person)', nm));

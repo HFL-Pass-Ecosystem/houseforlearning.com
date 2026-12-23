@@ -9,7 +9,7 @@
   function signedIn() { return /(?:^|; )hfl_in=1/.test(document.cookie); }
   /* The test payment runs on our own test addresses only. Visitors of the real site ask to join: pay.html then shows a request form to our team. */
   var TEST = /(^|\.)netlify\.app$|^localhost$|^127\.0\.0\.1$/.test(location.hostname);
-  var NOTE = TEST ? 'Test only. No real money is taken.' : 'You send a request to our team. Nothing is paid now.';
+  var NOTE = TEST ? 'Practice mode. No money is taken.' : 'You send a request to our team. Nothing is paid now.';
   function joinLink(a, href) {
     if (TEST && !signedIn()) { a.href = 'login.html?next=' + encodeURIComponent(file); a.textContent = 'Sign in to join'; return; }
     a.href = href; a.textContent = TEST ? 'Join this course' : 'Ask to join this course';

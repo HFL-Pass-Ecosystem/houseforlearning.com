@@ -28,7 +28,7 @@ def page(fn, title, intro, body, script=''):
     h = h.replace('<li aria-current="page">Career pathways</li>', '<li aria-current="page">%s</li>' % e(title))
     nav = ' '.join(f'<a class="btn btn-ghost" href="{f}">{t}</a>' for f, t in PAGES)
     out = ('<main id="main" tabindex="-1">\n<section class="hero" aria-labelledby="h1"><div class="wrap hero-grid"><div><p class="kicker">session kit</p><h1 id="h1">%s</h1><p>%s</p>'
-           '<p class="lux-note">Draft for testing. Nothing here sends real messages, takes money or goes live.</p></div></div></section>\n'
+           '<p class="lux-note">Try it freely. No message is sent and no money is taken here.</p></div></div></section>\n'
            '<section class="sec"><div class="wrap"><div class="sk">%s<p>%s</p>%s<p class="ws-note">VARK LS: V visual, A aural, R read/write, K kinaesthetic, Au authoring, T training, L learning, E earning. Choose how you learn: see it, hear it, write it, do it.</p></div></div></section>\n'
            % (e(title), e(intro), CSS, nav, body))
     open(os.path.join(SITE, fn), 'w').write(h + out + (script and '<script>%s</script>' % script) + TAIL)

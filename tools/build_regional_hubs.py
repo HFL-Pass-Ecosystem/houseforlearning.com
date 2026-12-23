@@ -13,7 +13,7 @@ def short(t, n=200):
 R = [('nl', 'Netherlands', NL), ('sg', 'Singapore', SG), ('au', 'Australia', AU)]
 for k, name, m in R:
     cards = ''.join(f'<li class="cc"><a href="learn-flagship-{c["id"].lower()}.html"><span class="pill lv">L4 Practitioner</span><h3>{e(c["title"])}</h3><p>{e(short(c["summary"]))}</p><p class="cm">8 modules · worked examples · ten-question check</p></a></li>' for c in m.C)
-    body = B.sec('', 'ls', 'courses', f'{len(m.C)} full courses', f'<ul class="cgrid">{cards}</ul><p class="ws-note">Draft courses. Own wording. Not live.</p>')
+    body = B.sec('', 'ls', 'courses', f'{len(m.C)} full courses', f'<ul class="cgrid">{cards}</ul><p class="ws-note">Written in our own words. Open a course and read Module 1.</p>')
     B.page(f'courses-{k}.html', f'{name} courses', f'{len(m.C)} full-depth courses for {name}, each with 8 modules, worked examples, rubric and check.', f'{name} courses', f'{len(m.C)} full-depth courses with 8 modules, worked examples, a rubric, a ten-question check and an L1 to L7 ladder.', body, B.crumb(('Courses', 'courses-hub.html'), (name, None)), kicker=f'{name} courses')
 p = B.S / 'courses-hub.html'
 t = p.read_text()

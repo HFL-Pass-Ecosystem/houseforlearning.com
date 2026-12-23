@@ -129,7 +129,7 @@
       "<h2>Marking guide</h2>" + rubric(br) + "</div>" +
       '<div class="card"><label for="sub">Your submission (test: kept only in this browser)</label><textarea id="sub">' + esc(s ? s.text : "") + '</textarea><p><button id="subBtn">' + (s ? "Resubmit" : "Submit") + "</button></p>" +
       (s ? "<p class='note'>Submitted " + esc(s.at) + "</p>" : "") +
-      (s && typeof s.score !== "number" ? '<p><button class="alt" id="markBtn">Test only: simulate reviewer marking</button></p>' : "") +
+      (s && typeof s.score !== "number" ? '<p><button class="alt" id="markBtn">Practice: act as the reviewer</button></p>' : "") +
       (s && typeof s.score === "number" ? "<p><strong>Mark: " + s.score.toFixed(2) + " / 4.00 (" + band(s.score) + ")</strong></p>" : "") + "</div>");
     document.getElementById("subBtn").onclick = function () {
       var t = document.getElementById("sub").value.trim(); if (!t) { alert("Please write something first."); return; }

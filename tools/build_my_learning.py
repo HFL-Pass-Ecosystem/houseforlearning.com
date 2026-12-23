@@ -23,8 +23,8 @@ js = ('<script>document.addEventListener("DOMContentLoaded",function(){window.HF
  'var m=el("div","acc-card");m.style.display="block";m.appendChild(el("h3","","Everything in one place"));var u3=el("ul");'
  '[["Learn: all courses","courses-all.html","works"],["AI side-income path","ai-side-income.html","works"],["Start here","start.html","works"],["Learning hub","learning-hub.html","works"],["Live sessions","live-sessions.html","works"],["Projects and showcase","projects.html","works"],["Career portal","career-portal.html","works"],["Certificate hub","certificate-hub.html","works"],["AI toolkit","ai-toolkit.html","works"],["Community","community.html","works"],["Learning feed","learning-feed.html","works"],["Starter kit","starter-kit.html","works"],["Certificates and grades","members-courses.html","works"],["Help","help.html","works"]].forEach(function(x){var li=el("li");if(x[1]){li.appendChild(link(x[1],x[0],"btn btn-ghost"));li.appendChild(el("span","note"," "+x[2]))}else{li.textContent=x[0]+": "+x[2]}u3.appendChild(li)});m.appendChild(u3);out.appendChild(m)})});</script>')
 body = B.sec('', 'ml-s', 'signed-in home', 'Your learning home', '<div data-karma-panel></div><div id="ml"><noscript><p>This page needs JavaScript.</p></noscript></div>' + js
-             + '<p class="ws-note">Test only. What you see is kept in this browser.</p>')
-B.page('my-learning.html', 'My learning home', 'Your next step, your courses and help in one place. Test only.', 'My learning home',
+             + '<p class="ws-note">What you see is kept in this browser.</p>')
+B.page('my-learning.html', 'My learning home', 'Your next step, your courses and help in one place.', 'My learning home',
        'Your next step, your courses and help in one place.', body, B.crumb(('Members', 'members.html'), ('My learning home', None)), kicker='Members')
 p = S / 'my-learning.html'; t = p.read_text()
 if 'access.js' not in t: t = t.replace('</body>', '<script src="assets/access.js" defer></script>\n</body>', 1)

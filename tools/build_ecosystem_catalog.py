@@ -75,7 +75,7 @@ def links(ids):
     for x in ids:
         n = name(x)
         if n is None:
-            out.append(f'<span class="tag tag-wait" title="This item is planned and has not been published yet">{e(x)}: not yet published</span>')
+            out.append(f'<span class="tag tag-wait" title="Ask us for this item">{e(x)}: ask us</span>')
         else:
             out.append(f'<a href="{where(x)}">{e(n)}</a>')
     return ', '.join(out) if out else 'none yet'
@@ -139,7 +139,7 @@ def page(slug, desc, body, title=None, short=None, parent=None, pager_on=True):
 def earn_cell(l):
     n = len(offers_of(l['id'])); w = len(planned_only(l))
     t = f'<a href="eco-earning.html#for-{l["id"]}">{n} ways</a>'
-    return t + (f' <span class="tag tag-wait">{w} more not yet published</span>' if w else '')
+    return t + (f' <span class="tag tag-wait">{w} more on request</span>' if w else '')
 
 
 def status(l):
@@ -247,13 +247,13 @@ def earning():
         rows.append((code, e(t['name']), t['min_level'], links([t['role']]), e(t['how']), links(unlock), links(ln) if ln else 'any member business'))
     body += sec(False, 'types', f'{len(TYPES)} ways', 'Ways to earn', table('Ways to earn', ['Way to earn', 'From level', 'Role', 'How it works', 'Unlocked by', 'Product lines'], rows))
     by = ''.join(f'<li class="card" id="for-{l["id"]}"><span class="tag">{e(FAM[l["family"]]["name"])}</span><h3><a href="{slug(l["id"])}">{e(l["name"])}</a></h3><p>{len(offers_of(l["id"]))} ways to earn: '
-                 + links(sorted({o['type'] for o in offers_of(l['id'])})) + (f' <span class="tag tag-wait">{len(planned_only(l))} more not yet published</span>' if planned_only(l) else '') + '</p></li>' for l in C['product_catalog'])
+                 + links(sorted({o['type'] for o in offers_of(l['id'])})) + (f' <span class="tag tag-wait">{len(planned_only(l))} more on request</span>' if planned_only(l) else '') + '</p></li>' for l in C['product_catalog'])
     body += sec(True, 'by-line', 'by product line', 'What you can earn on each product line', f'<ul class="cards">{by}</ul>')
     page('eco-earning', 'Paid work for members: refer, specify, build, service, inspect, audit, estimate and teach, each unlocked by courses.', body)
 
 
 # ------------------------------------------------------------------ detail pages: one per published record
-WAIT = ('<p class="lux-note wait-note"><strong>Not yet published:</strong> {0} The details above are what the catalogue holds today. '
+WAIT = ('<p class="lux-note wait-note"><strong>Ask us for:</strong> {0} The details above are what the catalogue holds today. '
         'Nothing has been added to fill the gap.</p>')
 
 
@@ -318,7 +318,7 @@ def detail_pages():
     for l in C['product_catalog']:
         offs = offers_of(l['id'])
         ow = ''.join(f'<li><strong>{e(o["name"])}</strong> (from {e(o["min_level"])}, role {links([o["role"]])}). {e(o["how"])} Unlocked by: {links(o["unlock_courses"])}.</li>' for o in offs)
-        if planned_only(l): ow += '<li><span class="tag tag-wait">' + e(', '.join(planned_only(l))) + ': not yet published</span></li>'
+        if planned_only(l): ow += '<li><span class="tag tag-wait">' + e(', '.join(planned_only(l))) + ': ask us</span></li>'
         pfirst = sec(False, 'learn30', 'learn first, free', 'Understand this product in 30 seconds',
                      f'<ul class="cards">{"".join(teaser_card(k) for k in l["knowledge"])}</ul>' +
                      '<p class="eco-cta">' + SIGN + ' <a class="btn btn-ghost" href="contact.html#message-form">Ask for a quote</a></p>') if any(k in ARTICLES for k in l['knowledge']) else ''
@@ -356,7 +356,7 @@ def detail_pages():
                 ('know', 'Free knowledge it uses', f'<p>{links(c["knowledge"])}</p>'),
                 ('roles', 'Counts for roles', f'<p>{links(c["roles"])}</p>'),
                 ('earn', 'Unlocks', f'<p>{links(sorted({o["type"] for o in OFFERS if c["id"] in o["unlock_courses"]}))}</p>')],
-               'the full lessons and assessments of this course. Sign in to be told when enrolment opens. See the <a href="electrical-academy.html">Electrical academy</a> for lessons that are open today.',
+               'the full lessons and assessments of this course. Sign in and we tell you when your group starts. See the <a href="electrical-academy.html">Electrical academy</a> for lessons that are open today.',
                first=sec(False, 'preview', 'try before you sign in', 'Free lessons from this course',
                          (f'<ul class="cards">{"".join(teaser_card(k) for k in c["knowledge"])}</ul>' if c['knowledge'] else '<p>The lesson list is not yet published.</p>') +
                          '<p class="eco-cta">' + SIGN + ' <span class="tag">' + ('Free course' if c['free'] else 'Paid seat: sign in to see the price') + '</span></p>'))

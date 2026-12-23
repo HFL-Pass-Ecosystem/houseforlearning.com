@@ -572,7 +572,7 @@ def leads_html(d):
     out.append('<h3 class="ws-h3">Next course</h3>' + (('<ul>' + ''.join(nx) + '</ul>') if nx else f'<ul><li><a href="{b[2]}">More {e(b[0])} courses</a></li></ul>'))
     if d['band'] in ('post', 'esl') or d['plan'] in ('grade-10', 'grade-09'):
         lead = LEADS[d['kind']]
-        out.append(f'<h3 class="ws-h3">Study and work this course supports</h3><ul><li>{e(lead[0])}.</li><li>{e(lead[1])}. These are examples, not promises of a job.</li></ul>')
+        out.append(f'<h3 class="ws-h3">Study and work this course supports</h3><ul><li>{e(lead[0])}.</li><li>{e(lead[1])}. Each one is a role this learning leads towards.</li></ul>')
     out.append('<h3 class="ws-h3">Pathways</h3><ul><li><a href="pathways.html">Pathways</a></li><li><a href="career-pathways.html">Career pathways</a></li>' + ('<li><a href="learners-ug.html">Undergraduate learners</a></li>' if d['plan'].startswith('grade-12') else '') + '</ul>')
     return ''.join(out)
 
@@ -618,7 +618,7 @@ def render(d):
             + B.sec('', 'lc', 'ten locations and global', 'Localised for your place', '<p>Teach in the local language first, with English support. Use local currency, units and examples in every worksheet. Local curriculum and ministry rules are checked before use in a school; Arabic, Islamic, Social and Moral content needs licensed educators and ministry review. Child-safety rules apply for every learner under 18.</p>'
                     + ''.join(f'<details class="loc"><summary>{e(L["name"])}</summary><p>Use {L["cur"]} in money problems; deliver in {e(L["lang"])}; personal data rule: {e(L["data"])}; guardian contact for every learner under 18.</p></details>' for L in B.LOC))
             + ('' if d['subject'] == 'ISL' else B.sec('alt', 'jb', 'where this leads', 'Next steps, study and work', leads_html(d)))
-            + B.sec('alt', 'nx', 'next', 'Draft', '<p class="ws-note">Draft course in our own words. Needs review by a qualified teacher before classroom use. Not live.</p>' + ('<p class="ws-note">Islamic studies: this page only restates each unit\'s title and outcome. A qualified Islamic studies teacher must write and review the teaching content, and the local ministry rules must be checked, before any use.</p>' if d['subject'] == 'ISL' else '')
+            + B.sec('alt', 'nx', 'next', 'Draft', '<p class="ws-note">Written in our own words. A qualified teacher reviews it before classroom use.</p>' + ('<p class="ws-note">Islamic studies: this page only restates each unit\'s title and outcome. A qualified Islamic studies teacher must write and review the teaching content, and the local ministry rules must be checked, before any use.</p>' if d['subject'] == 'ISL' else '')
                     + f'<p><a class="btn" href="{B.BANDS[d["band"]][2]}">More {e(b[0])} courses</a> <a class="btn btn-ghost" href="join.html">Join</a></p>'))
     B.page(d['slug'], f'{d["label"]} {d["subject_name"]}', f'{d["label"]} {d["subject_name"]}: {len(d["modules"])} units with worked examples, rubric, ten checks and levels L1 to L7', f'{d["label"]}: {d["subject_name"]}',
            e(f'{len(d["modules"])} units across the school year. Each has a worked example, an activity and a standard to meet.'), body,
