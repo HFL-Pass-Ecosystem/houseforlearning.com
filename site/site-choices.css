@@ -32,7 +32,7 @@ body.has-one-bar #site-privacy { bottom: calc(62px + env(safe-area-inset-bottom,
 .sc-actions .sc-btn:hover { background: #083f69; color: #fff; }
 .sc-btn:focus-visible, .sc-box a:focus-visible, .sc-box input:focus-visible, .sc-close:focus-visible { outline: 3px solid #e08a00; outline-offset: 2px; }
 
-.sc-box { box-sizing: border-box; position: fixed; top: 48px; bottom: auto; left: auto; right: 12px; inset-inline: auto 12px; z-index: 2147483100; width: min(440px, calc(100vw - 24px)); max-height: calc(100vh - 130px);
+.sc-box { box-sizing: border-box; position: fixed; top: 48px; bottom: auto; left: auto; right: 12px; inset-inline: auto 12px; z-index: 2147483647; width: min(440px, calc(100vw - 24px)); max-height: calc(100vh - 130px);
   overflow-y: auto; overscroll-behavior: contain; margin: 0; padding: 14px 16px 18px; background: #fff; color: #14202e; border: 1px solid #9aa8b8; border-radius: 14px;
   box-shadow: 0 20px 50px rgba(11, 26, 46, .35); font: 400 15px/1.45 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif; text-align: start; }
 .sc-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 0 0 10px; }

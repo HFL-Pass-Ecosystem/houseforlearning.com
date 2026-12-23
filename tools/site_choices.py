@@ -353,12 +353,16 @@ JS = r"""/* Site choices: the language bar and the privacy bar on every page. Ma
   }
   function english(tag, cls, text) { var e = el(tag, cls, text); if (lang() !== 'en') { e.lang = 'en'; e.dir = 'ltr'; } return e; }
   function openLaw(from) {
-    var theirs = document.getElementById('dp-tbl') && document.querySelector('.dp-law-btn');
-    if (theirs) { hide(box); hide(menu); theirs.click(); return; }
     if (laws) { laws.remove(); laws = null; }  /* always the page's language of now and the choice of now */
     var d = laws = shell('site-law-box', C.law[lang()][0]), body = el('div');
     d.appendChild(body);
     show(d, from || lawBtn);
+    var at = from && from !== lawBtn && from.getBoundingClientRect();
+    if (at && at.height && at.top >= 0 && at.bottom < window.innerHeight / 2) {  /* below the header's own button, so that a second press can reach it */
+      var top = Math.max(48, Math.round(at.bottom) + 8);
+      d.style.top = top + 'px';
+      d.style.maxHeight = 'calc(100vh - ' + (top + 82) + 'px)';
+    }
     d.querySelector('.sc-close').focus();
     getLaws().then(function (data) { if (laws === d) lawList(body, data.words[lang()], data); })
       .catch(function () { if (laws === d) body.appendChild(el('p', 'sc-hint', C.law[lang()][1])); });
@@ -564,9 +568,9 @@ JS = r"""/* Site choices: the language bar and the privacy bar on every page. Ma
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { hide(box, true); hide(menu, true); hide(laws, true); } });
     document.addEventListener('click', function (e) {  /* an older "Data law" button opens the same box, with the same list */
       var old = e.target.closest && e.target.closest('.dp-law-btn');
-      if (!old || document.getElementById('dp-tbl')) return;
+      if (!old) return;
       e.preventDefault(); e.stopPropagation();
-      openLaw(old);
+      if (laws && !laws.hidden && opener === old) hide(laws, true); else openLaw(old);
     }, true);
   }
 
@@ -612,7 +616,7 @@ body.has-one-bar #site-privacy { bottom: calc(62px + env(safe-area-inset-bottom,
 .sc-actions .sc-btn:hover { background: #083f69; color: #fff; }
 .sc-btn:focus-visible, .sc-box a:focus-visible, .sc-box input:focus-visible, .sc-close:focus-visible { outline: 3px solid #e08a00; outline-offset: 2px; }
 
-.sc-box { box-sizing: border-box; position: fixed; top: 48px; bottom: auto; left: auto; right: 12px; inset-inline: auto 12px; z-index: 2147483100; width: min(440px, calc(100vw - 24px)); max-height: calc(100vh - 130px);
+.sc-box { box-sizing: border-box; position: fixed; top: 48px; bottom: auto; left: auto; right: 12px; inset-inline: auto 12px; z-index: 2147483647; width: min(440px, calc(100vw - 24px)); max-height: calc(100vh - 130px);
   overflow-y: auto; overscroll-behavior: contain; margin: 0; padding: 14px 16px 18px; background: #fff; color: #14202e; border: 1px solid #9aa8b8; border-radius: 14px;
   box-shadow: 0 20px 50px rgba(11, 26, 46, .35); font: 400 15px/1.45 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif; text-align: start; }
 .sc-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 0 0 10px; }

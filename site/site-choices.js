@@ -300,12 +300,16 @@
   }
   function english(tag, cls, text) { var e = el(tag, cls, text); if (lang() !== 'en') { e.lang = 'en'; e.dir = 'ltr'; } return e; }
   function openLaw(from) {
-    var theirs = document.getElementById('dp-tbl') && document.querySelector('.dp-law-btn');
-    if (theirs) { hide(box); hide(menu); theirs.click(); return; }
     if (laws) { laws.remove(); laws = null; }  /* always the page's language of now and the choice of now */
     var d = laws = shell('site-law-box', C.law[lang()][0]), body = el('div');
     d.appendChild(body);
     show(d, from || lawBtn);
+    var at = from && from !== lawBtn && from.getBoundingClientRect();
+    if (at && at.height && at.top >= 0 && at.bottom < window.innerHeight / 2) {  /* below the header's own button, so that a second press can reach it */
+      var top = Math.max(48, Math.round(at.bottom) + 8);
+      d.style.top = top + 'px';
+      d.style.maxHeight = 'calc(100vh - ' + (top + 82) + 'px)';
+    }
     d.querySelector('.sc-close').focus();
     getLaws().then(function (data) { if (laws === d) lawList(body, data.words[lang()], data); })
       .catch(function () { if (laws === d) body.appendChild(el('p', 'sc-hint', C.law[lang()][1])); });
@@ -511,9 +515,9 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { hide(box, true); hide(menu, true); hide(laws, true); } });
     document.addEventListener('click', function (e) {  /* an older "Data law" button opens the same box, with the same list */
       var old = e.target.closest && e.target.closest('.dp-law-btn');
-      if (!old || document.getElementById('dp-tbl')) return;
+      if (!old) return;
       e.preventDefault(); e.stopPropagation();
-      openLaw(old);
+      if (laws && !laws.hidden && opener === old) hide(laws, true); else openLaw(old);
     }, true);
   }
 
