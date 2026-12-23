@@ -13,5 +13,6 @@ import site_choices  # noqa: E402
 SITE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "site")
 site_choices.apply(SITE, site="House for Learning", privacy="privacy.html", key="learn-cookie-choice", shared="assets/site.js",
                    skip=("family-story",), signed_in="/member-home/",
+                   world={"contact": "contact.html", "brand": "House for Learning"},
                    outside=("Automatic translation (Google Translate), only when you choose a language.",
                             "The voice assistant button, loaded from our own voice server."))
