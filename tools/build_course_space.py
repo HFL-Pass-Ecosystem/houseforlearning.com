@@ -22,7 +22,7 @@ def page(name, title, desc, h1, lead, nav, body):
 <header class="hero"><div class="in"><h1>{E(h1)}</h1><p>{E(lead)}</p></div></header><main class="in" id="m1" tabindex="-1">
 {body}
 </main>
-<footer><div class="in"><p><a href="privacy.html">Privacy</a> <a href="support.html">Support</a> <a href="contact.html">Contact</a></p></div></footer><script src="course-space.js" defer></script></body></html>
+<footer><div class="in"><p><a href="terms.html">Terms</a> <a href="privacy.html">Privacy</a> <a href="support.html">Support</a> <a href="contact.html">Contact</a></p></div></footer><script src="course-space.js" defer></script></body></html>
 '''
     (R / 'site' / f'{name}.html').write_text(out, encoding='utf-8', newline='\n')
 
