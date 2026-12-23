@@ -11,6 +11,19 @@
 [functions]
   node_bundler = "esbuild"
 
+# The founders' family story was removed (3 Dec 2026, matching the Avyra/Yantra sites). Stop serving the
+# page and its images, and send any old link to the home page. force overrides the files still in site/.
+[[redirects]]
+  from = "/family-story/*"
+  to = "/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/family-story"
+  to = "/"
+  status = 301
+  force = true
+
 # /api/messages -> netlify/functions/messages.mjs, and so on
 [[redirects]]
   from = "/api/*"
