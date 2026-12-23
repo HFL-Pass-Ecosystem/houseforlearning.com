@@ -77,7 +77,7 @@ var SYSTEMS={
  offers:{t:'Offers',rows:[['Demo member offer','Sample only']]},
  jobs:{t:'Job portal',rows:[['Demo Junior Technician','Sample'],['Demo Site Assistant','Sample']]},
  ach:{t:'Achievers',rows:[['A. (demo)','Level 3'],['B. (demo)','Level 2']]},
- apps:{t:'Download apps',rows:[[’iPhone and iPad’,’Open this site in your browser’],[’Android’,’Open this site in your browser’],[’Windows’,’Open this site in your browser’]]},
+ apps:{t:'Download apps',rows:[['iPhone and iPad','Open this site in your browser'],['Android','Open this site in your browser'],['Windows','Open this site in your browser']]},
  nets:{t:'Networks',rows:[['My study circles','3 (demo)'],['My trainer network','2 (demo)'],['My business network','1 (demo)'],['Find people by sector','Open']]},
  frames:{t:'Frameworks',rows:[['Learn: levels L1 to L7','How you grow'],['Earn: side income to business','How you earn'],['Author: idea, draft, review, publish','How you write'],['Train: plan, teach, review','How you teach'],['Phygital: physical, hybrid, digital','How you deliver']]},
  gallery:{t:'Project gallery',rows:[['Demo: Solar lamp for a village school','Shared by A.'],['Demo: Mobile repair stall plan','Shared by B.'],['Demo: Study timetable app','Shared by C.']]},
