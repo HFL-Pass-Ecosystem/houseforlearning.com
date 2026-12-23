@@ -16,6 +16,7 @@ import pathlib
 import re
 import sys
 
+FROZEN = {'family-story'}  # pages nobody may touch, not even their head, without the founder's word
 SHORTEST, LONGEST = 50, 160
 CLOSED = re.compile(r'<meta name="robots" content="[^"]*noindex|http-equiv="refresh"', re.I)
 LEGAL = re.compile(r'(^|/)(terms|privacy|cookies|legal|data-protection)\b')
@@ -107,6 +108,8 @@ def run(folder, site, picture):
     root, site = pathlib.Path(folder), site.rstrip('/')
     pages = {}
     for f in sorted(root.rglob('*.html')):
+        if FROZEN & set(f.relative_to(root).parts):
+            continue
         text = f.read_bytes().decode('utf-8')
         if '</title>' in text and not CLOSED.search(text) and f.name not in ('404.html', 'offline.html'):
             pages[f] = text
