@@ -291,7 +291,6 @@ def main():
             hero = '<p>ID, police clearance, two references and a safety exam. Then teach and keep 70%.</p>'
             ctas = '<div class="ctas"><a class="btn" href="#start">Start now</a><a class="btn btn-ghost" href="#journey">Watch how it works</a></div>'
             if hero + ctas not in s: assert hero in s; s = s.replace(hero, hero + ctas, 1)
-            s = s.replace('<section class="sec" aria-labelledby="h2-1">', '<section class="sec" id="apply" aria-labelledby="h2-1">')
         if s != old: p.write_text(s, encoding='utf-8'); done += 1
     print(done, 'pages changed')
 
