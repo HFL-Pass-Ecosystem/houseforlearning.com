@@ -98,7 +98,10 @@
     if (e.checkVisibility && !e.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true, contentVisibilityAuto: true })) return false;
     var b = e.getBoundingClientRect();
     if (b.width < 3 || b.height < 3) return false;
-    if (b.right + scrollX <= 0 || b.bottom + scrollY <= 0) return false; /* parked off the page for screen readers */
+    if (b.right + scrollX <= 0 || b.bottom + scrollY <= 0) { /* parked off the page for screen readers, unless a panel around it was only scrolled */
+      for (var q = e.parentElement, moved = false; q && q !== document.body && !moved; q = q.parentElement) moved = q.scrollTop > 0 || q.scrollLeft !== 0;
+      if (!moved) return false;
+    }
     var s = getComputedStyle(e);
     if (s.clipPath !== 'none' && /inset\((50|100)%/.test(s.clipPath)) return false;
     if (s.clip !== 'auto' && b.width < 5) return false;

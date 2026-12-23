@@ -234,7 +234,8 @@ async function testPage(browser, u, size) {
             }
             if (isBox) { /* a box over the page must be closable */
               let ok = false; const again = async () => { const B = await p.evaluate(() => __qc.reachAll()); return B.bad.filter(b => baseVis.has(b.sel) && !bad.has(b.sel)).length < newBad.length * .3; };
-              const closers = nowInv.filter(x => x.vis && (x.sel === c.sel || !baseVis.has(x.sel)) && (x.sel === c.sel || /close|cancel|done|back|dismiss|no thanks|not now|skip|^[×✕✖x]$/i.test(x.name))).sort((x, y) => /close|^[×✕✖x]$/i.test(y.name) - /close|^[×✕✖x]$/i.test(x.name)); // the box's own Close comes first
+              const shuts = x => /^close\b|^[×✕✖x]$/i.test(x.name); // an open panel's own Close was already there, or is scrolled away inside the panel, when a choice in it was pressed
+              const closers = nowInv.filter(x => shuts(x) || x.vis && (x.sel === c.sel || (!baseVis.has(x.sel) && /\b(close|cancel|done|back|dismiss|no thanks|not now|skip)\b/i.test(x.name)))).sort((x, y) => /close|^[×✕✖x]$/i.test(y.name) - /close|^[×✕✖x]$/i.test(x.name)); // the box's own Close comes first
               for (const k of closers.slice(0, 3)) { const z = await hit(k.sel, k); if (z.eff && await again()) { ok = true; break; } }
               let esc = false; if (!ok) { await p.keyboard.press('Escape'); await p.waitForTimeout(250); esc = ok = await again(); }
               if (!ok) { await p.mouse.click(S.width - 3, S.height / 2); await p.waitForTimeout(250); ok = await again(); }
