@@ -102,9 +102,13 @@
   var pinned = [], pinnedAt = 0;
   /* "Listen to this page" goes to the first free place upwards from its corner: never on the privacy answers, the light and
      dark buttons, the assistant or "Back to top". They come, go and move by themselves, so the place is measured. */
+  var listenAt = 0;
   function placeListen() {
     var f = document.querySelector('.a11y-fab');
-    if (!f || !f.getClientRects().length) return;
+    if (!f || !f.getClientRects().length) {
+      if (listenAt) { listenAt = 0; endRoom(); }
+      return;
+    }
     var left = f.offsetLeft, right = left + f.offsetWidth, base = f.offsetTop, high = f.offsetHeight, y = base, others = [];
     [].forEach.call(document.body.children, function (e) {
       var o = (e.shadowRoot && e.shadowRoot.querySelector('.fab')) || e, s = getComputedStyle(o), r = o.getBoundingClientRect();
@@ -115,6 +119,20 @@
       if (r.top < y + high + 8 && r.bottom > y - 8) y = r.top - high - 8;
     });
     document.documentElement.style.setProperty('--sc-listen', (y < 60 ? 0 : Math.round(y - base)) + 'px');
+    if (y < 60) y = base;
+    if (Math.abs(y - listenAt) > 1) { listenAt = y; endRoom(); }
+  }
+  /* At the end of the page no link may stay under "Listen to this page": then the page gets room to scroll clear of it. */
+  function listenRoom(asked) {  /* asked: the room the privacy notice already takes */
+    var f = listenAt && document.querySelector('.a11y-fab'), foot = document.querySelectorAll('footer'), last = foot[foot.length - 1];
+    if (!f || !last) return 0;
+    var left = f.offsetLeft, right = left + f.offsetWidth, high = f.offsetHeight, tall = window.innerHeight;
+    var end = document.documentElement.scrollHeight - room - window.pageYOffset;  /* where the page ends, seen from the screen */
+    var under = [].some.call(last.querySelectorAll('a, button'), function (a) {
+      var r = a.getBoundingClientRect(), low = tall - asked - (end - r.bottom);
+      return r.width && r.right > left && r.left < right && low > listenAt && low - r.height < listenAt + high;
+    });
+    return under ? Math.max(0, Math.ceil(tall - listenAt + 12 - (end - last.getBoundingClientRect().bottom))) : 0;
   }
   function findPinned() {
     pinned.forEach(function (o) { o.el.style.top = o.top; });
@@ -146,6 +164,7 @@
     var top = n && !n.hidden && n.getClientRects().length && getComputedStyle(n).position === 'fixed' ? n.getBoundingClientRect().top : 0;
     if (top && (root.scrollHeight - room > window.innerHeight + 2 || [].some.call(document.querySelectorAll('footer a'), function (a) { return a.getBoundingClientRect().bottom > top; })))
       need = Math.max(0, Math.ceil(window.innerHeight - top)) + 12;
+    need = Math.max(need, listenRoom(need));
     if (need === room) return;
     room = need;
     if (!spacer) { spacer = el('div', 'sc-room'); spacer.setAttribute('aria-hidden', 'true'); }
