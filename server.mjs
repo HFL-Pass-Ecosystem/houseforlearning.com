@@ -7,6 +7,7 @@ import path from 'node:path';
 import zlib from 'node:zlib';
 import { Readable } from 'node:stream';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { isCheckPage, serveCheckPage } from './check-pages.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const SITE = path.join(ROOT, 'site');
@@ -90,6 +91,7 @@ const server = http.createServer(async (req, res) => {
     let p;
     try { p = decodeURIComponent(url.pathname); } catch { res.statusCode = 400; return res.end('Bad request'); }
     if (p === '/healthz') { res.statusCode = 200; return res.end('ok'); }
+    if (isCheckPage(url.pathname)) return await serveCheckPage(req, res, url, HEADERS);
     // redirects from netlify.toml
     for (const r of REDIRECTS) {
       let to = null;
