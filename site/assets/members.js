@@ -114,6 +114,7 @@
       out.querySelector('[data-email]').textContent = d.email;
       out.querySelector('[data-plan]').textContent = d.plan;
       out.querySelector('[data-since]').textContent = d.since ? new Date(d.since).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
+      var sp = out.querySelector('[data-spaces]'); if (sp && d.spaces) sp.hidden = false;
       box.querySelector('[data-wait]').hidden = true; out.hidden = false;
     }).catch(function () { location.href = 'login.html'; });
     var lo = document.getElementById('logout');

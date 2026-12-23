@@ -2,6 +2,7 @@
 // The browser never sees the keys or the tokens: the session lives in a secure cookie that scripts cannot read.
 // Settings (Netlify environment variables): SUPABASE_URL, SUPABASE_ANON_KEY (the public "anon" key), SITE_ORIGIN (optional).
 import { ok, fail, text, isEmail, readBody } from './_lib.mjs';
+import { joinCfg, withoutMembers } from './_joined.mjs';
 
 const COOKIE = 'hfl_session';
 const MAX_AGE = 60 * 60 * 24 * 30;
@@ -183,7 +184,7 @@ export default async (req) => {
   if (action === 'logout') {
     const s = readCookie(req);
     if (s) await gotrue(c, 'logout', {}, s.a).catch(() => {});
-    return withCookie(ok({ ok: true }), '', 0);
+    return withoutMembers(withCookie(ok({ ok: true }), '', 0));
   }
 
   if (action === 'reset') {
@@ -199,11 +200,11 @@ export default async (req) => {
       const t = await gotrue(c, 'token?grant_type=refresh_token', { refresh_token: s.r });
       if (t.status === 200) {
         p = await profile(c, t.data.access_token);
-        if (p) return withCookie(ok(p), pack(t.data), MAX_AGE);
+        if (p) return withCookie(ok({ ...p, spaces: !!joinCfg() }), pack(t.data), MAX_AGE);
       }
     }
     if (!p) return withCookie(fail(401, 'Not logged in'), '', 0);
-    return ok(p);
+    return ok({ ...p, spaces: !!joinCfg() });
   }
 
   return fail(400, 'Bad request');

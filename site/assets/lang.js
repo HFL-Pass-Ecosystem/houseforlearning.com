@@ -12,7 +12,7 @@
   var TAG = {"iw":"he","jw":"jv","zh-CN":"zh-Hans","zh-TW":"zh-Hant","bm-Nkoo":"nqo","ber":"zgh","fa-AF":"prs","tl":"fil","ndc-ZW":"ndc"};
   /* A sign-in, member or payment page, and any address that carries a sign-in code, is never sent to an outside
      service. The remembered language at the end of this file keeps the same rule. */
-  var PRIVATE = /^\/(login|auth-callback|members|member-home|pay)(\.html)?(\/|$)/.test(location.pathname) || /[?#&](access_token|refresh_token|token_hash|token|code)=/.test(location.search + location.hash);
+  var PRIVATE = /^\/(login|auth-callback|members|my-spaces|member-home|pay)(\.html)?(\/|$)/.test(location.pathname) || /[?#&](access_token|refresh_token|token_hash|token|code)=/.test(location.search + location.hash);
   var panel, q, list, none, confirmBox, go, opener, more, req, pick = null;
 
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
@@ -1472,7 +1472,7 @@
    service cannot reach them), and once per page visit so there is never a loop. */
 (function () {
   var KEY = 'site-lang', FLAG = 'site-lang-tried';
-  if (/^\/(login|auth-callback|members|member-home|pay)(\.html)?(\/|$)/.test(location.pathname) || /[?#&](access_token|refresh_token|token_hash|token|code)=/.test(location.search + location.hash)) return;  /* private: never sent out */
+  if (/^\/(login|auth-callback|members|my-spaces|member-home|pay)(\.html)?(\/|$)/.test(location.pathname) || /[?#&](access_token|refresh_token|token_hash|token|code)=/.test(location.search + location.hash)) return;  /* private: never sent out */
   var code; try { code = localStorage.getItem(KEY); } catch (e) { return; }
   if (!code || code === 'en') return;
   var h = location.hostname;
