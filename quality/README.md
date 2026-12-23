@@ -16,7 +16,7 @@ No change goes live until it has passed these steps, in this order.
 - A control that does nothing, leads nowhere, or cannot be reached.
 - A new script error, a page wider than the screen, a placeholder such as `[price]`, or a hosting address in view.
 - A page that disappeared.
-- A line that talks our own offer down: "does not promise a job", "coming soon", "not open yet", "everything here is planned", or a legal caution repeated on a page. Say what a person can do today and what it leads to, and only what is true. `node quality/wording.mjs site` lists every such line; `--test` proves the rules on lines that must fail and lines that must pass. Agreed exceptions go in `quality/wording-allow.json`.
+- A line that talks our own offer down: "does not promise a job", "coming soon", "not open yet", "everything here is planned". Say what a person can do today and what it leads to, and only what is true. `node quality/wording.mjs site` lists every such line; `--test` proves the rules on lines that must fail and lines that must pass. Agreed exceptions go in `quality/wording-allow.json`.
 
 Faults that were there before the change are listed but do not fail it.
 

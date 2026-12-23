@@ -356,7 +356,7 @@ def detail_pages():
                 ('know', 'Free knowledge it uses', f'<p>{links(c["knowledge"])}</p>'),
                 ('roles', 'Counts for roles', f'<p>{links(c["roles"])}</p>'),
                 ('earn', 'Unlocks', f'<p>{links(sorted({o["type"] for o in OFFERS if c["id"] in o["unlock_courses"]}))}</p>')],
-               'the full lessons and assessments of this course. Sign in and we tell you when your group starts. See the <a href="electrical-academy.html">Electrical academy</a> for lessons that are open today.',
+               'the full lessons and assessments of this course. <a href="join.html">Ask to join</a>, and we tell you when your group starts. See the <a href="electrical-academy.html">Electrical academy</a> for lessons that are open today.',
                first=sec(False, 'preview', 'try before you sign in', 'Free lessons from this course',
                          (f'<ul class="cards">{"".join(teaser_card(k) for k in c["knowledge"])}</ul>' if c['knowledge'] else '<p>The lesson list is not yet published.</p>') +
                          '<p class="eco-cta">' + SIGN + ' <span class="tag">' + ('Free course' if c['free'] else 'Paid seat: sign in to see the price') + '</span></p>'))

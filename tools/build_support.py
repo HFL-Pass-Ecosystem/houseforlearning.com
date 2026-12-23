@@ -146,7 +146,7 @@ FAQ = [
         ("What if I fail a quick check?", "Review your answers and try again. The pass mark is 80%, and your best score is kept."),
     ]),
     ("live", "live classes", "Live classes", [
-        ("When are the live classes?", "Dates open with the members area. Members will see the calendar in their own time zone."),
+        ("When are the live classes?", "Ask to join, and our team sends you the dates. Members see the calendar in their own time zone."),
         ("Do live classes have captions?", "Yes. Every live session will have captions in the session language."),
     ]),
     ("support", "support", "Support and accessibility", [
@@ -160,7 +160,7 @@ FAQ = [
         ("How do I pay?", 'By UPI or direct bank payment. For a bank payment you choose Request payment details and we send them to you by email. We never publish bank numbers on this site. See <a href="payments.html">payments</a>.'),
         ("Can I get my money back?", "The refund and renewal terms are on the membership pages. There is no exit fee."),
         ("Do you sell my data?", "No. Every data choice starts switched off, and we never sell your data or show advertising."),
-        ("Is sign-up open now?", "Yes. Press Members login and choose Sign up. It takes a minute."),
+        ("Is sign-up open now?", "Yes. <a href=\"join.html\">Ask to join</a>, and our team writes back and signs you up."),
     ]),
     ("org", "organisations", "For employers and institutions", [
         ("Can you build learning for my team?", 'Yes. We map your roles to units and an onboarding ladder. See <a href="organisations.html">For organisations</a>.'),
@@ -321,7 +321,7 @@ def contact(old):
              '<div class="sx-formcol"><p class="kicker">general message form</p><h2 id="message-form-h">Send us a message</h2>' + form + "</div>"
              '<aside class="sx-aside" aria-label="Other ways to reach us"><h3>Write to us</h3><dl class="details">'
              '<dt>Contact</dt><dd><a href="contact.html">Contact form</a></dd>'
-             "<dt>Members</dt><dd><a href="login.html">Log in or sign up</a></dd>"
+             "<dt>Members</dt><dd><a href=\"join.html\">Ask to join</a>, and our team writes back to you</dd>"
              "<dt>Ajan Loka and Ajan Vidya</dt><dd>Our AI guides. Today our team answers you.</dd></dl>"
              '<h3>Before you write</h3><ul class="sx-plain">'
              "<li>We never ask for passwords, identity documents or bank details through this site</li>"
