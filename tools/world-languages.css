@@ -1,0 +1,37 @@
+/* World languages inside the Language box. Works on its own page too. */
+.wl { color: #14202e; font: 400 15px/1.45 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif; text-align: start; }
+.wl [hidden] { display: none !important; }
+.wl p { margin: 0; padding: 0; color: inherit; font: inherit; }
+.wl ul { margin: 0; padding: 0; list-style: none; }
+.wl .wl-label { display: block; margin: 8px 0 4px; color: #14202e; font: inherit; font-weight: 600; }
+.wl .wl-find, .wl .wl-in { box-sizing: border-box; display: block; width: 100%; min-height: 44px; margin: 0 0 8px; padding: 8px 12px; border: 1px solid #66758a; border-radius: 10px; background: #fff; color: #14202e; font: inherit; font-size: 16px; }
+.wl .wl-in[aria-invalid="true"] { border: 2px solid #a11a1a; }
+.wl .wl-count { margin: 0 0 6px; color: #3b4856; }
+.wl .wl-item { margin: 0; padding: 0; border-top: 1px solid #d5dde6; }
+.wl button, .wl a.wl-go, .wl a.wl-ask { box-sizing: border-box; min-height: 44px; margin: 0; border-radius: 10px; box-shadow: none; font: 600 15px/1.3 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif; letter-spacing: normal; text-transform: none; text-decoration: none; cursor: pointer; }
+.wl .wl-name { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; width: 100%; padding: 10px 4px; border: 0; border-radius: 6px; background: transparent; color: #14202e; text-align: start; }
+.wl .wl-name:hover, .wl .wl-name[aria-expanded="true"] { background: #e8f1f9; color: #14202e; }
+.wl .wl-name strong, .wl .wl-own { min-width: 0; overflow-wrap: anywhere; }
+.wl .wl-own { color: #3b4856; font-weight: 400; }
+.wl .wl-tag { flex-basis: 100%; font-size: 13px; font-weight: 400; color: #3b4856; }
+.wl .wl-ready { color: #17603a; font-weight: 600; }
+.wl .wl-more-about { padding: 4px 4px 14px; }
+.wl .wl-facts { margin: 0 0 10px; color: #3b4856; font-size: 14px; }
+.wl .wl-facts li { margin: 0 0 3px; padding: 0; overflow-wrap: anywhere; }
+.wl .wl-acts { display: flex; flex-wrap: wrap; gap: 8px; }
+.wl a.wl-go, .wl a.wl-ask { display: inline-flex; align-items: center; }
+.wl .wl-go { padding: 8px 14px; border: 2px solid #0a558c; background: #0a558c; color: #fff; }
+.wl .wl-go:hover { background: #083f69; color: #fff; }
+.wl .wl-go[disabled] { opacity: .6; cursor: default; }
+.wl .wl-ask, .wl .wl-more, .wl .wl-back { padding: 8px 14px; border: 2px solid #0a558c; background: #fff; color: #0a558c; }
+.wl .wl-ask:hover, .wl .wl-more:hover, .wl .wl-back:hover { background: #e8f1f9; color: #083f69; }
+.wl .wl-more { width: 100%; margin-top: 8px; }
+.wl .wl-until { margin: 12px 0 6px; color: #3b4856; }
+.wl .wl-source { margin: 12px 0 0; color: #3b4856; font-size: 13px; }
+.wl .wl-title { margin: 12px 0 4px; font-weight: 700; font-size: 17px; }
+.wl .wl-agree { display: flex; gap: 10px; align-items: center; min-height: 44px; margin: 4px 0 8px; color: inherit; font: inherit; }
+.wl .wl-agree input { flex: none; width: 22px; height: 22px; margin: 0; accent-color: #0a558c; }
+.wl .wl-note { min-height: 1.4em; margin-top: 8px; color: #a11a1a; font-weight: 600; }
+.wl .wl-done { margin: 0 0 12px; font-weight: 600; }
+.wl .wl-trap { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.wl button:focus-visible, .wl a:focus-visible, .wl input:focus-visible, .wl textarea:focus-visible { outline: 3px solid #b35f00; outline-offset: 2px; }

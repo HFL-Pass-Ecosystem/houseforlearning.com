@@ -7,6 +7,7 @@ import path from 'node:path';
 import zlib from 'node:zlib';
 import { Readable } from 'node:stream';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { isCheckPage, serveCheckPage } from './check-pages.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const SITE = path.join(ROOT, 'site');
@@ -31,7 +32,7 @@ const REDIRECTS = [...toml.matchAll(/\[\[redirects\]\]([\s\S]*?)(?=\n\[\[|\n\[|$
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8',
   '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp',
   '.gif': 'image/gif', '.ico': 'image/x-icon', '.woff2': 'font/woff2', '.woff': 'font/woff', '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml; charset=utf-8',
-  '.mp4': 'video/mp4', '.mp3': 'audio/mpeg', '.webmanifest': 'application/manifest+json', '.pdf': 'application/pdf', '.csv': 'text/csv; charset=utf-8' };
+  '.mp4': 'video/mp4', '.vtt': 'text/vtt; charset=utf-8', '.mp3': 'audio/mpeg', '.webmanifest': 'application/manifest+json', '.pdf': 'application/pdf', '.csv': 'text/csv; charset=utf-8' };
 const COMPRESS = new Set(['.html', '.css', '.js', '.mjs', '.json', '.svg', '.txt', '.xml', '.csv', '.webmanifest']);
 
 function sendHeaders(res, extra) { for (const [k, v] of Object.entries({ ...HEADERS, ...extra })) res.setHeader(k, v); }
@@ -66,6 +67,20 @@ function serveFile(req, res, file, status = 200) {
     res.setHeader('Content-Encoding', 'gzip'); res.setHeader('Vary', 'Accept-Encoding');
     return fs.createReadStream(file).pipe(zlib.createGzip()).pipe(res);
   }
+  // Phones (iPhone and iPad above all) ask for a video or sound file in parts: "Range: bytes=a-b".
+  if (status === 200 && (ext === '.mp4' || ext === '.mp3')) {
+    res.setHeader('Accept-Ranges', 'bytes');
+    const m = /^bytes=(\d*)-(\d*)$/.exec(String(req.headers.range || ''));
+    if (m && (m[1] || m[2]) && !req.headers['if-range']) {
+      const start = m[1] ? Number(m[1]) : Math.max(0, st.size - Number(m[2]));
+      const end = m[1] && m[2] ? Math.min(Number(m[2]), st.size - 1) : st.size - 1;
+      if (start >= st.size || start > end) { res.statusCode = 416; res.setHeader('Content-Range', 'bytes */' + st.size); return res.end(); }
+      res.statusCode = 206;
+      res.setHeader('Content-Range', 'bytes ' + start + '-' + end + '/' + st.size);
+      res.setHeader('Content-Length', end - start + 1);
+      return fs.createReadStream(file, { start, end }).on('error', () => res.destroy()).pipe(res);
+    }
+  }
   res.setHeader('Content-Length', st.size);
   fs.createReadStream(file).pipe(res);
 }
@@ -76,6 +91,7 @@ const server = http.createServer(async (req, res) => {
     let p;
     try { p = decodeURIComponent(url.pathname); } catch { res.statusCode = 400; return res.end('Bad request'); }
     if (p === '/healthz') { res.statusCode = 200; return res.end('ok'); }
+    if (isCheckPage(url.pathname)) return await serveCheckPage(req, res, url, HEADERS);
     // redirects from netlify.toml
     for (const r of REDIRECTS) {
       let to = null;

@@ -61,7 +61,7 @@ def detail(c, kind):
     for pre in ('learn-flagship-', 'learn-'):
         fn = pre + c['id'].lower() + '.html'
         if (S / fn).exists():
-            full = sec('', 'fc-h', 'full course', 'Open the full course', '<p>This page is the outline. The full lessons, worked examples, checks and marking table are on the course page: you can read the outline and Module 1 as a preview, and Join to open every module (test payment only; no real money is taken).</p>'
+            full = sec('', 'fc-h', 'full course', 'Open the full course', '<p>This page is the outline. The full lessons, worked examples, checks and marking table are on the course page: you can read the outline and Module 1 as a preview, and ask to join to open every module. Nothing is paid now.</p>'
                        f'<p><a class="btn" href="{fn}">Open the full course</a></p>')
             break
     return sec('', 'c-h', 'how it is taught', 'Practice, sharing and study', ''.join(parts)) + extra + full + '<section class="sec alt" aria-labelledby="lg-h"><div class="wrap"><div class="sec-head"><p class="kicker">language</p><h2 id="lg-h">Choose your language</h2></div><div class="sec-body"><p>This unit is in English first. Choose any language in the world and the page is translated for you by machine, with the English kept as the official text.</p><p><button class="btn" type="button" data-lang-toggle aria-haspopup="dialog" aria-controls="lang-panel" aria-expanded="false">Choose language</button></p></div></div></section>' + sec('alt', 'n-h', 'next', 'Back to the list', '<p><a class="btn" href="courses.html">All courses</a> <a class="btn btn-ghost" href="join.html">Join</a></p>' + note)
