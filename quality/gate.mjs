@@ -69,6 +69,9 @@ for (let again = 0; again < 2 && fresh.length; again++) {
   const seen = new Set(a.map(key)), older = new Set(b.map(key));
   fresh = fresh.filter(x => (x.size === 'all' || seen.has(key(x))) && !older.has(key(x)));
 }
+/* The voice button comes from another server, which sleeps and wakes by itself, so one visit has it and the next has not. What it lies over
+   is still written down, to be looked at on the live site, but it does not decide about a change to our own files. */
+const voice = fresh.filter(x => x.rule === 'covered' && /^under [a-z]+[.#]vaani-/.test(x.detail)); fresh = fresh.filter(x => !voice.includes(x));
 const fail = lostPages.length + lost.lost.length + fresh.length + (broken ? 1 : 0) || given.length > 0;
 const by = new Map(); for (const l of lost.lost) by.set(l.what, [...(by.get(l.what) || []), l.page + ' (' + l.size + ')']);
 const show = (a, n = 40) => a.slice(0, n).map(x => '- ' + x).join('\n') + (a.length > n ? '\n- and ' + (a.length - n) + ' more, see the full report' : '');
@@ -79,6 +82,7 @@ const md = [`## ${site.name}: ${fail ? 'FAIL, do not publish' : 'PASS'}${sn > 1 
   given.length && '\n### Hands out a program file, or tells people to click past a warning\n' + show(given),
   by.size && '\n### Lost or damaged compared with the version before\n' + show([...by].map(([w, p]) => `${w}: on ${p.length}, for example ${p.slice(0, 2).join(', ')}`)),
   fresh.length && '\n### New faults when pressing the controls\n' + show(fresh.map(x => `${x.page} (${x.size}): ${x.rule}, ${x.name || x.control} ${x.detail}`)),
+  voice.length && '\n### To look at: under the outside voice button. This does not fail the change\n' + show(voice.map(x => `${x.page} (${x.size}): ${x.name || x.control} ${x.detail}`)),
   before.length && `\n${before.length} older faults on these pages were there before this change. They do not fail it.`,
   '\n### Not tested', show([...(wish.length > pressed.length ? [`Pressing every control on ${wish.length - pressed.length} changed pages: over the limit of ${cap} for one part. They were opened and compared.`] : []), `Pressing every control on ${list.length - wish.length} pages that only load a changed shared file. They were opened and compared.`, 'Safari, Firefox and a real phone.', 'Pages behind sign-in, and real sending of forms. Nothing was sent.'])
 ].filter(Boolean).join('\n');

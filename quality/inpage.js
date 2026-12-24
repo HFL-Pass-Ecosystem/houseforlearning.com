@@ -181,6 +181,8 @@
     look();
     /* A bar fixed to the edge of the screen may lie over it here. A person scrolls on, so try the other places before calling it covered. */
     if (!res && scroll !== false) ['center', 'start', 'end'].some(function (at) { e.scrollIntoView({ block: at, inline: 'center', behavior: 'instant' }); look(); return res; });
+    /* Three places can all be taken: a header, a small floating button half-way down and a bar at the bottom. So a few places in between count too. */
+    if (!res && scroll !== false) [.2, .35, .65, .8].some(function (at) { var b = e.getBoundingClientRect(); scrollBy({ top: b.top + b.height / 2 - innerHeight * at, behavior: 'instant' }); look(); return res; });
     armed = was;
     return res || { covered: cover || 'the edge of the screen', bar: bar, over: over, overs: overs };
   };
