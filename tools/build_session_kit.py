@@ -17,7 +17,7 @@ def tags(v): return ' '.join(f'<span class="st" title="{e(VL[x])}">{x}</span>' f
 def fmt(t): return f'{t//3600}:{t%3600//60:02d}:{t%60:02d}' if t >= 3600 else f'{t//60}:{t%60:02d}'
 CSS_TEXT = ('.sk table{border-collapse:collapse;width:100%;font-size:.95rem}.sk td,.sk th{border:1px solid #d9d3c2;padding:6px 8px;text-align:left;vertical-align:top}'
        '.sk .st{display:inline-block;background:#F2EEE2;border-radius:999px;padding:1px 9px;font-size:.78rem}.sk .ts{background:#0F85DB;color:#fff;border:0;border-radius:8px;padding:4px 10px;cursor:pointer;font:inherit}'
-       '.sk video{width:100%;max-width:640px}.sk .sk-opt{display:block}@media (prefers-color-scheme:dark){.sk td,.sk th{border-color:#2a3948}.sk .st{background:#223241}}\n')
+       '.sk video{width:100%;max-width:640px}.sk .sk-opt{display:block}\n')
 # The site's page security allows no inline style blocks, so the look lives in its own file.
 open(os.path.join(SITE, 'assets', 'session-kit.css'), 'w').write(CSS_TEXT)
 CSS = ''
