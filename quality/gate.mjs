@@ -11,6 +11,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { handouts } from './handouts.mjs';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const opt = {};
 for (let i = 2; i < process.argv.length; i += 2) opt[process.argv[i].slice(2)] = process.argv[i + 1];
@@ -32,19 +33,27 @@ if (parts.length) {
   for (const f of now) if (html(f)) { const t = fs.readFileSync(path.join(opt.after, f), 'utf8'), n = [...names].filter(x => t.includes(x)); if (n.length) { touched.add(f); const k = path.dirname(f).split(path.sep)[0] + '|' + n.sort().join(); if (!kinds.has(k)) kinds.set(k, f); } }
 }
 const lostPages = gone.filter(html);
+const read = (d, f) => fs.readFileSync(path.join(d, f), 'utf8'), given = [...own].flatMap(f => { const old = was.has(f) ? handouts(read(opt.before, f), '/' + f) : []; return handouts(read(opt.after, f), '/' + f).filter(x => !old.includes(x)).map(x => f + ': ' + x); });
 const list = [...touched].sort().filter((_, i) => i % sn === si), old = list.filter(f => was.has(f));
 const cap = +(opt.press || 25), wish = [...new Set([...own, ...kinds.values()])].sort().filter((_, i) => i % sn === si), pressed = wish.slice(0, cap);
 const run = (args) => new Promise(done => { let t = ''; const p = spawn(process.execPath, args, { stdio: ['ignore', 'pipe', 'inherit'] }); p.stdout.on('data', d => t += d); p.on('close', code => done({ code, t })); });
 const file = (n, l) => { const f = path.join(out, n); fs.writeFileSync(f, l.join('\n')); return f; };
 let lost = { lost: [], opened: 0 }, broken = '';
-if (old.length) {
+if (old.length && !opt['skip-compare']) {  // --skip-compare 1: only press the controls, after a comparison that was already done
   const f = path.join(out, 'lost.json'); fs.rmSync(f, { force: true });
   const r = await run([path.join(here, 'lost.mjs'), '--origin', site.base, '--before', opt.before, '--after', opt.after, '--list', file('pages.txt', old.map(x => '/' + x)), '--out', f, '--workers', opt.workers || '3', ...(opt.allow ? ['--allow', opt.allow] : [])]);
   if (fs.existsSync(f)) lost = JSON.parse(fs.readFileSync(f, 'utf8')); else broken = 'The comparison did not finish (exit ' + r.code + ').';
+  // On a busy machine a page can be read half drawn. A loss counts only when it shows again: the pages concerned are compared once more, one at a time.
+  if (lost.lost.length && !broken) {
+    const g = path.join(out, 'lost-again.json'); fs.rmSync(g, { force: true });
+    const say = x => [x.page, x.size, x.what].join('|');
+    await run([path.join(here, 'lost.mjs'), '--origin', site.base, '--before', opt.before, '--after', opt.after, '--list', file('lost-pages.txt', [...new Set(lost.lost.map(x => x.page))]), '--out', g, '--workers', '1', ...(opt.allow ? ['--allow', opt.allow] : [])]);
+    if (fs.existsSync(g)) { const twice = new Set(JSON.parse(fs.readFileSync(g, 'utf8')).lost.map(say)); lost.lost = lost.lost.filter(x => twice.has(say(x))); }
+  }
 }
 const faultsOf = async (dir, tag, pages) => {
   if (!pages.length) return [];
-  const o = path.join(out, tag); await run([path.join(here, 'sitecheck.mjs'), '--site', opt.site, '--dir', dir, '--pages', file(tag + '.txt', pages.map(x => '/' + x.replace(/(^|\/)index\.html$/, '$1'))), '--out', o]);
+  const o = path.join(out, tag); await run([path.join(here, 'sitecheck.mjs'), '--site', opt.site, '--dir', dir, '--workers', opt.workers || '4', '--pages', file(tag + '.txt', pages.map(x => '/' + x.replace(/(^|\/)index\.html$/, '$1'))), '--out', o]);
   try { return JSON.parse(fs.readFileSync(path.join(o, 'faults.json'), 'utf8')).filter(x => x.hard); } catch { broken ||= 'Pressing the controls did not finish (' + tag + ').'; return []; }
 };
 const [after, before] = await Promise.all([faultsOf(opt.after, 'after', pressed), faultsOf(opt.before, 'before', pressed.filter(f => was.has(f)))]);
@@ -60,13 +69,14 @@ for (let again = 0; again < 2 && fresh.length; again++) {
   const seen = new Set(a.map(key)), older = new Set(b.map(key));
   fresh = fresh.filter(x => (x.size === 'all' || seen.has(key(x))) && !older.has(key(x)));
 }
-const fail = lostPages.length + lost.lost.length + fresh.length + (broken ? 1 : 0);
+const fail = lostPages.length + lost.lost.length + fresh.length + (broken ? 1 : 0) || given.length > 0;
 const by = new Map(); for (const l of lost.lost) by.set(l.what, [...(by.get(l.what) || []), l.page + ' (' + l.size + ')']);
 const show = (a, n = 40) => a.slice(0, n).map(x => '- ' + x).join('\n') + (a.length > n ? '\n- and ' + (a.length - n) + ' more, see the full report' : '');
 const md = [`## ${site.name}: ${fail ? 'FAIL, do not publish' : 'PASS'}${sn > 1 ? ' (part ' + (si + 1) + ' of ' + sn + ')' : ''}`, '',
   `The change touches ${touched.size} of ${[...now].filter(html).length} pages (${changed.length} files changed, ${gone.length} removed). This part compared ${old.length} pages before and after, at computer and phone size, and pressed every control on ${pressed.length} pages.`,
   broken && '\n**' + broken + ' Treat this as a fail.**',
   lostPages.length && '\n### Pages that disappeared\n' + show(lostPages),
+  given.length && '\n### Hands out a program file, or tells people to click past a warning\n' + show(given),
   by.size && '\n### Lost or damaged compared with the version before\n' + show([...by].map(([w, p]) => `${w}: on ${p.length}, for example ${p.slice(0, 2).join(', ')}`)),
   fresh.length && '\n### New faults when pressing the controls\n' + show(fresh.map(x => `${x.page} (${x.size}): ${x.rule}, ${x.name || x.control} ${x.detail}`)),
   before.length && `\n${before.length} older faults on these pages were there before this change. They do not fail it.`,

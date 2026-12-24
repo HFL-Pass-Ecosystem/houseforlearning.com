@@ -98,7 +98,10 @@
     if (e.checkVisibility && !e.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true, contentVisibilityAuto: true })) return false;
     var b = e.getBoundingClientRect();
     if (b.width < 3 || b.height < 3) return false;
-    if (b.right + scrollX <= 0 || b.bottom + scrollY <= 0) return false; /* parked off the page for screen readers */
+    if (b.right + scrollX <= 0 || b.bottom + scrollY <= 0) { /* parked off the page for screen readers, unless a panel around it was only scrolled */
+      for (var q = e.parentElement, moved = false; q && q !== document.body && !moved; q = q.parentElement) moved = q.scrollTop > 0 || q.scrollLeft !== 0;
+      if (!moved) return false;
+    }
     var s = getComputedStyle(e);
     if (s.clipPath !== 'none' && /inset\((50|100)%/.test(s.clipPath)) return false;
     if (s.clip !== 'auto' && b.width < 5) return false;
@@ -160,7 +163,7 @@
     var was = armed; armed = false;
     function inView() { var b = e.getBoundingClientRect(); return b.top >= 0 && b.left >= 0 && b.bottom <= innerHeight && b.right <= innerWidth; }
     if (scroll !== false && !inView()) e.scrollIntoView({ block: 'center', inline: 'center', behavior: 'instant' });
-    var cover = null, over = null, res = null, bar = false;
+    var cover = null, over = null, overs = [], res = null, bar = false;
     function look() {
         var boxes = Array.prototype.slice.call(e.getClientRects()).filter(function (b) { return b.width > 2 && b.height > 2; });
       if (!boxes.length) boxes = [e.getBoundingClientRect()];
@@ -172,13 +175,14 @@
         if (t && holds(e, t)) { res = { x: x, y: y, centre: b === 0 && i === 0, by: cover }; break; }
         if (t && asks(t) && !asks(e)) bar = true;
         if (!cover) { cover = tell(t); over = t; }
+        if (t && overs.indexOf(t) < 0) overs.push(t);
       }
     }
     look();
     /* A bar fixed to the edge of the screen may lie over it here. A person scrolls on, so try the other places before calling it covered. */
     if (!res && scroll !== false) ['center', 'start', 'end'].some(function (at) { e.scrollIntoView({ block: at, inline: 'center', behavior: 'instant' }); look(); return res; });
     armed = was;
-    return res || { covered: cover || 'the edge of the screen', bar: bar, over: over };
+    return res || { covered: cover || 'the edge of the screen', bar: bar, over: over, overs: overs };
   };
   /* Every visible control, none pressed: which are covered? */
   /* With `from`, what is covered only by the panel that `from` itself sits in is left out: an open panel lies over the page until it is closed. */
@@ -187,7 +191,7 @@
     var sx = scrollX, sy = scrollY, bad = [], n = 0;
     each(function (e) {
       var k = kind(e); if (k === 'focus' || k === 'label' || !visible(e) || e.disabled) return;
-      n++; var r = Q.reach(e); if (r.covered && !r.bar && !/^leave this (field )?empty/i.test(name(e))) { var pn = panel(r.over); if (own && pn && holds(pn, own)) return; var b = pn && pn.getBoundingClientRect(); bad.push({ sel: path(e), name: name(e), by: r.covered, full: !!b && b.width > innerWidth * .9 && b.height > innerHeight * .9 }); }
+      n++; var r = Q.reach(e); if (r.covered && !r.bar && !/^leave this (field )?empty/i.test(name(e))) { var pn = panel(r.over); if (own && (r.overs || []).some(function (t) { var q = panel(t); return q && holds(q, own); })) return; /* free again once that panel is closed */ var b = pn && pn.getBoundingClientRect(); bad.push({ sel: path(e), name: name(e), by: r.covered, full: !!b && b.width > innerWidth * .9 && b.height > innerHeight * .9 }); }
     });
     scrollTo({ left: sx, top: sy, behavior: 'instant' });
     return { n: n, bad: bad };
@@ -219,7 +223,7 @@
     var links = [];
     Array.prototype.forEach.call(document.querySelectorAll('a[href],form[action]'), function (a) { var u = a.href || a.action; if (typeof u === 'string' && hx.test(u)) links.push(u); hx.lastIndex = 0; });
     return { title: document.title, h1: document.querySelectorAll('h1').length, words: text.split(/\s+/).length,
-      over: w.scrollWidth - d.clientWidth, placeholders: ph ? Array.from(new Set(ph)).slice(0, 5) : [], hostText: Array.from(new Set(text.match(hx) || [])).slice(0, 5), hostLinks: Array.from(new Set(links)).slice(0, 5),
+      over: w.scrollWidth - d.clientWidth, placeholders: ph ? Array.from(new Set(ph)).slice(0, 5) : [], nulls: (text.match(/\bnull\b/g) || []).length, hostText: Array.from(new Set(text.match(hx) || [])).slice(0, 5), hostLinks: Array.from(new Set(links)).slice(0, 5),
       bar: bar ? (bb.width > 20 && bb.height > 20 && getComputedStyle(bar).position === 'fixed' ? 'shown' : 'hidden') : 'none',
       ids: Array.prototype.map.call(document.querySelectorAll('[id],a[name]'), function (e) { return e.id || e.name; }),
       links: Array.from(new Set(Array.prototype.map.call(document.querySelectorAll('a[href]'), function (a) { return a.href; }))) };
