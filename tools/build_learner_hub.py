@@ -17,7 +17,7 @@ CSSTXT = ('.lh{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minma
  '.lhtabs{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.lhgo{font-size:1.1rem;padding:14px 22px}'
  '.lhph{background:#F2EEE2;border:2px dashed #0F85DB;border-radius:12px;padding:22px;text-align:center;color:#14202b}'
  '.lhn{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0}.lh label{display:block;margin:6px 0}.lh textarea,.lh input[type=text]{width:100%;max-width:560px;padding:8px}'
- '@media (prefers-color-scheme:dark){.lh .c{background:#18232d;border-color:#2a3948;color:#eef2f5}.lh .st,.lhbar,.lhph{background:#223241;color:#eef2f5}.lh th,.lh td{border-color:#2a3948}}')
+ '')
 open(os.path.join(SITE,'assets','learner-hub.css'),'w').write(CSSTXT+'\n')
 CSS = ''
 # Who is writing: the staff desk needs an email address and the visitor's consent before it takes a message.

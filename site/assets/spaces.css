@@ -57,11 +57,3 @@
 .sp-foot{justify-content:space-between}
 button[disabled]{opacity:.55;cursor:not-allowed}
 @media (max-width:560px){.sp-dl{grid-template-columns:1fr}.sp-tab{padding:8px 12px}}
-@media (prefers-color-scheme:dark){
-.sp-top{background:#223241}.sp-tab{background:#18232d;color:#cfe6fb}.sp-tab.on{background:#0F85DB;color:#fff}
-.sp-card,.sp-rung{background:#18232d;border-color:#2a3948;color:#eef2f5}.sp-rung.done{background:#173225}
-.sp-hint,.sp-cr,.sp-kind{color:#b9c4cd}.sp-next{color:#9fd0fa}
-.sp-note{background:#2a2a1c;border-color:#4a4630;color:#eef2f5}.sp-k-link{background:#1c2c3c}.sp-k-example{background:#1b3324}.sp-k-practice{background:#3a2230}
-.sp-f input,.sp-f select,.sp-f textarea{background:#101820;color:#eef2f5;border-color:#3a4a5a}
-.sp-table th,.sp-table td{border-color:#2a3948}
-}
