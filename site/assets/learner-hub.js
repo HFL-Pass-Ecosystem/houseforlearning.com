@@ -11,7 +11,7 @@
   var j = $('lhjoin');
   if (j) {
     var s = new Date(j.dataset.start), en = new Date(j.dataset.end), now = new Date();
-    if (now < s) { j.textContent = 'Opens soon'; j.disabled = true; }
+    if (now < s) { j.textContent = 'Starts ' + s.toLocaleString(undefined, { weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }); j.disabled = true; }
     else {
       // data-join and data-recording hold the addresses the team adds; without one the button leads to the team, never nowhere
       var live = now <= en, to = live ? j.dataset.join : j.dataset.recording;

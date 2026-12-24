@@ -87,17 +87,17 @@ SESS = [('Sat', 'Live coaching: build your first AI-powered page', '2026-11-28T1
 write('live-sessions.html', 'Live sessions', 'Weekend live coaching, weekday open questions, key dates and recordings.', 'members', 'Live sessions',
  'Live coaching at the weekend. Open questions on weekdays. Every session is recorded.',
  sec('ls1', 'next up', 'Your next live session',
-  '<div class="c ok"><h3>Live coaching: build your first AI-powered page</h3><p>Sample date shown in your own time zone: <strong data-utc="2026-11-28T14:00:00Z">Saturday 28 November, 14:00 UTC</strong></p>'
-  '<p><button class="btn lhgo" id="lhjoin" data-start="2026-11-28T14:00:00Z" data-end="2026-11-28T16:00:00Z" type="button">Opens soon</button></p>'
+  '<div class="c ok"><h3>Live coaching: build your first AI-powered page</h3><p><a href="contact.html#message-form">Ask us for the next date</a>, and we reply with the day and the time where you are.</p>'
+  '<p><button class="btn lhgo" id="lhjoin" type="button">Ask about the next session</button></p>'
   '<p class="note">One button: it opens the session or the recording once the team has added the link. Until then it takes you to our team, who can help.</p>'
   '<details class="lux-panel"><summary>Before you join (pre-read)</summary><ul><li>Read the pre-read page the day before</li><li>Check sound and internet</li><li>Keep a notebook ready</li><li>Join five minutes early</li></ul></details>'
   '<details class="lux-panel"><summary>After the session (post-read)</summary><p>Your notes and the recording appear here about a day after class.</p></details></div>') +
- sec('ls2', 'key dates', 'Key dates', table(['What', 'When (your time zone)'], [
-  ['First live coaching session (morning batch)', '<span data-utc="2026-11-28T14:00:00Z">28 Nov 2026</span>'],
-  ['Alternate batch starts a week later', '<span data-utc="2026-12-05T14:00:00Z">5 Dec 2026</span>'],
-  ['Registration deadline', '<span data-utc="2026-11-26T18:29:00Z">26 Nov 2026</span>'],
-  ['Batch-choice form deadline', '<span data-utc="2026-11-26T18:29:00Z">26 Nov 2026</span>']]) +
-  '<p class="note">These are sample dates for the test site. Real dates are set for each batch.</p>') +
+ sec('ls2', 'key dates', 'Key dates', table(['What', 'When'], [
+  ['First live coaching session (morning batch)', '<a href="contact.html#message-form">Ask us for the next date</a>'],
+  ['Alternate batch starts a week later', 'One week after the morning batch'],
+  ['Registration deadline', 'We tell you with your start date'],
+  ['Batch-choice form deadline', 'We tell you with your start date']]) +
+  '<p class="note">Dates are set for each batch. We send you all of them together.</p>') +
  sec('ls3', 'choose a batch', 'Pick your batch', '<form class="lhf"><label><input type="radio" name="batch" value="morning" checked> Morning batch (the default)</label>'
   '<label><input type="radio" name="batch" value="evening"> Evening batch, one week later</label><p id="lhbatch" class="note" aria-live="polite">Do nothing and you stay in the morning batch.</p></form>') +
  sec('ls4', 'calendar', 'Weekly rhythm', table(['Day', 'What happens', 'Format'], [

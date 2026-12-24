@@ -20,6 +20,7 @@ export const RULES = [
   ['says it is closed', new RegExp(`\\b${OFFER}\\b[^.!?]{0,40}\\b(?:has|have) not (?:yet )?(?:started|opened|begun|launched)\\b|\\b(?:sign-?up|enrol?lment|registration|booking|marketplace|workplace)s? (?:is|are) (?:currently |still |now )?closed\\b`, 'i')],
   ['says it is closed', /\bno (?:opening |start )?date (?:has been |is |was )?(?:set|fixed)\b[^.!?]{0,30}\b(?:open|launch|start)|\bopens? with the members area\b/i],
   ['coming soon', /\b(?:launching|opening|arriving|available|live) soon\b/i],
+  ['test text', /\bsample dates?\b|\b(?:for|on) (?:the|our|this) test (?:web)?site\b|\bopens soon\b|\b(?:is |are )?not built yet\b/i],
   ['planned', /\b(?:credits?|badges?) (?:is|are) planned\b|\b(?:our|these) (?:courses?|lessons?|certificates?|apps?|services?) (?:is|are) (?:still )?planned\b/i],
   ['planned', /\((?:planned)\)|\bplanned, not (?:yet|open)\b|\beverything (?:here|on this page) is planned\b/i],
   ['test only', /(?:^|[.!?"'] )["']?test only[.:]|\((?:test only)\)|\bin this test\b[^.!?]*\b(?:money|payment)\b|\btest-only\b|\bpayments?\b (?:is|are) [^.!?]{0,12}\bin test mode\b|\b(?:draft|sample[a-z ]*|certificate|preview) for testing\b|\bnothing (?:here )?is live\b|(?:^|[.!?] )not live\./i],
@@ -74,6 +75,7 @@ export const MUST_FAIL = [
   'No course can promise that.', 'Pathways are routes, not vacancies.', 'This is not open for payment.',
   'This course cannot get you a job.', 'Enrolment has not started.', 'Launching soon', 'Our course catalogue is opening soon.', 'Sign-up is currently closed.',
   'Paid enrolment is closed.', 'No date has been set for opening.', 'Dates and booking open with the members area.', 'Stacking them into credits is planned.',
+  'These are sample dates for the test site.', 'Opens soon', 'A full course is next, and is not built yet.',
 ];
 export const MUST_PASS = [
   'A pathway on our platform, in our ecosystem and our communities, is a sure way to an author\'s, a trainer\'s or an earner\'s role.',
@@ -82,6 +84,7 @@ export const MUST_PASS = [
   'This is learning material. For medical decisions, ask a qualified professional.', 'Never promise a cure.', 'Use is at your own risk; practise within your limits and follow your doctor\'s advice.', 'Pass: no criterion at Not yet.',
   'Refunds are paid within 14 days.', 'A degree can only be awarded by a body entitled to award it.', 'The panel is not live when the breaker is locked off.',
   'Explain how events are planned, delivered and reviewed.', 'Under 16? Ask a parent or guardian to sign up with you.', 'Listening is not available in this browser.',
+  'Work happens in labs and on test sites.',
 ];
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
