@@ -715,3 +715,12 @@
   s.src = me.src.replace(/assets\/site\.js.*$/, 'site-choices.js');
   document.head.appendChild(s);
 })();
+
+/* Visitor count (../site-count.js): counts a page only after the visitor said yes to "Help us improve the site". */
+(function () {
+  var me = document.querySelector('script[src*="assets/site.js"]');
+  if (!me || document.querySelector('script[src*="site-count.js"]')) return;
+  var s = document.createElement('script');
+  s.src = me.src.replace(/assets\/site\.js.*$/, 'site-count.js');
+  document.head.appendChild(s);
+})();

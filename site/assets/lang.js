@@ -1203,7 +1203,7 @@
 
     body.appendChild(el('h3', 'consent-h', 'What this site keeps'));
     body.appendChild(sw('consent-need', 'Needed for the site to work', 'Your answers to this notice and your language and accessibility settings, kept in this browser only. Always on.', true, true));
-    body.appendChild(sw('consent-improve', 'Help us improve the site', 'Anonymous counts of which pages are read, never linked to you. We do not collect these today; this switch decides whether we may when we add them. Off unless you turn it on.', C.improve, false, function (v) { C.improve = v; }));
+    body.appendChild(sw('consent-improve', 'Help us improve the site', 'Anonymous counts of which pages are read, never linked to you. Off unless you turn it on.', C.improve, false, function (v) { C.improve = v; }));
     body.appendChild(el('p', 'consent-hint', 'We set no advertising or tracking cookies and we share nothing with outside partners.'));
     body.appendChild(el('p', 'consent-hint', 'Every page carries a light watermark with the site name and the time you viewed it, on screen and on paper. It records nothing about you.'));
     if (priv) { var pl = el('p', 'consent-hint'), a = el('a', null, 'Read our privacy statement'); a.href = priv; pl.appendChild(a); body.appendChild(pl); }
