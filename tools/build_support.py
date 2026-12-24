@@ -96,8 +96,8 @@ def support():
         "Text you can enlarge without losing anything",
         "Short units you can pause and pick up later",
         "Each language checked by a native speaker before it is shown",
-        "Transcripts and low-data versions of units <em>(planned)</em>",
-        "A read-along voice in your language <em>(planned)</em>"]) + "</ul>")
+        "Transcripts and low-data versions of units, when you ask us",
+        "Help with reading aloud in your language, when you ask us"]) + "</ul>")
     main += row("adjustments", "adjustments", "Asking for an adjustment", steps([
         ("Tell us", "Use the contact form and choose “Learner support or an adjustment”. You do not need to share medical details."),
         ("Agree it", "Together we agree what helps, such as extra time, another format, a quiet room or a support person."),
@@ -146,21 +146,21 @@ FAQ = [
         ("What if I fail a quick check?", "Review your answers and try again. The pass mark is 80%, and your best score is kept."),
     ]),
     ("live", "live classes", "Live classes", [
-        ("When are the live classes?", "Dates open with the members area. Members will see the calendar in their own time zone."),
+        ("When are the live classes?", "Ask to join, and our team sends you the dates. Members see the calendar in their own time zone."),
         ("Do live classes have captions?", "Yes. Every live session will have captions in the session language."),
     ]),
     ("support", "support", "Support and accessibility", [
         ("Can I get extra time or another format?", 'Yes. Ask learner support for an adjustment; you do not need to share medical details. See <a href="support.html#adjustments">adjustments</a>.'),
         ("I am a parent. What can my child do here?", 'Young learners can join with your consent if they are under 16, or the age set by local law. See <a href="support.html#parents">for parents and guardians</a>.'),
         ("Who can I talk to if something feels unsafe?", "Stop the task and tell learner support or the lab supervisor straight away. Anyone can stop a task they think is unsafe."),
-        ("Are Ajan Loka and Ajan Vidya real people?", "No. They are our AI guides and they will always say so. They are coming soon, and they will hand you to a person when you ask."),
+        ("Are Ajan Loka and Ajan Vidya real people?", "No. They are our AI guides and they will always say so. Today our team answers you, and our guides will always hand you to a person when you ask."),
     ]),
     ("member", "membership and payments", "Membership, payments and your data", [
         ("How much does it cost?", "Prices and eligibility are set out on the membership pages. Plans for organisations are shown after sign-in."),
         ("How do I pay?", 'By UPI or direct bank payment. For a bank payment you choose Request payment details and we send them to you by email. We never publish bank numbers on this site. See <a href="payments.html">payments</a>.'),
         ("Can I get my money back?", "The refund and renewal terms are on the membership pages. There is no exit fee."),
         ("Do you sell my data?", "No. Every data choice starts switched off, and we never sell your data or show advertising."),
-        ("Is sign-up open now?", "Online sign-up opens with the members area. Until then, the Members login button takes you to the contact form."),
+        ("Is sign-up open now?", "Yes. <a href=\"join.html\">Ask to join</a>, and our team writes back and signs you up."),
     ]),
     ("org", "organisations", "For employers and institutions", [
         ("Can you build learning for my team?", 'Yes. We map your roles to units and an onboarding ladder. See <a href="organisations.html">For organisations</a>.'),
@@ -277,7 +277,7 @@ def legal(kind):
     else:
         sec = [
             ("information", "Information only", "<p>The pages on this site describe our courses and how we teach. They are not an offer or a promise of a place. A place on a course exists only when we confirm it.</p>"),
-            ("credits", "Credits and awards", "<p>Badges and stacking credits are planned. We make no accreditation claim. A degree can only be awarded by a body entitled to award it, and any degree pathway will be named only once an agreement is in place.</p>"),
+            ("credits", "Credits and awards", "<p>Badges and credits record the units you pass. We make no accreditation claim. A degree can only be awarded by a body entitled to award it, and any degree pathway will be named only once an agreement is in place.</p>"),
             ("safety", "Safety", "<p>Hands-on units run only on de-energised training rigs with a qualified supervisor present. Please never practise on live equipment.</p>"),
             ("use", "Use of the site", "<p>Please do not try to break into, copy in bulk or misuse this site, or send harmful files or content through its forms.</p>"),
             ("messages", "Your messages", '<p>What you send us stays yours. We use it only to answer you, as the <a href="privacy.html">privacy notice</a> explains.</p>'),
@@ -321,8 +321,8 @@ def contact(old):
              '<div class="sx-formcol"><p class="kicker">general message form</p><h2 id="message-form-h">Send us a message</h2>' + form + "</div>"
              '<aside class="sx-aside" aria-label="Other ways to reach us"><h3>Write to us</h3><dl class="details">'
              '<dt>Contact</dt><dd><a href="contact.html">Contact form</a></dd>'
-             "<dt>Members</dt><dd>Members login opens with the members area. Until then, use this form.</dd>"
-             "<dt>Ajan Loka and Ajan Vidya</dt><dd>Our AI guides are coming soon.</dd></dl>"
+             "<dt>Members</dt><dd><a href=\"join.html\">Ask to join</a>, and our team writes back to you</dd>"
+             "<dt>Ajan Loka and Ajan Vidya</dt><dd>Our AI guides. Today our team answers you.</dd></dl>"
              '<h3>Before you write</h3><ul class="sx-plain">'
              "<li>We never ask for passwords, identity documents or bank details through this site</li>"
              "<li>Under 16? Ask a parent or guardian to write with you</li>"

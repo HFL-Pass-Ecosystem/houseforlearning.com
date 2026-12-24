@@ -131,7 +131,7 @@ def layer(site, l):
     opens, soon = get("opens"), get("soon")
     two = "<div><h3>Opens once your access is approved</h3><ul>" + "".join(f"<li>{e(x)}</li>" for x in opens) + "</ul></div>"
     if soon:
-        two += "<div><h3>Planned, not open yet</h3><ul>" + "".join(f"<li>{e(x)}</li>" for x in soon) + "</ul></div>"
+        two += "<div><h3>On request</h3><ul>" + "".join(f"<li>{e(x)}</li>" for x in soon) + "</ul></div>"
     body += _sec(f'<h2>After you sign in</h2><p>{e(get("private"))}</p><div class="ly-two">{two}</div>'
                  f'<div class="ly-btns"><a class="ly-btn" href="{e(site["signin"])}">Sign in</a><a class="ly-btn ly-line" href="{e(cta[1])}">{e(cta[0])}</a></div>', l["slug"] == "partners", "inside")
     body += _sec("<h2>Questions</h2>" + "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in get("qa")), l["slug"] != "partners", "questions")

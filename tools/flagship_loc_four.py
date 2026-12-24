@@ -228,7 +228,7 @@ def build(L):
             + B.sec('alt', 'as', 'assessment', 'How you are checked', f'<p>Evidence: market page, scored sector list, licence table, privacy notice and data map, test results, numbers sheet in {e(L["cur"])}, role card, launch plan. A mentor and one peer mark it with this rubric. Pass: no criterion at \'Not yet\', and at least 8 of 10 check answers right.</p>{rub}<h3 class="ws-h3">Ten-question check, with model answers</h3>{qz}')
             + B.sec('', 'jb', 'jobs this leads to', 'Where this takes you', jobs + f'<p>Next courses: the sector courses from the global list, at L5 to L7.</p>')
             + B.sec('alt', 'ld', 'ladder', 'Ladder L1 to L7', ladder(L, place=True))
-            + B.sec('', 'nx', 'next', 'Draft', '<p class="ws-note">Draft flagship location edition. Own wording; no outside brand, school or person names. Not live.</p><p><a class="btn" href="courses-hub.html">All courses</a> <a class="btn btn-ghost" href="join.html">Join</a></p>'))
+            + B.sec('', 'nx', 'next', 'Draft', '<p class="ws-note">Location edition, written in our own words.</p><p><a class="btn" href="courses-hub.html">All courses</a> <a class="btn btn-ghost" href="join.html">Join</a></p>'))
     B.page(f'learn-flagship-loc-{L["k"]}.html', f'{L["name"]} edition: starting a business from the global list', f'Global course list applied to {L["name"]}: local context, rules, jobs and worked examples in {L["cur"]}.', f'{L["name"]} edition',
            e(f'The global sector list applied to {L["name"]}: local context, rules, jobs and examples, in eight modules.'), body,
            B.crumb(('Courses', 'courses-hub.html'), (f'{L["name"]} edition', None)), kicker=f'flagship location edition · {L["k"].upper()}')

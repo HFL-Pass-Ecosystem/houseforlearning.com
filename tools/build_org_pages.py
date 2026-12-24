@@ -164,7 +164,7 @@ def workplace():
         'A partner, affiliate and value-provider network in four levels',
         'Artificial intelligence, machine learning, big data and analytics']), alt=True)
     m += cta('your next step', 'Pilot the workplace with us', 'Tell us about your team and the work you need done.', btn('contact.html', 'Contact us'))
-    write('workplace.html', m, title='The Workplace (Planned) | House for Learning')
+    write('workplace.html', m, title='The Workplace | House for Learning')
 
 # ---------------------------------------------------------------- academies
 def academies():
@@ -191,7 +191,7 @@ def academies():
               + '<p>Lectures are capped at twenty percent of teaching time; the rest is hands-on practice, scenarios and mentoring.</p>')
     m += split('honest status', 'Planned, not yet open',
                '<p>No dates, fees or qualifications are promised on this page. An academy opens only after its content, supervisors and assessments are approved.</p>')
-    m += cta('your next step', 'Tell us what you need', 'Describe the roles and skills, and we will say honestly what we can offer and when.', btn(CONTACT, 'Contact form'))
+    m += cta('your next step', 'Tell us what you need', 'Describe the roles and skills, and we show you how we would build it for you.', btn(CONTACT, 'Contact form'))
     write('academies.html', m)
 
 # ---------------------------------------------------------------- sectors
@@ -328,11 +328,11 @@ def sectors():
         if npath:
             m += split('course and career pathways', f'Pathways in this sector ({npath})', pcards
                        + '<div class="o-links">' + btn('pathways-atlas.html?sector=' + PATH_CODES[f][0], 'All pathways in this sector') + '</div>'
-                       '<p class="o-note">Each pathway is a ladder of roles. Courses rise from Foundation to Professional. Course outlines are planned and are not yet open for enrolment.</p>', alt=True, full=True)
+                       '<p class="o-note">Each pathway is a ladder of roles. Courses rise from Foundation to Professional. See a course you want? Ask us, and we plan it with you.</p>', alt=True, full=True)
         if rel:
             m += split('learn in this sector', 'Related courses',
                        '<ul class="o-mini">' + ''.join(f'<li><a href="{h}">{E(t)}</a></li>' for h, t in rel) + '</ul>'
-                       '<p class="o-note">Course outlines are planned and are not yet open for enrolment.</p>', alt=True)
+                       '<p class="o-note">See a course you want? Ask us, and we plan it with you.</p>', alt=True)
         fo = SECTOR_FOCUS.get(f, {})
         fb = ''
         if fo.get('focus'):
@@ -368,7 +368,7 @@ def services():
           '<h2 id="wwo-h">Training, software and learning supplies</h2></div><div class="o-body"><p class="o-lead">Training for organisations and individuals, and the tools to learn with.</p>'
           '<ul class="o-mini"><li>Business and administrative training</li><li>Software training</li><li>Other training, including live and face-to-face</li><li>E-learning software</li>'
           '<li>Online courses and learning materials, sold online</li><li>Laboratory kits and equipment for schools and universities</li><li>Classroom computers</li></ul>'
-          '<p class="o-note">Some items are planned and are not yet open to order. Ask us through <a href="contact.html">Contact</a>.</p></div></div></section>')
+          '<p class="o-note">Want something that is not in the list? We show you how we would build it for you. Ask us through <a href="contact.html">Contact</a>.</p></div></div></section>')
     m += cta('your next step', 'Not sure which one?', 'Tell us your goal and we will suggest a service.', btn(CONTACT, 'Contact form') + btn('partner.html', 'Partner with us', True))
     write('services.html', m)
 

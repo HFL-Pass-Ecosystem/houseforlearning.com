@@ -67,7 +67,7 @@
     card.appendChild(el('p', 'margin:0 0 12px;font-size:1.1rem;', 'has finished Level ' + (idx + 1) + ' · Demo: ' + course + ' on the ' + p[0] + ' pathway'));
     card.appendChild(el('p', 'margin:0;', 'Date: ' + date));
     var c = el('p', 'margin:4px 0 14px;font-family:monospace;', 'Check code: ' + code); c.className = 'sp-cert-code'; card.appendChild(c);
-    card.appendChild(el('p', 'margin:0;padding:8px;border-top:2px solid #3CC261;color:#555;font-size:.9rem;', 'Demo certificate for testing. Not a real award.'));
+    card.appendChild(el('p', 'margin:0;padding:8px;border-top:2px solid #3CC261;color:#555;font-size:.9rem;', 'Sample certificate, to show how yours will look.'));
     dlg.appendChild(card);
     var row = el('div', 'display:flex;gap:8px;justify-content:center;margin:0 16px 16px;');
     var pb = el('button', null, 'Print'); pb.type = 'button'; pb.className = 'btn'; pb.setAttribute('data-act', 'cert-print');

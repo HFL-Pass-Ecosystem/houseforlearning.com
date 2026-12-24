@@ -17,6 +17,18 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  # No line may talk our own offer down (owner's rule, 23 December 2026): pages, scripts, captions and data.
+  wording:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node quality/wording.mjs --test
+      - run: node quality/wording.mjs site
+
   part:
     runs-on: ubuntu-latest
     timeout-minutes: 45
@@ -62,7 +74,7 @@ jobs:
   # One result for the whole change, so that this single name can be made a required check.
   gate:
     if: always()
-    needs: part
+    needs: [part, wording]
     runs-on: ubuntu-latest
     steps:
-      - run: test "${{ needs.part.result }}" = success
+      - run: test "${{ needs.part.result }}" = success && test "${{ needs.wording.result }}" = success

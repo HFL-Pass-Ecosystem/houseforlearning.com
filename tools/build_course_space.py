@@ -48,7 +48,7 @@ def courses():
     n = len(d['courses'])
     body = f'''<div class="tools" id="tools" hidden><label for="q">Find a course<input id="q" type="search" autocomplete="off" placeholder="For example: solar, robots, food"></label><label for="show">Show<select id="show"><option value="">All courses</option><option value="doing">Courses I have started</option><option value="done">Courses I have finished</option></select></label></div>
 <p class="now" id="now" role="status">{n} courses in {len(d["clusters"])} groups. {full} of them have a full course.</p>
-<p>Start with the preview. Move to the guided course when you are ready. The full course has more lessons and practice. Some pages may ask you to sign in.</p>
+<p>Start with the first lesson. Move to the guided course when you are ready. The full course has more lessons and practice. Some pages may ask you to sign in.</p>
 <div class="space"><div>{"".join(rows)}</div></div>
 <section id="together"><h2>Learn with other people</h2><ul class="ways"><li><h3>Learner</h3><p>Share your practice and ask other learners.</p><p><a href="community.html">Open the community</a></p></li><li><h3>Author</h3><p>Suggest a lesson, or improve one that is here.</p><p><a href="author-a-module.html">Write a module</a></p></li><li><h3>Trainer or expert</h3><p>Guide learners and check their practice.</p><p><a href="partner-path.html">See the partner path</a></p></li></ul></section>
 <section id="keep"><h2>Where your progress is kept</h2><p>The marks you make on this page stay on this device. We do not receive them. Your member record is separate.</p><p><a href="record.html">Open my learning record</a></p><p><button id="clear" class="plain" type="button" hidden>Clear my marks on this device</button></p></section>'''

@@ -41,9 +41,9 @@ body = (B.sec('', 'st', 'four clicks', 'How to take a course', steps)
         + B.sec('alt', 'ls', 'start here', 'Pick a course', rows + '<p><a class="btn" href="my-learning.html">My learning home</a> <a class="btn btn-ghost" href="welcome-map.html">Your first steps</a> <a class="btn" href="courses-all.html">See all courses</a> <a class="btn btn-ghost" href="catalogue.html">Catalogue</a></p>'))
 fit = ('<ul class="cgrid">'
        '<li><strong>Learn (the course system)</strong><br>Read the first part of any course and ask to join. <a href="members-courses.html">My courses</a></li>'
-       '<li><strong>Earn (work and income)</strong><br>Being prepared. You can look around already. <a href="workspace.html">My workspace</a></li>'
-       '<li><strong>Network (your profile)</strong><br>Being prepared. You can look around already. <a href="members.html">My page</a></li>'
-       '<li><strong>Marketplace</strong><br>Being prepared. You can look around already. <a href="marketplace.html">Marketplace</a></li></ul>')
+       '<li><strong>Earn (work and income)</strong><br>Open it and look around. <a href="workspace.html">My workspace</a></li>'
+       '<li><strong>Network (your profile)</strong><br>Open it and look around. <a href="members.html">My page</a></li>'
+       '<li><strong>Marketplace</strong><br>Open it and look around. <a href="marketplace.html">Marketplace</a></li></ul>')
 body += B.sec('', 'fit', 'how it fits together', 'Learn, earn, network, marketplace', fit)
 B.page('start-a-course.html', 'Start a course', 'Pick a course, join it, and take it. A few clicks.', 'Start a course',
        'Pick one course below, read its first part and ask to join.', body,

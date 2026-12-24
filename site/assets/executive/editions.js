@@ -382,7 +382,7 @@ function renderEdition(){
   const blockHtml = list => `<div class="blocks">${list.map(b => `<div class="block"><span class="m">${b.n <= 6 && b.mods[0][0].startsWith('MC') ? `Block ${b.n} · ` : `Year ${b.n} · `}${esc(b.m)}</span><h5>${esc(b.name)}</h5>
       <ul>${b.mods.map(m => `<li><span class="code">${esc(m[0])}</span><span>${esc(m[1])}</span></li>`).join('')}</ul></div>`).join('')}</div>`;
   $('#edPanel').innerHTML = `
-    <div class="ed-top"><span class="code">Edition ${e.n}</span><span class="muted">${esc(e.years)} · ${esc(e.span)}</span>${e.draft ? `<span class="tag">${ic('info','sm')}Outline in preparation</span>` : ''}<span class="grow"></span>${listenBtn('ed')}</div>
+    <div class="ed-top"><span class="code">Edition ${e.n}</span><span class="muted">${esc(e.years)} · ${esc(e.span)}</span>${e.draft ? `<span class="tag">${ic('info','sm')}Outline</span>` : ''}<span class="grow"></span>${listenBtn('ed')}</div>
     <div><h3>${esc(e.title)}</h3><p class="who">${esc(e.who)}</p></div>
     <dl class="kv">
       <div><dt>Length</dt><dd>${esc(e.years)}</dd></div>

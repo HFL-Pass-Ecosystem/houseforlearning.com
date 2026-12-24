@@ -682,7 +682,7 @@
     var ul = el('ul', { 'class': 'mp-legend', 'aria-label': 'Map key' }, this.root);
     var add = function (cls, text) { var li = el('li', {}, ul); el('span', { 'class': 'mp-key ' + cls, 'aria-hidden': 'true' }, li); el('span', {}, li, text); };
     if (used.open) add('mp-key-open', 'In use now');
-    if (used.planned) add('mp-key-planned', 'Planned, not open yet');
+    if (used.planned) add('mp-key-planned', 'Ask us about this one');
     if (approx) add('mp-key-approx', 'Area only, place not chosen');
     if (used['area-planned']) add('mp-key-area', 'Planned across this area');
     if (used['area-open']) add('mp-key-area-open', 'Served now across this area');

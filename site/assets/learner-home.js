@@ -59,7 +59,7 @@
     [['I joined but some things look locked. Why?', 'Access opens fully within 24 hours of joining. If it is still locked after that, ask for help below.'],
      ['How do I get a certificate?', 'Finish every unit of a course, pass its final check (70%), then press Get my certificate. Each certificate has a code anyone can check.'],
      ['Can I try the final check again?', 'Yes, as often as you like. Your best score is kept.'],
-     ['Who do I ask about payment?', 'Payments are test-only for now. Use the help routes below and say which course you mean.']].forEach(function (q) {
+     ['Who do I ask about payment?', 'Our team. Use the help routes below and say which course you mean.']].forEach(function (q) {
       var d = el('details', 'lh-q'); d.appendChild(el('summary', '', q[0])); d.appendChild(el('p', '', q[1])); box.appendChild(d);
     });
 

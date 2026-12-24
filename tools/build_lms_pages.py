@@ -11,7 +11,7 @@ OLD = 'Join a course (test) | House for Learning'
 if 'assets/lms-pages.js' not in post:
     post = post.replace('<script src="assets/access.js" defer></script>', '<script src="assets/access.js" defer></script>\n<script src="assets/lms-pages.js" defer></script>')
 PAGES = [
-    ('pay', 'Join this course', 'Members', 'Test only. No real money is taken.', 'test payment', 'Pay and open the course'),
+    ('pay', 'Join this course', 'Members', 'Practice mode. No money is taken.', 'test payment', 'Pay and open the course'),
     ('quiz', 'Final check', 'Members', 'Show what you have learned. Pass to earn your certificate.', 'final check', 'Questions'),
     ('certificate', 'Certificate', 'Members', 'Check or print a certificate.', 'certificate', 'Your certificate'),
     ('members-courses', 'My courses', 'Members', 'Your courses, your progress, your grades and your certificates.', 'my courses', 'Your courses'),

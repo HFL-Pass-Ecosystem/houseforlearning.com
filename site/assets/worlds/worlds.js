@@ -268,7 +268,7 @@
   var LEVELS = [
     ["Learner", function (s) { return "Start one skill. A skill takes 30 to 90 minutes, then practice that is signed off. " + s.say; }],
     ["Practitioner", function (s) { return "Practise on real tasks, with a checker beside you. " + s.i4; }],
-    ["Earner", function () { return "Take on paid work when your practice is signed off. Work and income are not promised; you build the skill and the record that help you ask for both."; }],
+    ["Earner", function () { return "Take on paid work when your practice is signed off. You prove the skill, and you earn and keep your place."; }],
     ["Trainer", function () { return "Teach what you do. Show a newer learner the task, watch them try, and give clear feedback."; }],
     ["Author", function () { return "Write down what you know. Publish your own guide, lesson or course for this sector."; }],
     ["Mentor", function (s) { return "Facilitate and supervise. Help others decide well. " + s.i5; }],

@@ -34,7 +34,7 @@ def build():
     cards = ''.join(f'<div class="nd"><h3>{e(t)}</h3><p>{e(d)}</p><span class="st">{e(s)}</span><br><a class="btn btn-ghost" href="{l}">{e(lt)}</a></div>' for t, d, l, lt, s in NODES)
     body = ('<section class="hero" aria-labelledby="h1"><div class="wrap hero-grid"><div><p class="kicker">start here</p><h1 id="h1">Your first steps</h1>'
             '<p>Six things to know on day one. Tap any box to go there. Full access opens within 24 hours of joining.</p>'
-            '<p class="lux-note">Draft for testing. Nothing here sends real messages or takes real money.</p></div></div></section>\n'
+            '<p class="lux-note">Try it freely. No message is sent and no money is taken here.</p></div></div></section>\n'
             '<section class="sec" aria-labelledby="wm"><div class="wrap"><div class="sec-head"><p class="kicker">the map</p><h2 id="wm">Everything in one cluster</h2></div>'
             f'<div class="sec-body">{CSS}<div class="fsm"><div class="hub">Your learning home</div>{cards}</div>'
             '<h3>Common questions</h3>' + ''.join(f'<details class="lux-panel"><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in FAQ) +

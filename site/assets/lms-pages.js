@@ -63,7 +63,7 @@
     if (c && c.indexOf('.') < 0) c += '.html';
     if (!/^[a-z0-9._-]+\.html$/i.test(c)) { tryFirst('No course was chosen yet.'); return; }
     box.appendChild(el('h3', '', 'Join: ' + t));
-    box.appendChild(el('p', '', 'Pay by bank transfer or UPI. In this test no payment is taken: press the button to pretend you have paid. Test only. No real money is taken.'));
+    box.appendChild(el('p', '', 'Pay by bank transfer or UPI. This is practice mode: press the button to try the steps, and no money is taken.'));
     var f = el('fieldset', 'acc-fs'); f.appendChild(el('legend', '', 'How you would pay'));
     [['bank', 'Bank transfer (details are shown here when payments go live)'], ['upi', 'UPI (details are shown here when payments go live)']].forEach(function (o, i) {
       var l = el('label', 'acc-opt'), r = el('input'); r.type = 'radio'; r.name = 'method'; r.value = o[0]; r.checked = i === 0; l.appendChild(r); l.appendChild(document.createTextNode(' ' + o[1])); f.appendChild(l);
@@ -324,7 +324,7 @@
       var ul = el('ul', 'acc-notes'); nt.forEach(function (n) { var li = el('li', n.read ? '' : 'new', n.body); li.appendChild(el('span', 'note', ' ' + dt(n.at))); ul.appendChild(li); }); box.appendChild(ul);
       if (nt.some(function (n) { return !n.read; })) A.call({ action: 'notes_read' });
     }
-    box.appendChild(el('p', 'note', 'Reminders by email and WhatsApp are not switched on yet. These messages appear here.'));
+    box.appendChild(el('p', 'note', 'Your reminders appear here.'));
   }
   function localCourses() {
     var d = A.load(), ks = Object.keys(d).filter(function (k) { return d[k] && d[k].paid; });

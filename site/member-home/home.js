@@ -77,7 +77,7 @@ var SYSTEMS={
  offers:{t:'Offers',rows:[['Demo member offer','Sample only']]},
  jobs:{t:'Job portal',rows:[['Demo Junior Technician','Sample'],['Demo Site Assistant','Sample']]},
  ach:{t:'Achievers',rows:[['A. (demo)','Level 3'],['B. (demo)','Level 2']]},
- apps:{t:'Download apps',rows:[['App Store (iPhone and iPad)','Coming soon'],['Play Store (Android)','Coming soon'],['Windows app','Coming soon']]},
+ apps:{t:'Download apps',rows:[['iPhone and iPad','Open this site in your browser'],['Android','Open this site in your browser'],['Windows','Open this site in your browser']]},
  nets:{t:'Networks',rows:[['My study circles','3 (demo)'],['My trainer network','2 (demo)'],['My business network','1 (demo)'],['Find people by sector','Open']]},
  frames:{t:'Frameworks',rows:[['Learn: levels L1 to L7','How you grow'],['Earn: side income to business','How you earn'],['Author: idea, draft, review, publish','How you write'],['Train: plan, teach, review','How you teach'],['Phygital: physical, hybrid, digital','How you deliver']]},
  gallery:{t:'Project gallery',rows:[['Demo: Solar lamp for a village school','Shared by A.'],['Demo: Mobile repair stall plan','Shared by B.'],['Demo: Study timetable app','Shared by C.']]},
@@ -178,7 +178,7 @@ function homeView(){
   +'<p class="small">Shatjalan guides you before you ask: by what you see, think, feel and do. It is more than six networks. It is a sixth sense for your day.</p>'
   +'<div class="modes" style="margin:8px 0 0">';
  [['1','1D · Text and voice'],['2','2D · Pictures and screens'],['3','3D · Immersive (preview)']].forEach(function(d){h+='<button class="mode'+((state.dim||'1')===d[0]?' on':'')+'" data-dim="'+d[0]+'">'+d[1]+'</button>'});
- h+='</div>'+({1:'<p class="small">Showing: simple words and voice.</p>',2:'<p class="small">Showing: pictures, charts and short videos.</p>',3:'<p class="small">3D, AR and VR views are a preview here. They come later with the apps.</p>'}[state.dim||'1'])+'</div>';
+ h+='</div>'+({1:'<p class="small">Showing: simple words and voice.</p>',2:'<p class="small">Showing: pictures, charts and short videos.</p>',3:'<p class="small">Showing: 3D, AR and VR views, sample pictures.</p>'}[state.dim||'1'])+'</div>';
  h+=voiceBar()+'<div class="grid2"><div class="card"><div class="eyebrow">'+esc(u[0])+'</div><h2>'+esc(u[1])+'</h2>'
   +'<div class="meta">'+u[2].map(function(m){return '<span>'+esc(m)+'</span>'}).join('')+'</div>'
   +'<button class="btn" data-v="'+u[4]+'">'+esc(u[3])+'</button><div class="count">starts in '+days()+' days</div>'

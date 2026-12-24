@@ -181,7 +181,7 @@ def course_page(c):
         f'<ol class="ws-chips"><li>Foundation: short units in {e(c["grp"])}</li><li>Practitioner: this course ({LNAME[lvl]})</li><li>Expert: advanced practice and research (L{min(lvl+2,7)})</li></ol>'
         + '<p>Credits stack. You can step in and out. Aligned with the national policy approach to credits and multiple entry and exit points; not an accredited qualification.</p>'
         + f'<p><a class="btn" href="b2c.html">Find similar courses</a> <a class="btn btn-ghost" href="join.html">Join</a></p>'
-        + '<p class="ws-note">Draft course. Pricing, levels and wording may change before opening. Nothing is live.</p>')
+        + '<p class="ws-note">Read Module 1 now. Ask to join, and our team confirms your level and price with you.</p>')
     page(SLUG(c), c['title'] + ' (course)', summary[:150], c['title'], e(summary),
          fullcourse(c) + about + modules + practice + locs + ladder,
          crumb(('Courses', 'courses-hub.html'), (c['grp'], None)), kicker=f'{c["id"]} · {c["grp"]}')

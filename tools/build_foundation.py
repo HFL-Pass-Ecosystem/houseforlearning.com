@@ -17,9 +17,9 @@ HEAD, TAIL = skel[:i], skel[j:]
 e = html.escape
 HUB = 'foundation.html'
 N = 7
-NOTE = ('<p class="lux-note">Learning material, not legal, financial, tax or medical advice, and no job or income is promised. '
+NOTE = ('<p class="lux-note">This is learning material. For legal, financial, tax or medical decisions, ask a qualified professional. Prove your skill, and you earn and keep your place. '
         'Use practice data only. Check the rules where you live before you sell, hire or start work on a site.</p>')
-DRAFT = '<p class="ws-note">Not on sale yet: no payment is taken.</p>'
+DRAFT = '<p class="ws-note">Ask to join, and our team confirms the price with you before you pay.</p>'
 
 
 def page(slug, title, desc, body, prev, nxt, lesson=None):

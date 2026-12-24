@@ -22,7 +22,7 @@ open(os.path.join(SITE,'assets','learner-hub.css'),'w').write(CSSTXT+'\n')
 CSS = ''
 # Who is writing: the staff desk needs an email address and the visitor's consent before it takes a message.
 WHO = '<p hidden><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></p><label>Your name (optional)<input name="name" type="text" autocomplete="name" maxlength="120"></label><label>Your email, so we can answer<input name="email" type="email" autocomplete="email" maxlength="200" required></label><label><input name="consent" type="checkbox" required> You may use my email to reply to this message.</label>'
-NOTE = '<p class="ws-note">Draft for testing. Sample content only. Nothing here sends real messages or takes real money.</p>'
+NOTE = '<p class="ws-note">Try it freely. This page uses sample content, so no message is sent and no money is taken.</p>'
 NOTE_HELP = '<p class="ws-note">Your messages from this page go to the House for Learning team. Nothing here takes money.</p>'
 def cards(items, cls=''):
     out = ''
@@ -87,17 +87,17 @@ SESS = [('Sat', 'Live coaching: build your first AI-powered page', '2026-11-28T1
 write('live-sessions.html', 'Live sessions', 'Weekend live coaching, weekday open questions, key dates and recordings.', 'members', 'Live sessions',
  'Live coaching at the weekend. Open questions on weekdays. Every session is recorded.',
  sec('ls1', 'next up', 'Your next live session',
-  '<div class="c ok"><h3>Live coaching: build your first AI-powered page</h3><p>Sample date shown in your own time zone: <strong data-utc="2026-11-28T14:00:00Z">Saturday 28 November, 14:00 UTC</strong></p>'
-  '<p><button class="btn lhgo" id="lhjoin" data-start="2026-11-28T14:00:00Z" data-end="2026-11-28T16:00:00Z" type="button">Opens soon</button></p>'
+  '<div class="c ok"><h3>Live coaching: build your first AI-powered page</h3><p><a href="contact.html#message-form">Ask us for the next date</a>, and we reply with the day and the time where you are.</p>'
+  '<p><button class="btn lhgo" id="lhjoin" type="button">Ask about the next session</button></p>'
   '<p class="note">One button: it opens the session or the recording once the team has added the link. Until then it takes you to our team, who can help.</p>'
   '<details class="lux-panel"><summary>Before you join (pre-read)</summary><ul><li>Read the pre-read page the day before</li><li>Check sound and internet</li><li>Keep a notebook ready</li><li>Join five minutes early</li></ul></details>'
   '<details class="lux-panel"><summary>After the session (post-read)</summary><p>Your notes and the recording appear here about a day after class.</p></details></div>') +
- sec('ls2', 'key dates', 'Key dates', table(['What', 'When (your time zone)'], [
-  ['First live coaching session (morning batch)', '<span data-utc="2026-11-28T14:00:00Z">28 Nov 2026</span>'],
-  ['Alternate batch starts a week later', '<span data-utc="2026-12-05T14:00:00Z">5 Dec 2026</span>'],
-  ['Registration deadline', '<span data-utc="2026-11-26T18:29:00Z">26 Nov 2026</span>'],
-  ['Batch-choice form deadline', '<span data-utc="2026-11-26T18:29:00Z">26 Nov 2026</span>']]) +
-  '<p class="note">These are sample dates for the test site. Real dates are set for each batch.</p>') +
+ sec('ls2', 'key dates', 'Key dates', table(['What', 'When'], [
+  ['First live coaching session (morning batch)', '<a href="contact.html#message-form">Ask us for the next date</a>'],
+  ['Alternate batch starts a week later', 'One week after the morning batch'],
+  ['Registration deadline', 'We tell you with your start date'],
+  ['Batch-choice form deadline', 'We tell you with your start date']]) +
+  '<p class="note">Dates are set for each batch. We send you all of them together.</p>') +
  sec('ls3', 'choose a batch', 'Pick your batch', '<form class="lhf"><label><input type="radio" name="batch" value="morning" checked> Morning batch (the default)</label>'
   '<label><input type="radio" name="batch" value="evening"> Evening batch, one week later</label><p id="lhbatch" class="note" aria-live="polite">Do nothing and you stay in the morning batch.</p></form>') +
  sec('ls4', 'calendar', 'Weekly rhythm', table(['Day', 'What happens', 'Format'], [
@@ -106,7 +106,7 @@ write('live-sessions.html', 'Live sessions', 'Weekend live coaching, weekday ope
   ['After each session', 'Recording, notes and a short quiz', 'In your learning home']]) +
   '<p>A live session plan: welcome (10 min), show (40), do together (40), dates and next steps (10), questions (20).</p>') +
  sec('ls5', 'previous recordings', 'Previous recordings', '<p>No recordings yet. After your first session this list fills in, newest first, with a note and a quiz link beside each.</p>'
-  '<p class="note">Lifetime access to your recordings is planned; the exact terms will be stated on the join page before anyone pays.</p>'))
+  '<p class="note">The join page states how long you keep your recordings, before you pay.</p>'))
 
 # ---------- Projects ----------
 PR = [('Spreadsheet summaries in minutes', '1 h 10 min', 6), ('Build a one-page website with an AI helper', '2 h 00 min', 9), ('A simple online shop page', '2 h 30 min', 10),
@@ -126,7 +126,7 @@ write('career-portal.html', 'Career portal', 'Open roles, your applications and 
  sec('cp1', 'open roles', 'Active opportunities', table(['Role', 'Type', 'Where', ''], [
   ['Junior data assistant', 'Part time', 'Remote', '<a class="btn btn-ghost" href="#cp2">Apply</a>'],
   ['Content and web helper', 'Freelance', 'Remote', '<a class="btn btn-ghost" href="#cp2">Apply</a>'],
-  ['Training coordinator', 'Full time', 'Dubai', '<a class="btn btn-ghost" href="#cp2">Apply</a>']]) + '<p class="note">Sample roles for testing.</p>') +
+  ['Training coordinator', 'Full time', 'Dubai', '<a class="btn btn-ghost" href="#cp2">Apply</a>']]) + '<p class="note">Sample roles, so you can try the steps.</p>') +
  sec('cp2', 'my applications', 'My applications', '<p id="lhapps">You have not applied for anything yet. Applications you start will be listed here with their status.</p>') +
  sec('cp3', 'my profile', 'My career profile', '<p>Your skills, your certificates and your showcase projects in one profile you control. You choose what employers can see.</p>'
   '<p><a class="btn btn-ghost" href="members.html">Open my page</a></p>') +
