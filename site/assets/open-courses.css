@@ -3,6 +3,7 @@
 .oc ul,.oc ol,.oc-next ul{padding-inline-start:24px;margin:0 0 16px}.oc li,.oc-next li{margin:6px 0}.oc p{margin:0 0 14px}.oc dt{font-weight:700}.oc dd{margin:0 0 10px}
 .oc-road{display:block;width:100%;height:auto;margin:14px 0 22px}.oc-road text{font:700 24px system-ui,sans-serif;text-anchor:middle;fill:#10212f}
 .oc-tab{overflow-x:auto;margin:14px 0}.oc-tab table{border-collapse:collapse;width:100%}.oc-tab th,.oc-tab td{border:1px solid var(--line,#b9c4d1);padding:8px 10px;text-align:start}
+.oc code{font-family:ui-monospace,Consolas,monospace;font-size:.94em}.oc pre{overflow-x:auto;margin:14px 0;padding:12px 14px;border:1px solid var(--line,#b9c4d1);border-radius:10px;background:var(--card,#fff);line-height:1.5}
 .oc-ex{margin:12px 0;padding:14px 16px;border:1px solid var(--line,#b9c4d1);border-radius:10px;background:var(--card,#fff)}
 .oc summary{cursor:pointer;font-weight:700;min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border:1.5px solid currentColor;border-radius:10px;list-style:none}.oc summary::-webkit-details-marker{display:none}.oc summary::after{content:"+";margin-inline-start:10px}.oc details[open] summary::after{content:"\2212"}
 .oc-q{border:0;padding:0;margin:0 0 26px;min-width:0}.oc-q legend{font-weight:700;margin-bottom:8px;padding:0}.oc-q button{display:block;width:100%;text-align:start;margin:0 0 8px;min-height:46px;padding:10px 16px;border:1.5px solid var(--line,#b9c4d1);border-radius:10px;background:var(--card,#fff);color:inherit;font:inherit;cursor:pointer}

@@ -8,29 +8,56 @@ e = html.escape
 
 
 def txt(s):
-    return re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', e(s, quote=False))
+    """One line of text: `code`, **bold** and *italic*. A star that stands for "times" or for "any file" stays a star."""
+    code = []
+    s = re.sub(r'`([^`\n]+)`', lambda m: code.append(e(m.group(1), quote=False)) or '\0%d\0' % (len(code) - 1), s)
+    s = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', e(s, quote=False))
+    s = re.sub(r'(?<![\w*])\*(-?\w(?:[^*\n]*[^\s*])?)\*(?![\w*])', r'<i>\1</i>', s)
+    return re.sub('\0(\\d+)\0', lambda m: '<code>%s</code>' % code[int(m.group(1))], s)
 
 
 def rich(t, h='h3'):
     """Our small text format: ### heading, - list, 1. list, | table, and paragraphs that keep their line breaks."""
     out = []
-    for p in re.split(r'\n\s*\n', t.strip()):
-        rows = p.split('\n')
-        if rows[0].startswith('|'):
-            cells = [[c.strip() for c in r.strip('|').split('|')] for r in rows if not re.fullmatch(r'[|\s:-]+', r)]
-            out.append('<div class="oc-tab"><table><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div>' % (
-                ''.join('<th scope="col">%s</th>' % txt(c) for c in cells[0]), ''.join('<tr>%s</tr>' % ''.join('<td>%s</td>' % txt(c) for c in r) for r in cells[1:])))
-            continue
-        groups = []
-        for r in rows:
-            m = re.match(r'(###|-|\d+\.) +(.*)', r)
-            k = {'###': h, '-': 'ul'}.get(m.group(1), 'ol') if m else 'p'
-            if not groups or groups[-1][0] != k or k == h:
-                groups.append((k, m.group(1)[:-1] if k == 'ol' else '', []))
-            groups[-1][2].append(txt(m.group(2)) if m else re.sub('^ +', lambda s: '&nbsp;' * len(s.group()), txt(r)))
-        for k, start, rs in groups:
-            out.append('<%s%s>%s</%s>' % (k, ' start="%s"' % start if start not in ('', '1') else '', '<br>'.join(rs) if k in ('p', h) else ''.join('<li>%s</li>' % x for x in rs), k))
+    for i, part in enumerate(re.split(r'^```\w*\n(.*?)\n?^```[ \t]*$', t.strip(), flags=re.S | re.M)):
+        if i % 2:
+            out.append('<pre tabindex="0"><code>%s</code></pre>' % e(part, quote=False))
+        else:
+            out += [_block(rows, h) for p in re.split(r'\n\s*\n', part.strip()) for rows in _tables_apart(p) if p]
     return ''.join(out)
+
+
+def _tables_apart(p):
+    """The lines of a paragraph, with a table that follows a line of text as a block of its own."""
+    blocks = []
+    for r in p.split('\n'):
+        if not blocks or blocks[-1][0].startswith('|') != r.startswith('|'):
+            blocks.append([])
+        blocks[-1].append(r)
+    return blocks
+
+
+def _block(rows, h):
+    if rows[0].startswith('|'):
+        cells = [[c.strip() for c in r.strip('|').split('|')] for r in rows if not re.fullmatch(r'[|\s:-]+', r)]
+        return '<div class="oc-tab"><table><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div>' % (
+            ''.join('<th scope="col">%s</th>' % txt(c) for c in cells[0]), ''.join('<tr>%s</tr>' % ''.join('<td>%s</td>' % txt(c) for c in r) for r in cells[1:]))
+    groups = []
+    for r in rows:
+        m = re.match(r'(###|-|\d+\.) +(.*)', r)
+        k = {'###': h, '-': 'ul'}.get(m.group(1), 'ol') if m else 'p'
+        if not groups or groups[-1][0] != k or k == h:
+            groups.append((k, m.group(1)[:-1] if k == 'ol' else '', []))
+        groups[-1][2].append(txt(m.group(2)) if m else re.sub('^ +', lambda s: '&nbsp;' * len(s.group()), txt(r)))
+    return ''.join('<%s%s>%s</%s>' % (k, ' start="%s"' % start if start not in ('', '1') else '', '<br>'.join(rs) if k in ('p', h) else ''.join('<li>%s</li>' % x for x in rs), k) for k, start, rs in groups)
+
+
+RAW = re.compile(r'```|\|\s*-{3,}|`[^`\n]{1,80}`|\*\*|(?<![\w*])\*-?[A-Za-z][^*\n]{0,60}[^\s*]\*(?![\w*])|(?:<p>|<br>)\s*\|[^<]*\|')
+
+
+def raw_marks(page):
+    """Formatting marks that a reader would see. Code is left out, because a star or a stroke belongs there."""
+    return RAW.findall(re.sub(r'<(code|script|style)\b.*?</\1>|="[^"]*"', ' ', page, flags=re.S))
 
 
 def picture(c):
@@ -85,6 +112,7 @@ CSS = '''/* Course pages that open (open_course_parts.py) */
 .oc ul,.oc ol,.oc-next ul{padding-inline-start:24px;margin:0 0 16px}.oc li,.oc-next li{margin:6px 0}.oc p{margin:0 0 14px}.oc dt{font-weight:700}.oc dd{margin:0 0 10px}
 .oc-road{display:block;width:100%;height:auto;margin:14px 0 22px}.oc-road text{font:700 24px system-ui,sans-serif;text-anchor:middle;fill:#10212f}
 .oc-tab{overflow-x:auto;margin:14px 0}.oc-tab table{border-collapse:collapse;width:100%}.oc-tab th,.oc-tab td{border:1px solid var(--line);padding:8px 10px;text-align:start}
+.oc code{font-family:ui-monospace,Consolas,monospace;font-size:.94em}.oc pre{overflow-x:auto;margin:14px 0;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--oc-card);line-height:1.5}
 .oc-ex{margin:12px 0;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--oc-card)}
 .oc summary{cursor:pointer;font-weight:700;min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border:1.5px solid currentColor;border-radius:10px;list-style:none}.oc summary::-webkit-details-marker{display:none}.oc summary::after{content:"+";margin-inline-start:10px}.oc details[open] summary::after{content:"\\2212"}
 .oc-q{border:0;padding:0;margin:0 0 26px;min-width:0}.oc-q legend{font-weight:700;margin-bottom:8px;padding:0}.oc-q button{display:block;width:100%;text-align:start;margin:0 0 8px;min-height:46px;padding:10px 16px;border:1.5px solid var(--line);border-radius:10px;background:var(--oc-card);color:inherit;font:inherit;cursor:pointer}

@@ -72,6 +72,8 @@ def page(c, group):
                + ('<p><b>More first lessons in this pathway, free to read</b></p><ul>%s</ul>' % ''.join(f'<li><a href="{address(x)}">{E(x["title"])}</a></li>' for x in more) if more else '') + '</section>')
     else:
         add = f'<p>{ask}</p>'
+    marks = parts.raw_marks(chain + add)
+    if marks: raise SystemExit(f'{name}: a reader would see formatting marks: {marks[:3]}')
     return write(name, start + '<ol class="sw-chain">' + chain + '</ol>' + own(add) + rest)
 
 
