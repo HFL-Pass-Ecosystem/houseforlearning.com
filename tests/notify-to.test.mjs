@@ -1,0 +1,17 @@
+import test from 'node:test'; import assert from 'node:assert';
+import { siteFromHost, notifyForSite } from '../drafts/ajan-handoff-request/notify-to.mjs';
+import { readFileSync } from 'node:fs';
+const mockFetch = () => { const c = { calls: [] }; return { c, fn: async (url, opt) => { c.calls.push({ url, body: JSON.parse(opt.body) }); return { ok: true }; } }; };
+test('host maps to the owner-chosen mailbox', async () => { const m = mockFetch();
+  const r = await notifyForSite('www.houseforlearning.com:443', 'S', ['x'], { fetchFn: m.fn, apiKey: 'k' });
+  assert.equal(r.sent, true); assert.deepEqual(m.c.calls[0].body.to, ['hfl.ceo@hfl-pass.com']); });
+test('client body cannot change the recipient (only the host is read)', async () => { const m = mockFetch();
+  await notifyForSite('avyramicrosystems.com', 'S', ['x'], { fetchFn: m.fn, apiKey: 'k' }); assert.deepEqual(m.c.calls[0].body.to, ['promoters@avyramicrosystems.com']); });
+test('unknown or missing host fails closed with no call', async () => { const m = mockFetch();
+  assert.equal((await notifyForSite('evil.example', 'S', ['x'], { fetchFn: m.fn, apiKey: 'k' })).reason, 'unknown-site');
+  assert.equal((await notifyForSite('', 'S', ['x'], { fetchFn: m.fn, apiKey: 'k' })).reason, 'unknown-site');
+  assert.equal(m.c.calls.length, 0); });
+test('no key means no call', async () => { const m = mockFetch(); assert.equal((await notifyForSite('hfl-pass.com', 'S', ['x'], { fetchFn: m.fn, apiKey: '' })).reason, 'not-configured'); assert.equal(m.c.calls.length, 0); });
+test('network error is caught and reported', async () => { const r = await notifyForSite('hfl-pass.com', 'S', ['x'], { fetchFn: async () => { throw new Error('down'); }, apiKey: 'k' }); assert.equal(r.reason, 'network'); });
+test('host parsing rejects lookalikes', () => { assert.equal(siteFromHost('houseforlearning.com.evil.example'), null); assert.equal(siteFromHost('constructor'), null); });
+test('preview button is hidden unless enabled', () => { const h = readFileSync('drafts/ajan-handoff-request/preview-button.html', 'utf8'); assert.match(h, /id="ask-person" hidden/); assert.match(h, /=== true/); });

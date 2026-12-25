@@ -1,0 +1,8 @@
+<!-- DRAFT, DISABLED BY DEFAULT. Not linked from any page. Shows only when the page sets window.AJAN_HANDOFF_PREVIEW = true. -->
+<div id="ask-person" hidden>
+  <a href="/ask-a-person" class="btn" id="ask-person-link">Ask a person</a>
+  <p class="note">A person will read your message. We cannot promise a reply time. Nothing is recorded.</p>
+</div>
+<script>
+  if (window.AJAN_HANDOFF_PREVIEW === true) document.getElementById('ask-person').hidden = false;
+</script>
