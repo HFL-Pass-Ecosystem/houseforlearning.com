@@ -74,12 +74,12 @@ def support():
     main += index([("getting-help", "Getting help"), ("who", "Who helps"), ("access", "Accessibility"), ("adjustments", "Adjustments"),
                    ("stations", "Where you study"), ("wellbeing", "Well-being"), ("parents", "Parents")])
     # The least a public site needs under the member support standard (13 Nov 2026, proposals): a route that reaches a
-    # person and says how the reply comes, a stated reply time, a written route when no reply comes, and a line of known
-    # problems. The times and the second-request route are proposed until the owner confirms them; edit KNOWN to list a fault.
+    # person and says how the reply comes, a written route when no reply comes, and a line of known problems. No reply time
+    # is shown until the owner confirms one (proposed: one working day, second request after two); edit KNOWN to list a fault.
     main += row("getting-help", "getting help", "How to reach us, and when", ruled([
         ("write to the team", "Use the contact form", "Choose the topic closest to your question and say which page, unit or course it is about. Please leave out passwords, codes and bank details. We reply by email to the address you give."),
-        ("reply time", "A first reply within one working day", "This reply time is proposed and not yet confirmed."),
-        ("no reply yet", "Write again after two working days", "Begin your message with the words “Second request”. A second request goes to the person who leads that team, who answers in writing. This route is proposed and not yet confirmed."),
+        ("our reply", "We answer by email", "A person on our team reads your message and writes back to the address you give."),
+        ("no reply yet", "Write to us again", "Begin your message with the words “Second request”, so that we see at once that you are still waiting."),
         ("known problems", KNOWN[0], KNOWN[1]),
     ]) + '<div class="ctas">' + BTN.format("contact.html#message-form", "Write to the team") + "</div>")
     main += row("who", "who helps you", "People and guides on your side", ruled([

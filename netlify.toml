@@ -22,15 +22,15 @@
 # The app and the member's account live on the platform; this site gives them its own short addresses.
 [[redirects]]
   from = "/app"
-  to = "https://ahfl-platform-9iuq.onrender.com/app/"
+  to = "https://hfl-pass.com/app/"
   status = 302
 [[redirects]]
   from = "/app/"
-  to = "https://ahfl-platform-9iuq.onrender.com/app/"
+  to = "https://hfl-pass.com/app/"
   status = 302
 [[redirects]]
   from = "/my-pass"
-  to = "https://ahfl-platform-9iuq.onrender.com/start"
+  to = "https://hfl-pass.com/start"
   status = 302
 
 [[redirects]]

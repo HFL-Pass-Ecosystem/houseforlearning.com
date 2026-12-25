@@ -30,3 +30,8 @@
 .sw-btn{display:inline-block;padding:12px 22px;border-radius:10px;background:#0a2540;color:#fff!important;text-decoration:none;font-weight:700;border:2px solid #0a2540}
 .sw-btn.ghost{background:#fff;color:#0a2540!important}
 @media (max-width:640px){.sw-full,.sw-rel{columns:1}.sw{font-size:16px}}
+
+/* Scene strip (tools/add_scenes.py): it uses the space the heading had left empty under the text */
+.scene{display:block;width:100%;height:auto;aspect-ratio:1200/196;object-fit:cover;border-radius:14px;margin:14px 0 0}
+@media (max-width:640px){.scene{aspect-ratio:4/1;object-position:0 50%}}
+@media print{.scene{display:none}}
