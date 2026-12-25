@@ -34,3 +34,20 @@ export function buildRequest(input, cfg = CONFIG) {
 }
 
 export const failureResult = (cfg = CONFIG) => ({ ok: false, error: cfg.failure });
+
+// Delivery through the existing messages path, with the recipient passed in per site.
+// Dependencies are injected, so tests use mocks: nothing real is saved or sent by this draft.
+// Gap: the live notify() in netlify/functions/_lib.mjs reads one NOTIFY_TO for every site. Per-site routing
+// needs an approved change there; until then this draft only shows the intended mapping.
+export async function deliver(input, deps, cfg = CONFIG) {
+  const r = buildRequest(input, cfg);
+  if (!r.ok) return r;
+  const row = { ref: deps.makeRef ? deps.makeRef() : 'DRAFT', name: String(input.name).trim(), email: String(input.email).trim(),
+    topic: r.subject, message: r.body, site: String(input.site).toLowerCase(), page: 'ask-a-person (draft)' };
+  try {
+    const saved = await deps.save('messages', row);
+    if (!saved || saved.status !== 200) return failureResult(cfg);
+    await deps.notify(r.to, `Website message ${row.ref}: ${r.subject}`, [r.body]);
+    return { ok: true, ref: row.ref, to: r.to };
+  } catch { return failureResult(cfg); }
+}
