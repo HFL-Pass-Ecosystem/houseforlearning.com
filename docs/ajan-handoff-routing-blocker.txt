@@ -1,0 +1,18 @@
+SHARED-DEPLOYMENT ROUTING BLOCKER (review draft, internal)
+
+What SITE_IDENTITY does
+Each deployment reads one setting, SITE_IDENTITY, and sends every handoff to the mailbox for that one site.
+
+Why it is a blocker
+If one deployment serves more than one site, every request from that deployment goes to one mailbox. A deployment that serves both yantra-global.com and the Avyra domains would send Yantra requests to the Avyra mailbox, or the reverse.
+
+Unverified assumption
+An older note says the House for Learning hosting runs several sites from one service, chosen by path. That note is not confirmed. Until the live topology is checked, do not assume the setting is safe.
+
+Required before live use
+1. One deployment per site identity, with no shared deployment.
+2. A startup check that refuses to send when more than one domain is served by the deployment.
+3. Read-only confirmation from the hosting dashboard of which domains each deployment serves.
+
+Status
+Not verified. Nothing is live. No setting has been changed.

@@ -59,9 +59,9 @@
   // ----- handoff offer (disabled by default; offered only after an unresolved answer) -----
   var OFFER = { enabled: window.AJAN_HANDOFF_OFFER === true };
   function offerAfter(unresolved) {
-    if (!OFFER.enabled || !unresolved) return;
-    var d = add('bot', 'I could not fully answer that. If you would like a person to read your question, you can ask one. A person will read it. We cannot promise a reply time. This conversation is not recorded.');
-    var b = document.createElement('button'); b.type = 'button'; b.textContent = 'Ask a person'; b.onclick = function () { window.location.href = '/ask-a-person'; }; d.appendChild(b);
+    if (!OFFER.enabled) return;
+    var d = add('bot', unresolved ? 'I could not fully answer that. If you would like our team to look at your question, you can ask us. We cannot promise a reply time.' : 'If this did not help, you can ask our team.');
+    var b = document.createElement('button'); b.type = 'button'; b.textContent = 'Ask a person'; b.onclick = function () { window.location.href = '../ask-a-person/'; }; d.appendChild(b);
   }
 
   // ----- send -----
