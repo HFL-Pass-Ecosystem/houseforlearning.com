@@ -16,4 +16,4 @@ import one_bar  # noqa: E402
 SITE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "site")
 one_bar.apply(SITE, site="https://houseforlearning.com/", places={"learn": "courses.html", "market": "marketplace.html", "work": "workplace.html",
                             "pass": "/my-pass"}, app="/app", pages=one_bar.SHARED,
-              skip=("family-story", "member-home", "tools", "studio"))
+              skip=("family-story", "member-home", "tools", "studio"), guide="assets/site-guide.js")

@@ -161,11 +161,22 @@ JS = r"""/* One bar: the same services bar on every page of this family of sites
   /* The sidebar shows the services that fit the height of the screen; the rest are in "All services". */
   function fit() {
     var links = [].slice.call(bar.children).filter(function (n) { return /^t[2-5]\b/.test(n.className); });
-    links.forEach(function (n) { n.classList.remove('cut'); });
-    if (!wide.matches) return;
-    for (var i = links.length - 1; i >= 0 && bar.scrollHeight > bar.clientHeight; i--) {
-      if (!links[i].classList.contains('on')) links[i].classList.add('cut');
+    var extra = bar.querySelector('.guide');
+    function cut() {
+      for (var i = links.length - 1; i >= 0 && bar.scrollHeight > bar.clientHeight; i--) {
+        if (!links[i].classList.contains('on')) links[i].classList.add('cut');
+      }
     }
+    links.forEach(function (n) { n.classList.remove('cut'); });
+    bar.style.removeProperty('--one-snug');
+    if (!wide.matches) return;
+    if (extra) {  /* the map's button takes no service away: the places stand a little closer together instead */
+      extra.style.display = 'none';
+      cut();
+      extra.style.display = '';
+      for (var s = 1; s <= 12 && bar.scrollHeight > bar.clientHeight; s++) bar.style.setProperty('--one-snug', s + 'px');
+    }
+    cut();
   }
   function settle() {
     if (!bar || !styled || window.getComputedStyle(bar).position !== 'fixed') return;
@@ -272,6 +283,12 @@ JS = r"""/* One bar: the same services bar on every page of this family of sites
     window.setTimeout(settle, 1500);
     window.setTimeout(settle, 4000);
     window.addEventListener('resize', settle);
+    bar.addEventListener('one-bar-fit', fit);
+    if (C.guide) {  /* the map of this site puts its own button in the bar */
+      var guide = document.createElement('script');
+      guide.src = root + C.guide;
+      document.head.appendChild(guide);
+    }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build); else build();
 })();
@@ -338,12 +355,12 @@ body.has-one-bar { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px))
 
 /* Computers: the sidebar. One-bar.js takes away (.cut) the services that do not fit the height of the screen. */
 @media (min-width: 1200px) {
-  #one-bar { --one-side: 92px; top: 0; bottom: 0; left: auto; right: auto; inset-inline-start: 0; width: var(--one-side); flex-direction: column;
+  #one-bar { --one-side: 92px; --one-snug: 0px; top: 0; bottom: 0; left: auto; right: auto; inset-inline-start: 0; width: var(--one-side); flex-direction: column;
     justify-content: flex-start; gap: 1px; padding: 8px 6px; font-size: 12px; border-top-width: 0; border-inline-end-width: 1px;
     box-shadow: 0 0 14px rgba(11, 26, 46, .3); }
-  #one-bar > a, #one-bar > button { flex: 0 0 auto; min-height: 44px; padding: 3px 2px; gap: 1px; border-radius: 10px; }
+  #one-bar > a, #one-bar > button { flex: 0 0 auto; min-height: calc(44px - var(--one-snug)); padding: max(0px, 3px - var(--one-snug) / 2) 2px; gap: 1px; border-radius: 10px; }
   #one-bar > a span, #one-bar > button span { white-space: normal; overflow-wrap: break-word; }
-  #one-bar > a svg, #one-bar > button svg { width: 20px; height: 20px; padding: 2px 8px; }
+  #one-bar > a svg, #one-bar > button svg { width: 20px; height: 20px; padding: clamp(0px, 5px - var(--one-snug) / 2, 2px) 8px; }
   #one-bar > a.t2, #one-bar > a.t3, #one-bar > a.t4, #one-bar > a.t5 { display: flex; }
   #one-bar > a.cut { display: none; }
   #one-bar > button.more { order: -1; margin-bottom: 6px; min-height: 52px; }
@@ -358,8 +375,8 @@ body.has-one-bar { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px))
 }
 @media (min-width: 1500px) {
   #one-bar { --one-side: 168px; padding: 10px 8px; font-size: 14px; }
-  #one-bar > a, #one-bar > button { flex-direction: row; justify-content: flex-start; gap: 8px; min-height: 38px; padding: 2px 8px 2px 4px; text-align: start; }
-  #one-bar > a svg, #one-bar > button svg { padding: 3px 6px; }
+  #one-bar > a, #one-bar > button { flex-direction: row; justify-content: flex-start; gap: 8px; min-height: calc(38px - var(--one-snug)); padding: max(0px, 2px - var(--one-snug) / 2) 8px max(0px, 2px - var(--one-snug) / 2) 4px; text-align: start; }
+  #one-bar > a svg, #one-bar > button svg { padding: clamp(0px, 5px - var(--one-snug) / 2, 3px) 6px; }
   #one-bar > button.more { min-height: 46px; font-size: 15px; }
   #one-bar > a.app { min-height: 46px; padding: 2px 8px 2px 4px; }
   body.has-one-bar { --one-room: 168px; }
@@ -383,9 +400,10 @@ def _file(target):
 
 
 def config(site, places=None, accent=None, tint=None, app=None, match=None, skip=None, base=None, lift=True, langs=(), own="",
-           exists=None, bar=None):
+           exists=None, bar=None, guide=None):
     """The bar of one site. `own` is put before an address of this site: "" for a folder of pages, "/" for an application.
-    `bar` is this site's own list of services after the main places, when it differs from the family's (services.BAR)."""
+    `bar` is this site's own list of services after the main places, when it differs from the family's (services.BAR).
+    `guide` is the script of this site's map, "Find my way" (tools/site_guide), which the bar loads on every page."""
     def to(address):
         return own + address[len(site):] if address.startswith(site) else address
 
@@ -408,9 +426,12 @@ def config(site, places=None, accent=None, tint=None, app=None, match=None, skip
                 raise SystemExit("one_bar: page %r is not in this site" % target)
     used = {b["label"] for b in bar} | {"All services", services.APP_LABEL}
     words = {code: {k: v for k, v in table.items() if k in used} for code, table in services.WORDS.items()}
-    return {"bar": bar, "groups": groups, "app": app, "appLabel": services.APP_LABEL, "appIcon": services.ICONS["app"],
+    made = {"bar": bar, "groups": groups, "app": app, "appLabel": services.APP_LABEL, "appIcon": services.ICONS["app"],
             "moreIcon": services.ICONS["more"], "langs": list(langs), "words": words, "accent": accent, "tint": tint,
             "skip": skip, "base": base, "lift": lift}
+    if guide:
+        made["guide"] = guide
+    return made
 
 
 def script(settings):
@@ -422,7 +443,7 @@ def _write(path, text):
         f.write(text)
 
 
-def apply(out, site, places=None, accent=None, tint=None, app=None, skip=(), pages=True, bar=None):
+def apply(out, site, places=None, accent=None, tint=None, app=None, skip=(), pages=True, bar=None, guide=None):
     """Adds the bar to every page under `out`. `skip` holds folder names (relative to out) left alone.
     With pages=False only one-bar.js and one-bar.css are written, for a site whose shared script loads the bar. With
     pages=SHARED the script line goes only on the pages that do not load that shared script (assets/site.js)."""
@@ -432,7 +453,7 @@ def apply(out, site, places=None, accent=None, tint=None, app=None, skip=(), pag
     langs = sorted({m.group(1) for m in (LANG_FILE.match(n) for n in os.listdir(out)) if m})
     langs = [code for code in langs if code in services.WORDS and
              all(os.path.isfile(os.path.join(out, code + "-" + page)) for page in local if "/" not in page)]
-    settings = config(site, places, accent, tint, app, langs=langs, exists=lambda f: os.path.isfile(os.path.join(out, f)), bar=bar)
+    settings = config(site, places, accent, tint, app, langs=langs, exists=lambda f: os.path.isfile(os.path.join(out, f)), bar=bar, guide=guide)
     _write(os.path.join(out, "one-bar.js"), script(settings))
     _write(os.path.join(out, "one-bar.css"), CSS)
     done = 0
