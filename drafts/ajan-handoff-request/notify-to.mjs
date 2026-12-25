@@ -1,14 +1,15 @@
 // Draft (not live): per-site notification for the handoff only. It does NOT change netlify/functions/_lib.mjs.
-// Site identity comes from the server-side Host header (never from the request body). Unknown host fails closed.
+// Site identity comes ONLY from SITE_IDENTITY, a deployment setting the owner sets per site. The request Host header
+// is never read, because a client can control it. If SITE_IDENTITY is missing or not in the route table, nothing is sent.
 import { CONFIG } from './handoff-request.mjs';
 
-export function siteFromHost(hostHeader, routes = CONFIG.routes) {
-  const h = String(hostHeader || '').toLowerCase().replace(/:\d+$/, '').replace(/^www\./, '');
-  return Object.prototype.hasOwnProperty.call(routes, h) ? h : null; // fail closed
+export function deploymentSite(env = process.env, routes = CONFIG.routes) {
+  const s = String(env.SITE_IDENTITY || '').trim().toLowerCase();
+  return Object.prototype.hasOwnProperty.call(routes, s) ? s : null; // fail closed
 }
 
-export async function notifyForSite(hostHeader, subject, lines, { fetchFn, apiKey, from }, routes = CONFIG.routes) {
-  const site = siteFromHost(hostHeader, routes);
+export async function notifyForSite(subject, lines, { fetchFn, apiKey, from, env = process.env }, routes = CONFIG.routes) {
+  const site = deploymentSite(env, routes);
   if (!site) return { sent: false, reason: 'unknown-site' };
   if (!apiKey) return { sent: false, reason: 'not-configured' };
   const to = routes[site];
