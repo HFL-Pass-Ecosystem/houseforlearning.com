@@ -19,6 +19,8 @@ export async function notifyForSite(subject, lines, { fetchFn, apiKey, from, env
       headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
       body: JSON.stringify({ from: from || 'House for Learning <onboarding@resend.dev>', to: [to], subject, text: lines.join('\n') }),
     });
-    return { sent: r.ok === true, to, site };
+    // Provider acceptance is not proof of inbox delivery. Only the mail provider's accepted id is recorded.
+    const j = r.ok === true ? await r.json().catch(() => ({})) : {};
+    return { sent: r.ok === true && typeof j.id === 'string' && j.id.length > 0, providerAccepted: r.ok === true, to, site };
   } catch { return { sent: false, reason: 'network' }; }
 }

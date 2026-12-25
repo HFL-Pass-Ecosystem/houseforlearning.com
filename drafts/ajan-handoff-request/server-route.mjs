@@ -18,7 +18,9 @@ export async function handleRequest(clientBody, deps, routes = SERVER_ROUTES) {
   try {
     const saved = await deps.save('messages', { name: String(safe.name).trim(), email: String(safe.email).trim(), topic: r.subject, message: r.body, site: String(safe.site).toLowerCase(), page: 'ask-a-person (draft)' });
     if (!saved || saved.status !== 200) return failureResult();
-    await deps.notify(to, `Website message: ${r.subject}`, [r.body]);
-    return { ok: true, to };
+    let alert = { sent: false, reason: 'not-attempted' };
+    try { alert = await deps.notify(to, `Website message: ${r.subject}`, [r.body]) || alert; } catch { alert = { sent: false, reason: 'error' }; }
+    if (alert.sent === true) return { ok: true, status: 'saved-and-alerted', message: CONFIG.saved, to };
+    return { ok: true, status: 'saved-alert-failed', message: CONFIG.savedOnly, to, reason: alert.reason || 'not-verified' };
   } catch { return failureResult(); }
 }

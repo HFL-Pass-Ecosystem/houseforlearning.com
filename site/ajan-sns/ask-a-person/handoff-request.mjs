@@ -2,7 +2,7 @@
 // Sends nothing. The caller decides what to do with the result. Recording is off by default.
 export const CONFIG = {
   recording: false,              // must stay false unless recording is really in place and the wording is approved
-  consentText: 'I agree that my message will be passed to our team to answer my request. I understand I may not get an immediate reply.',
+  consentText: 'I agree that my request may be read by a person on our team. I understand I may not get a reply, and no reply time is promised.',
   routes: {                      // mailboxes as chosen by the owner, 25 Dec 2026
     'hfl-phygital-markets.com': 'hfl.ceo@hfl-pass.com',
     'houseforlearning.com': 'hfl.ceo@hfl-pass.com',
@@ -14,6 +14,8 @@ export const CONFIG = {
   },
   topics: ['Call request', 'Account or request', 'Support item', 'Website problem'],
   failure: 'We could not save your request just now. Please try again later.',
+  savedOnly: 'Your request has been saved. We could not send an alert about it, so please contact us again if you do not hear back.',
+  saved: 'Your request has been saved. It may be read by a person on our team. We cannot promise a reply time.',
 };
 
 const isEmail = (v) => /^[^\s@]{1,64}@[^\s@]{1,190}\.[^\s@]{2,}$/.test(v);

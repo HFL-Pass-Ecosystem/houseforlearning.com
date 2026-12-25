@@ -6,7 +6,7 @@
 </head><body>
 <main>
 <h1>Ask a person</h1>
-<p>Tell us what you need. A person will read your message. We cannot promise a reply time.</p>
+<p>Tell us what you need. Your request may be read by a person on our team. We cannot promise a reply time.</p>
 <form id="f">
 <label>Website <select name="site" required>
 <option value="hfl-phygital-markets.com">HFL Phygital Markets</option>
@@ -20,8 +20,7 @@
 <label>Your email <input name="email" type="email" required maxlength="190"></label>
 <label>Topic <select name="topic" required><option>Call request</option><option>Account or request</option><option>Support item</option><option>Website problem</option></select></label>
 <label>Message <textarea name="message" maxlength="2000"></textarea></label>
-<label><input type="checkbox" name="consent" required> I agree that my message will be read by a person to answer my request. I understand I may not get an immediate reply.</label>
-<p class="note">This conversation is not recorded.</p>
+<label><input type="checkbox" name="consent" required> I agree that my request may be read by a person on our team. I understand I may not get a reply, and no reply time is promised.</label>
 <button type="submit">Send request</button>
 <p id="out" role="status"></p>
 </form>
@@ -31,7 +30,7 @@ import { buildRequest, failureResult } from './handoff-request.mjs';
 document.getElementById('f').addEventListener('submit', (e) => {
   e.preventDefault(); const d = Object.fromEntries(new FormData(e.target));
   const r = buildRequest({ ...d, consent: e.target.consent.checked });
-  document.getElementById('out').textContent = r.ok ? 'Thank you. Your request has been prepared.' : r.error;
+  document.getElementById('out').textContent = r.ok ? 'Request checked. Live sending is not connected in this draft, so nothing has been sent.' : r.error;
 });
 </script>
 </body></html>

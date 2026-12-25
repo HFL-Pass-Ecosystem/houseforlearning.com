@@ -60,7 +60,7 @@
   var OFFER = { enabled: window.AJAN_HANDOFF_OFFER === true };
   function offerAfter(unresolved) {
     if (!OFFER.enabled) return;
-    var d = add('bot', unresolved ? 'I could not fully answer that. If you would like our team to look at your question, you can ask us. We cannot promise a reply time.' : 'If this did not help, you can ask our team.');
+    var d = add('bot', unresolved ? 'I could not fully answer that. If you would like a person on our team to look at your question, you can ask us. We cannot promise a reply time.' : 'If this did not help, you can ask our team.');
     var b = document.createElement('button'); b.type = 'button'; b.textContent = 'Ask a person'; b.onclick = function () { window.location.href = '../ask-a-person/'; }; d.appendChild(b);
   }
 
