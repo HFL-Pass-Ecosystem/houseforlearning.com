@@ -81,4 +81,4 @@ for slug, h1, kick, lede, vp, index in PAGES:
         body = OVERVIEW
         p = post.replace('<script src="assets/vidyapeetha.js" defer></script>\n', '').replace('<script src="assets/vidyapeetha.js" defer></script>', '')
     open(os.path.join(SITE, slug + '.html'), 'w', encoding='utf-8').write(t + f'<main id="main" tabindex="-1">{hero}{body}</main>' + p)
-print('Vidyapeetha pages written')
+print('Vidyapeetha pages written. Now run build_before_signin.py: it adds what a visitor reads before signing in.')

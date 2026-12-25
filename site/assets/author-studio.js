@@ -24,7 +24,7 @@
   function row(kids, c) { var d = el('div', c || 'au-row'); kids.forEach(function (k) { d.appendChild(k); }); return d; }
 
   A.ready.then(function () {
-    if (!A.signedIn()) { box.appendChild(el('p', '', 'Sign in first.')); var a = el('a', 'btn', 'Sign in'); a.href = 'login.html'; box.appendChild(a); return; }
+    if (!A.signedIn()) { box.textContent = ''; box.appendChild(el('p', '', 'Sign in to open this page.')); var a = el('a', 'btn', 'Sign in'); a.href = 'login.html'; box.appendChild(a); return; }
     if (A.mode !== 'server') { box.appendChild(say('Author Studio keeps your courses in your member account. Please sign in with your member account (this browser is in test mode).', true)); return; }
     home();
   });

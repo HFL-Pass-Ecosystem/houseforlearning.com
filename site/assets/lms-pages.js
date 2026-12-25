@@ -10,7 +10,7 @@
   function say(msg, bad) { var p = el('p', 'acc-msg' + (bad ? ' bad' : ''), msg); p.setAttribute('role', 'status'); return p; }
   function bar(c, t) { var w = el('div', 'acc-prog'); w.setAttribute('role', 'progressbar'); w.setAttribute('aria-valuemin', '0'); w.setAttribute('aria-valuemax', String(t)); w.setAttribute('aria-valuenow', String(c)); var s = el('span'); s.setAttribute('data-w', String(t ? Math.round(100 * c / t) : 0)); w.appendChild(s); return w; }
   function dt(v) { try { return new Date(v).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }); } catch (e) { return ''; } }
-  function signin() { box.appendChild(el('p', '', 'Sign in first.')); box.appendChild(link('login.html', 'Sign in')); }
+  function signin() { box.appendChild(el('p', '', 'Sign in to open this page.')); box.appendChild(link('login.html', 'Sign in')); }
   /* One clear way in when a member has no course yet: a ready test course, then the full list. */
   var TRY = 'course-eu-01.html';
   function tryFirst(msg) {
