@@ -54,10 +54,13 @@ def _block(rows, h):
 
 RAW = re.compile(r'```|\|\s*-{3,}|`[^`\n]{1,80}`|\*\*|(?<![\w*])\*-?[A-Za-z][^*\n]{0,60}[^\s*]\*(?![\w*])|(?:<p>|<br>)\s*\|[^<]*\|')
 
+# Words that the site's quality gate takes for a fault of the page: an unfilled field, or a value that a program left out.
+FAULT = re.compile(r'\[(?:price|name|date|amount|phone|email)\]|\bundefined\b|lorem ipsum', re.I)
+
 
 def raw_marks(page):
     """Formatting marks that a reader would see. Code is left out, because a star or a stroke belongs there."""
-    return RAW.findall(re.sub(r'<(code|script|style)\b.*?</\1>|="[^"]*"', ' ', page, flags=re.S))
+    return RAW.findall(re.sub(r'<(code|script|style)\b.*?</\1>|="[^"]*"', ' ', page, flags=re.S)) + FAULT.findall(re.sub('<[^>]+>', ' ', page))
 
 
 def picture(c):

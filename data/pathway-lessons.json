@@ -31686,7 +31686,7 @@
     "Write a clear and friendly standard letter"
    ],
    "why": "Hanna answered the question \"How do I change my delivery date?\" fourteen times last week. She wrote fourteen different emails. A template would have given her back most of a morning and every customer the same correct answer.",
-   "idea": "A template is a letter that has been written once with great care, so that it can be used many times. It pays when the same kind of message goes out at least a few times a month: confirming an appointment, answering a common question, sending a document, reminding someone of a payment, or declining politely.\n\n### Three kinds of text\nLook at five old letters of the same kind and mark them.\n- **Fixed text** stays the same every time, such as your opening hours.\n- **Variables** change every time: name, date, reference, amount. Write them in square brackets and capitals, for example [CUSTOMER NAME]. Nobody can overlook that by accident.\n- **Optional parts** are used in some cases only. Mark the start, the end and the condition: \"[IF PAID BY CARD] ... [END IF]\".\n\n### The order that works\n1. **Subject line:** purpose and reference. \"Your appointment on [DATE], reference [REF]\".\n2. **Greeting** with the name.\n3. **The main point** in the first two lines.\n4. **Details** the reader needs, in a short list.\n5. **What happens next:** who does what, by which date.\n6. **Close,** with a real name, role and phone number.\n\nWrite as a helpful person would speak. \"Please send us the signed form by [DATE]\" is better than \"We hereby request that the undersigned form be returned\". Keep one idea in each sentence. Use one date style that cannot be misread: \"4 May 2026\", because 04/05 means April in some countries and May in others.\n\n### Look after it\nGive the template a name, an owner and a date: \"Appointment confirmation, owner Hanna, checked 2 March 2026\". Store one master copy in a shared folder that people copy from but do not write in. Check it every six months, or on the day that a price, address or rule changes. An old template repeats an old mistake very efficiently.",
+   "idea": "A template is a letter that has been written once with great care, so that it can be used many times. It pays when the same kind of message goes out at least a few times a month: confirming an appointment, answering a common question, sending a document, reminding someone of a payment, or declining politely.\n\n### Three kinds of text\nLook at five old letters of the same kind and mark them.\n- **Fixed text** stays the same every time, such as your opening hours.\n- **Variables** change every time: name, date, reference, amount. Write them in square brackets and capitals, for example [CUSTOMER NAME]. Nobody can overlook that by accident.\n- **Optional parts** are used in some cases only. Mark the start, the end and the condition: \"[IF PAID BY CARD] ... [END IF]\".\n\n### The order that works\n1. **Subject line:** purpose and reference. \"Your appointment on [VISIT DATE], reference [REF]\".\n2. **Greeting** with the name.\n3. **The main point** in the first two lines.\n4. **Details** the reader needs, in a short list.\n5. **What happens next:** who does what, by which date.\n6. **Close,** with a real name, role and phone number.\n\nWrite as a helpful person would speak. \"Please send us the signed form by [RETURN DATE]\" is better than \"We hereby request that the undersigned form be returned\". Keep one idea in each sentence. Use one date style that cannot be misread: \"4 May 2026\", because 04/05 means April in some countries and May in others.\n\n### Look after it\nGive the template a name, an owner and a date: \"Appointment confirmation, owner Hanna, checked 2 March 2026\". Store one master copy in a shared folder that people copy from but do not write in. Check it every six months, or on the day that a price, address or rule changes. An old template repeats an old mistake very efficiently.",
    "words": [
     [
      "Template",
@@ -31712,7 +31712,7 @@
    "ex": [
     [
      "An email reads: \"Dear Mr Silva, your order 5521 will arrive on 12 June. If you paid on delivery terms, have 85.00 ready.\" Turn it into a template.",
-     "\"Dear [NAME], your order [ORDER NUMBER] will arrive on [DELIVERY DATE]. [IF PAYMENT ON DELIVERY] Please have [AMOUNT AND CURRENCY] ready. [END IF]\". There are four variables and one optional part. The currency was missing in the old email, so the template asks for it."
+     "\"Dear [CUSTOMER NAME], your order [ORDER NUMBER] will arrive on [DELIVERY DATE]. [IF PAYMENT ON DELIVERY] Please have [AMOUNT AND CURRENCY] ready. [END IF]\". There are four variables and one optional part. The currency was missing in the old email, so the template asks for it."
     ],
     [
      "Hanna spends 9 minutes on each of 14 emails a week. With a template she needs 3 minutes each. Writing the template took 42 minutes. What does she gain?",
@@ -34925,7 +34925,7 @@
    "ex": [
     [
      "A sketch shows a shirt with no back view. What problems follow?",
-     "The yoke, the back pleat, the shoulder seam position and the hem shape are all undefined, so each maker guesses differently and two samples come back unalike. Add a back flat with the yoke depth, the pleat position and width, and the hem curve measured from the side seam."
+     "The yoke, the back pleat, the shoulder seam position and the hem shape are all left open, so each maker guesses differently and two samples come back unalike. Add a back flat with the yoke depth, the pleat position and width, and the hem curve measured from the side seam."
     ],
     [
      "A dress needs 1.8 m plain. The fabric is a one-way velvet, and the customer wants a check version too. What should be allowed?",
@@ -34933,7 +34933,7 @@
     ]
    ],
    "task": "Draw one garment you intend to make as a technical flat, front and back, with every seam, dart, opening, pocket and topstitch line shown. Write the specification beside it with fabric, closures, finished measurements and tolerances.",
-   "standard": "Both views are drawn in proportion with no undefined seam or opening, every pocket and topstitch line has a measurement from a named point, and the specification states fabric, finished measurements and a tolerance for each.",
+   "standard": "Both views are drawn in proportion with every seam and opening shown, every pocket and topstitch line has a measurement from a named point, and the specification states fabric, finished measurements and a tolerance for each.",
    "quiz": [
     {
      "q": "Which drawing does a maker work from?",
@@ -34972,7 +34972,7 @@
      "q": "Why draw the back view?",
      "o": [
       "Customers look at the back first",
-      "Most undefined details sit at the back",
+      "Most forgotten details sit at the back",
       "Patterns are cut from the back",
       "It is easier to draw than the front"
      ],
