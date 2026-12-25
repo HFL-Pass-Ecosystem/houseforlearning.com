@@ -56,6 +56,14 @@
     try { rec.start(); } catch (e) { /* already started */ }
   };
 
+  // ----- handoff offer (disabled by default; offered only after an unresolved answer) -----
+  var OFFER = { enabled: window.AJAN_HANDOFF_OFFER === true };
+  function offerAfter(unresolved) {
+    if (!OFFER.enabled || !unresolved) return;
+    var d = add('bot', 'I could not fully answer that. If you would like a person to read your question, you can ask one. A person will read it. We cannot promise a reply time. This conversation is not recorded.');
+    var b = document.createElement('button'); b.type = 'button'; b.textContent = 'Ask a person'; b.onclick = function () { window.location.href = '/ask-a-person'; }; d.appendChild(b);
+  }
+
   // ----- send -----
   function send() {
     if (busy) return; var text = msg.value.trim(); if (!text && !files.length) return;
@@ -65,7 +73,7 @@
       .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
       .then(function (x) {
         wait.remove(); if (!x.ok) { add('bot', x.j.error || 'Something went wrong. Please try again.'); return; }
-        var j = x.j; add('bot', j.reply, { sources: j.output ? [] : j.sources, meta: (j.notes || []).join(' ') || undefined }); history.push({ role: 'bot', text: j.reply }); say(j.reply);
+        var j = x.j; add('bot', j.reply, { sources: j.output ? [] : j.sources, meta: (j.notes || []).join(' ') || undefined }); history.push({ role: 'bot', text: j.reply }); say(j.reply); offerAfter(j.engine === 'ajan-rules' && !j.studio && !(j.sources && j.sources.length));
       }).catch(function () { wait.remove(); add('bot', 'I could not reach the desk. Please check your connection and try again.'); })
       .then(function () { busy = false; });
   }
