@@ -53,6 +53,7 @@ BAR = [
     ("Library", "book", YG + "library/"),
     ("Invest", "growth", AHFL + "partners.html"),
     ("Co-working", "desk", YG + "members/spaces/"),
+    ("HFL One", "chip", PASS + "one/"),
     ("Business apps", "chip", PASS + "apps"),
     ("My order", "box", YG + "order/"),
     ("Help", "help", HFL + "support.html"),
