@@ -1,0 +1,43 @@
+// DEMO DATA ONLY. Names are made up. No real people, prices or payments.
+window.SUITE={
+compare:[
+// [system, tab, area, world-class offers, we have (D = works in this demo, P = planned), we go beyond]
+['LMS','lms','Skills map and next step','Skills graph, personal learning path','D: skill levels, next lesson picked from your weakest skill','Each skill also shows earning paths and gigs that use it (learn and earn in one place)'],
+['LMS','lms','Questions inside lessons','Interactive video with quiz points','D: pause-and-think lesson player (PR 386)','Answer by voice or typing; 70-20-10 do, share, learn panel on every lesson'],
+['LMS','lms','Spaced review','Review reminders','D: review cards come back after 1, 3, 7 days','Cards tie back to a real task at work (Workplace tab)'],
+['LMS','lms','Learning helper','AI tutor or chat','D: answers from the lesson words only, paid AI off','Hands over to a real trainer with the lesson second saved; spend caps before any paid AI'],
+['LMS','lms','Streaks and goals','Streaks, badges','D: daily goal and streak','Impact and gratitude wall, referral rewards, certificates'],
+['EMS','ems','Wallet and payouts','Earnings dashboard','D: wallet with a clear ledger','Bank and UPI only; every deduction explained in plain words'],
+['EMS','ems','Fees','Hidden or percentage fees','D: pay as you go, 20% admin charge shown ON TOP before you agree','Fee calculator for buyer and earner; free offers for beginners'],
+['EMS','ems','Referral','Invite codes','D: personal referral code and counter','Rewards rules owner-controlled; no auto-payout'],
+['EMS','ems','Earning paths','Career suggestions','D: skills linked to sample gigs','Paths for people with no computer experience; voice first'],
+['AMS','ams','Course builder','Drag-and-drop outline, AI outline','D: modules and lessons, reorder, status flow','Quality gates (goal, question, words, access check) before publish'],
+['AMS','ams','Review and approval','Review workflow','D: Draft, Review, Approved, Published with a reviewer step','Trainer and subject check recorded for every lesson'],
+['AMS','ams','Accessibility','Captions, alt text','D: access check is a publish gate','Plain-words check and voice version'],
+['TMS','tms','Cohort view','Roster with progress','D: 8 demo learners with progress and last seen','At-risk flag with the reason shown in plain words'],
+['TMS','tms','Nudges and grading','Reminders, gradebook','D: send nudge (logged), grading queue with feedback','Learner questions from the lesson player land in the same inbox'],
+['TMS','tms','Class kit','Session plans','D: checklist before each class, attendance','Hybrid: room, screen or both (Phygital)'],
+['Work','work','Tasks and team','Boards, chat','D: three-column board, team room','Same login as learning; tasks sync across devices (planned)'],
+['Work','work','Time log','Time tracking','D: log minutes against a task','Hours feed earning records'],
+['Market','market','Find and sell','Search, filters, listings','D: search, category filter, sort','Courses, kits, hours and services in one place; local-first'],
+['Market','market','Safe payment steps','Escrow-style holding','D: Request, Pay held, Deliver, Release (simulated)','Admin charge on top, dispute step, honest reviews after release'],
+['Career','career','Career match','Career quiz, role suggestions','D: 29 pathways with 7 steps each, role match % from the steps you tick, next step shown, goal saved','Every step tied to the same levels L1 to L7 used in the courses; same data feeds the portal pages'],
+['Market','market','Reviews','Ratings','D: rate after release only','Only people who completed an order can review']
+],
+skills:[['Safety basics',60],['Reading drawings',35],['Wiring practice',20],['Tools and testing',45],['Reporting',25],['Customer talk',50],['Basic maths',55],['Digital basics',40]],
+quiz:{ 'Safety basics':['What do you do first before touching a wire?',['Switch off power','Wear gloves only'],0],
+ 'Reading drawings':['What does a drawing symbol stand for?',['A part or device','A colour'],0],
+ 'Wiring practice':['How do you confirm a wire is dead?',['Use a tester','Trust the switch'],0],
+ 'Tools and testing':['Which tool checks voltage?',['Tester','Hammer'],0],
+ 'Reporting':['What goes in a short check log?',['What you checked','Nothing'],0],
+ 'Customer talk':['A customer is worried. You...',['Listen first','Walk away'],0],
+ 'Basic maths':['10% of 200 is...',['20','2'],0],
+ 'Digital basics':['A strong password is...',['Long and private','Your name'],0]},
+cards:[['Say the four safety words','Off, test, dry, buddy'],['What is a short circuit?','Current takes an unplanned shorter path'],['Why log your checks?','It protects you and your team'],['Admin charge rule','20% added on top, shown before you agree']],
+learners:[['Demo Asha',82,1],['Demo Bilal',64,3],['Demo Chen',35,9],['Demo Divya',91,0],['Demo Elan',48,6],['Demo Farah',71,2],['Demo Gopal',22,12],['Demo Hana',58,4]],
+grading:[['Demo Bilal','Wiring plan, task 2'],['Demo Elan','Safety log, task 1'],['Demo Hana','Reading drawings, task 3']],
+listings:[['Safe Wiring Basics (course)','course',25,4.7],['Starter tool kit (demo)','kit',40,4.2],['2 hours: drawing help','hours',18,4.9],['Site safety check (service)','service',60,4.5],['Reporting templates','kit',9,4.1],['Level 1 coaching session','hours',30,4.8],['Panel labelling service','service',45,4.3],['Maths for trades (course)','course',20,4.6]],
+tasks:[['Check 2 open tasks',0],['Send the weekly update',0],['Read team notes',1],['Update safety log',2]],
+team:[['Demo Lead','Good morning team. Weekly update at 5 PM.'],['Demo Peer','Panel photos uploaded to shared files (demo).']],
+outline:[['Module 1: Safety',['Why safety first','Spot the danger']],['Module 2: First checks',['Power off and test']]]
+};
