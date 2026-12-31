@@ -1,0 +1,75 @@
+{
+ "_note": "Column contracts for the SharePoint Learning Exchange lists drafted by Copilot. Rows are produced as draft files only (data/portal/lx-export/); nothing is written to SharePoint from here. Learner, author and trainer codes are pseudonymous (L-0001, A-0001, T-0001); names, emails and phone numbers are rejected.",
+ "sites": [
+  "houseforlearning.com",
+  "hfl-pass.com",
+  "hfl-phygital-markets.com",
+  "hflglobalinvestments.com"
+ ],
+ "sites_note": "The LX design names five HFL websites; four are known here. The fifth is not confirmed, so rows with any other website value are rejected until it is added.",
+ "lists": {
+  "LX Courses": [
+   "Title",
+   "CourseCode",
+   "Collection",
+   "Wave",
+   "Level",
+   "MCVA",
+   "PathwayCode",
+   "Website",
+   "RightsStatus",
+   "ContentVersion",
+   "IdempotencyKey"
+  ],
+  "LX Sandesha Post Office": [
+   "Title",
+   "EnvelopeId",
+   "EnvStage",
+   "Status",
+   "FromAgent",
+   "ToAgent",
+   "CourseCode",
+   "Level",
+   "PayloadHash",
+   "IdempotencyKey",
+   "CreatedAtUtc"
+  ],
+  "LX Approvals": [
+   "Title",
+   "ApprovalId",
+   "ActionType",
+   "Target",
+   "RequestedBy",
+   "RequestedRole",
+   "Scope",
+   "Reason",
+   "RequestedAtUtc",
+   "Status",
+   "DecidedBy",
+   "DecidedAtUtc",
+   "IdempotencyKey"
+  ]
+ },
+ "env_stages": [
+  "1_CREATED",
+  "2_ASSURED",
+  "3_MEDIA_WEB_STAGED",
+  "4_RELEASE_GATED"
+ ],
+ "agents": {
+  "AGT-GEM-NLM": "gemini_notebooklm",
+  "AGT-COP-BOOKS": "copilot",
+  "AGT-OAI-STUDIO": "openai",
+  "AGT-CLD-WORKFORCE": "claude",
+  "AGT-COP-AUDIT": "copilot"
+ },
+ "approval_actions": [
+  "publish",
+  "share",
+  "permission_grant",
+  "permission_revoke",
+  "group_member",
+  "external_send",
+  "delete"
+ ]
+}

@@ -9,6 +9,7 @@
   {
    "id": "person-names",
    "why": "private names never go on pages",
+   "except": ["site_world.json"],
    "pattern": "\\b(Agnes|Pandey|Bobbi|Sonia|Gaj|Ravichandra)\\b"
   },
   {

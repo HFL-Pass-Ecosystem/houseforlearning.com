@@ -12,11 +12,11 @@
       'Open My learning home. The box at the top tells you your next step.',
       'The journey strip shows five steps: join, learn, check, certificate, grow. A step turns on when you finish it.',
       'Use the hub cards to open My courses, My board, Plan my growth and the start pages.']],
-    ['learner', 'Join a course', 'courses-all.html', 'Open a course and unlock every module.', [
+    ['learner', 'Join a course', 'courses-all.html', 'Open a course, read its first part and ask to join.', [
       'Open any course page. You can read the outline and Module 1 as a preview.',
-      'Press Join this course in the bar at the top.',
-      'Choose bank or UPI. Today this is a test payment: no real money is taken.',
-      'Press I have paid (test). The same course page opens with every module unlocked.']],
+      'Press Ask to join this course in the bar at the top.',
+      'Fill in your name and email and send your request. Nothing is paid now.',
+      'Our team answers you by email.']],
     ['learner', 'Learn unit by unit', 'members-courses.html', 'Keep your place and see your progress.', [
       'Press Start (or Continue) in the course bar. It opens the next unit for you.',
       'Read, watch or practise the unit.',

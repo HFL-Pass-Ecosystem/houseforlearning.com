@@ -107,7 +107,7 @@
     requestAnimationFrame(function(){ requestAnimationFrame(function(){ card.classList.add('in'); }); });
     announce(c.title+'. We have your message.');
     setTimeout(function(){ ticks.textContent='✓✓'; stt.textContent='Received'; }, T.recv);
-    setTimeout(function(){ ticks.classList.add('read'); stt.textContent='Read by our team'; var d=el('div','hy-dots'); d.setAttribute('aria-hidden','true'); d.appendChild(el('i')); d.appendChild(el('i')); d.appendChild(el('i')); card.appendChild(d); card.__dots=d; }, T.read);
+    setTimeout(function(){ ticks.classList.add('read'); stt.textContent='Received by our team'; var d=el('div','hy-dots'); d.setAttribute('aria-hidden','true'); d.appendChild(el('i')); d.appendChild(el('i')); d.appendChild(el('i')); card.appendChild(d); card.__dots=d; }, T.read);
     setTimeout(function(){
       if(card.__dots) card.__dots.remove();
       var msg=el('p','hy-msg', c.reply.replace('{name}',opt.name||'').replace('{within}',C.replyWithin)); card.appendChild(msg);

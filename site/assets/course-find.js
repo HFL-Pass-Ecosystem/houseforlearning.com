@@ -76,6 +76,7 @@
     });
     paint();
     li.appendChild(star);
+    li.classList.add('cc-save');
   });
 
   search.addEventListener('input', apply);

@@ -1,0 +1,70 @@
+{
+ "_about": "Launch list prices for sector line cards (owner asked 10 Dec 2026 for a price on every line card). APPROVED by the owner on 10 Dec 2026 (foundation course AED 49 / Rs 489, team workshop AED 1,999, done-for-you service from AED 4,999, and the rest of this ladder). 'inr' is the price in India with GST 18% included; 'aed' is the international price, VAT 5% included for UAE buyers. US dollars, Canadian dollars and euros are the dirham price moved by the bank rates in fx_rates.json. A price the owner set in prices.csv or yoga_offers.json always wins. 'from' means a starting price: the written quote states the final figure before anything is paid. Anything that needs changes beyond the standard process stays 'price on quote' (owner, 10 Dec 2026). Where a verified landed cost is known, put it in 'cost_inr' and the rupee price becomes cost / (1 - target_gross_margin), rounded up to end in 9. Set 'apply' to false to go back to price on quote everywhere.",
+ "updated": "2026-12-10",
+ "apply": true,
+ "target_gross_margin": 0.3,
+ "variable_cost_share": 0.0,
+ "_floor": "Floor = the higher of C / (1 - target_gross_margin - variable_cost_share) and the Scope of Work v4 DSCR floor (v + (dscr x ds + fixed + tax) / q) x 1.2 (owner decision 10 Dec 2026, master spec 4.2 D10). Add cost_inr (verified landed cost) and/or dscr {v, dscr, ds, fixed, tax, q} to a rule to use it. An approved price above the floor stands.",
+ "formats": {
+  "foundation course": {
+   "inr": 489,
+   "aed": 49
+  },
+  "practitioner course": {
+   "inr": 1999,
+   "aed": 199
+  },
+  "leader briefing course": {
+   "inr": 2999,
+   "aed": 299
+  },
+  "in-person classroom day": {
+   "inr": 4999,
+   "aed": 499
+  },
+  "starter toolkit": {
+   "inr": 989,
+   "aed": 99
+  },
+  "team workshop": {
+   "inr": 19999,
+   "aed": 1999
+  },
+  "site visit and review": {
+   "inr": 9999,
+   "aed": 999
+  },
+  "done-for-you service": {
+   "inr": 49999,
+   "from": true,
+   "aed": 4999
+  }
+ },
+ "programme": {
+  "service": {
+   "inr": 24999,
+   "from": true,
+   "aed": 2499
+  },
+  "solution": {
+   "inr": 99999,
+   "from": true,
+   "aed": 9999
+  }
+ },
+ "cpd": {
+  "CPD micro-module": {
+   "inr": 289,
+   "aed": 29
+  },
+  "CPD module": {
+   "inr": 989,
+   "aed": 99
+  }
+ },
+ "_snapshot": {
+  "name": "hfl-phygital-markets src/sector_prices.json",
+  "sha256": "db4131c76a775f7c18917a30fdfce8a111feec913ac86fd2638099ddc7655371",
+  "commit": "cba82f849a0521ba394d7e39f5f0f83efab1170d"
+ }
+}

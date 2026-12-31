@@ -1,0 +1,25 @@
+{
+ "schema_version": "1.0.0",
+ "imported_at": "2026-12-13",
+ "files": {
+  "course_browser": {
+   "name": "HFL L1 Avabodha Course Browser.html",
+   "sha256": "1db0dbbe276eb07e686fc60aa8278c40731504c7dfbae6f2d9e731f1f3e809f5"
+  },
+  "level_status": {
+   "name": "HFL Levels L1-L7 Status.html",
+   "sha256": "d8477d0e961ce74f5e1e3592427a2d717ae3105e812f4e1dc7582e7c2b8a5408"
+  },
+  "pathways_data": {
+   "name": "hfl-phygital-markets src/pathways_data.json",
+   "sha256": "54845f0611e8c0e4c159453372f98fa1beb2d24114b17398866a43ed3290d63a",
+   "commit": "cba82f849a0521ba394d7e39f5f0f83efab1170d"
+  },
+  "sector_prices": {
+   "name": "hfl-phygital-markets src/sector_prices.json",
+   "sha256": "db4131c76a775f7c18917a30fdfce8a111feec913ac86fd2638099ddc7655371",
+   "commit": "cba82f849a0521ba394d7e39f5f0f83efab1170d"
+  }
+ },
+ "note": "Groundwork made by the OpenAI lane (13 Dec 2026). Drafts only: no check, approval, publication or credential is recorded."
+}

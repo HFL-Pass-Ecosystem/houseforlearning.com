@@ -1,0 +1,16 @@
+/* My courses (tools/build_portal.py). */
+.mc-fav{min-width:44px;min-height:44px;font-size:1.3em;line-height:1;background:none;border:1px solid #e1dccb;border-radius:6px;cursor:pointer;color:#7a5a00}
+.mc-fav[aria-pressed="true"]{background:#fff4d6}
+.mc-link{min-height:44px;background:none;border:0;text-decoration:underline;cursor:pointer;font:inherit;color:inherit;padding:0 .3em}
+.mc-gates{font-family:ui-monospace,Menlo,Consolas,monospace;white-space:nowrap}
+.mc-key{font-size:.95em}
+.mc-filter label input[type=checkbox]{min-height:auto;width:1.2em;height:1.2em;vertical-align:middle}
+.mc-pager{display:flex;gap:1em;align-items:center;margin-top:1em}
+.mc-pager button{min-height:44px}
+.mc-pager button:disabled{opacity:.5;cursor:default}
+.mc-req{display:grid;gap:.6em;max-width:560px}
+.mc-req p{margin:0}
+.mc-req label{display:block;font-weight:600}
+.mc-req input,.mc-req select{min-height:44px;font:inherit;padding:.3em .5em;width:100%;box-sizing:border-box}
+.mc-out{white-space:pre-wrap;word-break:break-word;background:#f7f4ea;border:1px solid #e1dccb;border-radius:6px;padding:1em;max-width:720px}
+#mc-enrolled,#mc-past{margin-bottom:1.5em}

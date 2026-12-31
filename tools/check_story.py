@@ -26,9 +26,9 @@ missing = [m for m in MUST_HAVE if m not in s]
 for m in MUST_HAVE:
     if m.startswith('assets/') and not os.path.exists('site/' + m):
         missing.append('file ' + m)
-# FROZEN by the founder, 13 Nov 2026 22:54Z ("freeze this change"): the family story page, every file. Opening paragraphs revised on his word 14 Nov 2026.
+# FROZEN by the founder, 13 Nov 2026 22:54Z ("freeze this change"): the family story page, every file. Opening paragraphs revised on his word 14 Nov 2026. Language, Data law and Privacy bar added with the founder's yes, 23 Dec 2026: one script line, no word or picture changed.
 import hashlib
-FS_HASH = '98ad78fc882cccf986f58872f0a960829e2340d7bf1d41a85a2e4c32463277ab'
+FS_HASH = 'aa04d3545c030234b03f4fa063a06ef75b0279ed6264f96d14e382653e3fb898'
 d = 'site/family-story'
 lines = ''.join('%s  ./%s\n' % (hashlib.sha256(open(os.path.join(d, f), 'rb').read()).hexdigest(), f)
                 for f in sorted((os.path.relpath(os.path.join(r, n), d) for r, _, ns in os.walk(d) for n in ns), key=lambda x: x.encode()))

@@ -1,0 +1,34 @@
+{
+ "_note": "Production waves PROPOSED in the Gemini reply (14 Dec 2026), not yet confirmed by the owner. Wave D is depth (L2-L7) on courses from waves A and B, so it is not a collection list. Pilot courses are proposals too.",
+ "status": "proposed",
+ "by_collection": {
+  "A": [
+   "Global",
+   "Career foundations",
+   "Enterprise software"
+  ],
+  "B": [
+   "India",
+   "United Arab Emirates",
+   "Canada",
+   "Singapore",
+   "Netherlands",
+   "Europe",
+   "Australia",
+   "Brazil"
+  ],
+  "C": [
+   "Hong Kong",
+   "Cayman Islands",
+   "Mexico",
+   "Georgia and Israel"
+  ]
+ },
+ "depth_wave": {
+  "D": "L2-L7 for courses in waves A and B"
+ },
+ "pilot_courses": [
+  "learn-flagship-gl-01",
+  "learn-flagship-in-16-bookkeeping-and-accounting"
+ ]
+}

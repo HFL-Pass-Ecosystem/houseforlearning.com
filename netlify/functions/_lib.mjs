@@ -3,7 +3,9 @@
 // Settings come from Netlify environment variables:
 //   SUPABASE_URL, SUPABASE_SERVICE_KEY  (required to save anything)
 //   RESEND_API_KEY, NOTIFY_TO, NOTIFY_FROM  (optional: email the team about each new message)
-// If the database is not set up yet, the functions answer 503 and the pages fall back to email.
+//   STAFF_DESK_URL  (optional: another address for the staff message desk; "off" switches the hand-over off)
+// If the database is not set up, a visitor's message goes to the House for Learning staff desk instead (toDesk below).
+// Everything else answers 503.
 
 const json = (status, body) => new Response(JSON.stringify(body), {
   status,
@@ -55,6 +57,45 @@ export async function save(table, row) {
   });
   return { status: r.ok ? 200 : 502 };
 }
+
+// The House for Learning message desk on our own members service. Staff see what arrives there under "Website forms".
+// It needs an email address and the visitor's consent, and it keeps 4,000 characters of each message, so a longer
+// message is sent in parts that name the first reference. Returns { status, ref, error }.
+const DESK = 'https://ahfl-sites-live.onrender.com/_s/hfl/api/help/contact';
+const DESK_PART = 3900;
+
+export async function toDesk(row, { consent, organisation, mobile, ip } = {}) {
+  const url = process.env.STAFF_DESK_URL || DESK;
+  if (url === 'off') return { status: 503 };
+  if (!consent) return { status: 422, error: 'Please tick the box so that we may reply to you' };
+  if (!row.email) return { status: 422, error: 'Please give an email address we can reply to' };
+  const whole = [row.topic && `Topic: ${row.topic}`, row.page && `Page: ${row.page}`, row.message].filter(Boolean).join('\n');
+  const headers = { 'Content-Type': 'application/json' };
+  if (ip) headers['X-Forwarded-For'] = ip; // so the desk limits each visitor, not this whole server
+  let first = '';
+  for (let at = 0; at < whole.length; at += DESK_PART) {
+    const message = (first ? `(continues ${first})\n` : '') + whole.slice(at, at + DESK_PART);
+    try {
+      const r = await fetch(url, {
+        method: 'POST', headers, signal: AbortSignal.timeout(20000),
+        body: JSON.stringify({ brand: 'hfl', topic: 'general', name: row.name, email: row.email, organisation: organisation || '', mobile: mobile || '', message, consent: true }),
+      });
+      const d = await r.json().catch(() => ({}));
+      if (!r.ok || !d.ok || !d.reference) {
+        console.log(`Staff desk answered ${r.status} for ${first || 'a new message'}`);
+        return { status: r.status === 429 || r.status === 422 ? r.status : 502, error: d.error };
+      }
+      first = first || d.reference;
+    } catch (e) {
+      console.log(`Staff desk not reached: ${String(e && e.name)}`);
+      return { status: 502 };
+    }
+  }
+  return { status: 200, ref: first };
+}
+
+// The visitor's own address: the first one in X-Forwarded-For.
+export const visitorIp = (req) => (req.headers.get('x-forwarded-for') || '').split(',')[0].trim();
 
 export async function notify(subject, lines) {
   const key = process.env.RESEND_API_KEY, to = process.env.NOTIFY_TO;

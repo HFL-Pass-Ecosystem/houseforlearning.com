@@ -34,20 +34,18 @@ JS = ('(function(){var h=location.hostname;if(!(/\\.netlify\\.app$/.test(h)||h==
       'b.addEventListener("click",function(){document.cookie="hfl_in=1; Path=/; Max-Age=86400";show()});show()})();\n')
 import pathlib as _pl
 _pl.Path(__file__).resolve().parents[1].joinpath('site/assets/start-here-test.js').write_text(JS)
-steps = ('<ol><li>Sign in. On this preview only, use the button here: <button class="btn" type="button" id="ti" hidden>Test sign-in (preview only)</button> <span id="tis" aria-live="polite"></span></li>'
-         '<li>Click a course below.</li><li>On the course page, click <strong>Join this course</strong>.</li>'
-         '<li>Click the test pay step (test only, no real money).</li><li>You come back to the same page with every module open. Click <strong>Continue</strong> to take it.</li></ol>'
-         '<p>Module 1 of every course is free to read before you join. On the real site, you sign in with your email link.</p>'
+steps = ('<ol><li>Click a course below and read its first part. It is free.</li><li>On the course page, click <strong>Ask to join this course</strong>.</li><li>Fill in your name and email and send your request.</li><li>Our team answers you by email. Nothing is paid now.</li></ol>'
+         '<p>The first part of every course is free to read before you ask to join. <button class="btn" type="button" id="ti" hidden>Test sign-in</button> <span id="tis" aria-live="polite"></span></p>'
          '<script src="assets/start-here-test.js" defer></script>')
 body = (B.sec('', 'st', 'four clicks', 'How to take a course', steps)
         + B.sec('alt', 'ls', 'start here', 'Pick a course', rows + '<p><a class="btn" href="my-learning.html">My learning home</a> <a class="btn btn-ghost" href="welcome-map.html">Your first steps</a> <a class="btn" href="courses-all.html">See all courses</a> <a class="btn btn-ghost" href="catalogue.html">Catalogue</a></p>'))
 fit = ('<ul class="cgrid">'
-       '<li><strong>Learn (the course system)</strong><br>Works on this preview: join, modules, progress, My courses. <a href="members-courses.html">My courses</a></li>'
-       '<li><strong>Earn (work and income)</strong><br>Page built, not working yet: no real jobs or payments. <a href="workspace.html">My workspace</a></li>'
-       '<li><strong>Network (your profile)</strong><br>Page built, not working yet: no member-to-member network. <a href="members.html">My page</a></li>'
-       '<li><strong>Marketplace</strong><br>Page built, not working yet: no live listings. <a href="marketplace.html">Marketplace</a></li></ul>')
+       '<li><strong>Learn (the course system)</strong><br>Read the first part of any course and ask to join. <a href="members-courses.html">My courses</a></li>'
+       '<li><strong>Earn (work and income)</strong><br>Being prepared. You can look around already. <a href="workspace.html">My workspace</a></li>'
+       '<li><strong>Network (your profile)</strong><br>Being prepared. You can look around already. <a href="members.html">My page</a></li>'
+       '<li><strong>Marketplace</strong><br>Being prepared. You can look around already. <a href="marketplace.html">Marketplace</a></li></ul>')
 body += B.sec('', 'fit', 'how it fits together', 'Learn, earn, network, marketplace', fit)
-B.page('start-a-course.html', 'Start a course', 'Pick a course, join it, and take it. Four clicks.', 'Start a course',
-       'Pick one course below. Join it with the test pay step and take it from Module 1.', body,
+B.page('start-a-course.html', 'Start a course', 'Pick a course, join it, and take it. A few clicks.', 'Start a course',
+       'Pick one course below, read its first part and ask to join.', body,
        '<li><a href="courses-hub.html">Courses</a></li><li>Start a course</li>', kicker='courses')
 print('start-a-course.html written')
