@@ -14,6 +14,7 @@ ALLOWED_HOSTS = {'en.wikipedia.org', 'research-and-innovation.ec.europa.eu',  # 
                  'houseforlearning.com', 'www.houseforlearning.com', 'hfl-pass.com', 'www.hfl-pass.com',
                  'w3.org', 'www.w3.org', 'schema.org', 'fonts.googleapis.com', 'fonts.gstatic.com',
                  'canada.ca', 'www.canada.ca', 'archive.org', 'openlibrary.org', 'creativecommons.org'}  # public catalogs and rights records
+ALLOWED_HOSTS |= {'hfl-phygital-markets.com'}  # marketplace and workplace floors for course-to-career pathways (course levels pages)
 RUSSIA = re.compile(r'russia|[-/]ru[-.]', re.I)
 ATTR = re.compile(r'<(?:a|link|img|script|source|iframe|form|video|audio)\b[^>]*?\s(?:href|src|action|poster)\s*=\s*("([^"]*)"|\'([^\']*)\')', re.I | re.S)
 ATTR_ALL = re.compile(r'\s(href|src|action|poster)\s*=\s*(?:"([^"]*)"|\'([^\']*)\')', re.I)

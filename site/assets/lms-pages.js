@@ -15,11 +15,11 @@
   var TRY = 'course-eu-01.html';
   function tryFirst(msg) {
     if (msg) box.appendChild(el('p', '', msg));
-    box.appendChild(el('p', '', 'Quickest way to try it: open the test course below, press Join this course at the top, choose bank or UPI and press the test payment button, then tick Done at step 1.'));
-    var row = el('p'); row.appendChild(link(TRY, 'Open the test course')); var b = link('courses-all.html', 'Browse all courses', 'btn btn-ghost'); b.style.marginLeft = '14px'; row.appendChild(b); box.appendChild(row);
+    box.appendChild(el('p', '', A.test ? 'Quickest way to try it: open the test course below, press Join this course at the top, choose bank or UPI and press the test payment button, then tick Done at step 1.' : 'Choose a course from the list. The first part of every course is free to read. Then press Ask to join this course at the top.'));
+    var row = el('p'); row.appendChild(link(TRY, A.test ? 'Open the test course' : 'Open a first course')); var b = link('courses-all.html', 'Browse all courses', 'btn btn-ghost'); b.style.marginLeft = '14px'; row.appendChild(b); box.appendChild(row);
   }
   function needServer(what) {
-    box.appendChild(say('To ' + what + ', please sign in with your member account. This browser is in test mode, so it can only keep your place, not grades or certificates.', true));
+    box.appendChild(say('To ' + what + ', please sign in with your member account. Without it, this browser can only keep your place, not grades or certificates.', true));
     box.appendChild(link('login.html', 'Member sign in'));
   }
   A.ready.then(function () { A.paint && A.paint(); run(); });
@@ -27,13 +27,37 @@
   function run() {
     box.textContent = '';
     if (kind === 'verify') return certificate();
+    if (kind === 'pay' && !A.test) return ask();
     if (!A.signedIn()) return signin();
     if (kind === 'quiz' && A.mode !== 'server') { practice(); A.paint && A.paint(); return; }
     ({ pay: pay, quiz: quiz, courses: courses, reports: reports })[kind] && ({ pay: pay, quiz: quiz, courses: courses, reports: reports })[kind]();
     A.paint && A.paint();
   }
 
-  /* ---------- join and test pay ---------- */
+  /* ---------- ask to join: until payment opens, a request to our team. site.js sends every form.contact to /api/messages and shows the reference. ---------- */
+  function ask() {
+    var c = q('course'), t = (q('t') || '').slice(0, 160);
+    if (c && c.indexOf('.') < 0) c += '.html';
+    if (!/^[a-z0-9._-]+\.html$/i.test(c)) { tryFirst('No course was chosen yet.'); return; }
+    t = t || c;
+    box.appendChild(el('h3', '', t));
+    box.appendChild(el('p', '', 'Send this short request and our team answers you by email. You pay nothing now, and we do not ask for card or bank details here.'));
+    var f = el('form', 'contact'); f.method = 'post'; f.action = '#';
+    f.setAttribute('data-offline', ''); f.setAttribute('data-subject', 'Join a course'); f.setAttribute('aria-label', 'Ask to join: ' + t);
+    function hid(name, value) { var i = el('input'); i.type = 'hidden'; i.name = name; i.value = value; f.appendChild(i); }
+    hid('topic', ('Join a course: ' + t).slice(0, 200)); hid('Course', t); hid('Course page', c);
+    var trap = el('div', 'vh'); trap.setAttribute('aria-hidden', 'true'); var tl = el('label', '', 'Leave this empty'); tl.htmlFor = 'j-website'; var ti = el('input'); ti.id = 'j-website'; ti.name = 'website'; ti.type = 'text'; ti.tabIndex = -1; ti.autocomplete = 'off'; trap.appendChild(tl); trap.appendChild(ti); f.appendChild(trap);
+    function field(id, label, node, name, need) { var w = el('div', 'field'), l = el('label', '', label); l.htmlFor = id; node.id = id; node.name = name; node.required = !!need; w.appendChild(l); w.appendChild(node); f.appendChild(w); return node; }
+    var n = field('j-name', 'Full name', el('input'), 'name', true); n.type = 'text'; n.autocomplete = 'name'; n.maxLength = 120;
+    var m = field('j-email', 'Email', el('input'), 'email', true); m.type = 'email'; m.autocomplete = 'email'; m.maxLength = 200;
+    var d = field('j-details', 'Anything we should know? (optional)', el('textarea'), 'details', false); d.maxLength = 2000;
+    var l = el('label', 'check'), k = el('input'), s = el('span', '', 'I agree that House for Learning may contact me about this request. I have read the '), p = link('privacy.html', 'Privacy notice'); p.className = ''; k.type = 'checkbox'; k.name = 'consent'; k.required = true; s.appendChild(p); s.appendChild(document.createTextNode('.')); l.appendChild(k); l.appendChild(s); f.appendChild(l);
+    var row = el('div'), b = el('button', 'btn', 'Send my request'); b.type = 'submit'; row.appendChild(b); var back = link(c, 'Back to the course'); back.className = ''; back.style.marginLeft = '14px'; row.appendChild(back); f.appendChild(row);
+    var out = el('p', 'form-status'); out.setAttribute('role', 'status'); out.tabIndex = -1; out.hidden = true; f.appendChild(out);
+    box.appendChild(f);
+  }
+
+  /* ---------- join and test pay: our test addresses only ---------- */
   function pay() {
     var c = q('course'), t = q('t') || c, n = parseInt(q('n'), 10) || 0;
     if (c && c.indexOf('.') < 0) c += '.html';
@@ -304,7 +328,7 @@
   }
   function localCourses() {
     var d = A.load(), ks = Object.keys(d).filter(function (k) { return d[k] && d[k].paid; });
-    box.appendChild(say('Test mode: your courses are kept in this browser only. Sign in with your member account to keep them in your account.'));
+    box.appendChild(say((A.test ? 'Test mode: your' : 'Your') + ' courses are kept in this browser only. Sign in with your member account to keep them in your account.'));
     if (!ks.length) { tryFirst('You have no courses yet.'); return; }
     ks.sort(function (a, b) { return (d[b].updated || 0) - (d[a].updated || 0); });
     ks.forEach(function (k) {

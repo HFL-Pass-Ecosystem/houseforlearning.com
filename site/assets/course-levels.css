@@ -1,0 +1,15 @@
+/* Course levels pages (tools/build_levels.py). */
+.lv-scroll{overflow-x:auto}
+.lv-scroll table{min-width:760px}
+.lv-scroll td.lv-not_drafted{color:#5f5a4d}
+.lv-scroll td.lv-draft{font-weight:600}
+.lv-scroll td.lv-checked,.lv-scroll td.lv-approved{font-weight:700}
+.lv-gates dt{font-weight:700;margin-top:.6em}
+.lv-gates dd{margin:0 0 .4em 0}
+.lv-filter{display:flex;flex-wrap:wrap;gap:.5em 1.5em;align-items:end}
+.lv-filter p{margin:0}
+.lv-filter label{display:block;font-weight:600}
+.lv-filter input,.lv-filter select{min-height:44px;font:inherit;padding:.3em .5em}
+.lv-pw{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1em}
+.lv-pw>li{border:1px solid #e1dccb;border-radius:8px;padding:1em}
+.lv-pw h3{margin-top:0}

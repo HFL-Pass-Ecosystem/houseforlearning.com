@@ -20,7 +20,10 @@ CSSTXT = ('.lh{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minma
  '@media (prefers-color-scheme:dark){.lh .c{background:#18232d;border-color:#2a3948;color:#eef2f5}.lh .st,.lhbar,.lhph{background:#223241;color:#eef2f5}.lh th,.lh td{border-color:#2a3948}}')
 open(os.path.join(SITE,'assets','learner-hub.css'),'w').write(CSSTXT+'\n')
 CSS = ''
+# Who is writing: the staff desk needs an email address and the visitor's consent before it takes a message.
+WHO = '<p hidden><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></p><label>Your name (optional)<input name="name" type="text" autocomplete="name" maxlength="120"></label><label>Your email, so we can answer<input name="email" type="email" autocomplete="email" maxlength="200" required></label><label><input name="consent" type="checkbox" required> You may use my email to reply to this message.</label>'
 NOTE = '<p class="ws-note">Draft for testing. Sample content only. Nothing here sends real messages or takes real money.</p>'
+NOTE_HELP = '<p class="ws-note">Your messages from this page go to the House for Learning team. Nothing here takes money.</p>'
 def cards(items, cls=''):
     out = ''
     for it in items:
@@ -39,7 +42,7 @@ def write(fn, title, desc, kicker, h1, lead, body):
     h = h.replace('career-pathways.html">', fn + '">')
     h = h.replace('<li aria-current="page">Career pathways</li>', f'<li aria-current="page">{e(title)}</li>')
     hero = (f'<section class="hero" aria-labelledby="h1"><div class="wrap hero-grid solo"><div><p class="kicker">{e(kicker)}</p><h1 id="h1">{e(h1)}</h1><p>{e(lead)}</p></div></div></section>\n')
-    t = h + '<main id="main" tabindex="-1">\n' + hero + CSS + body + NOTE + '\n' + TAIL
+    t = h + '<main id="main" tabindex="-1">\n' + hero + CSS + body + (NOTE_HELP if 'id="lhask"' in body else NOTE) + '\n' + TAIL
     if 'name="robots"' in t: t = re.sub(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="noindex">', t, 1)
     else: t = t.replace('</head>', '<meta name="robots" content="noindex">\n</head>', 1)
     if 'learner-hub.css' not in t: t = t.replace('</head>', '<link rel="stylesheet" href="assets/learner-hub.css">\n</head>', 1)
@@ -86,7 +89,7 @@ write('live-sessions.html', 'Live sessions', 'Weekend live coaching, weekday ope
  sec('ls1', 'next up', 'Your next live session',
   '<div class="c ok"><h3>Live coaching: build your first AI-powered page</h3><p>Sample date shown in your own time zone: <strong data-utc="2026-11-28T14:00:00Z">Saturday 28 November, 14:00 UTC</strong></p>'
   '<p><button class="btn lhgo" id="lhjoin" data-start="2026-11-28T14:00:00Z" data-end="2026-11-28T16:00:00Z" type="button">Opens soon</button></p>'
-  '<p class="note">One button: it says "Join live session" during the session and "Watch recording" afterwards. Notes appear beside it.</p>'
+  '<p class="note">One button: it opens the session or the recording once the team has added the link. Until then it takes you to our team, who can help.</p>'
   '<details class="lux-panel"><summary>Before you join (pre-read)</summary><ul><li>Read the pre-read page the day before</li><li>Check sound and internet</li><li>Keep a notebook ready</li><li>Join five minutes early</li></ul></details>'
   '<details class="lux-panel"><summary>After the session (post-read)</summary><p>Your notes and the recording appear here about a day after class.</p></details></div>') +
  sec('ls2', 'key dates', 'Key dates', table(['What', 'When (your time zone)'], [
@@ -188,9 +191,8 @@ write('learning-feed.html', 'Learning feed', 'Short tips and facts that teach so
 # ---------- Help ----------
 write('help.html', 'Help', 'Ask a question in one tap. Three ways to get help, and a person is always one step away.', 'members', 'Help',
  'Ask in one tap. The message is already written; you only add your question.',
- sec('hp1', 'ask now', 'Ask for help', '<form class="lhf" id="lhask"><label>Your message<textarea id="lhmsg" rows="4">I need help with my course. My question: </textarea></label>'
-  '<p><button class="btn" type="button" id="lhsend">Send my question</button></p><p id="lhreply" class="note" aria-live="polite"></p></form>'
-  '<p class="note">Test only: your question is kept in this browser. Nothing is sent to anyone.</p>') +
+ sec('hp1', 'ask now', 'Ask for help', '<form class="lhf" id="lhask"><label>Your message<textarea id="lhmsg" rows="4" maxlength="4900" required>I need help with my course. My question: </textarea></label>' + WHO +
+  '<p><button class="btn" type="submit" id="lhsend">Send my question</button></p><p id="lhreply" class="note" aria-live="polite"></p></form>') +
  sec('hp2', 'three routes', 'Three ways to get help', cards([
   ('Chat helper', 'Answers at once with clear steps. Ask for a person any time.', '#hp1', 'Ask now'), ('Talk to a person', 'Press "talk to a person". A quick holding reply comes first; the full answer within 4 working hours.', '#hp1', 'Ask a person'),
   ('Voice helper', 'One big "Talk now" button. Coming later.')], 'ok') + '<p>If a helper cannot solve it, you can go back to the chat or hand over to a person.</p>') +
@@ -198,7 +200,7 @@ write('help.html', 'Help', 'Ask a question in one tap. Three ways to get help, a
   ('I cannot sign in', 'Use the email or phone number you registered with. Enter the six-digit code. Wait for the timer, then ask for a new code.'),
   ('Everything looks locked', 'Registration may not be finished. Finish it and the rest opens, within 24 hours.'),
   ('Who answers payment questions?', 'Our admissions team, through the contact page. Never in a public chat.')])) +
- sec('hp4', 'report a bug', 'Report a problem', '<form class="lhf"><label>What went wrong?<textarea rows="3" id="lhbug"></textarea></label><button class="btn btn-ghost" type="button" id="lhbugb">Send report</button><p id="lhbugr" class="note" aria-live="polite"></p></form>'))
+ sec('hp4', 'report a bug', 'Report a problem', '<form class="lhf" id="lhreport"><label>What went wrong?<textarea rows="3" id="lhbug" maxlength="4900" required></textarea></label>' + WHO + '<button class="btn btn-ghost" type="submit" id="lhbugb">Send report</button><p id="lhbugr" class="note" aria-live="polite"></p></form>'))
 
 # ---------- Starter kit ----------
 write('starter-kit.html', 'Starter kit', 'A welcome kit to read once before you begin.', 'members', 'Starter kit',

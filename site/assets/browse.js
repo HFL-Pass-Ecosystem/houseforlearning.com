@@ -21,11 +21,11 @@
   nav.setAttribute('aria-label', 'Course categories'); find.type = 'search'; find.placeholder = 'Search courses'; find.setAttribute('aria-label', 'Search courses');
   lists.forEach(function (ul, i) {
     var sec = ul.closest('section'), name = sec.querySelector('h2').textContent.replace(/#$/, '').trim(), g = el('section', 'br-group'), grid = el('div', 'br-grid');
-    g.appendChild(el('h2', '', name));
+    g.appendChild(el('h2', '', name)); var note = sec.querySelector('[data-note]'); if (note) g.appendChild(el('p', 'br-note', note.textContent));
     [].forEach.call(ul.querySelectorAll('li a'), function (a, n) {
       var card = el('article', 'br-card'), link = el('a'), img = el('img'), mark = el('button', 'br-mark'), href = a.getAttribute('href');
-      link.href = href; img.src = 'assets/covers/hfl-cover-' + cover(a.textContent, name, n) + '.jpg'; img.alt = ''; img.loading = 'lazy';
-      link.appendChild(img); link.appendChild(el('h3', '', a.textContent)); link.appendChild(el('span', 'br-tag', name === 'Chapters to open first' ? 'Start here' : name));
+      link.href = href; img.src = 'assets/covers/hfl-cover-' + (a.getAttribute('data-cover') || cover(a.textContent, name, n)) + '.jpg'; img.alt = ''; img.loading = 'lazy';
+      link.appendChild(img); link.appendChild(el('h3', '', a.textContent)); link.appendChild(el('span', 'br-tag', a.getAttribute('data-tag') || (name === 'Chapters to open first' ? 'Start here' : name)));
       function show() { var on = saved.indexOf(href) > -1; mark.textContent = on ? 'Saved' : 'Save'; mark.setAttribute('aria-pressed', on); }
       mark.type = 'button'; mark.addEventListener('click', function () {
         var k = saved.indexOf(href); if (k > -1) saved.splice(k, 1); else saved.push(href);

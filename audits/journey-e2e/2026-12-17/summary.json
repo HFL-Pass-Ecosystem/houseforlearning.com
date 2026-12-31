@@ -1,0 +1,65 @@
+{
+ "at": "2026-12-17T14:00:00Z",
+ "courses": 637,
+ "real_sweep": {
+  "journeys": 4459,
+  "stops": {
+   "unit Made (draft), rights pending: lesson held back, no certificate": 637,
+   "not drafted": 3822
+  },
+  "certificates": 0
+ },
+ "fixture_steps": {
+  "enrol": 637,
+  "sharepoint": 637,
+  "populate": 637,
+  "assess": 637,
+  "certificate": 637,
+  "accredit": 637,
+  "return": 637,
+  "signed": 637,
+  "verified": 637,
+  "membership_granted": 637
+ },
+ "fixture_failures": [],
+ "batch_root": "045359881ad56ea77a225e47d06f3ad8bc04c627c9fe5f215ee737440a2e5d9c",
+ "anchor": {
+  "status": "prepared",
+  "chain": null,
+  "tx_id": null,
+  "note": "Not on any chain until a transaction id is recorded"
+ },
+ "anchor_tx_prepared": {
+  "to": "{owner wallet}",
+  "value": "0x0",
+  "data": "0x045359881ad56ea77a225e47d06f3ad8bc04c627c9fe5f215ee737440a2e5d9c",
+  "chain": "{owner to choose}"
+ },
+ "chain": {
+  "mode": "not_set_up",
+  "needs": [
+   "HFL_CHAIN",
+   "HFL_CHAIN_RPC_URL",
+   "HFL_CHAIN_FROM"
+  ],
+  "sent": false
+ },
+ "sharepoint": {
+  "mode": "local",
+  "done": 7644,
+  "needs": [
+   "HFL_SP_TENANT_ID",
+   "HFL_SP_CLIENT_ID",
+   "HFL_SP_CLIENT_SECRET",
+   "HFL_SP_SITE_ID",
+   "HFL_SP_DRIVE_ID"
+  ]
+ },
+ "signer": {
+  "mode": "local",
+  "needs": [
+   "HFL_CERT_SIGNING_KEY",
+   "HFL_CERT_KEY_ID"
+  ]
+ }
+}
