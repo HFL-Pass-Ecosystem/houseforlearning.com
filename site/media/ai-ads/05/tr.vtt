@@ -1,0 +1,150 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:09.300
+Kontrol panelini görmeden önce bir temel soru seçin: Hangi açılış, karşılaştırılabilir bir harcama düzeyi karşılığında daha fazla tamamlanmış demo isteği sağlıyor?
+
+2
+00:00:09.470 --> 00:00:11.940
+Her iki kesimi de eşleşen koşullar altında servis edin.
+
+3
+00:00:12.110 --> 00:00:16.800
+Varsa uygun bir rastgele bölme kullanın ve tüm platform kısıtlamalarını belgeleyin.
+
+4
+00:00:16.970 --> 00:00:21.880
+Tutarlı hedefleme, yerleşim ve açılış sayfasıyla bunları aynı anda çalıştırın.
+
+5
+00:00:22.050 --> 00:00:26.485
+İzleme kurulumunu kaydedin ve demo isteği olayının gerçekten tetiklenip tetiklenmediğini kontrol edin.
+
+6
+00:00:26.655 --> 00:00:31.125
+Favorinizin ilerlediği anı duraklatmak yerine, önceden bir karar aralığı belirleyin.
+
+7
+00:00:31.295 --> 00:00:37.445
+Bunlar adil bir taramanın ilkeleridir; küçük bir numunenin kesin bir sonuç üreteceğine dair bir vaat değildir.
+
+8
+00:00:40.284 --> 00:00:43.379
+Her yerde aynı payda tanımını kullanın.
+
+9
+00:00:43.549 --> 00:00:48.289
+Üç saniyelik oynatmalar, izleyicilerin satın alıp almadıklarını değil, kalıp kalmadıklarını teşhis etmeye yardımcı olur.
+
+10
+00:00:48.459 --> 00:00:53.914
+Bağlantı tıklaması, teklifin tıklamadan sonra işe yarayıp yaramadığını değil, gösterimler arasındaki ilgiyi ölçer.
+
+11
+00:00:54.084 --> 00:01:00.854
+İstek başına maliyet, bu isteklerin gerçek olması ve tutarlı bir şekilde takip edilmesi koşuluyla, testi faydalı bir eyleme bağlar.
+
+12
+00:01:01.024 --> 00:01:06.119
+Hiçbir istek kaydedilmezse istek başına maliyet sıfır değil tanımsızdır.
+
+13
+00:01:06.289 --> 00:01:10.049
+Teklifi suçlamadan önce açılış sayfasını ve izlemeyi kontrol edin.
+
+14
+00:01:10.219 --> 00:01:20.444
+Gösterimler eşit değilse veya platform farklı oynatma tanımları kullanıyorsa, tüm gösterimler aynıymış gibi yüzdeleri karşılaştırmak yerine bu sınırlamayı bildirin.
+
+15
+00:01:23.265 --> 00:01:25.195
+İşte oluşturulmuş veri setimiz.
+
+16
+00:01:25.365 --> 00:01:28.915
+Bu karttaki kelime görüntülemeleri karşılaştırılabilir gösterimler anlamına gelir.
+
+17
+00:01:29.085 --> 00:01:33.370
+Her iki kol da bin gösterim aldı ve seksen maliyet birimi kullandı.
+
+18
+00:01:33.540 --> 00:01:38.555
+Dört yüz kırk bekletme, kırk bağlantı tıklaması ve dört doğrulanmış istek üretildi.
+
+19
+00:01:38.725 --> 00:01:43.975
+B, beş yüz yirmi bekletme, otuz beş bağlantı tıklaması ve iki doğrulanmış talep gerçekleştirdi.
+
+20
+00:01:44.145 --> 00:01:45.980
+Her ikisi için de üç ölçüm yazın.
+
+21
+00:01:46.150 --> 00:01:48.705
+Hangi açılış daha uzun süre dikkat çekti?
+
+22
+00:01:48.875 --> 00:01:52.315
+Önceden seçilen alıcı işlemine göre hangisi daha iyi performans gösterdi?
+
+23
+00:01:52.485 --> 00:01:55.260
+Fark kazananı ilan etmek için yeterli mi?
+
+24
+00:01:55.430 --> 00:01:59.230
+Kalan süreyi üç sorunun cevabını yazmak için kullanın.
+
+25
+00:02:02.100 --> 00:02:06.460
+A'nın elde tutma oranı yüzde kırk dört ve tıklama oranı da yüzde dört.
+
+26
+00:02:06.630 --> 00:02:09.675
+Dört talebin her biri yirmi birim değerindedir.
+
+27
+00:02:09.845 --> 00:02:17.515
+B'nin bekletme oranı yüzde elli iki, tıklama oranı yüzde üç virgül beş ve iki isteğinin her biri kırk birime mal oluyor.
+
+28
+00:02:17.685 --> 00:02:24.990
+Model ilginç: B, insanları kısa süreliğine tutma konusunda daha iyi görünürken, A, bu örnekte seçilen eylemde daha iyi görünüyor.
+
+29
+00:02:25.160 --> 00:02:29.445
+Ancak toplam yalnızca altı istekle bu sonucu yönlendirici olarak değerlendirin.
+
+30
+00:02:29.615 --> 00:02:36.805
+Teslimat ve dönüştürme kalitesini kontrol edin, test kurallarını tutarlı tutun ve onaylanan limit dahilinde daha fazla kanıt toplayın.
+
+31
+00:02:36.975 --> 00:02:41.025
+Yeterli kanıt toplayamıyorsanız kesin kazananı bildirmeyin.
+
+32
+00:02:43.863 --> 00:02:47.043
+Her şeyi açıklamak için tek bir sayı kullanmayın.
+
+33
+00:02:47.213 --> 00:02:51.963
+Düşük tutma, zayıf bir açılış, yavaş ilk kare veya uyumsuz teslimat anlamına gelir.
+
+34
+00:02:52.133 --> 00:02:56.603
+İnsanlar izliyor ancak tıklamıyorsa teklif veya bir sonraki adım belirsiz olabilir.
+
+35
+00:02:56.773 --> 00:03:04.878
+İnsanlar tıklarsa ancak yararlı eylemi tamamlamazlarsa sayfanın yüklenip yüklenmediğini, teklifin reklamla eşleşip eşleşmediğini ve etkinliğin doğru şekilde ölçülüp ölçülmediğini test edin.
+
+36
+00:03:05.048 --> 00:03:06.583
+Önce teşhis koyun.
+
+37
+00:03:06.753 --> 00:03:11.383
+Daha sonra bir şeyi değiştirin, nedenini yazın ve kontrollü koşullar altında tekrarlayın.
+
