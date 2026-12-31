@@ -1,0 +1,994 @@
+[
+ {
+  "name": "Number Skills for Entrance and Job Tests",
+  "file": "learn-skill-number-skills-for-entrance-and-job-tests.html",
+  "group": "Tests and job entry",
+  "desc": "Learn fast, accurate number skills for entrance and job tests: percent, ratio, averages, time and work, speed, interest, mensuration and test strategy.",
+  "who": "Students, job seekers and working adults preparing for entrance, public service, bank, railway or employer number tests",
+  "task": "Build a personal number-skills test plan and prove it with two timed papers",
+  "condition": "Two self-made or official sample papers of 25 questions, a timer, plain paper and no calculator; reviewed by a mentor and a peer",
+  "standard": "Plan names your three weakest topics, shows working for every error and the second paper has fewer avoidable errors than the first",
+  "modules": [
+   {
+    "title": "Number sense and quick checks",
+    "verb": "Apply",
+    "hours": 3,
+    "intro": "Speed comes from seeing structure in numbers, not from rushing. A quick check catches most slips before they cost marks.",
+    "points": [
+     "Split numbers into friendly parts: 48 x 25 = 1200, because 48 x 100 / 4 = 1200.",
+     "A number divides by 9 when its digits add to a multiple of 9, and by 4 when its last two digits do.",
+     "Estimate first. If the options are far apart, the estimate may be enough."
+    ],
+    "example": "A question asks for 398 x 51 with options 20298, 18298, 24298 and 20398. Estimate 400 x 50 = 20000, which leaves two options. The last digit must be 8 x 1 = 8, which both share. Work it as 400 x 51 - 2 x 51 = 20298. The first option is right.",
+    "activity": "Solve 20 multiplications by splitting, then check each with the last digit and an estimate.",
+    "standard": "At least 18 of 20 correct, with the split written for each."
+   },
+   {
+    "title": "Percent, profit and discount",
+    "verb": "Apply",
+    "hours": 4,
+    "intro": "Percent means out of one hundred. Most errors come from taking the percent of the wrong base.",
+    "points": [
+     "Percent change = change / original x 100. The original value is always the base.",
+     "Successive changes multiply. A rise of 20 percent, then a fall of 20 percent, gives 1.20 x 0.80 = 0.96, a loss of 4 percent.",
+     "Profit percent uses cost price as the base unless the question says otherwise. Discount uses the marked price."
+    ],
+    "example": "A trader buys a lamp for 800, marks it up by 50 percent and gives a discount of 20 percent. Marked price is 800 x 1.50 = 1200. Selling price is 1200 x 0.80 = 960. Profit is 960 - 800 = 160, and 160 / 800 = 0.20, so 20 percent, not 30 percent.",
+    "activity": "Write five price stories with a mark-up and a discount, swap with a partner and solve.",
+    "standard": "Every answer names its base before the calculation."
+   },
+   {
+    "title": "Ratio, mixture and partnership",
+    "verb": "Apply",
+    "hours": 4,
+    "intro": "A ratio compares parts. Find the value of one part and the rest follows.",
+    "points": [
+     "Add the parts to find the whole. A ratio of 3 : 5 has 8 parts.",
+     "Partners share profit by money x time when they invest for different periods.",
+     "For a mixture, track the amount of one pure substance before and after."
+    ],
+    "example": "Asha invests 6000 for 12 months and Ravi 9000 for 8 months. Asha has 6000 x 12 = 72000 and Ravi 9000 x 8 = 72000. The shares are equal, although Ravi put in more money. A profit of 5000 gives each 5000 / 2 = 2500.",
+    "activity": "Solve ten ratio questions by drawing the parts as boxes.",
+    "standard": "Each drawing shows the value of one part and the total agrees."
+   },
+   {
+    "title": "Averages, time and work",
+    "verb": "Apply",
+    "hours": 4,
+    "intro": "Averages and work problems both become easy when you return to totals and rates.",
+    "points": [
+     "Total = average x count. Use the total when a person joins or leaves a group.",
+     "If a job takes 12 days, the rate is 1/12 of the job each day. Rates add when people work together.",
+     "For pipes, filling is a positive rate and emptying a negative one."
+    ],
+    "example": "One worker finishes in 12 days and another in 6 days. Take the job as 12 units: the rates are 1 and 2 units a day. Together they do 1 + 2 = 3 units a day, so the job takes 12 / 3 = 4 days.",
+    "activity": "Make up five work problems by choosing a total that both times divide exactly.",
+    "standard": "Each solution states the unit of work and checks the answer against the faster worker alone."
+   },
+   {
+    "title": "Speed, distance and time",
+    "verb": "Analyse",
+    "hours": 4,
+    "intro": "Draw the journey before writing a formula. Units and relative speed cause most of the errors.",
+    "points": [
+     "Speed = distance / time. To turn kilometres per hour into metres per second, multiply by 5/18.",
+     "Two objects moving towards each other close the gap at the sum of their speeds. In the same direction, use the difference.",
+     "Average speed is total distance / total time, not the average of two speeds."
+    ],
+    "example": "A bus goes 120 km at 60 km an hour and returns at 40 km an hour. The times are 120 / 60 = 2 hours and 120 / 40 = 3 hours. Average speed is 240 / 5 = 48 km an hour. Averaging 60 and 40 would give 50, which is wrong.",
+    "activity": "Time yourself on ten journey questions. Draw a line diagram for each.",
+    "standard": "Every solution shows units and a diagram, and no average of speeds is used wrongly."
+   },
+   {
+    "title": "Interest, area and volume",
+    "verb": "Apply",
+    "hours": 4,
+    "intro": "These topics reward clear formulas and careful units.",
+    "points": [
+     "Simple interest = principal x rate x years / 100. Compound interest grows on the earlier interest too.",
+     "For two years, compound interest is higher than simple interest by principal x (rate / 100) x (rate / 100).",
+     "Doubling every length makes area 4 times and volume 8 times as large."
+    ],
+    "example": "On 10000 at 10 percent for two years, simple interest is 10000 x 10 x 2 / 100 = 2000. Compound growth gives 10000 x 1.10 x 1.10 = 12100, so the interest is 2100. The difference is 100, which matches 10000 x 0.10 x 0.10 = 100.",
+    "activity": "Measure a room. Find the floor area, the wall area and the paint needed for two coats.",
+    "standard": "Units are written at each step and the paint label's coverage is quoted."
+   },
+   {
+    "title": "Fair practice and calm under pressure",
+    "verb": "Evaluate",
+    "hours": 2,
+    "intro": "A score is useful only if it is your own. Honest practice also shows you where to improve.",
+    "points": [
+     "Use official sample papers from the test body's own website. Avoid sellers who claim to have leaked papers.",
+     "Negative marking changes the choice to guess. Compare the likely gain with the likely loss.",
+     "Sleep, food and a steady start protect more marks than one extra late night."
+    ],
+    "example": "A right answer earns 1 mark and a wrong one costs 0.25. With four options and no idea, a guess gains on average 0.25 x 1 - 0.75 x 0.25 = 0.0625 marks. The gain is tiny. After removing two options it is 0.5 x 1 - 0.5 x 0.25 = 0.375, so a guess is now worth making.",
+    "activity": "Write your own rule for guessing under the marking scheme of the test you plan to take.",
+    "standard": "The rule uses the current official marking scheme and shows the calculation."
+   },
+   {
+    "title": "Mock papers and the error log",
+    "verb": "Create",
+    "hours": 3,
+    "intro": "The mock paper finds the gaps. The error log closes them.",
+    "points": [
+     "Go through the paper in rounds: quick wins, then medium questions, then the rest.",
+     "Sort each error as concept, reading, calculation or time.",
+     "Repeat a wrong question after two days and again after a week."
+    ],
+    "example": "Meera scores 14 out of 25. Her log shows 3 concept errors, 2 reading errors, 5 calculation slips and 1 left blank: 3 + 2 + 5 + 1 = 11 lost marks. She practises quick checks rather than new topics. In her second paper the slips fall to 1.",
+    "activity": "Take a timed paper, build the log and plan the next two weeks from it.",
+    "standard": "Each lost mark has one cause and one action with a date."
+   }
+  ]
+ },
+ {
+  "name": "Reasoning and Puzzles for Entrance and Job Tests",
+  "file": "learn-skill-reasoning-and-puzzles-for-entrance-and-job-tests.html",
+  "group": "Tests and job entry",
+  "desc": "Learn step-by-step methods for reasoning tests: series, coding, directions, family links, syllogisms, seating puzzles, arguments and situational judgement.",
+  "who": "Students and job seekers preparing for reasoning papers in entrance, public service, bank and employer tests",
+  "task": "Create and solve a reasoning set that another learner can use",
+  "condition": "Twelve original questions across six types, a timer and one test learner; reviewed by a mentor",
+  "standard": "Every question has one provable answer, a written method and a time target",
+  "modules": [
+   {
+    "title": "Series and patterns",
+    "verb": "Analyse",
+    "hours": 3,
+    "intro": "A series question asks for the rule. Test simple rules first and prove the rule on every term.",
+    "points": [
+     "Check differences, then ratios, then differences of the differences.",
+     "Two series may be woven together. Look at every second term.",
+     "A rule that fits only three terms is a guess."
+    ],
+    "example": "The series is 3, 7, 15, 31. The differences are 4, 8 and 16, which double. The next difference is 32, so the next term is 31 + 32 = 63. The rule 2n + 1 agrees: 2 x 31 + 1 = 63.",
+    "activity": "Write six series with different rules and give them to a partner.",
+    "standard": "Each rule is stated in words and holds for every term."
+   },
+   {
+    "title": "Coding, directions and order",
+    "verb": "Apply",
+    "hours": 3,
+    "intro": "These questions test tidy notes. Draw, write, and never hold the steps in your head.",
+    "points": [
+     "For letter codes, number the alphabet from 1 to 26 and note each shift.",
+     "For directions, draw north at the top and mark each turn from the way the person is facing.",
+     "For rank in a row: total = place from left + place from right - 1."
+    ],
+    "example": "Leena walks 6 m north, turns right and walks 8 m. She is 6 m north and 8 m east of the start. The straight distance is the square root of 36 + 64 = 100, which is 10 m.",
+    "activity": "Draw five routes with at least three turns each and find the final position.",
+    "standard": "Every drawing marks north, distances and the final direction."
+   },
+   {
+    "title": "Family links and simple sets",
+    "verb": "Apply",
+    "hours": 3,
+    "intro": "Turn sentences into a picture. A small tree or a pair of circles beats rereading.",
+    "points": [
+     "Use one symbol for men, another for women, a double line for marriage and a vertical line for children.",
+     "Start from the person whose links are most complete.",
+     "For two groups: total in either = first + second - both."
+    ],
+    "example": "In a class of 50, 30 play chess, 25 play badminton and 10 play both. Either game: 30 + 25 - 10 = 45. So 50 - 45 = 5 students play neither.",
+    "activity": "Draw your own family for three generations and write five questions from it.",
+    "standard": "Each question has one answer that can be read from the drawing."
+   },
+   {
+    "title": "Syllogisms and must-be-true",
+    "verb": "Analyse",
+    "hours": 3,
+    "intro": "Accept the statements as true, even when they sound strange. Ask what must follow, not what may follow.",
+    "points": [
+     "Draw every arrangement that fits the statements. A conclusion holds only if it is true in all of them.",
+     "All A are B does not mean all B are A.",
+     "Some A are B means at least one. It does not say that some are not."
+    ],
+    "example": "All pens are tools. Some tools are red. Does it follow that some pens are red? The red tools may all be hammers, so it does not follow. One drawing that breaks the conclusion is enough.",
+    "activity": "Solve ten syllogisms and draw one breaking case for every conclusion you reject.",
+    "standard": "Every rejected conclusion has a drawing that breaks it."
+   },
+   {
+    "title": "Seating and grid puzzles",
+    "verb": "Analyse",
+    "hours": 4,
+    "intro": "A long puzzle is a set of short facts. Order the facts by how much they fix.",
+    "points": [
+     "Place fixed facts first, then linked pairs, then the facts that say not.",
+     "Around a table facing the centre, a person's right is anticlockwise when seen from above.",
+     "When two cases remain, draw both and let the next fact remove one."
+    ],
+    "example": "Five friends sit in a row. Dev is in the middle. Bina is next to Dev on his left as we see it. Asif is at the far right. Chitra is not at an end. The places are 1 to 5: Dev 3, Bina 2, Asif 5. Chitra must take 4, and Esha takes 1.",
+    "activity": "Build a six-person table puzzle and remove facts until any further cut breaks it.",
+    "standard": "The puzzle has exactly one solution and no unused fact."
+   },
+   {
+    "title": "Arguments and evidence",
+    "verb": "Evaluate",
+    "hours": 3,
+    "intro": "An argument has a conclusion, reasons and hidden assumptions. Find the gap between reason and conclusion.",
+    "points": [
+     "The assumption is what must be true for the reason to support the conclusion.",
+     "To weaken an argument, look for another cause, a poor sample or a reversed cause.",
+     "Strong words such as always and never need strong proof."
+    ],
+    "example": "Sales rose after the shop painted its door, so the door raised sales. The rise came in a festival week. That other cause weakens the claim. Comparing the same week last year would test it.",
+    "activity": "Take five claims from advertisements and write the assumption of each.",
+    "standard": "Each assumption, if false, clearly breaks the argument."
+   },
+   {
+    "title": "Judgement at work and fairness",
+    "verb": "Evaluate",
+    "hours": 3,
+    "intro": "Situational tests ask what you would do at work. They look for safety, honesty, respect and good sense.",
+    "points": [
+     "Put danger to people first, then honesty, then the customer, then speed.",
+     "Speak to the person concerned before escalating, unless there is danger or serious wrongdoing.",
+     "Answer as you would really act. Pretending makes answers inconsistent."
+    ],
+    "example": "A colleague asks you to sign for a check that was not done. Signing is dishonest, and staying silent leaves a risk. A sound answer is to decline, offer to do the check together now and tell the supervisor if it stays undone.",
+    "activity": "Write three real situations from work or study and rank four possible actions for each.",
+    "standard": "Each ranking gives a reason that names who could be harmed."
+   },
+   {
+    "title": "Timing and choosing questions",
+    "verb": "Create",
+    "hours": 3,
+    "intro": "You do not have to solve everything. You have to choose well.",
+    "points": [
+     "Read every puzzle for half a minute and rank it by the number of fixed facts.",
+     "Set a limit for each set. When it ends, mark the question and move on.",
+     "Review by method: could the first step have been faster?"
+    ],
+    "example": "A test has 30 questions in 20 minutes, or 20 x 60 / 30 = 40 seconds each. A five-question puzzle may take 5 x 40 = 200 seconds. If no place is fixed after 90 seconds, leave it and return later.",
+    "activity": "Take a timed set twice with a different order of attack and compare the scores.",
+    "standard": "The comparison shows time per set and a clear rule for the test day."
+   }
+  ]
+ },
+ {
+  "name": "Reading Data in Tables and Charts",
+  "file": "learn-skill-reading-data-in-tables-and-charts.html",
+  "group": "Tests and job entry",
+  "desc": "Learn to read tables, charts and mixed data quickly and honestly: percent change, shares, averages, data sufficiency, misleading graphs and clear reporting.",
+  "who": "Job seekers facing data papers, and office staff who read reports and want to explain figures correctly",
+  "task": "Turn one real table of public data into a one-page report with two charts",
+  "condition": "An openly published table with at least 40 values, a spreadsheet or squared paper; reviewed by a mentor and a peer",
+  "standard": "Report names the source and date, answers three questions with working and has no chart that misleads",
+  "modules": [
+   {
+    "title": "Read before you calculate",
+    "verb": "Understand",
+    "hours": 3,
+    "intro": "Half the marks sit in the title, the units and the footnotes. Read them before looking at any number.",
+    "points": [
+     "Check the unit: rupees, thousands, lakhs, percent or index.",
+     "Check whether the figures are for a year, a month or a running total.",
+     "Look for the total row and see whether the parts add up to it."
+    ],
+    "example": "A table headed \"Output in thousands\" shows 45 for March. A hurried reader reports 45 units. The true figure is 45 x 1000 = 45000 units.",
+    "activity": "Take three published tables and write the unit, the period and the source of each.",
+    "standard": "Another person can find the same table from your notes."
+   },
+   {
+    "title": "Percent change and percentage points",
+    "verb": "Apply",
+    "hours": 3,
+    "intro": "These two look alike and are often confused, even in the news.",
+    "points": [
+     "Percent change compares the change with the starting value.",
+     "Percentage points are the plain difference between two percentages.",
+     "A large percent change on a small base may be a small amount."
+    ],
+    "example": "A pass rate rises from 40 percent to 50 percent. The plain difference is 10 percentage points. As percent change it is 10 / 40 = 0.25, or 25 percent. Both are true, and the report must say which one it uses.",
+    "activity": "Find two news lines about rates and rewrite each with both measures.",
+    "standard": "Both measures are correct and the base is named."
+   },
+   {
+    "title": "Shares, pie charts and averages",
+    "verb": "Apply",
+    "hours": 3,
+    "intro": "A share needs a whole. An average needs weights.",
+    "points": [
+     "A full circle is 360 degrees, so 1 percent is 3.6 degrees.",
+     "When groups differ in size, use a weighted average.",
+     "Two pies with different totals cannot be compared by the size of their slices alone."
+    ],
+    "example": "Branch A has 20 staff with an average of 30 sales. Branch B has 80 staff with an average of 20. The plain average is 25, but the right figure is (20 x 30 + 80 x 20) / 100 = 22.",
+    "activity": "Combine the averages of three groups of different size, once wrongly and once rightly.",
+    "standard": "The note explains why the two answers differ."
+   },
+   {
+    "title": "Bars, lines and mixed charts",
+    "verb": "Analyse",
+    "hours": 3,
+    "intro": "Each chart type answers a different question. Match the question to the chart.",
+    "points": [
+     "Bars compare amounts, lines show change over time, stacked bars show parts of a whole.",
+     "On a chart with two scales, check which line belongs to which side.",
+     "The steepest line shows the largest change in amount, not always the largest percent change."
+    ],
+    "example": "Sales go from 100 to 150 in year one and from 150 to 210 in year two. The second rise is larger in amount, 60 against 50. In percent the first is larger: 50 / 100 = 0.50, while 60 / 150 = 0.40.",
+    "activity": "Draw the same data as a bar chart and a line chart and say what each one shows best.",
+    "standard": "Both charts have titles, units and a scale that starts where it should."
+   },
+   {
+    "title": "Is the information enough",
+    "verb": "Evaluate",
+    "hours": 3,
+    "intro": "Some questions ask only whether the data can answer. You need not find the answer, only decide.",
+    "points": [
+     "Test each statement alone before joining them.",
+     "One equation with two unknowns is usually not enough. Two different equations often are.",
+     "Do not carry a fact from the first statement into the test of the second."
+    ],
+    "example": "What is the price of a pen? First statement: two pens and a pencil cost 50. Second statement: a pencil costs 10. The first alone leaves two unknowns, and the second says nothing about pens. Together: 50 - 10 = 40 and 40 / 2 = 20. Both are needed.",
+    "activity": "Write five questions of this kind, one for each possible verdict.",
+    "standard": "Each verdict is proved with working or a counterexample."
+   },
+   {
+    "title": "Estimate and choose",
+    "verb": "Apply",
+    "hours": 3,
+    "intro": "Options in data papers are often far apart. A good estimate saves a minute.",
+    "points": [
+     "Round both numbers in the same direction when you divide.",
+     "Compare fractions by cross multiplying.",
+     "Work out only the row the question asks for."
+    ],
+    "example": "Which is larger, 47/61 or 38/50? Cross multiply: 47 x 50 = 2350 and 38 x 61 = 2318. The first is larger. No long division was needed.",
+    "activity": "Answer 15 data questions by estimate first, then check by exact working.",
+    "standard": "At least 12 estimates lead to the right option."
+   },
+   {
+    "title": "Misleading charts and private data",
+    "verb": "Evaluate",
+    "hours": 3,
+    "intro": "A chart can be accurate and still mislead. Data can also harm the people behind it.",
+    "points": [
+     "A bar chart that does not start at zero makes small differences look large.",
+     "Picking a convenient start date can turn a fall into a rise.",
+     "Remove names and small groups before you share a table about people."
+    ],
+    "example": "A chart shows bars for 98 and 100 with the axis starting at 97. One bar looks three times as tall as the other: 100 - 97 = 3 against 98 - 97 = 1. The true difference is about 2 percent.",
+    "activity": "Find one misleading chart and redraw it fairly. Check whether any table you use could identify a person.",
+    "standard": "The new chart keeps the same data, and the privacy check is written down."
+   },
+   {
+    "title": "Report what matters",
+    "verb": "Create",
+    "hours": 3,
+    "intro": "A reader wants the answer, the reason and what to do. Put them in that order.",
+    "points": [
+     "Begin with one sentence that a busy person could act on.",
+     "Use one chart for one message.",
+     "Say what the data does not show."
+    ],
+    "example": "First draft: \"The table shows the figures for all regions.\" Better: \"Returns doubled in the north, from 40 to 80 a month, after the packing changed in May. We have not yet checked whether the carrier also changed.\"",
+    "activity": "Write your one-page report and ask a peer to state its message after 30 seconds.",
+    "standard": "The peer's sentence matches your first sentence."
+   }
+  ]
+ },
+ {
+  "name": "English for Tests and Office Work",
+  "file": "learn-skill-english-for-tests-and-office-work.html",
+  "group": "Tests and job entry",
+  "desc": "Improve English for tests and office work: reading, grammar that matters, word choice, clear emails, summaries, short essays, polite calls and proofreading.",
+  "who": "Learners at about intermediate level who need English for a test, an office job or customer service",
+  "task": "Produce a small portfolio of office English",
+  "condition": "One email, one 100-word summary, one 250-word essay and one two-minute recorded talk; reviewed by a mentor and a peer",
+  "standard": "Every piece meets its purpose, has a clear structure and no error that changes the meaning",
+  "modules": [
+   {
+    "title": "Read with a purpose",
+    "verb": "Apply",
+    "hours": 3,
+    "intro": "Fast readers do not read every word at the same speed. They know what they are looking for.",
+    "points": [
+     "Skim the first sentence of each paragraph to find the plan of the text.",
+     "Scan for names, dates and numbers when the question asks for a fact.",
+     "The right option says the same idea in other words. A wrong option often repeats the words but changes the idea."
+    ],
+    "example": "The text says: \"Few staff objected to the new hours.\" An option says: \"Most staff refused the new hours.\" The words are close and the meaning is opposite. Few objected means that most did not object.",
+    "activity": "Read a one-page article. Write the main idea of each paragraph in at most eight words.",
+    "standard": "A partner can guess the topic of the article from your notes."
+   },
+   {
+    "title": "Grammar that changes meaning",
+    "verb": "Apply",
+    "hours": 4,
+    "intro": "Learn first the errors that confuse a reader: agreement, tense, articles and linking words.",
+    "points": [
+     "The verb agrees with the head noun: \"The list of items is ready.\"",
+     "Use the past simple for finished time: \"We sent it yesterday.\" Use the present perfect when the time is open: \"We have sent it.\"",
+     "Although and but do the same job, so use one of them."
+    ],
+    "example": "\"One of the machines are broken\" sounds natural because machines stands next to the verb. The subject is one, so the sentence is \"One of the machines is broken.\"",
+    "activity": "Collect ten of your own corrected errors and sort them by type.",
+    "standard": "Each type has a rule in your own words and one new example."
+   },
+   {
+    "title": "Choose the right word",
+    "verb": "Understand",
+    "hours": 3,
+    "intro": "A few exact words are better than many grand ones.",
+    "points": [
+     "Learn words in partners: make a decision, take a risk, meet a deadline.",
+     "Watch for pairs that look alike: affect and effect, advice and advise.",
+     "Guess a new word from its parts and from the sentence around it."
+    ],
+    "example": "\"The delay will effect our plan\" uses the noun where the verb is needed. The delay will affect our plan. Its effect may be a late launch.",
+    "activity": "Keep a word book for a week with ten word partners from your field of work.",
+    "standard": "Each entry has a sentence you could really use."
+   },
+   {
+    "title": "Emails that get an answer",
+    "verb": "Apply",
+    "hours": 3,
+    "intro": "Say what you need, by when, and why. Then stop.",
+    "points": [
+     "Put the request in the subject line and in the first two lines.",
+     "Use one email for one topic, with short paragraphs.",
+     "Be polite and direct: \"Could you please send the signed form by Friday noon?\""
+    ],
+    "example": "First try: \"I am writing with reference to the matter we discussed.\" Better subject: \"Signed form needed by Friday noon\". Better first line: \"Could you please send the signed form by Friday noon? The bank closes our file that day.\"",
+    "activity": "Rewrite three old emails in half the number of words.",
+    "standard": "A reader can say what to do and by when after one reading."
+   },
+   {
+    "title": "Summaries and short essays",
+    "verb": "Create",
+    "hours": 4,
+    "intro": "A summary keeps the writer's idea. An essay builds your own.",
+    "points": [
+     "For a summary: main idea, two or three supports, no examples and no opinion.",
+     "For an essay: a clear position, two reasons with proof, one fair opposing view, a conclusion.",
+     "Plan for five minutes. An unplanned essay wanders."
+    ],
+    "example": "Topic: should small shops accept digital payment? Position: yes, with cash kept as well. Reasons: fewer errors in counting, and a record for loans. Other side: network failures. Reply: keep cash for those hours.",
+    "activity": "Plan three essays in five minutes each, then write one in 30 minutes.",
+    "standard": "Every paragraph has one idea, and the first and last paragraphs agree."
+   },
+   {
+    "title": "Speak and listen on calls",
+    "verb": "Apply",
+    "hours": 3,
+    "intro": "On a call nobody sees your face. Structure and checking do the work.",
+    "points": [
+     "Open with your name, your firm and your reason for calling.",
+     "Check numbers and names by repeating them.",
+     "Ask for help calmly: \"Could you say the last part again, please?\""
+    ],
+    "example": "A customer says: \"Deliver fifteen, not fifty.\" You reply: \"Let me check: one five, fifteen boxes, on Tuesday the fourth. Is that right?\" The check takes six seconds and saves a wrong delivery.",
+    "activity": "Record a two-minute call with a partner, with one number and one problem in it.",
+    "standard": "The partner writes down the number and the agreed action correctly."
+   },
+   {
+    "title": "Respect, honesty and safe use of tools",
+    "verb": "Evaluate",
+    "hours": 2,
+    "intro": "Words can hurt, exclude or mislead. Good English at work is also fair English.",
+    "points": [
+     "Write about people as you would speak in front of them.",
+     "If a writing tool helped you, follow the test or office rule on saying so. Many tests forbid such tools.",
+     "Do not paste private customer details into a public tool."
+    ],
+    "example": "A draft says: \"The old lady did not understand our form.\" The fair version is: \"The customer asked for help with section three of the form.\" It is respectful, and it tells the team which part to improve.",
+    "activity": "Check three of your messages for blame, guesses about people and private details.",
+    "standard": "Each change is noted with its reason."
+   },
+   {
+    "title": "Proofread and practise",
+    "verb": "Evaluate",
+    "hours": 3,
+    "intro": "Your eyes read what you meant. Use tricks that show what you wrote.",
+    "points": [
+     "Rest, then read aloud, then read from the last sentence to the first.",
+     "Look for one type of error at a time, starting with your own usual one.",
+     "Practise a little every day, with timed papers near the test date."
+    ],
+    "example": "Sara finds 12 errors in her essay by reading it silently and 7 more by reading aloud. Of the 19, 8 are missing articles. Next week she checks only the articles first.",
+    "activity": "Proofread one page in three rounds and count the errors found in each round.",
+    "standard": "Your list shows your two most common errors and a plan for them."
+   }
+  ]
+ },
+ {
+  "name": "Interviews and Group Discussions",
+  "file": "learn-skill-interviews-and-group-discussions.html",
+  "group": "Tests and job entry",
+  "desc": "Prepare for interviews and group discussions: know the role, tell true stories, answer hard questions, speak in groups, handle video calls and follow up.",
+  "who": "Students, job seekers, career changers and people returning to work after a break",
+  "task": "Complete one full practice interview and one group discussion",
+  "condition": "A real job advert, a mentor or peer as interviewer, a group of four or more and a recording made with everyone's consent; reviewed with a score sheet",
+  "standard": "Answers use true examples, link to the advert and the second attempt improves two scores",
+  "modules": [
+   {
+    "title": "Study the role",
+    "verb": "Analyse",
+    "hours": 3,
+    "intro": "An interview checks whether you can do this job with these people. Begin with the job, not with yourself.",
+    "points": [
+     "Underline the verbs in the advert. They tell you the daily work.",
+     "Separate what is required from what is welcome.",
+     "Read about the employer on its own pages and in one independent source."
+    ],
+    "example": "An advert says: \"Keep stock records, talk to suppliers, report weekly.\" The three proofs to prepare are accuracy with records, a talk with a supplier and a report. Speaking mainly about a love of travel would miss all three.",
+    "activity": "Make a table from one advert: demand, my proof, my gap.",
+    "standard": "Every required point has a proof or an honest plan for the gap."
+   },
+   {
+    "title": "Build true stories",
+    "verb": "Create",
+    "hours": 4,
+    "intro": "Interviewers trust examples more than adjectives. Six good stories answer most questions.",
+    "points": [
+     "Use four steps: situation, task, action, result.",
+     "Spend most of the time on what you did. Say \"I\" for your part and \"we\" for the team's.",
+     "Use numbers only if you can explain them."
+    ],
+    "example": "\"I am hard-working\" proves nothing. Better: \"Our shop lost about 10 orders a week to wrong addresses. I called every new customer to check for a month. Wrong deliveries fell to 2 a week, and the owner kept the call.\"",
+    "activity": "Write six stories from work, study, family or volunteering, each at most 150 words.",
+    "standard": "Each story is true, has a result and fits two different questions."
+   },
+   {
+    "title": "Answer common questions",
+    "verb": "Apply",
+    "hours": 3,
+    "intro": "Common questions deserve prepared ideas, not memorised speeches.",
+    "points": [
+     "\"Tell me about yourself\" means your present, your relevant past and why this job. Keep it near 90 seconds.",
+     "For a weakness, name a real one and what you are doing about it.",
+     "If you do not know, say so and explain how you would find out."
+    ],
+    "example": "Question: \"Why did you leave a two-year gap?\" Answer: \"I cared for my father. During that time I finished an accounts course in the evenings. I am now ready for full-time work.\" It is short, true and looks forward.",
+    "activity": "Record answers to five common questions and listen once without stopping.",
+    "standard": "No answer is longer than two minutes, and each has one example."
+   },
+   {
+    "title": "Handle hard moments",
+    "verb": "Evaluate",
+    "hours": 3,
+    "intro": "Silence, pressure or an unfair question can happen. Calm is a skill you can practise.",
+    "points": [
+     "Take a breath and ask for a moment: \"May I think about that for a few seconds?\"",
+     "With a case question, think aloud: what you know, what you assume, what you would check.",
+     "If a question is personal and not about the job, you may ask how it relates to the work."
+    ],
+    "example": "The interviewer asks: \"How many cups of tea does this city drink in a day?\" Assume 1,000,000 people, half of them drinking two cups: 500,000 x 2 = 1,000,000 cups. The method matters more than the number.",
+    "activity": "Practise three estimates and two pressure questions with a partner.",
+    "standard": "You state your assumptions and stay polite in every answer."
+   },
+   {
+    "title": "Speak well in a group",
+    "verb": "Apply",
+    "hours": 4,
+    "intro": "A group discussion is not a contest in loudness. Assessors look at ideas, listening and the effect on the group.",
+    "points": [
+     "Enter early with a useful frame, not with a slogan.",
+     "Build on others by name: \"Farah's point on cost also affects rural users.\"",
+     "Bring in a quiet member and sum up fairly at the end."
+    ],
+    "example": "The topic is \"Should offices be paperless?\" One member speaks four times and repeats one point. Another speaks twice: first she divides the topic into cost, access and law, and later she sums up three agreements. The second has helped the group more.",
+    "activity": "Hold a 15-minute discussion and let an observer count entries, new ideas and interruptions.",
+    "standard": "You add two new points, refer to two members and interrupt nobody."
+   },
+   {
+    "title": "Video and recorded interviews",
+    "verb": "Apply",
+    "hours": 2,
+    "intro": "On video, small technical faults become part of the first impression. Test them away.",
+    "points": [
+     "Check light, sound, battery and network on the day before.",
+     "Look at the camera when you speak and keep notes to a few words.",
+     "Have a phone number ready in case the link fails."
+    ],
+    "example": "The call drops after four minutes. The candidate phones within a minute, says sorry once and suggests a new link. The interviewer has now seen how the candidate handles a fault.",
+    "activity": "Record a five-minute video interview on the device you will use.",
+    "standard": "Face and voice are clear, and the background shows nothing private."
+   },
+   {
+    "title": "Honesty, fairness and scams",
+    "verb": "Evaluate",
+    "hours": 3,
+    "intro": "Your name is worth more than one job. Protect it, and protect your money.",
+    "points": [
+     "Never claim a degree, a job or a result that is not yours. Checks are common.",
+     "Real employers do not ask for a fee to give you a job. Be careful with requests for deposits or bank codes.",
+     "If you hire others one day, ask every candidate the same fair questions."
+    ],
+    "example": "A message offers a job abroad after a ten-minute chat and asks for 15,000 for \"visa processing\" today. Three warning signs: no real interview, hurry and a fee. Check the firm through an official register and a number you found yourself.",
+    "activity": "Write a checklist of ten checks to make before accepting an offer.",
+    "standard": "The list covers the firm, the contract, payment and your documents."
+   },
+   {
+    "title": "Follow up and improve",
+    "verb": "Evaluate",
+    "hours": 2,
+    "intro": "The interview ends when you have learned from it.",
+    "points": [
+     "Send a short note of thanks within a day and mention one point from the talk.",
+     "Write down the questions you were asked while you remember them.",
+     "If you are refused, ask politely for one thing to improve."
+    ],
+    "example": "Omar scores himself after each interview out of 5 for examples, clarity and questions asked. After three interviews his examples stay at 2. He rebuilds his six stories, and the next score is 4.",
+    "activity": "Score your practice interview and choose two things to change before the next.",
+    "standard": "The second attempt shows both changes."
+   }
+  ]
+ },
+ {
+  "name": "Computer Basics and Accurate Data Entry",
+  "file": "learn-skill-computer-basics-and-accurate-data-entry.html",
+  "group": "Tests and job entry",
+  "desc": "Learn computer basics for office work and tests: files, documents, spreadsheets, email, typing, clean data entry, online safety and a tidy daily routine.",
+  "who": "First-time office workers, returning workers and candidates for clerical and computer-awareness tests",
+  "task": "Enter, check and report a set of 100 records",
+  "condition": "Paper or image records with invented names, a spreadsheet program and a timer; reviewed by a mentor",
+  "standard": "At least 99 percent of the fields are right, totals agree and the file is named, saved and backed up",
+  "modules": [
+   {
+    "title": "How a computer works",
+    "verb": "Understand",
+    "hours": 3,
+    "intro": "You need not repair a computer to use it well. You do need to know its main parts and what each one does.",
+    "points": [
+     "The processor does the work, memory holds what is open now and storage keeps files when the power is off.",
+     "Input devices send data in, such as a keyboard. Output devices show results, such as a screen.",
+     "1 byte is 8 bits. A kilobyte is about 1,000 bytes, a megabyte about 1,000 kilobytes."
+    ],
+    "example": "The power fails while Nila is typing. Her saved file is safe, because it is in storage. The last two pages, not yet saved, were only in memory and are gone. She now saves every few minutes.",
+    "activity": "Draw a computer you use and label five parts as input, output, memory or storage.",
+    "standard": "All labels are right, and the drawing explains why saving matters."
+   },
+   {
+    "title": "Files, folders and names",
+    "verb": "Apply",
+    "hours": 2,
+    "intro": "A file you cannot find is a file you do not have. Good names cost nothing.",
+    "points": [
+     "Use year, month and day first, then the topic: 2026-12-21 stock count.",
+     "Keep one main copy and give a new version a number.",
+     "The ending of a file name shows its type, such as a document, a picture or a sheet."
+    ],
+    "example": "A folder holds \"final\", \"final2\" and \"final really\". Nobody knows which to send. Renamed with dates and versions, the latest one stands at the bottom of the list by itself.",
+    "activity": "Tidy one messy folder of at least 20 files.",
+    "standard": "Another person finds three files you name within one minute."
+   },
+   {
+    "title": "Clear documents",
+    "verb": "Apply",
+    "hours": 3,
+    "intro": "Use the program's own tools for structure. Spaces and empty lines break as soon as the text changes.",
+    "points": [
+     "Use heading styles, real lists and page breaks.",
+     "Copy, cut, paste and undo by keyboard save many small movements.",
+     "Check spelling, then read it yourself. A spelling tool accepts \"form\" when you meant \"from\"."
+    ],
+    "example": "A letter is moved to a second page with ten empty lines. One added sentence pushes the signature to a third page. With a page break, the signature stays where it belongs.",
+    "activity": "Make a two-page notice with headings, a list, a table and page numbers.",
+    "standard": "Changing the text size does not break the layout."
+   },
+   {
+    "title": "Spreadsheets that add up",
+    "verb": "Apply",
+    "hours": 4,
+    "intro": "A sheet is a grid of cells. Its strength is the formula, which works again when a number changes.",
+    "points": [
+     "A formula begins with an equals sign and refers to cells rather than to typed numbers.",
+     "One row for one record, one column for one kind of fact.",
+     "When you copy a formula down, row references move with it unless you fix them."
+    ],
+    "example": "Cell B2 holds the price 40 and C2 the quantity 6. The formula in D2 multiplies B2 by C2 and shows 40 x 6 = 240. When the price becomes 45, D2 changes to 45 x 6 = 270 without any typing.",
+    "activity": "Build an expense sheet with 20 rows, a total, an average and one filter.",
+    "standard": "Changing one amount changes the total correctly."
+   },
+   {
+    "title": "Typing with accuracy",
+    "verb": "Apply",
+    "hours": 4,
+    "intro": "Accuracy first, speed second. Errors cost more time than slow keys.",
+    "points": [
+     "Rest your fingers on the middle row and return there after each key.",
+     "Speed in words per minute = characters typed / 5 / minutes.",
+     "Practise 15 minutes a day. One long session a week helps less."
+    ],
+    "example": "A learner types 1,750 characters in 10 minutes. Speed: 1750 / 5 / 10 = 35 words a minute. With 14 wrong characters, the accuracy is 1 - 14 / 1750 = 0.992, a little over 99 percent.",
+    "activity": "Test yourself daily for two weeks and write down speed and accuracy.",
+    "standard": "Accuracy stays above 98 percent before you try to go faster."
+   },
+   {
+    "title": "Clean data entry",
+    "verb": "Analyse",
+    "hours": 4,
+    "intro": "Data entry is quality work. One wrong digit can send money or medicine to the wrong person.",
+    "points": [
+     "Agree on formats first: dates, phone numbers, capital letters and empty fields.",
+     "Check in two ways: a control total and a second reading of a sample.",
+     "Never guess an unreadable field. Mark it and ask."
+    ],
+    "example": "A clerk enters 50 invoices. The paper list adds up to 48,250 and the sheet to 48,520. The difference is 48520 - 48250 = 270. It divides by 9, which often means two digits were swapped. Soon he finds 630 typed in place of 360: 630 - 360 = 270.",
+    "activity": "Enter 30 records, exchange with a partner and check each other's work.",
+    "standard": "Control totals agree, and every doubtful field is marked."
+   },
+   {
+    "title": "Online safety and private data",
+    "verb": "Evaluate",
+    "hours": 3,
+    "intro": "Most attacks begin with a hurried click. Slow down when a message wants you to hurry.",
+    "points": [
+     "Use a long, different password for each account and turn on the second step at sign-in.",
+     "Check the sender's real address and the link before you click.",
+     "Lock the screen when you leave, and share personal data only with people who need it."
+    ],
+    "example": "An email says: \"Your salary is on hold. Sign in here within 30 minutes.\" The link leads to an address that is not the firm's. The clerk does not click. She calls the pay office on the known number and reports the message.",
+    "activity": "Collect the warning signs of three false messages, without opening any link.",
+    "standard": "Each example has at least three signs and the right action."
+   },
+   {
+    "title": "A reliable daily routine",
+    "verb": "Create",
+    "hours": 2,
+    "intro": "A small routine prevents large losses.",
+    "points": [
+     "Keep three copies of important files, on two kinds of storage, with one of them in another place.",
+     "Test a backup by opening a file from it.",
+     "End the day by saving, naming, backing up and writing the next step."
+    ],
+    "example": "A laptop is stolen on Friday. Copies on the office drive and in an online store mean that only two hours of work are lost. Without copies it would have been three months.",
+    "activity": "Write your own ten-minute closing routine and follow it for a week.",
+    "standard": "One file has been restored from the backup as a test."
+   }
+  ]
+ },
+ {
+  "name": "Circuit Board Design for Manufacture",
+  "file": "learn-skill-circuit-board-design-for-manufacture.html",
+  "group": "Electronics workshop",
+  "desc": "Learn to design circuit boards that a factory can build well: stack-up, vias, line width, copper balance, impedance, panels, drawings and design review.",
+  "who": "Electronics students, layout designers, buyers and engineers who send boards out to be made",
+  "task": "Review one real or sample board layout against a rule list and improve it",
+  "condition": "A layout file or printout, the published capability sheet of any board maker and a rule checklist; reviewed by a mentor",
+  "standard": "At least ten findings are sorted by seriousness, each has a reason and a fix, and the drawing notes are complete",
+  "modules": [
+   {
+    "title": "How a board is built",
+    "verb": "Understand",
+    "hours": 3,
+    "intro": "A board is built in layers: images are etched in copper, layers are pressed together, holes are drilled and plated, and the surface is finished.",
+    "points": [
+     "Every extra press or drill step adds cost and a chance of error.",
+     "The factory's process sets the smallest line, gap and hole it can repeat.",
+     "Ask the maker for its capability sheet before you begin the layout, not after."
+    ],
+    "example": "Two designs do the same job. One needs one press cycle and the other three, because of buried holes that could have been avoided. If each cycle passes 97 percent of boards, one cycle passes 97 percent and three pass 0.97 x 0.97 x 0.97 = 0.913, about 91 percent.",
+    "activity": "Draw the build steps of a four-layer board and mark where a fault could be hidden.",
+    "standard": "The order is right, and three hidden faults are named with a way to find them."
+   },
+   {
+    "title": "The data package",
+    "verb": "Apply",
+    "hours": 3,
+    "intro": "The factory builds what you send, not what you meant.",
+    "points": [
+     "Send one image for each layer, one drill file for each kind of hole, a stack-up drawing, a fabrication drawing and a netlist.",
+     "The netlist lets the factory test every connection against your intent.",
+     "Give every file the same revision mark."
+    ],
+    "example": "A buyer sends new layer images with an old drill file. The holes miss the pads by 0.3 mm, and 50 boards are scrapped. One revision mark on all files would have shown the mismatch before drilling.",
+    "activity": "Prepare a package checklist for a sample board.",
+    "standard": "A person who has never seen the design can say which files belong together."
+   },
+   {
+    "title": "Stack-up and balance",
+    "verb": "Analyse",
+    "hours": 3,
+    "intro": "A board that is not balanced will bend when it is heated.",
+    "points": [
+     "Build the layers symmetrically about the middle.",
+     "Spread copper evenly over each layer. Large empty areas plate and press differently.",
+     "Agree on materials by property, such as heat resistance and signal loss."
+    ],
+    "example": "A six-layer board has heavy copper on layer 2 and thin copper on layer 5. After soldering, the corners lift and small parts lose contact. Matching the pair, 2 with 5, cures the bend without any change to the circuit.",
+    "activity": "Draw a six-layer stack-up and mark the matching pairs.",
+    "standard": "Pairs 1 and 6, 2 and 5, and 3 and 4 match in copper and thickness."
+   },
+   {
+    "title": "Holes and vias",
+    "verb": "Analyse",
+    "hours": 4,
+    "intro": "A via carries current between layers. If it is too deep and narrow, plating cannot reach the middle.",
+    "points": [
+     "Aspect ratio = board thickness / drill diameter. Ask the maker for its limit.",
+     "Very small laser-made vias are shallow. Their depth should not be more than about their width.",
+     "A via inside a solder pad must be filled and capped, or solder will run into it."
+    ],
+    "example": "The maker's limit is 10 : 1 and the board is 2.4 mm thick. The smallest drill is 2.4 / 10 = 0.24 mm. A design with 0.20 mm holes has a ratio of 2.4 / 0.20 = 12 and must be changed: a larger hole or a thinner board.",
+    "activity": "Check every hole size of a sample design against the thickness.",
+    "standard": "Each ratio is calculated, and the holes that break the limit are listed."
+   },
+   {
+    "title": "Lines, gaps and copper thickness",
+    "verb": "Apply",
+    "hours": 3,
+    "intro": "Fine lines need thin copper. Large currents need wide or thick copper. One layer cannot always do both.",
+    "points": [
+     "Use the finest line only where parts demand it, and wider lines elsewhere.",
+     "Thick copper is hard to etch into fine lines, because the acid also eats sideways.",
+     "Keep copper back from the board edge."
+    ],
+    "example": "A layout uses the maker's narrowest line everywhere, although only one chip needs it. Widening the lines on 90 percent of the board costs nothing and removes hundreds of places where a small speck of dust could break a line.",
+    "activity": "Mark the areas of a layout that really need fine lines.",
+    "standard": "Each fine area has a reason tied to a part or a signal."
+   },
+   {
+    "title": "Controlled impedance",
+    "verb": "Analyse",
+    "hours": 3,
+    "intro": "Fast signals need a steady path. A change in width or in distance to the ground layer reflects part of the signal.",
+    "points": [
+     "Impedance depends on line width, distance to the reference layer, copper thickness and material.",
+     "A wider line has lower impedance. More distance from the reference layer gives higher impedance.",
+     "Give the target, the tolerance and the reference layer, and let the maker propose the width."
+    ],
+    "example": "The target is 50 ohms with a tolerance of 10 percent, so results from 50 - 5 = 45 to 50 + 5 = 55 ohms pass. A test strip on the panel reads 57 ohms. The lot is held until the cause, a thicker insulating layer, is confirmed.",
+    "activity": "Write an impedance table for three signals of a sample board.",
+    "standard": "Every row has a target, tolerance, layer and reference layer."
+   },
+   {
+    "title": "Reliability, safety and confidential designs",
+    "verb": "Evaluate",
+    "hours": 3,
+    "intro": "A board may work today and fail in a year. In a lift, a car or a medical device, that can hurt people.",
+    "points": [
+     "State the reliability class the product needs, by the standard your industry uses.",
+     "Stacked tiny vias are a known weak point under repeated heating. Limit and test them.",
+     "A customer's design is confidential. Share files only with those who need them."
+    ],
+    "example": "A designer copies three stacked vias from a phone board into a motor control that heats and cools many times a day. Phones and motors live different lives. She staggers the vias and asks for a heat-cycle test on samples.",
+    "activity": "List the ways your sample board could fail in use and who would be affected.",
+    "standard": "Each failure has a cause, a test and a person responsible."
+   },
+   {
+    "title": "Panels, notes and the review",
+    "verb": "Create",
+    "hours": 3,
+    "intro": "The last step joins design with cost. Boards are made in panels, and empty panel space is paid for.",
+    "points": [
+     "Panel use = area of the boards / area of the panel.",
+     "Notes on the drawing should be few, clear and testable.",
+     "Sort review findings as must change, should change and note."
+    ],
+    "example": "A usable panel area is 440 x 590 mm. A board of 100 x 140 mm with 5 mm spacing takes 105 x 145 mm. Four fit across, 440 / 105 = 4.19, and four along, 590 / 145 = 4.07, so 16 boards. The board area is 16 x 100 x 140 = 224000 square mm of 259600, about 86 percent.",
+    "activity": "Finish your review and hand it to a peer for a second look.",
+    "standard": "Every finding has a class, a reason and a fix."
+   }
+  ]
+ },
+ {
+  "name": "Receiving, Storing and Handling Circuit Boards",
+  "file": "learn-skill-receiving-storing-and-handling-circuit-boards.html",
+  "group": "Electronics workshop",
+  "desc": "Learn to receive, store, handle, bake and trace bare circuit boards so they solder well: static, moisture, shelf life, records, rework limits and returns.",
+  "who": "Store keepers, inspectors, assembly operators, buyers and small electronics workshops",
+  "task": "Set up a receiving and storage routine for bare boards",
+  "condition": "A real or model store area, sample boards, the maker's label or data sheet and simple forms; reviewed by a mentor",
+  "standard": "Another person can receive, store and trace a lot with your routine without asking a question",
+  "modules": [
+   {
+    "title": "What can harm a bare board",
+    "verb": "Understand",
+    "hours": 2,
+    "intro": "A bare board looks solid but its surface is delicate. Most damage cannot be seen on the day it happens.",
+    "points": [
+     "Skin oil and salts spoil the solderable surface.",
+     "Moisture in the board turns to steam in the oven and can split the layers.",
+     "Bending can crack the small plated connections inside."
+    ],
+    "example": "A workshop solders boards that lay open in a wet month. Small blisters appear in the oven. The parts are blamed first. The true cause is steam from the moisture the boards took up in storage.",
+    "activity": "Look at one board with a magnifier and list the areas that must not be touched.",
+    "standard": "The list covers pads, edge contacts, holes and the reason for each."
+   },
+   {
+    "title": "Static and clean handling",
+    "verb": "Apply",
+    "hours": 3,
+    "intro": "Static you cannot feel can still damage electronic parts. The habit starts with the bare board.",
+    "points": [
+     "Work on a grounded mat with a tested wrist strap.",
+     "Wear clean, lint-free gloves and hold the board by its edges.",
+     "Keep separator sheets between boards until the moment of use."
+    ],
+    "example": "An operator takes boards from a pile with bare hands and slides one over another. Two faults result: fingerprints on the pads and scratches. A tray with slots and a pair of gloves removes both causes for a small cost.",
+    "activity": "Practise unpacking ten boards while a partner looks for touches on the surface.",
+    "standard": "No touch on a pad and no sliding contact in ten boards."
+   },
+   {
+    "title": "Receiving inspection",
+    "verb": "Apply",
+    "hours": 3,
+    "intro": "The best time to find a problem is before the bag is opened.",
+    "points": [
+     "Photograph damage to the carton before you unpack.",
+     "Compare part number, revision and quantity with the order.",
+     "Check the seal, then read the humidity card as soon as the bag is open."
+    ],
+    "example": "An order asks for revision C. The label says revision B, and the boards look the same. The inspector holds the lot and asks. Revision B has one connection missing. Ten minutes of checking saves 200 assembled boards.",
+    "activity": "Write a one-page receiving form and test it on three deliveries.",
+    "standard": "The form ends in accept or hold, with a name and a date."
+   },
+   {
+    "title": "Storage and shelf life",
+    "verb": "Analyse",
+    "hours": 3,
+    "intro": "Boards age. The surface finish decides how quickly.",
+    "points": [
+     "Keep boards sealed, cool and dry, and follow the limits on the maker's label.",
+     "Use the oldest good lot first.",
+     "Keep rubber bands and ordinary cardboard away. Sulphur in them tarnishes silver finishes."
+    ],
+    "example": "The label shows a seal date of 10 March 2026 and a shelf life of 6 months, so the lot should be used by 10 September 2026. It is now 1 October. The lot is not thrown away and not used. It is held for a solderability test.",
+    "activity": "Make a stock list that shows the lots which expire in the next 60 days.",
+    "standard": "Every lot has a seal date, an expiry date and a place."
+   },
+   {
+    "title": "Moisture and baking",
+    "verb": "Analyse",
+    "hours": 3,
+    "intro": "Baking dries a board, but it also ages the surface. Bake for a reason, not from habit.",
+    "points": [
+     "Bake when the humidity card or the open time says so, using the maker's temperature and time.",
+     "Some finishes, such as organic coatings and tin, can be harmed by baking. Ask first.",
+     "Stand the boards upright with space between them, and use them soon after."
+    ],
+    "example": "The humidity card shows that moisture came in. The finish is gold over nickel, and the maker allows a bake. The operator records the lot, the temperature, the start and the end. A second lot has an organic coating, so it stays out of the oven until the maker answers.",
+    "activity": "Draw a decision tree: seal, card, open time, finish, action.",
+    "standard": "The tree gives a safe action for each of six test cases."
+   },
+   {
+    "title": "Ready for soldering",
+    "verb": "Apply",
+    "hours": 3,
+    "intro": "Good handling ends at the solder oven. The settings must suit the board and the parts.",
+    "points": [
+     "Use a heating profile below the highest temperature allowed for the board and the parts.",
+     "Count how often a board goes through the oven. Every finish has a limit.",
+     "Support thin boards so that they do not sag."
+    ],
+    "example": "A board with parts on both sides passes the oven twice. A repair would need a third pass. The maker's limit for this finish is two, so the repair is done by hand at one place, not in the oven.",
+    "activity": "Record the oven passes of one lot from the first side to the repair.",
+    "standard": "The count is on the lot card, and nobody has to remember it."
+   },
+   {
+    "title": "Safe work and honest records",
+    "verb": "Evaluate",
+    "hours": 3,
+    "intro": "A false record is worse than a missing one, because people trust it.",
+    "points": [
+     "Ovens, solder and cleaning liquids can burn or harm. Use ventilation and the safety sheet of each product.",
+     "Write what happened, when it happened. Do not fill in forms at the end of the week.",
+     "Keep the lot label with the boards, so that a fault can be traced to its source."
+    ],
+    "example": "Three boards fail at a customer. The lot number leads to one bake on 4 May that ran 40 minutes short. Only 60 boards are recalled instead of 2,000. The honest record of a mistake saved the firm.",
+    "activity": "Trace one board from delivery to shipping with the records alone.",
+    "standard": "Every step has a lot number, a date and a name."
+   },
+   {
+    "title": "Problems, returns and prevention",
+    "verb": "Create",
+    "hours": 3,
+    "intro": "A good complaint is a set of facts. It helps the maker to help you.",
+    "points": [
+     "Stop, separate and label the affected boards. Do not scrap them yet.",
+     "Keep the bag, the drying packs and the humidity card. They are evidence.",
+     "Ask why until you reach something you can change, then check that the change worked."
+    ],
+    "example": "Report: \"Lot 118, 12 of 200 boards, black spots on pads, bag seal broken on arrival, photographs attached.\" The maker finds the damaged sealing bar in a day. \"Your boards are bad\" would have started a week of letters.",
+    "activity": "Write a problem report for a sample fault, with photographs and one proposed prevention.",
+    "standard": "The report gives lot, quantity, evidence and what you want to happen."
+   }
+  ]
+ }
+]

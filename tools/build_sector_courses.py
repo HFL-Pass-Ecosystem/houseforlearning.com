@@ -27,7 +27,7 @@ def family_of(n):
 
 def low(t):
     """Lower-case the first letter for use inside a sentence, unless the first word is an abbreviation."""
-    return t if t[:2].isupper() else t[0].lower() + t[1:]
+    return t if t[:2].isalpha() and t[:2].isupper() else t[0].lower() + t[1:]
 
 
 def pathways(page):
