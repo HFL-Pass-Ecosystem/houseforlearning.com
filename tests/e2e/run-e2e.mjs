@@ -51,9 +51,14 @@ for (const c of courses) {
     await pool.query("insert into auth.users (id, email, raw_user_meta_data) values ($1, $2, $3)", [uid, `e2e-learner-${n}@test.invalid`, { full_name: `TEST Learner ${String(n).padStart(4, '0')}` }]);
     await pool.query("insert into public.members (id, full_name, email) values ($1,$2,$3) on conflict (id) do nothing", [uid, `TEST Learner ${String(n).padStart(4, '0')}`, `e2e-learner-${n}@test.invalid`]);
     // TEST assessment, local database only: 5 placeholder questions with a random key. Real questions must be authored and reviewed.
-    const answerKey = Array.from({ length: 5 }, () => Math.floor(Math.random() * 4)).join('');
-    const assessment = { title: `TEST final check for ${c}`, questions: Array.from({ length: 5 }, (_, i) => ({ q: `TEST placeholder question ${i + 1} for ${c}`, o: ['A', 'B', 'C', 'D'] })) };
-    await pool.query("insert into public.lms_quiz_bank (course_key, assessment, answer_key, version) values ($1,$2,$3,'TEST-v1') on conflict (course_key) do update set assessment = excluded.assessment, answer_key = excluded.answer_key, version = excluded.version", [key, assessment, answerKey]);
+    // E2E_USE_LOADED_CHECKS=1: use the real final check already loaded in the local database (loaded from a private file, never from Git).
+    const loaded = process.env.E2E_USE_LOADED_CHECKS === '1' ? (await pool.query('select assessment, answer_key from public.lms_quiz_bank where course_key = $1 and active', [key])).rows[0] : null;
+    let answerKey = Array.from({ length: 5 }, () => Math.floor(Math.random() * 4)).join('');
+    let count = 5;
+    if (loaded) { answerKey = loaded.answer_key; count = loaded.assessment.questions.length; } else {
+      const assessment = { title: `TEST final check for ${c}`, questions: Array.from({ length: 5 }, (_, i) => ({ q: `TEST placeholder question ${i + 1} for ${c}`, o: ['A', 'B', 'C', 'D'] })) };
+      await pool.query("insert into public.lms_quiz_bank (course_key, assessment, answer_key, version) values ($1,$2,$3,'TEST-v1') on conflict (course_key) do update set assessment = excluded.assessment, answer_key = excluded.answer_key, version = excluded.version", [key, assessment, answerKey]);
+    }
 
     const en = await call({ action: 'enrol', course: key, title: c, total, method: 'bank', ref: 'E2E-TEST' }, uid);
     check('S2_enrol', en.status === 200 && en.body.enrolment && en.body.enrolment.total === total && en.body.enrolment.paid === 'test_paid', `${en.status} ${JSON.stringify(en.body).slice(0, 80)}`);
@@ -61,7 +66,7 @@ for (const c of courses) {
     check('S3_no_certificate_before_finishing', early.status === 409, String(early.status));
     const as = await call({ action: 'assessment', course: key }, uid);
     const leaked = as.body && JSON.stringify(as.body).includes(answerKey) && answerKey.length > 4 && JSON.stringify(as.body.assessment).includes('"a"');
-    check('S4_assessment_served_no_answers', as.status === 200 && as.body.assessment && as.body.assessment.questions.length === 5 && !leaked, String(as.status));
+    check('S4_assessment_served_no_answers', as.status === 200 && as.body.assessment && as.body.assessment.questions.length === count && !leaked, String(as.status));
     const wrong = answerKey.split('').map((d) => (Number(d) + 1) % 4);
     const qw = await call({ action: 'quiz', course: key, answers: wrong, assessment_version: as.body && as.body.version }, uid);
     check('S5_wrong_answers_fail', qw.status === 200 && qw.body.passed === false, String(qw.status));
