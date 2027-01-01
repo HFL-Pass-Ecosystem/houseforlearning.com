@@ -1,0 +1,9 @@
+/* Voice guide button and panel. A file of this site, not inline, so the page policy can allow it as its own. */
+.vaani-w{position:fixed;right:20px;bottom:20px;z-index:2147483000;font:14px system-ui,sans-serif}
+  .vaani-b{display:flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:12px 18px;background:#1e2a5a;color:#fff;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.25)}
+  .vaani-b i{width:12px;height:12px;border-radius:50%;background:#f5a524}.vaani-b.live i{animation:vp 1s infinite}
+  @keyframes vp{50%{transform:scale(1.6);opacity:.6}}
+  .vaani-p{position:absolute;right:0;bottom:calc(100% + 8px);width:300px;max-width:calc(100vw - 40px);max-height:min(320px,40vh);overflow:auto;background:#fff;color:#111;border-radius:12px;padding:10px;box-shadow:0 6px 24px rgba(0,0,0,.2);display:none}
+  .vaani-p.on{display:block}.vaani-m{margin:4px 0;padding:6px 9px;border-radius:9px;background:#f1f3f9}.vaani-m.u{background:#1e2a5a;color:#fff;margin-left:30px}
+  .vaani-n{font-size:11px;color:#666;margin-top:6px}
+.vaani-l{display:block;margin:0 0 6px auto;font:12px system-ui,sans-serif;padding:4px 6px;border-radius:8px;border:1px solid #ccd;background:#fff;color:#111;max-width:160px}
