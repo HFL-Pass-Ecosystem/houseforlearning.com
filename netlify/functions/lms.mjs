@@ -11,6 +11,20 @@ const ISSUER = Object.freeze({ key: 'house-for-learning', name: 'House for Learn
 
 const PASS = 70;
 const COURSE = /^[a-z0-9][a-z0-9._-]{0,120}\.html$/i;
+// What a member is told after a final check they did not pass, and how many tries they get.
+//   LMS_CHECK_FEEDBACK       result (default): "passed" or "not yet", and nothing else.
+//                            score: the score as well, but not which questions were right.
+//                            marks: right or wrong for each question after every try (how it worked before).
+//   LMS_CHECK_TRIES_PER_DAY  tries for one course in any 24 hours. Default 3. 0 means no limit.
+// Why: a final check has a fixed set of questions. With marks after every try and no limit, a member who knows
+// nothing can read the marks, change the wrong answers and pass on the fourth try. See docs/final-check-tries.md.
+const DAY_MS = 24 * 60 * 60 * 1000;
+// A setting that is missing or not one of these values counts as the default, so a typing slip never opens the check up.
+const feedback = () => { const v = String(process.env.LMS_CHECK_FEEDBACK ?? '').trim().toLowerCase(); return ['result', 'score', 'marks'].includes(v) ? v : 'result'; };
+const triesPerDay = () => { const v = String(process.env.LMS_CHECK_TRIES_PER_DAY ?? '').trim(); return /^\d{1,2}$/.test(v) && Number(v) <= 50 ? Number(v) : 3; };
+// Practice marking uses the same private answers as the real final check and keeps no record of who asked,
+// so it is open only where the owner has chosen marks after every try and no limit on tries.
+const practiceOpen = () => feedback() === 'marks' && triesPerDay() === 0;
 
 const svc = () => {
   const url = process.env.SUPABASE_URL, key = process.env.SUPABASE_SERVICE_KEY;
@@ -66,6 +80,34 @@ const code = () => 'HFL-' + [0, 1, 2].map(() => randomInt(36 ** 4).toString(36).
 async function note(s, user_id, kind, body) {
   try { await rest(s, 'POST', 'lms_notifications', '', { user_id, kind, body }, 'return=minimal'); } catch { /* a missed note never blocks learning */ }
 }
+// ---- final-check tries ---------------------------------------------------------------------------------------------
+// With a limit set, a try is saved in three steps, so that tries sent at the same moment can never count as more than
+// the day's tries:
+//   1. it is saved as "waiting": max = 0, score 0, not passed;
+//   2. it is marked "counted" (max = the number of questions) only if fewer than `perDay` counted tries stand in its
+//      24 hours. Then it looks once more, and if `perDay` other counted tries stand there now, it gives way and is removed;
+//   3. only then is the real result written.
+// Every try marks itself as counted before that last look, so of two tries that cross, at least one sees the other, and
+// the one that sees too many gives way. A pass is never on record before step 3. A waiting try that was never finished
+// (the server stopped half way) counts for nothing. Rows saved before this rule, or with no limit set, have max > 0.
+const WAITING_MS = 15 * 1000; // a waiting try older than this was abandoned, and nobody gives way to it
+const dayBefore = (row) => eq(new Date(Date.parse(row.created_at) - DAY_MS).toISOString());
+// Other counted tries for this course in the 24 hours before this one (and any counted since). At most `perDay` are read.
+const countedTries = (s, uid, course, row, perDay) => rest(s, 'GET', 'lms_attempts', `user_id=eq.${uid}&course_key=eq.${eq(course)}&max=gt.0&id=neq.${eq(row.id)}&created_at=gte.${dayBefore(row)}&select=id&limit=${perDay}`);
+// How many waiting tries were saved before this one. It lets them go first, which keeps crossing tries from all giving way.
+async function waitingAhead(s, uid, course, row, perDay) {
+  const from = eq(new Date(Date.parse(row.created_at) - WAITING_MS).toISOString());
+  const w = await rest(s, 'GET', 'lms_attempts', `user_id=eq.${uid}&course_key=eq.${eq(course)}&max=eq.0&created_at=gte.${from}&select=id&order=created_at.asc,id.asc&limit=${perDay + 1}`);
+  const at = w.findIndex((a) => a.id === row.id);
+  return at < 0 ? w.length : at;
+}
+// When the next try opens: 24 hours after the counted try that is `perDay` tries back. Null when a try is open now.
+const opensAt = (newestFirst, perDay) => (newestFirst.length >= perDay ? new Date(Date.parse(newestFirst[perDay - 1]) + DAY_MS).toISOString() : null);
+async function nextTry(s, uid, course, perDay) {
+  const from = new Date(Date.now() - DAY_MS).toISOString();
+  const last = await rest(s, 'GET', 'lms_attempts', `user_id=eq.${uid}&course_key=eq.${eq(course)}&max=gt.0&created_at=gte.${eq(from)}&select=created_at&order=created_at.desc,id.desc&limit=${perDay}`);
+  return opensAt(last.map((a) => a.created_at), perDay);
+}
 const pub = (e) => ({ course: e.course_key, title: e.title, total: e.total, done: e.done || [], last: e.last_unit, status: e.status, paid: e.pay_status, enrolledAt: e.enrolled_at, updatedAt: e.updated_at, completedAt: e.completed_at });
 
 // Accreditation: each certificate gets a fingerprint, chained to the previous one and signed with Ed25519.
@@ -102,7 +144,10 @@ export default async (req) => {
 
   // Practice marking is unrecorded and cannot issue an HFL certificate. The private answer key is still graded server-side.
   if (action === 'practice') {
+    // The order matters: while the learning area is off this answers as it always has, so nothing changes for a visitor before switch-on.
     if (!s) return fail(503, 'Practice checks are not switched on yet');
+    if (!practiceOpen()) return fail(403, 'Practice marking is closed. Sign in with your member account to take the final check.');
+    if (body.probe) return ok({ practice: true, open: true });
     const course = text(body.course, 130);
     let bank = null;
     try { bank = COURSE.test(course) ? await keyOf(s, course) : null; } catch { return fail(503, 'Practice checks are not available right now'); }
@@ -141,17 +186,30 @@ export default async (req) => {
       const [en, ce, at, nt, bank] = await Promise.all([
         rest(s, 'GET', 'lms_enrolments', `user_id=eq.${uid}&order=updated_at.desc&limit=200`),
         rest(s, 'GET', 'lms_certificates', `user_id=eq.${uid}&select=code,course_key,title,issued_at,issuer_key,issuer_name,issuer_domain`),
-        rest(s, 'GET', 'lms_attempts', `user_id=eq.${uid}&select=course_key,pct,passed,created_at&order=created_at.desc&limit=500`),
+        rest(s, 'GET', 'lms_attempts', `user_id=eq.${uid}&max=gt.0&select=course_key,pct,passed,created_at&order=created_at.desc&limit=500`),
         rest(s, 'GET', 'lms_notifications', `user_id=eq.${uid}&order=created_at.desc&limit=20`),
         rest(s, 'GET', 'lms_quiz_bank', 'active=eq.true&select=course_key,assessment,answer_key&limit=5000'),
       ]);
       const quizKeys = new Set(bank.filter((q) => { const a = cleanAssessment(q.assessment, q.course_key); return a && /^[0-5]{1,60}$/.test(q.answer_key || '') && a.questions.length === q.answer_key.length; }).map((q) => q.course_key));
-      const best = {}, tries = {};
-      for (const a of at) { tries[a.course_key] = (tries[a.course_key] || 0) + 1; if (!best[a.course_key] || a.pct > best[a.course_key].pct) best[a.course_key] = { pct: a.pct, passed: a.passed }; }
+      const best = {}, tries = {}, today = {};
+      const mode = feedback(), perDay = triesPerDay(), since = Date.now() - DAY_MS;
+      for (const a of at) {
+        tries[a.course_key] = (tries[a.course_key] || 0) + 1;
+        if (!best[a.course_key] || a.pct > best[a.course_key].pct) best[a.course_key] = { pct: a.pct, passed: a.passed };
+        if (Date.parse(a.created_at) > since) (today[a.course_key] = today[a.course_key] || []).push(a.created_at); // newest first
+      }
+      // The best score is shown once the check is passed. Before that, "result" feedback shows only that it is not passed yet.
+      const seen = (b) => (!b ? null : b.passed || mode !== 'result' ? b : { passed: false });
+      const turns = (course) => {
+        if (!perDay) return {};
+        const t = today[course] || [];
+        return { triesLeft: Math.max(0, perDay - t.length), nextTryAt: opensAt(t, perDay) };
+      };
       return res(ok({
         user: { name: me.full_name || '', email: who.email, role, staff },
         pass: PASS,
-        enrolments: en.map((e) => ({ ...pub(e), quiz: best[e.course_key] || null, attempts: tries[e.course_key] || 0, hasQuiz: quizKeys.has(e.course_key) || AUTHORED.test(e.course_key) })),
+        check: { feedback: mode, triesPerDay: perDay },
+        enrolments: en.map((e) => ({ ...pub(e), quiz: seen(best[e.course_key]), attempts: tries[e.course_key] || 0, ...turns(e.course_key), hasQuiz: quizKeys.has(e.course_key) || AUTHORED.test(e.course_key) })),
         certificates: ce.map((c) => ({ code: c.code, course: c.course_key, title: c.title, issuedAt: c.issued_at, issuerKey: c.issuer_key, issuerName: c.issuer_name || ISSUER.name, issuerDomain: c.issuer_domain || ISSUER.domain })),
         notifications: nt.map((n) => ({ id: n.id, kind: n.kind, body: n.body, read: n.read, at: n.created_at })),
       }));
@@ -221,9 +279,39 @@ export default async (req) => {
       const given = Array.isArray(body.answers) ? body.answers.slice(0, key.length) : [];
       const right = key.split('').map((k, i) => Number(given[i]) === Number(k));
       const score = right.filter(Boolean).length, max = key.length, pct = Math.round(100 * score / max), passed = pct >= PASS;
-      await rest(s, 'POST', 'lms_attempts', '', { user_id: who.id, course_key: course, assessment_version: bank.version, score, max, pct, passed, answers: given.map((n) => Number(n) || 0), integrity: integrityFlags(body.integrity, key.length) }, 'return=minimal').catch(async () => rest(s, 'POST', 'lms_attempts', '', { user_id: who.id, course_key: course, assessment_version: bank.version, score, max, pct, passed, answers: given.map((n) => Number(n) || 0) }, 'return=minimal'));
-      await note(s, who.id, 'grade', `${e.title}: you scored ${pct}% on the final check. ${passed ? 'Passed.' : `You need ${PASS}% to pass. You can try again.`}`);
-      return res(ok({ score, max, pct, passed, pass: PASS, right }));
+      const mode = feedback(), perDay = triesPerDay();
+      const sheet = { user_id: who.id, course_key: course, assessment_version: bank.version, answers: given.map((n) => Number(n) || 0) };
+      const save = (row, prefer) => rest(s, 'POST', 'lms_attempts', '', { ...row, integrity: integrityFlags(body.integrity, key.length) }, prefer).catch(async () => rest(s, 'POST', 'lms_attempts', '', row, prefer));
+      let left = null;
+      if (!perDay) await save({ ...sheet, score, max, pct, passed }, 'return=minimal');
+      else {
+        // The three steps are described above countedTries().
+        const row = (await save({ ...sheet, score: 0, max: 0, pct: 0, passed: false }, 'return=representation'))[0];
+        // A try that does not count is removed again, so it leaves no record and uses up no later try.
+        const drop = () => rest(s, 'DELETE', 'lms_attempts', `id=eq.${eq(row.id)}`, null, 'return=minimal').catch(() => {});
+        const giveWay = async () => { await drop(); return res(fail(409, 'Another try of yours arrived at the same moment, so this one was not marked. Send your answers once more.', { triesPerDay: perDay })); };
+        try {
+          const [before, ahead] = await Promise.all([countedTries(s, uid, course, row, perDay), waitingAhead(s, uid, course, row, perDay)]);
+          if (before.length >= perDay) {
+            await drop();
+            return res(fail(429, `You have had ${perDay} ${perDay === 1 ? 'try' : 'tries'} at this final check in the last 24 hours. Read the modules again before your next try.`, { triesPerDay: perDay, triesLeft: 0, nextTryAt: await nextTry(s, uid, course, perDay).catch(() => null) }));
+          }
+          if (before.length + ahead >= perDay) return await giveWay();
+          await rest(s, 'PATCH', 'lms_attempts', `id=eq.${eq(row.id)}`, { max }, 'return=minimal');
+          const now = await countedTries(s, uid, course, row, perDay);
+          if (now.length >= perDay) return await giveWay();
+          await rest(s, 'PATCH', 'lms_attempts', `id=eq.${eq(row.id)}`, { score, pct, passed }, 'return=minimal');
+          left = perDay - 1 - now.length;
+        } catch (err) { await drop(); throw err; }
+      }
+      const told = passed ? `you scored ${pct}% on the final check. Passed.` : mode === 'result' ? `not passed yet on the final check. You need ${PASS}% to pass.` : `you scored ${pct}% on the final check. You need ${PASS}% to pass.`;
+      const next = passed ? '' : !perDay ? ' You can try again.' : left > 0 ? ` Tries left in this 24 hours: ${left}.` : ' Read the modules again before your next try.';
+      await note(s, who.id, 'grade', `${e.title}: ${told}${next}`);
+      const out = { passed, pass: PASS, max };
+      if (passed || mode !== 'result') { out.score = score; out.pct = pct; }
+      if (passed || mode === 'marks') out.right = right;
+      if (perDay) { out.triesPerDay = perDay; out.triesLeft = left; if (!passed && left === 0) out.nextTryAt = await nextTry(s, uid, course, perDay).catch(() => null); }
+      return res(ok(out));
     }
 
     if (action === 'certificate') {
@@ -279,7 +367,7 @@ export default async (req) => {
       if (!staff) return fail(403, 'For facilitators and admins only');
       const [en, at, ce, mem] = await Promise.all([
         rest(s, 'GET', 'lms_enrolments', 'order=updated_at.desc&limit=2000'),
-        rest(s, 'GET', 'lms_attempts', 'select=user_id,course_key,pct,passed&limit=5000'),
+        rest(s, 'GET', 'lms_attempts', 'max=gt.0&select=user_id,course_key,pct,passed&limit=5000'),
         rest(s, 'GET', 'lms_certificates', 'select=user_id,course_key,code&limit=5000'),
         rest(s, 'GET', 'members', 'select=id,full_name,email&limit=5000'),
       ]);

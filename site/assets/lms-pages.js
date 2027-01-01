@@ -10,6 +10,15 @@
   function say(msg, bad) { var p = el('p', 'acc-msg' + (bad ? ' bad' : ''), msg); p.setAttribute('role', 'status'); return p; }
   function bar(c, t) { var w = el('div', 'acc-prog'); w.setAttribute('role', 'progressbar'); w.setAttribute('aria-valuemin', '0'); w.setAttribute('aria-valuemax', String(t)); w.setAttribute('aria-valuenow', String(c)); var s = el('span'); s.setAttribute('data-w', String(t ? Math.round(100 * c / t) : 0)); w.appendChild(s); return w; }
   function dt(v) { try { return new Date(v).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }); } catch (e) { return ''; } }
+  function when(v) { try { return new Date(v).toLocaleString('en-GB', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }); } catch (e) { return ''; } }
+  function num(v) { return typeof v === 'number' && isFinite(v); }
+  /* The rule for final-check tries, as the server reports it (state.check): how many tries in 24 hours, and what is shown after a try. */
+  function tryRule(ck) {
+    ck = ck || {}; var n = ck.triesPerDay, f = ck.feedback || 'marks';
+    var a = n > 0 ? 'You have ' + n + (n === 1 ? ' try' : ' tries') + ' in any 24 hours.' : 'You may try again as often as you like.';
+    var b = f === 'result' ? ' After a try you are told only whether you passed, so read the modules again before another try.' : f === 'score' ? ' After a try you see your score, but not which answers were right.' : '';
+    return a + b;
+  }
   function signin() { box.appendChild(el('p', '', 'Sign in first.')); box.appendChild(link('login.html', 'Sign in')); }
   /* One clear way in when a member has no course yet: a ready test course, then the full list. */
   var TRY = 'course-eu-01.html';
@@ -97,8 +106,24 @@
     }).then(function (z) {
       box.appendChild(el('h3', '', 'Final check: ' + (z.title || en.title)));
       var done = (en.done || []).length;
-      box.appendChild(el('p', '', 'Answer every question. You need ' + z.pass + '% to pass. You may try again as often as you like. Units done: ' + done + ' of ' + en.total + '.'));
-      if (en.quiz) box.appendChild(el('p', 'note', 'Your best so far: ' + en.quiz.pct + '%' + (en.quiz.passed ? ' (passed)' : '') + '.'));
+      var ck = (A.server || {}).check || {};
+      box.appendChild(el('p', '', 'Answer every question. You need ' + z.pass + '% to pass. ' + tryRule(ck) + ' Units done: ' + done + ' of ' + en.total + '.'));
+      if (en.quiz) box.appendChild(el('p', 'note', num(en.quiz.pct) ? 'Your best so far: ' + en.quiz.pct + '%' + (en.quiz.passed ? ' (passed)' : '') + '.' : 'Not passed yet.'));
+      var back = function () { return link(authored ? 'learn.html?c=' + encodeURIComponent(c) : c, 'Back to the course', 'btn btn-ghost'); };
+      var certBtn = function (out) { var cb = el('button', 'btn', 'Get my certificate'); cb.type = 'button'; cb.addEventListener('click', function () { A.call({ action: 'certificate', course: c }).then(function (y) { if (y.certificate) location.href = 'certificate.html?code=' + encodeURIComponent(y.certificate.code); else { out.appendChild(say(y.error || 'Please try again.', true)); if (authored && authoredCourseId && /required assignment/i.test(y.error || '')) out.appendChild(link('assignments.html?course=' + encodeURIComponent(authoredCourseId), 'Open practical assignments', 'btn btn-ghost')); } }); }); return cb; };
+      /* A member who has already passed does not need another try to reach the certificate. */
+      var passedBefore = !!(en.quiz && en.quiz.passed);
+      if (passedBefore) {
+        var got = el('div'); got.setAttribute('aria-live', 'polite');
+        if (done >= en.total) { got.appendChild(say('You have passed this final check. You do not need another try.')); got.appendChild(certBtn(got)); }
+        else got.appendChild(say('You have passed this final check. Finish every unit (' + done + ' of ' + en.total + ' done) to receive your certificate.'));
+        box.appendChild(got);
+      }
+      if (ck.triesPerDay > 0 && en.triesLeft === 0) {
+        if (!passedBefore) box.appendChild(say('You have had ' + ck.triesPerDay + (ck.triesPerDay === 1 ? ' try' : ' tries') + ' at this final check in the last 24 hours.' + (en.nextTryAt ? ' Your next try opens on ' + when(en.nextTryAt) + '.' : '') + ' Read the modules again before then.', true));
+        box.appendChild(back()); return;
+      }
+      if (ck.triesPerDay > 0 && num(en.triesLeft)) box.appendChild(el('p', 'note', 'Tries left in this 24 hours: ' + en.triesLeft + '.'));
       var form = el('form'); form.noValidate = true;
       var T0 = Date.now(), W = { hidden: 0, paste: 0, copy: 0, fullscreenExit: 0, blur: 0 };
       document.addEventListener('visibilitychange', function () { if (document.hidden) W.hidden++; });
@@ -112,26 +137,41 @@
       });
       var go = el('button', 'btn', 'Submit my answers'); go.type = 'submit'; form.appendChild(go);
       var res = el('div'); res.setAttribute('aria-live', 'polite');
+      var shut = false; /* true once no try is open: the button has gone, and the Enter key must not send the form either */
       form.addEventListener('submit', function (e) {
-        e.preventDefault(); res.textContent = '';
+        e.preventDefault(); if (shut) return; res.textContent = '';
         var ans = [], miss = 0;
         z.questions.forEach(function (_, i) { var r = form.querySelector('input[name=q' + i + ']:checked'); if (!r) miss++; ans.push(r ? +r.value : -1); });
         if (miss) { res.appendChild(say('Please answer all ' + z.questions.length + ' questions. ' + miss + ' left.', true)); return; }
         go.disabled = true;
         A.call({ action: 'quiz', course: c, assessment_version: z.version, answers: ans, integrity: { seconds: Math.round((Date.now() - T0) / 1000), hidden: W.hidden, paste: W.paste, copy: W.copy, fullscreenExit: W.fullscreenExit, blur: W.blur } }).then(function (x) {
           go.disabled = false;
-          if (x.status !== 200) { res.appendChild(say(x.error || 'Something went wrong. Please try again.', true)); return; }
-          Array.prototype.forEach.call(form.querySelectorAll('fieldset'), function (fs, i) { fs.classList.toggle('acc-right', !!x.right[i]); fs.classList.toggle('acc-wrong', !x.right[i]); });
-          res.appendChild(say('You scored ' + x.score + ' of ' + x.max + ' (' + x.pct + '%). ' + (x.passed ? 'Passed.' : 'Not passed yet: you need ' + x.pass + '%. Check the marked questions and try again.'), !x.passed));
-          en.quiz = { pct: Math.max(x.pct, en.quiz ? en.quiz.pct : 0), passed: x.passed || (en.quiz && en.quiz.passed) };
+          var opens = function (y) { return y.nextTryAt ? ' Your next try opens on ' + when(y.nextTryAt) + '.' : ''; };
+          if (x.status !== 200) {
+            res.appendChild(say((x.error || 'Something went wrong. Please try again.') + (x.status === 429 ? opens(x) : ''), true));
+            if (x.status === 429) { shut = true; go.remove(); en.triesLeft = 0; en.nextTryAt = x.nextTryAt || null; } /* no try is open: the button goes, so nobody presses one that does nothing */
+            return;
+          }
+          /* Marks for each question come back only when the check is passed, or where the owner has chosen marks after every try. */
+          var marks = Array.isArray(x.right), scored = num(x.pct);
+          Array.prototype.forEach.call(form.querySelectorAll('fieldset'), function (fs, i) { fs.classList.toggle('acc-right', marks && !!x.right[i]); fs.classList.toggle('acc-wrong', marks && !x.right[i]); });
+          var told = scored ? 'You scored ' + x.score + ' of ' + x.max + ' (' + x.pct + '%). ' : '', last = !x.passed && x.triesLeft === 0;
+          if (x.passed) told += 'Passed.';
+          else if (last) told += 'Not passed yet: you need ' + x.pass + '%. That was your last try for now.' + opens(x) + (marks ? ' Check the marked questions before then.' : ' Read the modules again before then.');
+          else told += 'Not passed yet: you need ' + x.pass + '%.' + (marks ? ' Check the marked questions and try again.' : ' Read the modules again before your next try.') + (num(x.triesLeft) ? ' Tries left in this 24 hours: ' + x.triesLeft + '.' : '');
+          res.appendChild(say(told, !x.passed));
+          var was = en.quiz || {}; en.quiz = { passed: !!(x.passed || was.passed) };
+          if (scored || num(was.pct)) en.quiz.pct = Math.max(scored ? x.pct : 0, num(was.pct) ? was.pct : 0);
+          if (num(x.triesLeft)) { en.triesLeft = x.triesLeft; en.nextTryAt = x.nextTryAt || null; }
+          if (last) { shut = true; go.remove(); }
           if (x.passed) {
-            if (done >= en.total) { var cb = el('button', 'btn', 'Get my certificate'); cb.type = 'button'; cb.addEventListener('click', function () { A.call({ action: 'certificate', course: c }).then(function (y) { if (y.certificate) location.href = 'certificate.html?code=' + encodeURIComponent(y.certificate.code); else { res.appendChild(say(y.error || 'Please try again.', true)); if (authored && authoredCourseId && /required assignment/i.test(y.error || '')) res.appendChild(link('assignments.html?course=' + encodeURIComponent(authoredCourseId), 'Open practical assignments', 'btn btn-ghost')); } }); }); res.appendChild(cb); }
+            if (done >= en.total) res.appendChild(certBtn(res));
             else res.appendChild(say('Finish every unit (' + done + ' of ' + en.total + ' done) to receive your certificate.'));
           }
           res.scrollIntoView({ block: 'nearest' });
         });
       });
-      box.appendChild(form); box.appendChild(res); box.appendChild(link(authored ? 'learn.html?c=' + encodeURIComponent(c) : c, 'Back to the course', 'btn btn-ghost'));
+      box.appendChild(form); box.appendChild(res); box.appendChild(back());
     }).catch(function () { box.appendChild(say('This course has no final check yet.', true)); box.appendChild(link(c, 'Back to the course')); });
   }
 
@@ -141,7 +181,11 @@
     var c = q('course'); if (!/^[a-z0-9._-]+\.html$/i.test(c)) { box.appendChild(say('Choose a course first.')); return; }
     var all = A.load(), rec = all[c];
     if (!rec || !rec.paid) { box.appendChild(say('Join this course first.', true)); box.appendChild(link(c, 'Open the course')); return; }
-    fetch('assets/quiz/' + encodeURIComponent(c) + '.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (z) {
+    A.call({ action: 'practice', course: c, probe: true }).catch(function () { return {}; }).then(function (p) {
+      if (p.status === 403) { box.appendChild(say(p.error || 'Practice marking is closed. Sign in with your member account to take the final check.', true)); box.appendChild(link('login.html', 'Member sign in')); box.appendChild(document.createTextNode(' ')); box.appendChild(link(c, 'Back to the course', 'btn btn-ghost')); return null; }
+      return fetch('assets/quiz/' + encodeURIComponent(c) + '.json').then(function (r) { if (!r.ok) throw 0; return r.json(); });
+    }).then(function (z) {
+      if (!z) return;
       var title = z.title || rec.title || c, done = (rec.done || []).length, total = rec.total || 0;
       box.appendChild(say('Practice mode: your answers are marked, and your result is kept in this browser only. Certificates with a check code start when the member database is switched on.'));
       box.appendChild(el('h3', '', 'Final check: ' + title));
@@ -310,7 +354,7 @@
       l.appendChild(el('p', '', c + ' of ' + e.total + ' units done' + (e.status === 'completed' ? ' (all units finished)' : '')));
       l.appendChild(bar(c, e.total));
       var cert = (S.certificates || []).filter(function (x) { return x.course === e.course; })[0];
-      var qs = e.quiz ? 'Final check: best ' + e.quiz.pct + '%' + (e.quiz.passed ? ' (passed)' : ' (not passed yet)') + ', ' + e.attempts + (e.attempts === 1 ? ' try' : ' tries') : (e.hasQuiz ? 'Final check: not taken yet' : '');
+      var qs = e.quiz ? 'Final check: ' + (num(e.quiz.pct) ? 'best ' + e.quiz.pct + '%' + (e.quiz.passed ? ' (passed)' : ' (not passed yet)') : (e.quiz.passed ? 'passed' : 'not passed yet')) + ', ' + e.attempts + (e.attempts === 1 ? ' try' : ' tries') : (e.hasQuiz ? 'Final check: not taken yet' : '');
       if (qs) l.appendChild(el('p', 'note', qs));
       card.appendChild(l);
       var act = el('div', 'acc-act'); act.appendChild(link(e.course, c ? 'Continue' : 'Start'));
