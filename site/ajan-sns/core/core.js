@@ -61,8 +61,31 @@
   }
   function note(text) { return add('bot', text, { plain: true }); }
 
+  // ----- a copy of this page made by an outside service -----
+  // A translation service can show a copy of this page under its own address, and the site's own Language menu opens one.
+  // In such a copy, what a visitor writes would pass through that service, or would not reach the desk at all. So there the
+  // page asks the desk nothing and sends nothing, takes no words and no documents, says why, and offers the way back.
+  // It knows a copy by the address it is shown under, or by the mark such a service leaves: a base address that is elsewhere.
+  var COPY_HOSTS = /(^|\.)(translate\.goog|translate\.googleusercontent\.com|translatetheweb\.com|translatoruser-int\.com|microsofttranslator\.com|baiducontent\.com|fanyi\.baidu\.com|z5h64q92x9\.net|turbopages\.org|papago\.naver\.net)$|^translate\.(google|yandex)\./;
+  var AWAY = 'This is a copy of the page made by an outside service, such as a translation service. The desk does not work in such a copy, so that nothing you write passes through that service.', AWAY_SHORT = 'The desk works on the original page only.';
+  var away = (function () {
+    var host = String(location.hostname || '').toLowerCase(), base = '', home = '', m, u;
+    try { base = String(document.baseURI || ''); if (!base || new URL(base).origin === new URL(location.href).origin) base = ''; } catch (e) { base = ''; }
+    if (!COPY_HOSTS.test(host) && !base) return null; // the page itself
+    if (base) home = base; // such a service writes the address of the page itself into its copy
+    else if ((m = /^(.+)\.translate\.goog$/.exec(host))) home = 'https://' + m[1].replace(/--/g, '\u0000').replace(/-/g, '.').replace(/\u0000/g, '-') + (location.pathname || '/') + (location.search || ''); // or it is worked out from the copy's own address, the way the site's Language menu does it
+    try { u = new URL(home); u.hash = ''; u.search = u.search.replace(/^\?/, '').split('&').filter(function (q) { return q && q.indexOf('_x_tr_') !== 0; }).join('&'); home = u.protocol === 'https:' && !COPY_HOSTS.test(u.hostname) ? u.href : ''; } catch (e) { home = ''; }
+    return { home: home };
+  })();
+  function awayNote() { // said once in the conversation, with the way back as a button (a plain link would be turned into a link to another copy)
+    var d = note(AWAY + (away.home ? '' : ' Please open the page itself on our website.')), row, b;
+    if (away.home) { row = document.createElement('div'); row.className = 'acts'; b = document.createElement('button'); b.type = 'button'; b.textContent = 'Open the original page'; b.onclick = function () { location.href = away.home; }; row.appendChild(b); d.appendChild(row); show(b); if (window.addEventListener) window.addEventListener('load', function () { show(b); }); } // on a very short screen the button is what must be seen: now, and again once the site's privacy bar, which comes after this script, has taken its room
+    $('status').textContent = AWAY_SHORT; msg.placeholder = 'Original page only'; document.body.classList.add('away');
+    [msg, $('mic'), $('send'), $('pick'), $('speak'), $('lang')].forEach(function (e) { e.disabled = true; }); // nothing can be written or added there
+  }
+
   // ----- what the desk offers -----
-  fetch('/api/ajan').then(function (r) { return r.json(); }).then(function (j) {
+  if (!away) fetch('/api/ajan').then(function (r) { return r.json(); }).then(function (j) {
     if (j.limits && j.limits.bytes > 0) limits = { files: j.limits.files || 5, bytes: j.limits.bytes };
     var box = $('studios'); (j.studios || []).forEach(function (s) {
       var b = document.createElement('button'); b.type = 'button'; b.setAttribute('role', 'radio'); b.setAttribute('aria-checked', 'false'); b.textContent = s.name; b.title = s.blurb;
@@ -73,6 +96,7 @@
 
   // ----- documents -----
   function take(list) {
+    if (away) { tell(AWAY_SHORT); return; }
     [].forEach.call(list || [], function (f) {
       if (!f || typeof f.size !== 'number') return;
       if (files.length >= limits.files) { note('Up to ' + limits.files + ' documents can go in one message. Send ' + f.name + ' in your next message.'); return; }
@@ -120,6 +144,7 @@
     $('status').textContent = 'Voice language: ' + name + '. The microphone and read-aloud use it.' + (/^en/i.test(sel.value) ? '' : ' It does not translate the answers.');
   };
   $('mic').onclick = function () {
+    if (away) { tell(AWAY_SHORT); return; }
     if (!SR) { note('Voice input is not offered by this browser. You can type instead, or use Chrome, Edge or Safari for voice.'); return; }
     if (listening && rec) { rec.stop(); return; }
     hush(); // a reading stops before the microphone opens, so the desk never hears itself
@@ -139,6 +164,7 @@
     return (parts.length ? 'Read: ' + parts.join(', ') + '. ' : '') + (j.notes || []).join(' ');
   }
   function send() {
+    if (away) { tell(AWAY_SHORT); return; }
     if (busy) { tell(STILL); return; }
     var text = msg.value.trim(); if (!text && !files.length) { tell(NOTHING); msg.focus(); return; }
     tell(''); hush(); warm(); busy = true; var sent = files; files = []; drawFiles();
@@ -160,5 +186,5 @@
   $('f').onsubmit = function (e) { e.preventDefault(); send(); };
   msg.onkeydown = function (e) { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(); } };
   msg.oninput = function () { tell(''); msg.style.height = 'auto'; msg.style.height = Math.min(msg.scrollHeight, 160) + 'px'; };
-  note('Hello, I am the Ajan SNS desk. Ask a question, press the microphone and speak, or add a document and tell me what to make from it: a summary, an action plan, a quotation, a study plan, a checklist or a reply letter. You can also ask which courses lead to a career, or where a course leads.');
+  if (away) awayNote(); else note('Hello, I am the Ajan SNS desk. Ask a question, press the microphone and speak, or add a document and tell me what to make from it: a summary, an action plan, a quotation, a study plan, a checklist or a reply letter. You can also ask which courses lead to a career, or where a course leads.');
 })();

@@ -44,6 +44,13 @@ button for two seconds. The answer being read aloud shows "Stop reading"; the re
 "Read answers aloud" is unticked, when the microphone is pressed (so the desk never listens to itself) and when the next
 message is sent. Ticking or unticking "Read answers aloud" says what will happen. A device that has no voice says so
 ("This device could not read that aloud."), and a browser that cannot speak at all is not offered reading aloud.
+In a copy of the page made by an outside service the desk does not work, and says so. The site's own Language menu opens
+such a copy: on this page it lists 249 languages, and every one except English opens the page "in an automatic translation
+by an outside service". What a visitor wrote in such a copy would pass through that service. So there the page asks the
+desk nothing and sends nothing, and the message row is not shown. It shows one note, "This is a copy of the page made by
+an outside service, such as a translation service. The desk does not work in such a copy, so that nothing you write
+passes through that service.", with one button, "Open the original page". The line at the top reads "The desk works on
+the original page only."
 
 4. What the desk knows
 a) The library: every public page of this site, 3,297 of the 4,445 pages on the day it was built. A page is left out when it
@@ -119,6 +126,11 @@ How much      a message up to 4,000 letters; 5 files; 10 MB for one upload (sett
               On the site's second home the host takes less for one request, so the limit there is 4 MB (section 9).
 From where    a page on another website may not use the desk through a visitor's browser, unless that website is listed in
               AJAN_ALLOWED_ORIGINS.
+In a copy     a translation service can show a copy of the page under an address of its own, and the site's Language menu
+              leads to one. The page knows a copy by the address it is shown under (the known translation services), or by
+              the mark such a service leaves in it: a base address that is elsewhere. In a copy the page makes no request
+              at all, takes no words and no documents, and its controls are off. The way back is a button to the page's
+              own address. It is only ever a plain https address, and never another copy.
 Documents     are read in a separate worker, one request at a time, at most 4 waiting (2 for one visitor). A request is given
               5 seconds, then 2.5 more before the worker is stopped outright. The worker has its own memory ceiling (128 MB),
               it is stopped if the server grows by more than 192 MB for one request or passes four fifths of the memory the
@@ -165,7 +177,7 @@ the desk's plain message. Read at this draft's test address on 1 January 2027: t
 pages and 54 career pathways.
 
 10. How it was checked
-node --test tests/*.test.mjs                 164 tests, all pass (also with the server's plain settings)
+node --test tests/*.test.mjs                 167 tests, all pass (also with the server's plain settings)
 node tools/build_ajan_index.mjs              3,297 public pages; 54 career pathways; 96 course pathways, 2,351 course pages
 python3 -I tools/add_site_choices.py         leaves no change in site/
 node quality/gate.mjs (this change against the main branch)   PASS: nothing lost on any page
@@ -183,6 +195,11 @@ The desk on the second home                  tests/ajan-function-host.test.mjs r
                                              its library from the two data files, answers, reads a document in place and
                                              refuses a 5 MB file with its own message. The door was also packed with the
                                              packer that host uses and asked the same things on the test machine
+A copy made by an outside service            tests/ajan-page.test.mjs: under the address of a translated copy the page asks
+                                             nothing and sends nothing, says why and gives the way back; the site, its
+                                             second home and a test machine are never taken for a copy. In a real browser,
+                                             with a copy made up on the test machine: 24 checks at computer and phone
+                                             sizes. The Language menu on the desk page was seen to lead to such a copy
 A separate audit in Python                   every page and course the desk can name is public
 Three notes for whoever repeats this. The browser check of the page must run against a freshly started server, because the
 limit of eight documents a minute for one visitor is remembered in the server's memory. The tests that name pathways
@@ -203,6 +220,11 @@ A fifth note. The "deploy" check printed four warnings on every push of this dra
 packed as CommonJS. They came from the desk's helper files, which that host packs one by one although nothing calls
 them. The door itself is packed as a module and was not affected: the desk answered at the test address all along. The
 desk no longer reads import.meta bare, so that log is quiet, and the new test runs the desk with import.meta missing too.
+A sixth note. The copy of the page was made up on the test machine: the page was served under the address of a
+translation service, and once under an unknown address with the page's own address written into it. The real service was
+not used: it cannot be reached from the test machine, and the address of a hidden draft is not handed to an outside
+service. So what that service does with a page's requests was not seen here. The page does not depend on it, because in a
+copy it makes no request. The guard was broken on purpose in 22 ways, and a test caught each one.
 
 11. Known limits (for the owner to approve, none is stated as final)
 - Scans and pictures are not read (no text recognition yet); sound and video, packed folders, Excel binary workbooks (.xlsb)
@@ -232,6 +254,11 @@ desk no longer reads import.meta bare, so that log is quiet, and the new test ru
 - On the narrowest phones (320 wide) the hint in the message box is cut short.
 - On the smallest phones (320 by 568), while the site's privacy bar still asks its question, little of the conversation is
   in view and the desk scrolls to reach its foot. Once the bar is answered everything fits.
+- The desk does not work in a copy of the page made by an outside translation service (section 3), and the site's Language
+  menu offers such copies on this page. A visitor who picks a language there reads the note and goes back. To read the
+  page in another language a visitor can use the translation built into the browser. That is the browser's doing: it then
+  reads what is on the page, answers included. The answers themselves stay in English.
+- A copy made by a service the page does not know, and that leaves no mark in the copy, is not recognised by the page.
 - The studios work by rules: plain and dependable, not free writing. Our own language model is a later step.
 - The 52 agent names and the level names are working titles until the owner confirms them.
 
@@ -245,6 +272,8 @@ desk no longer reads import.meta bare, so that log is quiet, and the new test ru
   limit, a question is answered, a small document is read, and a 5 MB file is refused with the desk's own message.
 - On a phone and on a computer, with the sound on: an answer is read aloud; "Read aloud" under it shows "Stop reading" and
   stops it; unticking "Read answers aloud" stops it at once; Copy says "Copied" and the text can be pasted.
+- In the Language menu on the desk page, pick another language: the translated copy shows the note and the button "Open
+  the original page", the message row is not there, and the button leads back to the page itself.
 
 13. Not in this change
 No person-to-person handoff, no telephone line, no recording, no stored conversations, no store apps, no own language or
@@ -286,6 +315,10 @@ b) Wording a visitor reads that is new in this draft, for the owner to confirm. 
      right now. You can still type, and we will try again when you send."; "That is too large for one message. Please
      send a smaller file, or the pages that matter."
    - the hint in the message box: "Ask anything…"
+   - in a copy of the page made by an outside service: "This is a copy of the page made by an outside service, such as a
+     translation service. The desk does not work in such a copy, so that nothing you write passes through that service.";
+     the button "Open the original page"; where the page's own address cannot be told, "Please open the page itself on
+     our website." instead of the button; at the top "The desk works on the original page only."
    - "Hello, I am the Ajan SNS desk. Ask me anything, speak to me, or send a document, and tell me what you would like made from it."
    - "I am the Ajan SNS desk." followed by what it can read and make
    - "You are welcome. Ask me anything else, or send a document and tell me what to make from it."
@@ -311,3 +344,9 @@ b) Wording a visitor reads that is new in this draft, for the owner to confirm. 
 c) The official names of the 52 agents and of the levels (working titles are in use).
 d) Whether the desk is linked from a menu and opened to search. Until then it stays hidden.
 e) Answers are read aloud unless the visitor unticks the box: the box starts ticked. Say if it should start unticked.
+f) The Language menu on the desk page. It offers the outside translation service here as on the other pages, and the desk
+   then declines to work in the copy (section 3). The menu has a second way, used in the members' area: there it offers no
+   outside translation and says "This page is private, so it is never sent to an outside translator. Use Translate in
+   your browser menu to read it in your language." Treating the desk page the same way is one setting in the builder of
+   that menu (tools/add_site_choices.py). It rewrites the menu's script for the whole site, so it is not done in this
+   change. Say if the desk page should be treated as private in that menu.

@@ -29,25 +29,28 @@ class El {
   all(tag) { const out = []; const walk = (e) => { for (const c of e.children) { if (c.tagName === tag.toUpperCase()) out.push(c); walk(c); } }; walk(this); return out; }
 }
 // "answers" is what the desk says to each request, in order: { status, json } or { status, text } or 'drop' (the line fails)
-// "env" is the kind of browser: speech: false (it cannot read aloud), copy: 'new' | 'old' | 'refused' (how copying goes; left out, the browser has no way to copy), mic: true (it can listen)
+// "env" is the kind of browser: speech: false (it cannot read aloud), copy: 'new' | 'old' | 'refused' (how copying goes; left out, the browser has no way to copy), mic: true (it can listen),
+// at: the address the page is shown under (left out: the site itself), base: the base address the document reports (a copy made by an outside service reports the page's own)
 const ABOUT = { studios: [{ id: 'summary', name: 'Summary Studio', blurb: 'The main points.' }, { id: 'actions', name: 'Action Plan Studio', blurb: 'Who does what.' }], limits: { files: 5, bytes: 10_000_000 } };
 function openPage(answers = [], about = ABOUT, env = {}) {
-  const byId = new Map(), calls = [], copied = [], timers = [];
+  const byId = new Map(), calls = [], copied = [], timers = [], loaded = [], at = new URL(env.at || 'https://houseforlearning.com/ajan-sns/core/');
+  const location = { href: at.href, hostname: at.hostname, pathname: at.pathname, search: at.search, origin: at.origin };
   const document = { getElementById: (id) => { if (!byId.has(id)) { const e = new El('div'); e.id = id; byId.set(id, e); } return byId.get(id); }, createElement: (t) => new El(t), addEventListener() {}, body: new El('body') };
+  if (env.base) document.baseURI = env.base;
   if (env.copy === 'old') document.execCommand = (what) => { const box = document.body.children.find((c) => c.tagName === 'TEXTAREA' && c.selected); if (what !== 'copy' || !box) return false; copied.push(box.value); return true; };
   const navigator = env.copy === 'new' ? { clipboard: { writeText: async (t) => { copied.push(t); } } } : env.copy === 'refused' || env.copy === 'old' ? { clipboard: { writeText: async () => { throw new Error('NotAllowedError'); } } } : {};
   const speech = { spoken: [], stops: 0, speak(u) { this.spoken.push(u); }, cancel() { this.stops++; } }; // a voice that records what it is asked to read; the test plays its start, end and failure
   class Utterance { constructor(t) { this.text = t; this.lang = ''; } }
-  class Listener { start() { Listener.last = this; if (this.onstart) this.onstart(); } stop() { if (this.onend) this.onend(); } }
+  class Listener { start() { Listener.last = this; Listener.opened = (Listener.opened || 0) + 1; if (this.onstart) this.onstart(); } stop() { if (this.onend) this.onend(); } }
   const reply = (a) => ({ ok: a.status >= 200 && a.status < 300, status: a.status, json: async () => a.json, text: async () => (a.text !== undefined ? a.text : JSON.stringify(a.json)) });
   const fetch = (url, opts) => { calls.push({ url, opts: opts || null }); if (!opts || !opts.method || opts.method === 'GET') return Promise.resolve(reply({ status: 200, json: about })); const a = answers.shift(); return !a || a === 'drop' ? Promise.reject(new TypeError('Failed to fetch')) : Promise.resolve(reply(a)); };
-  const box = { document, navigator, location: { href: 'https://houseforlearning.com/ajan-sns/core/' }, fetch, FormData, Blob, URL, setTimeout: (fn) => timers.push(fn), clearTimeout() {} };
+  const box = { document, navigator, location, fetch, FormData, Blob, URL, setTimeout: (fn) => timers.push(fn), clearTimeout() {} };
   if (env.speech !== false) { box.speechSynthesis = speech; box.SpeechSynthesisUtterance = Utterance; }
   if (env.mic) box.SpeechRecognition = Listener;
-  box.window = box;
+  box.window = box; box.addEventListener = (what, fn) => { if (what === 'load') loaded.push(fn); };
   vm.runInNewContext(CODE, box, { filename: 'core.js' });
   const $ = document.getElementById, settle = async () => { for (let i = 0; i < 6; i++) await new Promise((ok) => setImmediate(ok)); };
-  return { $, calls, settle, speech, copied, document, later: () => { for (const fn of timers.splice(0)) fn(); }, // later(): the waiting clocks ring
+  return { $, calls, settle, speech, copied, document, location, Listener, load: () => { for (const fn of loaded.splice(0)) fn(); }, later: () => { for (const fn of timers.splice(0)) fn(); }, // later(): the waiting clocks ring
     log: () => $('log').children, last: () => $('log').children[$('log').children.length - 1],
     say: async (text) => { $('msg').value = text; $('f').onsubmit({ preventDefault() {} }); await settle(); },
     pick: (files) => $('pick').onchange({ target: { files, value: 'x' } }) };
@@ -221,3 +224,61 @@ test('the page leaves room for the privacy bar, and stays a draft that loads not
   assert.match(css, /\nmain\{[^}]*min-height:0;overflow-y:auto\}/); assert.match(css, /#log\{flex:1;min-height:64px;overflow:auto/); // on a very short screen the desk scrolls: the message box and the foot are never left under the privacy bar
   for (const m of html.matchAll(/<(?:script|link)\b[^>]*\b(?:src|href)="([^"]+)"/g)) assert.ok(!/^(?:[a-z]+:)?\/\//i.test(m[1]), m[1]);
   assert.ok(!/\beval\(|new Function\(|innerHTML|outerHTML|insertAdjacentHTML|document\.write/.test(CODE)); }); // the script never turns text into page code
+
+// ---------- a copy of the page made by an outside service ----------
+// A translation service can show a copy of the page under its own address; the site's own Language menu opens one. What a
+// visitor wrote there would pass through that service. So in a copy the page asks the desk nothing and sends nothing.
+const COPY = 'https://houseforlearning-com.translate.goog/ajan-sns/core/?_x_tr_sl=auto&_x_tr_tl=hi&_x_tr_hl=en';
+const SHORT = 'The desk works on the original page only.';
+test('in a translated copy the page asks the desk nothing and sends nothing, says why, and offers the way back', async () => {
+  const p = openPage([{ status: 200, json: { reply: 'must never be asked' } }], ABOUT, { at: COPY, mic: true }); await p.settle();
+  assert.equal(p.calls.length, 0, 'the copy asked the desk what it offers');
+  assert.equal(p.log().length, 1);
+  assert.equal(p.log()[0].own, 'This is a copy of the page made by an outside service, such as a translation service. The desk does not work in such a copy, so that nothing you write passes through that service.');
+  assert.deepEqual(buttons(p.log()[0]), ['Open the original page']); // no Copy, Download or Read aloud on the page's own note
+  const way = p.log()[0].all('button')[0]; assert.equal(way.shown, 1, 'on a very short screen the button must be brought into view');
+  p.load(); assert.equal(way.shown, 2, 'and again once the whole page is laid out: the privacy bar comes later and takes room');
+  assert.equal(p.$('status').textContent, SHORT); assert.equal(p.$('msg').placeholder, 'Original page only'); assert.ok(p.document.body.classList.contains('away'));
+  for (const id of ['msg', 'mic', 'send', 'pick', 'speak', 'lang']) assert.equal(p.$(id).disabled, true, id + ' can still be used in the copy');
+  assert.equal(p.$('studios').children.length, 0);
+  // and if a press gets through all the same, nothing leaves: not a message, not a document, not a word from the microphone
+  await p.say('my own words'); assert.equal(p.calls.length, 0, 'a message left the copy'); assert.equal(p.$('hint').textContent, SHORT); assert.equal(p.log().length, 1);
+  p.$('hint').textContent = ''; p.pick([file('plan.pdf', 2000)]); await p.settle(); assert.equal(p.$('files').children.length, 0, 'a document was taken in the copy'); assert.equal(p.$('hint').textContent, SHORT);
+  p.$('hint').textContent = ''; p.$('mic').click(); assert.equal(p.Listener.opened, undefined, 'the microphone opened in the copy'); assert.equal(p.$('hint').textContent, SHORT);
+  assert.equal(p.calls.length, 0); assert.equal(p.speech.spoken.length, 0);
+  // the way back: the address of the page itself, without what the translation service added to it
+  p.log()[0].all('button')[0].click(); assert.equal(p.location.href, 'https://houseforlearning.com/ajan-sns/core/');
+});
+
+test('the way back from a copy is the page\'s own address, for every address the site is served under, and is never anything else', async () => {
+  const back = async (at, base) => { const p = openPage([], ABOUT, { at, base }); await p.settle(); assert.equal(p.calls.length, 0, at); assert.match(p.log()[0].own, /^This is a copy of the page made by an outside service/, at); const b = p.log()[0].all('button')[0]; if (!b) return null; b.click(); return p.location.href; };
+  assert.equal(await back('https://www-houseforlearning-com.translate.goog/ajan-sns/core/?_x_tr_sl=en&_x_tr_tl=ar'), 'https://www.houseforlearning.com/ajan-sns/core/');
+  // in such an address a dot of the name is a hyphen and a hyphen is doubled: the draft's own test address has both
+  assert.equal(await back('https://ajan--core--live--ready----houseforlearning-netlify-app.translate.goog/ajan-sns/core/?_x_tr_tl=fr'), 'https://ajan-core-live-ready--houseforlearning.netlify.app/ajan-sns/core/');
+  // what the visitor's own address carried stays; only the service's additions go
+  assert.equal(await back('https://houseforlearning-com.translate.goog/ajan-sns/core/?from=menu&_x_tr_sl=auto&_x_tr_tl=hi&_x_tr_hl=en&_x_tr_pto=wapp'), 'https://houseforlearning.com/ajan-sns/core/?from=menu');
+  // a service that leaves its mark in the copy (a base address that is elsewhere) is known by that, whatever its own address is
+  assert.equal(await back('https://reader.example/view/abc', 'https://houseforlearning.com/ajan-sns/core/'), 'https://houseforlearning.com/ajan-sns/core/');
+  assert.equal(await back(COPY, 'https://houseforlearning.com/ajan-sns/core/?_x_tr_tl=hi#top'), 'https://houseforlearning.com/ajan-sns/core/');
+  // never a "way back" that is not a plain https address, and never one that leads into another copy
+  assert.equal(await back('https://reader.example/view/abc', 'http://houseforlearning.com/ajan-sns/core/'), null);
+  assert.equal(await back('https://reader.example/view/abc', 'javascript:alert(1)'), null);
+  assert.equal(await back('https://reader.example/view/abc', 'https://other-com.translate.goog/ajan-sns/core/'), null);
+  // other translation services are known by their address. The page cannot tell its own address there, so it shows no button and says what to do.
+  for (const at of ['https://www.translatetheweb.com/?from=en&to=fr&a=houseforlearning.com', 'https://ssl.microsofttranslator.com/bv.aspx?a=houseforlearning.com', 'https://www.translatoruser-int.com/translate?a=x', 'https://translate.yandex.com/translate?url=x', 'https://z5h64q92x9.net/proxy_u/en-ru/houseforlearning.com/', 'https://translated.turbopages.org/proxy_u/en-ru/x', 'https://papago.naver.net/website?url=x', 'https://fanyi.baidu.com/transpage?query=x', 'https://translate.baiducontent.com/transpage?query=x', 'https://translate.googleusercontent.com/translate_c?u=x', 'https://translate.google.com/translate?u=x']) {
+    const p = openPage([{ status: 200, json: { reply: 'must never be asked' } }], ABOUT, { at }); await p.settle(); assert.equal(p.calls.length, 0, at);
+    assert.match(p.log()[0].own, /so that nothing you write passes through that service\. Please open the page itself on our website\.$/, at); assert.deepEqual(buttons(p.log()[0]), [], at);
+    await p.say('hello'); assert.equal(p.calls.length, 0, at); assert.equal(p.$('msg').disabled, true, at);
+  }
+});
+
+test('the page itself is never taken for a copy: the site, its second home, a test machine, and a name that only looks like one', async () => {
+  for (const at of ['https://houseforlearning.com/ajan-sns/core/', 'https://www.houseforlearning.com/ajan-sns/core/?x=1', 'https://ajan-core-live-ready--houseforlearning.netlify.app/ajan-sns/core/', 'https://hfl-pass.com/ajan-sns/core/', 'http://127.0.0.1:18130/ajan-sns/core/', 'http://localhost:8080/ajan-sns/core/', 'https://translate.houseforlearning.com/ajan-sns/core/', 'https://translate-goog.example/ajan-sns/core/', 'https://mytranslate.goog.example/ajan-sns/core/']) {
+    for (const base of [undefined, at, new URL('/', at).href]) { // a browser reports the page's own address as the base; a site may also set one of its own
+      const p = openPage([{ status: 200, json: { reply: 'Here.' } }], ABOUT, { at, base }); await p.settle();
+      assert.equal(p.calls.length, 1, at + ' did not ask the desk what it offers'); assert.match(p.log()[0].own, /^Hello, I am the Ajan SNS desk\./, at);
+      assert.notEqual(p.$('msg').disabled, true, at); assert.ok(!p.document.body.classList.contains('away'), at);
+      await p.say('hello'); assert.equal(p.calls.length, 2, at); assert.equal(p.last().own, 'Here.', at);
+    }
+  }
+});

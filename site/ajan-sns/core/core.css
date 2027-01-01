@@ -30,3 +30,5 @@ textarea::placeholder{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .clip input{position:absolute;left:-9999px}.foot{color:var(--muted);font-size:12px;margin:8px 0 0}
 .hint{margin:8px 0 0;font-size:14px;color:var(--ink);border-left:3px solid var(--gold);padding:2px 0 2px 8px}.hint:empty{margin:0;padding:0;border:0}
 button:focus-visible,textarea:focus-visible,.clip:focus-within,select:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+/* in a copy of the page made by an outside service the desk takes nothing: the message row is not shown, and the note with its button is laid out in full */
+.away .studios,.away .files,.away form{display:none}.away #log{flex:none;overflow:visible}
