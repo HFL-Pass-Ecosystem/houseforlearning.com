@@ -32,7 +32,7 @@ test('the four files of the voice guide are files of this site', () => {
 // What differs from them is listed in the pull request that added this test. A change to any of them must be deliberate:
 // check it as a release of this site, then put its new fingerprint here.
 const CHECKED = {
-  'widget.js': 'c37b879a941bd34e4baf1dd720364a36e7feaf7d18b1c18cb983684f8a5277d9',
+  'widget.js': '645b2a1054d5b6f456ffd205b656f813f7ae4cc274e8f1eab5440243186e0d5b',
   'call.js': '89eb2aaf4ef8682055d727318f5bab67b83cebde5b4ab37dd1005c7eacde8a78',
   'mic-worklet.js': '1afa816be8435d83537742547f541b8af30166c80ea0e384596367b8aeabadd9',
   'widget.css': '1549b5f269fda7040b7daf397f6482553880b8ef9d67feb8011333f6c2c09fd0'
@@ -49,6 +49,16 @@ test('the button takes its styles, its call code and its microphone code from it
   assert.ok(!w.includes('${server}/static/'), 'nothing is fetched from the static folder of the voice service');
   assert.ok(w.includes('fetch(`${server}/widget/config/${key}`)'), 'the settings of the call come from the voice service');
   assert.ok(c.includes('this.ctx.audioWorklet.addModule(this.worklet)'), 'the microphone code is the one the page gives');
+});
+
+test('the button writes its label as plain text, and nothing that varies goes into the page as markup', () => {
+  const w = read('site/assets/vaani/widget.js');
+  const markup = [...w.matchAll(/innerHTML\s*=\s*(`[^`]*`|'[^']*'|"[^"]*")/g)].map((m) => m[1]);
+  assert.equal(markup.length, 2, 'two places write markup: the fixed frame of the button, and emptying the panel');
+  for (const m of markup) assert.ok(!m.includes('${'), 'a value was put into markup: ' + m.slice(0, 60));
+  assert.equal((w.match(/innerHTML|outerHTML|insertAdjacentHTML|document\.write/g) || []).length, 2, 'no other way of writing markup');
+  assert.ok(w.includes("btn.setAttribute('aria-label', label); text.textContent = label;"), 'the label is set as text');
+  assert.ok(w.includes('d.textContent = t;'), 'the lines of a call are set as text');
 });
 
 test('the page policy lets only this site run code, and only this site and the font sheets give styles', () => {
