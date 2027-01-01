@@ -12,6 +12,11 @@ sent to any blockchain). S13 Marketplace listing, S14 Workplace talent pool and 
 the holder offers the certificate with the consent tick, it stays hidden, a TEST facilitator approves it,
 and it then shows on the public certificate links (`netlify/functions/credential-links.mjs`).
 
+Pages that only list courses (hubs such as `learn-brazil-hub`: no units of their own and 20 or more links to
+course pages) are not courses. They are reported as `LIST`, counted apart from courses, and pass L1 when every
+course they link to exists in `site/` and can be joined. A page with no units and only a few course links is
+still a failed course (S1).
+
 No email is sent (RESEND/NOTIFY variables are cleared), no money moves, nothing touches the live database.
 
 ```bash
@@ -24,12 +29,19 @@ node course-units.mjs ../.. /tmp/units.json /tmp/courses.txt
 node run-e2e.mjs ../.. /tmp/units.json /tmp/courses.txt /tmp/e2e-out
 ```
 
-Certificate links on their own (11 checks: consent, ownership, staff-only review, no self-approval,
+Certificate links on their own (13 checks: consent, ownership, staff-only review, no self-approval,
 withdraw, tampered records refused, HFL-Pass hand-off is a dry run and nothing leaves the machine):
 
 ```bash
 cd tests/e2e && node --test credential-links.test.mjs
 ```
 
-Output: `e2e-results.csv` (one row per course, PASS/FAIL per stage), `e2e-summary.json`, and
-`e2e-test-credentials.json` (first 20 unsigned TEST credentials plus the batch Merkle root).
+How pages are sorted into course, course list or no units (8 checks, no database needed):
+
+```bash
+cd tests/e2e && node --test course-units.test.mjs
+```
+
+Output: `e2e-results.csv` (one row per page, PASS/FAIL per stage), `e2e-summary.json` (`courses`, `pass`, `fail`
+for course pages; `lists`, `listsPass`, `listsFail` for course-list pages) and `e2e-test-credentials.json`
+(first 20 unsigned TEST credentials plus the batch Merkle root).

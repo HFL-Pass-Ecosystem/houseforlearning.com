@@ -35,16 +35,28 @@ const LINK_STAGE = { marketplace: 'S13_marketplace_listing', workplace: 'S14_wor
 const sha = (s) => createHash('sha256').update(s).digest('hex');
 const canon = (o) => JSON.stringify(o, Object.keys(o).sort());
 
+// A page can be joined when the learning core finds at least one unit on it. A course-list page (LIST) is not a course.
+const joinable = (c) => { const [k, t] = units[c] || ['NONE', null]; return k !== 'NONE' && k !== 'LIST' && t >= 1; };
+
 const rows = [], creds = [];
 let n = 0;
 for (const c of courses) {
   n++;
   const key = c + '.html';
-  const [kind, total] = units[c] || ['NONE', null];
+  const [kind, total, links] = units[c] || ['NONE', null];
   const r = { course: c, kind, units: total };
   const fails = [];
   const check = (name, cond, detail) => { r[name] = cond ? 'PASS' : 'FAIL'; if (!cond) fails.push(name + (detail ? ': ' + detail : '')); return cond; };
   try {
+    if (kind === 'LIST') {
+      // Nothing to enrol on here. L1: every course this list links to must exist in site/ and be joinable.
+      // A link to another list page is allowed; a link to a missing page or to a page without units is not.
+      const linked = (links || []).filter((l) => (units[l] || [])[0] !== 'LIST');
+      const bad = linked.filter((l) => !joinable(l));
+      check('L1_list_links_joinable', linked.length >= 1 && !bad.length, `${bad.length} linked course page(s) missing or without units: ${bad.slice(0, 5).join(' ')}`);
+      r.units = linked.length;
+      r.result = fails.length ? 'FAIL' : `PASS (list of ${linked.length} courses)`; r.fails = fails.join(' | '); rows.push(r); continue;
+    }
     if (!check('S1_page_joinable', kind !== 'NONE' && total >= 1, 'no units on page')) { r.result = 'FAIL'; r.fails = fails.join(' | '); rows.push(r); continue; }
     // TEST learner (fictional, .invalid email that can never receive mail)
     const uid = randomUUID();
@@ -117,10 +129,13 @@ let level = creds.map((c) => c.digest).sort();
 const leaves = level.length;
 while (level.length > 1) { const nx = []; for (let i = 0; i < level.length; i += 2) nx.push(sha(level[i] + (level[i + 1] || level[i]))); level = nx; }
 fs.mkdirSync(outDir, { recursive: true });
-const cols = ['course', 'kind', 'units', 'S1_page_joinable', 'S2_enrol', 'S3_no_certificate_before_finishing', 'S4_assessment_served_no_answers', 'S5_wrong_answers_fail', 'S6_progress_all_units', 'S7_no_certificate_before_passing', 'S8_pass_final_check', 'S9_certificate_issued', 'S10_public_verify', 'S11_learner_dashboard', 'S12_accreditation_digest', 'S13_marketplace_listing', 'S14_workplace_profile', 'S15_hfl_pass_membership', 'result', 'fails'];
+const cols = ['course', 'kind', 'units', 'L1_list_links_joinable', 'S1_page_joinable', 'S2_enrol', 'S3_no_certificate_before_finishing', 'S4_assessment_served_no_answers', 'S5_wrong_answers_fail', 'S6_progress_all_units', 'S7_no_certificate_before_passing', 'S8_pass_final_check', 'S9_certificate_issued', 'S10_public_verify', 'S11_learner_dashboard', 'S12_accreditation_digest', 'S13_marketplace_listing', 'S14_workplace_profile', 'S15_hfl_pass_membership', 'result', 'fails'];
 fs.writeFileSync(path.join(outDir, 'e2e-results.csv'), [cols.join(','), ...rows.map((r) => cols.map((k) => JSON.stringify(r[k] ?? '')).join(','))].join('\n'));
 fs.writeFileSync(path.join(outDir, 'e2e-test-credentials.json'), JSON.stringify({ merkleRoot: level[0] || null, leaves, note: 'TEST ONLY. Dry-run accreditation batch: unsigned credentials and the Merkle root one anchoring transaction would carry. Nothing was sent to any blockchain.', credentials: creds.slice(0, 20) }, null, 2));
-const summary = { courses: rows.length, pass: rows.filter((r) => r.result.startsWith('PASS')).length, fail: rows.filter((r) => r.result === 'FAIL').length, merkleRoot: level[0] || null, leaves };
+// Courses and course-list pages are counted apart: a list page never adds to the number of courses that passed.
+const courseRows = rows.filter((r) => r.kind !== 'LIST'), listRows = rows.filter((r) => r.kind === 'LIST');
+const tally = (set) => ({ pass: set.filter((r) => r.result.startsWith('PASS')).length, fail: set.filter((r) => r.result === 'FAIL').length });
+const summary = { courses: courseRows.length, ...tally(courseRows), lists: listRows.length, listsPass: tally(listRows).pass, listsFail: tally(listRows).fail, merkleRoot: level[0] || null, leaves };
 fs.writeFileSync(path.join(outDir, 'e2e-summary.json'), JSON.stringify(summary, null, 2));
 console.log(JSON.stringify(summary));
 console.log(rows.filter((r) => r.result === 'FAIL').slice(0, 10).map((r) => r.course + ' ' + r.fails).join('\n'));

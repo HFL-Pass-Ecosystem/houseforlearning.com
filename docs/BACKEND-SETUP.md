@@ -1,5 +1,7 @@
 # House for Learning: how the site works, and how to switch on the backend
 
+The live site now runs on Render. For the live site use `docs/SWITCH-ON-RENDER.md`. The steps below describe the first host (Netlify) and its preview links.
+
 All of these are free.
 
 | Part | What it is | Free service |
