@@ -7,9 +7,11 @@
   var log = $('log'), msg = $('msg'), hint = $('hint'), files = [], history = [], studio = '', busy = false, toldVoice = false;
   var limits = { files: 5, bytes: 10000000 }, READY = 'One desk. Talk, type or send a document.', NEW_TAB = 'Each link opens in a new tab, so your conversation stays here.';
   var NOTHING = 'Nothing to send yet. Type a question, speak, or add a document.', STILL = 'One moment. The desk is still working on your last message.';
+  var NOCOPY = 'Copying is not allowed here. Select the text, or use Download.', NOSAY = 'This device could not read that aloud.', SAYOFF = '"Read answers aloud" is now off.';
   var mb = function () { return Math.floor(limits.bytes / 1000000); };
   // The line above the message box. A press that can do nothing says why there, so no button ever seems dead; it clears as soon as there is something to send.
-  function tell(t) { if (hint.textContent !== t) hint.textContent = t; }
+  function show(e) { if (e && e.scrollIntoView) e.scrollIntoView({ block: 'nearest' }); }
+  function tell(t) { if (hint.textContent !== t) hint.textContent = t; if (t) { show($('f')); show(hint); } } // on a very short screen the line and the message box are brought into view
 
   // Links come from our own desk. Even so, only a link to this site or an https link is ever made clickable.
   function safeUrl(u) { if (typeof u !== 'string') return ''; if (u.charAt(0) === '/' && u.charAt(1) !== '/') return u; return /^https:\/\/[^\s]+$/i.test(u) ? u : ''; }
@@ -29,7 +31,7 @@
     return lines.length ? text + '\n\nLinks\n' + lines.join('\n') : text;
   }
   function add(who, text, extra) {
-    var d = document.createElement('div'); d.className = 'm ' + who; d.textContent = text; extra = extra || {};
+    var d = document.createElement('div'), read = null; d.className = 'm ' + who; d.textContent = text; extra = extra || {};
     var src = linkList(extra.sources, true), lk = linkList(extra.links, false);
     if (src || lk) { var t = document.createElement('p'); t.className = 'tabs'; t.textContent = NEW_TAB; d.appendChild(t); } // said before the links, so nobody is surprised by the new tab
     if (src) d.appendChild(src);
@@ -37,10 +39,25 @@
     if (extra.meta) { var s = document.createElement('small'); s.textContent = extra.meta; d.appendChild(s); }
     if (who === 'bot' && !extra.plain) {
       var a = document.createElement('div'), full = withLinks(text, (extra.links || []).concat(extra.sources || [])); a.className = 'acts';
-      [['Copy', function () { if (navigator.clipboard) navigator.clipboard.writeText(full); }], ['Download', function () { var b = new Blob([full], { type: 'text/plain' }), u = URL.createObjectURL(b), l = document.createElement('a'); l.href = u; l.download = 'ajan-sns-output.txt'; l.click(); setTimeout(function () { URL.revokeObjectURL(u); }, 1000); }], ['Read aloud', function () { say(text, true); }]].forEach(function (x) { var b = document.createElement('button'); b.type = 'button'; b.textContent = x[0]; b.onclick = x[1]; a.appendChild(b); });
+      [['Copy', function (b) { copy(full, b); }], ['Download', function () { var b = new Blob([full], { type: 'text/plain' }), u = URL.createObjectURL(b), l = document.createElement('a'); l.href = u; l.download = 'ajan-sns-output.txt'; l.click(); setTimeout(function () { URL.revokeObjectURL(u); }, 1000); }], ['Read aloud', function (b) { if (sayBtn === b) hush(); else say(text, b, true); }]].forEach(function (x) {
+        if (x[0] === 'Read aloud' && !canSay) return; // a browser that cannot speak is not offered the button
+        var b = document.createElement('button'); b.type = 'button'; b.textContent = x[0]; b.onclick = function () { x[1](b); }; a.appendChild(b); if (x[0] === 'Read aloud') read = b;
+      });
       d.appendChild(a);
     }
-    log.appendChild(d); log.scrollTop = log.scrollHeight; return d;
+    log.appendChild(d); log.scrollTop = log.scrollHeight;
+    if (extra.aloud && $('speak').checked) say(text, read, false);
+    return d;
+  }
+  // Copy says "Copied" on the button itself for two seconds, so the press is never silent; a browser that refuses is named in the line above the message box
+  function copy(t, b) {
+    function done(ok) { if (!ok) { tell(NOCOPY); return; } b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 2000); if (hint.textContent === NOCOPY) tell(''); }
+    function old() { // for browsers without the newer way of copying
+      var x = document.createElement('textarea'), ok = false; x.value = t; x.setAttribute('readonly', ''); x.style.position = 'fixed'; x.style.top = '0'; x.style.opacity = '0'; document.body.appendChild(x);
+      try { x.select(); ok = document.execCommand('copy') === true; } catch (e) { ok = false; }
+      x.remove(); if (b.focus) b.focus(); done(ok);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function () { done(true); }, old); else old();
   }
   function note(text) { return add('bot', text, { plain: true }); }
 
@@ -74,10 +91,30 @@
 
   // ----- voice -----
   var SR = window.SpeechRecognition || window.webkitSpeechRecognition, rec = null, listening = false;
-  function say(t, force) {
-    if (!('speechSynthesis' in window) || (!force && !$('speak').checked)) return;
-    speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance(String(t).replace(/https?:\/\/\S+/g, 'link').replace(/[•☐]/g, ' ').slice(0, 1200)); u.lang = $('lang').value; speechSynthesis.speak(u);
+  // Reading aloud uses the voices of the visitor's own device. The answer being read shows "Stop reading". A device that cannot read says so.
+  var canSay = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function', saying = null, sayBtn = null, warmed = false;
+  function unmark() { saying = null; if (sayBtn) { sayBtn.textContent = 'Read aloud'; sayBtn = null; } }
+  function hush() { unmark(); if (canSay) speechSynthesis.cancel(); } // stop reading, and give the answer its "Read aloud" button back
+  function warm() { // some phones let a page speak on its own only after it has spoken once on a press: the first Send does that, without a sound
+    if (!canSay || warmed || !$('speak').checked) return; warmed = true;
+    try { speechSynthesis.speak(new SpeechSynthesisUtterance('')); } catch (e) { /* nothing to prepare */ }
   }
+  function say(t, b, asked) { // asked: the visitor pressed "Read aloud". Otherwise it is a new answer, read because the box is ticked.
+    if (!canSay) return; hush();
+    var u = new SpeechSynthesisUtterance(String(t).replace(/https?:\/\/\S+/g, 'link').replace(/[•☐]/g, ' ').slice(0, 1200));
+    var mark = function () { if (saying === u && b) { sayBtn = b; b.textContent = 'Stop reading'; } };
+    u.lang = $('lang').value; saying = u; u.onstart = mark; u.onend = function () { if (saying === u) unmark(); };
+    u.onerror = function (e) {
+      if (saying !== u) return; unmark(); if (e && (e.error === 'canceled' || e.error === 'interrupted')) return; // stopped, not failed
+      if (asked) tell(NOSAY); else if ($('speak').checked) { $('speak').checked = false; tell(NOSAY + ' ' + SAYOFF); } // said once: the box is then off, as the device cannot do it
+    };
+    if (asked) mark(); // a press shows at once; a new answer shows "Stop reading" when the voice really starts
+    speechSynthesis.speak(u);
+  }
+  if (!canSay) { $('speak').checked = false; $('speak').disabled = true; $('speak-no').textContent = ' (not offered by this browser)'; }
+  $('speak').onchange = function () { // unticked while an answer is being read, the reading stops at once; either way the page says what will happen
+    var on = $('speak').checked; if (!on) hush(); $('status').textContent = on ? 'Answers will be read aloud.' : 'Answers will not be read aloud.';
+  };
   $('lang').onchange = function () { // the chooser sets the language of the microphone and of read-aloud only, so the page says so when it is used
     var sel = $('lang'), o = sel.options && sel.options[sel.selectedIndex], name = o ? o.textContent : sel.value;
     $('status').textContent = 'Voice language: ' + name + '. The microphone and read-aloud use it.' + (/^en/i.test(sel.value) ? '' : ' It does not translate the answers.');
@@ -85,6 +122,7 @@
   $('mic').onclick = function () {
     if (!SR) { note('Voice input is not offered by this browser. You can type instead, or use Chrome, Edge or Safari for voice.'); return; }
     if (listening && rec) { rec.stop(); return; }
+    hush(); // a reading stops before the microphone opens, so the desk never hears itself
     if (!toldVoice) { toldVoice = true; note('Your own browser or phone turns your speech into text, and some browsers send the sound to their maker\'s speech service to do that. This page sends only the words to the desk.'); }
     rec = new SR(); rec.lang = $('lang').value; rec.interimResults = true; rec.continuous = false;
     var base = msg.value ? msg.value + ' ' : '';
@@ -102,8 +140,8 @@
   }
   function send() {
     if (busy) { tell(STILL); return; }
-    var text = msg.value.trim(); if (!text && !files.length) { tell(NOTHING); msg.focus(); if (hint.scrollIntoView) hint.scrollIntoView({ block: 'nearest' }); return; } // on a very short screen the box and the line are brought into view
-    tell(''); busy = true; var sent = files; files = []; drawFiles();
+    var text = msg.value.trim(); if (!text && !files.length) { tell(NOTHING); msg.focus(); return; }
+    tell(''); hush(); warm(); busy = true; var sent = files; files = []; drawFiles();
     add('me', text || (sent.length === 1 ? sent[0].name : sent.length + ' documents')); history.push({ role: 'user', text: text }); msg.value = ''; msg.style.height = '';
     var wait = add('bot', sent.length ? 'Reading what you sent…' : 'Working on it…', { plain: true }), req;
     if (sent.length) {
@@ -115,7 +153,7 @@
       .then(function (x) {
         wait.remove();
         if (!x.ok || !x.j || typeof x.j.reply !== 'string') { note((x.j && typeof x.j.error === 'string' && x.j.error) || (x.status === 413 ? 'That is too large for one message. Please send a smaller file, or the pages that matter.' : 'Something went wrong. Please try again.')); return; }
-        var j = x.j; add('bot', j.reply, { sources: j.output ? [] : j.sources, links: j.links, meta: readNote(j) || undefined }); history.push({ role: 'bot', text: String(j.reply).slice(0, 2000) }); say(j.reply);
+        var j = x.j; add('bot', j.reply, { sources: j.output ? [] : j.sources, links: j.links, meta: readNote(j) || undefined, aloud: true }); history.push({ role: 'bot', text: String(j.reply).slice(0, 2000) });
       }).catch(function () { wait.remove(); note('I could not reach the desk. Please check your connection and try again.'); })
       .then(function () { busy = false; if (hint.textContent === STILL) tell(''); });
   }

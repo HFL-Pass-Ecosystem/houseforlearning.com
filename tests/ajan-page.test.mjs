@@ -24,19 +24,31 @@ class El {
   getAttribute(k) { return k in this.attrs ? this.attrs[k] : null; }
   click() { if (this.onclick) this.onclick({}); }
   focus() { this.focused = (this.focused || 0) + 1; }
+  select() { this.selected = true; }
+  scrollIntoView(how) { this.shown = (this.shown || 0) + 1; this.shownHow = how; }
   all(tag) { const out = []; const walk = (e) => { for (const c of e.children) { if (c.tagName === tag.toUpperCase()) out.push(c); walk(c); } }; walk(this); return out; }
 }
 // "answers" is what the desk says to each request, in order: { status, json } or { status, text } or 'drop' (the line fails)
-function openPage(answers = [], about = { studios: [{ id: 'summary', name: 'Summary Studio', blurb: 'The main points.' }, { id: 'actions', name: 'Action Plan Studio', blurb: 'Who does what.' }], limits: { files: 5, bytes: 10_000_000 } }) {
-  const byId = new Map(), calls = [];
+// "env" is the kind of browser: speech: false (it cannot read aloud), copy: 'new' | 'old' | 'refused' (how copying goes; left out, the browser has no way to copy), mic: true (it can listen)
+const ABOUT = { studios: [{ id: 'summary', name: 'Summary Studio', blurb: 'The main points.' }, { id: 'actions', name: 'Action Plan Studio', blurb: 'Who does what.' }], limits: { files: 5, bytes: 10_000_000 } };
+function openPage(answers = [], about = ABOUT, env = {}) {
+  const byId = new Map(), calls = [], copied = [], timers = [];
   const document = { getElementById: (id) => { if (!byId.has(id)) { const e = new El('div'); e.id = id; byId.set(id, e); } return byId.get(id); }, createElement: (t) => new El(t), addEventListener() {}, body: new El('body') };
+  if (env.copy === 'old') document.execCommand = (what) => { const box = document.body.children.find((c) => c.tagName === 'TEXTAREA' && c.selected); if (what !== 'copy' || !box) return false; copied.push(box.value); return true; };
+  const navigator = env.copy === 'new' ? { clipboard: { writeText: async (t) => { copied.push(t); } } } : env.copy === 'refused' || env.copy === 'old' ? { clipboard: { writeText: async () => { throw new Error('NotAllowedError'); } } } : {};
+  const speech = { spoken: [], stops: 0, speak(u) { this.spoken.push(u); }, cancel() { this.stops++; } }; // a voice that records what it is asked to read; the test plays its start, end and failure
+  class Utterance { constructor(t) { this.text = t; this.lang = ''; } }
+  class Listener { start() { Listener.last = this; if (this.onstart) this.onstart(); } stop() { if (this.onend) this.onend(); } }
   const reply = (a) => ({ ok: a.status >= 200 && a.status < 300, status: a.status, json: async () => a.json, text: async () => (a.text !== undefined ? a.text : JSON.stringify(a.json)) });
   const fetch = (url, opts) => { calls.push({ url, opts: opts || null }); if (!opts || !opts.method || opts.method === 'GET') return Promise.resolve(reply({ status: 200, json: about })); const a = answers.shift(); return !a || a === 'drop' ? Promise.reject(new TypeError('Failed to fetch')) : Promise.resolve(reply(a)); };
-  const box = { document, navigator: {}, location: { href: 'https://houseforlearning.com/ajan-sns/core/' }, fetch, FormData, Blob, URL, setTimeout, clearTimeout };
+  const box = { document, navigator, location: { href: 'https://houseforlearning.com/ajan-sns/core/' }, fetch, FormData, Blob, URL, setTimeout: (fn) => timers.push(fn), clearTimeout() {} };
+  if (env.speech !== false) { box.speechSynthesis = speech; box.SpeechSynthesisUtterance = Utterance; }
+  if (env.mic) box.SpeechRecognition = Listener;
   box.window = box;
   vm.runInNewContext(CODE, box, { filename: 'core.js' });
   const $ = document.getElementById, settle = async () => { for (let i = 0; i < 6; i++) await new Promise((ok) => setImmediate(ok)); };
-  return { $, calls, settle, log: () => $('log').children, last: () => $('log').children[$('log').children.length - 1],
+  return { $, calls, settle, speech, copied, document, later: () => { for (const fn of timers.splice(0)) fn(); }, // later(): the waiting clocks ring
+    log: () => $('log').children, last: () => $('log').children[$('log').children.length - 1],
     say: async (text) => { $('msg').value = text; $('f').onsubmit({ preventDefault() {} }); await settle(); },
     pick: (files) => $('pick').onchange({ target: { files, value: 'x' } }) };
 }
@@ -89,9 +101,10 @@ test('a press that can do nothing says why, so no button is ever dead', async ()
   const hint = p.$('hint'), msg = p.$('msg'), press = () => p.$('f').onsubmit({ preventDefault() {} });
   assert.equal(hint.textContent, '');
   await p.say(''); assert.equal(hint.textContent, NOTHING); assert.equal(msg.focused, 1); // Send with an empty box: the visitor is told, and the cursor is put in the box
+  assert.equal(hint.shown, 1); assert.equal(p.$('f').shown, 1); assert.deepEqual({ ...hint.shownHow }, { block: 'nearest' }); // on a very short screen the line and the message box are brought into view, moving as little as can be
   assert.equal(p.calls.length, 1); assert.equal(p.log().length, 1); // nothing was sent, and nothing was added to the conversation
   await p.say('   \n '); assert.equal(hint.textContent, NOTHING); assert.equal(msg.focused, 2); assert.equal(p.calls.length, 1); // spaces alone are nothing
-  msg.value = 'h'; msg.oninput(); assert.equal(hint.textContent, ''); // typing takes the line away
+  msg.value = 'h'; msg.oninput(); assert.equal(hint.textContent, ''); assert.equal(hint.shown, 2); // typing takes the line away, and an empty line moves nothing (2: the two presses above)
   msg.value = ''; press(); assert.equal(hint.textContent, NOTHING); p.pick([file('a.txt', 10)]); assert.equal(hint.textContent, ''); // and so does a document
   p.$('files').children[0].all('button')[0].click(); assert.equal(p.$('files').children.length, 0);
   msg.value = 'first'; press(); // not waited for: the desk is still answering
@@ -113,6 +126,71 @@ test('the voice language chooser says what it does, and what it does not do', as
   lang.selectedIndex = 1; lang.value = 'hi-IN'; lang.onchange(); assert.equal(p.$('status').textContent, 'Voice language: हिन्दी. The microphone and read-aloud use it. It does not translate the answers.');
   lang.selectedIndex = 0; lang.value = 'en-IN'; lang.onchange(); assert.equal(p.$('status').textContent, 'Voice language: English. The microphone and read-aloud use it.'); });
 
+// ---------- the three buttons under an answer, and "Read answers aloud": each press shows what it did ----------
+const NOSAY = 'This device could not read that aloud.', SAYOFF = '"Read answers aloud" is now off.', NOCOPY = 'Copying is not allowed here. Select the text, or use Download.';
+const three = (n) => Array.from({ length: n }, (_, i) => ({ status: 200, json: { reply: ['First answer, see https://example.org/page for more.', 'Second answer.', 'Third answer.'][i], links: [], sources: [] } }));
+
+test('reading aloud: a new answer is read while the box is ticked, and the answer being read shows "Stop reading"', async () => {
+  const p = openPage(three(2)); await p.settle(); const voice = p.speech; p.$('lang').value = 'hi-IN';
+  assert.notEqual(p.$('speak').disabled, true); assert.equal(p.$('speak-no').textContent, '');
+  await p.say('one');
+  assert.deepEqual(voice.spoken.map((u) => u.text), ['', 'First answer, see link for more.']); // the first Send speaks once without a sound (some phones need that), then the answer is read, an address as the word "link"
+  assert.equal(voice.spoken[1].lang, 'hi-IN'); // in the voice language chosen at the top
+  const first = p.last(), read1 = first.all('button')[2]; assert.equal(read1.textContent, 'Read aloud'); // nothing is claimed before the voice really starts
+  voice.spoken[1].onstart(); assert.equal(read1.textContent, 'Stop reading');
+  let n = voice.stops; read1.click(); assert.equal(voice.stops, n + 1); assert.equal(read1.textContent, 'Read aloud'); // pressed while it reads: it stops
+  voice.spoken[1].onend(); assert.equal(read1.textContent, 'Read aloud'); // a late word from the stopped voice changes nothing
+  read1.click(); assert.equal(voice.spoken.length, 3); assert.equal(voice.spoken[2].text, 'First answer, see link for more.'); assert.equal(read1.textContent, 'Stop reading'); // pressed again: it reads, and shows so at once
+  voice.spoken[2].onend(); assert.equal(read1.textContent, 'Read aloud'); // read to the end
+  read1.click(); assert.equal(read1.textContent, 'Stop reading');
+  n = voice.stops; p.$('msg').value = 'two'; p.$('f').onsubmit({ preventDefault() {} }); // a new message while the first answer is still being read
+  assert.equal(voice.stops, n + 1); assert.equal(read1.textContent, 'Read aloud'); // the old reading stops the moment the visitor sends, not only when the next answer comes
+  await p.settle();
+  assert.deepEqual(voice.spoken.map((u) => u.text).slice(4), ['Second answer.']); // no second silent start, and the new answer is read
+  const read2 = p.last().all('button')[2]; voice.spoken[4].onstart(); assert.equal(read2.textContent, 'Stop reading');
+  read1.click(); assert.equal(read2.textContent, 'Read aloud'); assert.equal(read1.textContent, 'Stop reading'); // only one answer is read at a time, and only that one offers "Stop reading"
+  voice.spoken[4].onend(); voice.spoken[4].onerror({ error: 'interrupted' }); assert.equal(read1.textContent, 'Stop reading'); assert.equal(p.$('hint').textContent, ''); }); // the last word of the voice that was stopped does not touch the answer now being read
+
+test('unticking "Read answers aloud" stops the reading at once, and the page says what will happen', async () => {
+  const p = openPage(three(3)); await p.settle(); const voice = p.speech, box = p.$('speak'), status = p.$('status');
+  await p.say('one'); const read1 = p.last().all('button')[2]; voice.spoken[1].onstart(); assert.equal(read1.textContent, 'Stop reading');
+  let n = voice.stops; box.checked = false; box.onchange(); assert.equal(voice.stops, n + 1); assert.equal(read1.textContent, 'Read aloud'); assert.equal(status.textContent, 'Answers will not be read aloud.');
+  await p.say('two'); assert.equal(voice.spoken.length, 2); assert.deepEqual(buttons(p.last()), ['Copy', 'Download', 'Read aloud']); // not read, and it can still be read on request
+  box.checked = true; box.onchange(); assert.equal(status.textContent, 'Answers will be read aloud.'); assert.equal(voice.spoken.length, 2); // ticking starts nothing by itself
+  await p.say('three'); assert.equal(voice.spoken.length, 3); assert.equal(voice.spoken[2].text, 'Third answer.');
+  const q = openPage(three(1)); await q.settle(); q.$('speak').checked = false; q.$('speak').onchange(); await q.say('one'); assert.equal(q.speech.spoken.length, 0); }); // unticked from the start: the page never speaks, not even the silent start
+
+test('the microphone stops a reading before it listens, so the desk never hears itself', async () => {
+  const p = openPage(three(1), ABOUT, { mic: true }); await p.settle(); const voice = p.speech;
+  await p.say('one'); const read1 = p.last().all('button')[2]; voice.spoken[1].onstart(); assert.equal(read1.textContent, 'Stop reading');
+  const n = voice.stops; p.$('mic').onclick(); assert.equal(voice.stops, n + 1); assert.equal(read1.textContent, 'Read aloud'); assert.equal(p.$('status').textContent, 'Listening…'); assert.equal(p.$('mic').getAttribute('aria-pressed'), 'true'); });
+
+test('a device that cannot read aloud says so: once for new answers, with the box then off, and each time "Read aloud" is pressed', async () => {
+  const p = openPage(three(2)); await p.settle(); const voice = p.speech, box = p.$('speak'), hint = p.$('hint');
+  await p.say('one'); voice.spoken[1].onerror({ error: 'synthesis-failed' }); // the device has no voice
+  assert.equal(box.checked, false); assert.equal(hint.textContent, NOSAY + ' ' + SAYOFF); assert.equal(hint.shown, 1); assert.equal(p.$('f').shown, 1); // and the line is brought into view, as every such line is
+  await p.say('two'); assert.equal(voice.spoken.length, 2); assert.equal(hint.textContent, ''); // said once: the next answer is not tried, and the line went when the visitor sent
+  const read2 = p.last().all('button')[2]; read2.click(); assert.equal(read2.textContent, 'Stop reading'); voice.spoken[2].onerror({ error: 'voice-unavailable' });
+  assert.equal(read2.textContent, 'Read aloud'); assert.equal(hint.textContent, NOSAY); // asked for, it is tried, and the visitor is told why nothing is heard
+  p.$('msg').value = 'x'; p.$('msg').oninput(); assert.equal(hint.textContent, '');
+  read2.click(); voice.spoken[3].onerror({ error: 'interrupted' }); assert.equal(read2.textContent, 'Read aloud'); assert.equal(hint.textContent, ''); }); // a reading that something else stopped is not called a failure
+
+test('a browser that cannot speak at all is not offered reading aloud', async () => {
+  const p = openPage(three(1), ABOUT, { speech: false }); await p.settle();
+  assert.equal(p.$('speak').checked, false); assert.equal(p.$('speak').disabled, true); assert.equal(p.$('speak-no').textContent, ' (not offered by this browser)');
+  await p.say('one'); assert.equal(p.last().own, 'First answer, see https://example.org/page for more.'); assert.deepEqual(buttons(p.last()), ['Copy', 'Download']); });
+
+test('Copy says "Copied" and copies the answer with its links written out; a browser that refuses is told to the visitor', async () => {
+  const answer = [{ status: 200, json: { reply: 'The answer.', links: [{ title: 'Our courses', url: '/courses/' }], sources: [] } }], want = 'The answer.\n\nLinks\nOur courses: https://houseforlearning.com/courses/';
+  const a = openPage(answer.slice(), ABOUT, { copy: 'new' }); await a.say('one'); const copyA = a.last().all('button')[0]; assert.equal(copyA.textContent, 'Copy');
+  copyA.click(); await a.settle(); assert.deepEqual(a.copied, [want]); assert.equal(copyA.textContent, 'Copied'); assert.equal(a.$('hint').textContent, '');
+  a.later(); assert.equal(copyA.textContent, 'Copy'); // after two seconds the button is ready again
+  const b = openPage(answer.slice(), ABOUT, { copy: 'old' }); await b.say('one'); const copyB = b.last().all('button')[0]; // the newer way is refused, the older way works
+  copyB.click(); await b.settle(); assert.deepEqual(b.copied, [want]); assert.equal(copyB.textContent, 'Copied'); assert.equal(copyB.focused, 1); assert.equal(b.document.body.children.length, 0); // the helper box is gone and the cursor is back on the button
+  for (const env of [{ copy: 'refused' }, {}]) { // refused, or no way to copy at all
+    const c = openPage(answer.slice(), ABOUT, env); await c.say('one'); const copyC = c.last().all('button')[0];
+    copyC.click(); await c.settle(); assert.deepEqual(c.copied, []); assert.equal(copyC.textContent, 'Copy'); assert.equal(c.$('hint').textContent, NOCOPY); assert.equal(c.document.body.children.length, 0); } });
+
 test('documents: the limits are explained before anything is sent', async () => {
   const p = openPage([{ status: 200, json: { reply: 'Read.', links: [], sources: [], read: [{ name: 'a.pdf', kind: 'PDF document', text: 50, pages: 1 }], notes: [] } }]); await p.settle();
   p.pick([file('big.pdf', 11_000_000)]); assert.equal(p.last().own, 'big.pdf is larger than 10 MB. Please send a smaller copy, or the pages that matter.'); assert.equal(p.$('files').children.length, 0);
@@ -129,6 +207,7 @@ test('the page leaves room for the privacy bar, and stays a draft that loads not
   const css = fs.readFileSync(path.join(pageDir, 'core.css'), 'utf8'), html = fs.readFileSync(path.join(pageDir, 'index.html'), 'utf8');
   assert.match(css, /padding-bottom:calc\(env\(safe-area-inset-bottom,0px\) \+ var\(--sc-bottom,0px\)\)/); // the site's privacy bar tells its height in --sc-bottom while it asks
   assert.match(html, /<meta name="robots" content="noindex">/); assert.match(html, /INTERNAL DRAFT: not public until the founder certifies it/);
+  assert.match(html, /<label><input type="checkbox" id="speak" checked> Read answers aloud<span id="speak-no"><\/span><\/label>/); // the place where a browser that cannot speak is told so
   const hint = /<textarea id="msg"[^>]* placeholder="([^"]*)"/.exec(html)[1]; assert.ok(hint.length > 0 && hint.length <= 14, `the hint in the message box must fit a phone on one line (a longer one was cut off there): "${hint}"`);
   assert.match(css, /textarea::placeholder\{white-space:nowrap;overflow:hidden;text-overflow:ellipsis\}/);
   assert.match(html, /<p id="hint" class="hint" role="status"><\/p>\n<form id="f"/); // the line for "nothing to send yet" sits just above the message box, where a phone's keyboard does not cover it
