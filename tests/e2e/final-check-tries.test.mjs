@@ -337,6 +337,28 @@ test('a try that was never finished counts for nothing', async () => {
   assert.ok(rep.body.rows.filter((x) => x.course === c).every((x) => x.best === 100));
 });
 
+test('the staff report reads the newest tries when more are on record than it reads', async () => {
+  rule();
+  const c = await course(), u = await learner(c), other = await learner(c);
+  const filler = `tries-${tag}-filler.html`;
+  // 5,001 counted tries from a year ago, one more than the report reads. They are removed again below.
+  await pool.query(`insert into public.lms_attempts (user_id, course_key, assessment_version, score, max, pct, passed, answers, created_at)
+    select $1, $2, $3, 0, 10, 0, false, '[]', now() - interval '1 year' from generate_series(1, 5001)`, [other, filler, V1]);
+  try {
+    assert.equal((await sit(u, c, sheet(10))).body.passed, true);
+    const staff = randomUUID(), mail = `tries-${tag}-${++seq}@test.invalid`;
+    await pool.query('insert into auth.users (id, email, raw_user_meta_data) values ($1,$2,$3)', [staff, mail, {}]);
+    await pool.query("insert into public.members (id, full_name, email, role) values ($1,'TEST Facilitator',$2,'facilitator') on conflict (id) do update set role = excluded.role", [staff, mail]);
+    const rep = await L({ action: 'report' }, staff);
+    assert.equal(rep.status, 200);
+    // Two learners joined this course: the one who has just passed, and one with no try at it.
+    const rows = rep.body.rows.filter((x) => x.course === c);
+    assert.equal(rows.length, 2);
+    assert.ok(rows.some((x) => x.best === 100), 'the try made a moment ago is in the report');
+    assert.ok(rows.some((x) => x.best === null));
+  } finally { await pool.query('delete from public.lms_attempts where user_id = $1 and course_key = $2', [other, filler]); }
+});
+
 test('a setting typed wrongly counts as the careful default', async () => {
   const c = await course(), u = await learner(c);
   const seen = async (f, n) => { rule(f, n); return (await mine(u, c)).state.check; };

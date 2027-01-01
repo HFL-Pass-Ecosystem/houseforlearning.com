@@ -367,7 +367,8 @@ export default async (req) => {
       if (!staff) return fail(403, 'For facilitators and admins only');
       const [en, at, ce, mem] = await Promise.all([
         rest(s, 'GET', 'lms_enrolments', 'order=updated_at.desc&limit=2000'),
-        rest(s, 'GET', 'lms_attempts', 'max=gt.0&select=user_id,course_key,pct,passed&limit=5000'),
+        // The newest tries are the ones read. With no order the database may hand back any 5,000, and the report would miss the latest results.
+        rest(s, 'GET', 'lms_attempts', 'max=gt.0&select=user_id,course_key,pct,passed&order=created_at.desc&limit=5000'),
         rest(s, 'GET', 'lms_certificates', 'select=user_id,course_key,code&limit=5000'),
         rest(s, 'GET', 'members', 'select=id,full_name,email&limit=5000'),
       ]);

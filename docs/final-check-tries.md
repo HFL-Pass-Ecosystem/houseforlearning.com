@@ -59,21 +59,26 @@ Every try marks itself before that last look, so of two tries that cross, at lea
 
 Measured on the local test stack: 400 rounds of 12 tries sent at once and 100 rounds of 40 sent at once never gave more than three results. In some rounds fewer than three were marked; the tries still open could be used afterwards.
 
+## The staff report
+
+The staff report leaves waiting tries out. It also reads the newest 5,000 tries now. Before, it read 5,000 in no set order, so on a site with more tries than that it could miss the latest results. This was found when the new tests were run on a test database that held more than 5,000 tries.
+
 ## What this change does not cover
 
 - Members telling each other the answers. The question set is fixed. Planned: a larger reviewed set for each course, with the questions drawn afresh for each try.
 - Tries are counted for each account. How people join, and whether one person can hold several accounts, is the joining rule and a separate decision.
 - Tries are counted for each course page. If the same final check is ever loaded for two course pages, a member who has joined both has the day's tries on each.
 - The count relies on every read seeing the latest write, which holds for the project's main database address. If read replicas are ever added to the database, keep `SUPABASE_URL` on the main address and not on the load-balancer address: a replica can be a moment behind, and two tries sent at the same moment could then both count.
+- The staff report still reads at most 2,000 course records and 5,000 tries, certificates and members. A site with more than that needs the report to read in pages, which is a separate change.
 - The public question files under `site/assets/quiz/` are the old question sets. They hold no answers. Removing them is a separate change.
 
 ## Tests
 
-`tests/e2e/final-check-tries.test.mjs`, 17 tests against the local test database described in `tests/e2e/README.md`:
+`tests/e2e/final-check-tries.test.mjs`, 18 tests against the local test database described in `tests/e2e/README.md`:
 
     cd tests/e2e && node --test final-check-tries.test.mjs
 
-They cover each feedback value, the limit and the 24 hours, the guesser above (it passes with `marks` and no limit, and learns nothing with the defaults), practice marking with the member database on and off, mistyped settings, a try that breaks half way, and two forced crossings in which one try's row is held back in an open database transaction while another try runs.
+They cover each feedback value, the limit and the 24 hours, the guesser above (it passes with `marks` and no limit, and learns nothing with the defaults), practice marking with the member database on and off, mistyped settings, a try that breaks half way, the staff report with more tries on record than it reads, and two forced crossings in which one try's row is held back in an open database transaction while another try runs.
 
 ## To change the rule
 
