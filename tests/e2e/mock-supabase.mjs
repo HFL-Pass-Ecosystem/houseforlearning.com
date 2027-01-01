@@ -1,5 +1,5 @@
 // TEST ONLY. A tiny stand-in for Supabase on this machine: the PostgREST query forms that
-// netlify/functions/*.mjs use (eq./order/limit/select, POST, PATCH) over a local Postgres,
+// netlify/functions/*.mjs use (eq./order/limit/select, POST, PATCH, DELETE) over a local Postgres,
 // plus GoTrue /auth/v1/user that maps a bearer token "test-<uuid>" to that test user.
 import http from 'node:http';
 import pg from 'pg';
@@ -16,7 +16,9 @@ function parseFilters(sp, params) {
     const op = { eq: '=', neq: '<>', gt: '>', lt: '<', gte: '>=', lte: '<=' }[m[1]];
     let val = m[2];
     if (val === 'true' || val === 'false') { where.push(`${ident(k)} ${op} ${val}`); continue; }
-    params.push(val); where.push(`${ident(k)}::text ${op} $${params.length}`);
+    // Before and after (gt, lt, gte, lte) are compared in the column's own type, as PostgREST does: as text, two times on the
+    // same day or the numbers 9 and 10 come out in the wrong order.
+    params.push(val); where.push(m[1] === 'eq' || m[1] === 'neq' ? `${ident(k)}::text ${op} $${params.length}` : `${ident(k)} ${op} $${params.length}`);
   }
   return where.length ? ' where ' + where.join(' and ') : '';
 }
@@ -38,9 +40,14 @@ async function rest(req, res, table, sp, body) {
   } else if (req.method === 'PATCH') {
     const sets = Object.entries(body).map(([c, v]) => { params.push(typeof v === 'object' && v !== null ? JSON.stringify(v) : v); return `${ident(c)} = $${params.length}`; });
     sql = `update ${t} set ${sets.join(',')}${parseFilters(sp, params)} returning *`;
+  } else if (req.method === 'DELETE') {
+    const where = parseFilters(sp, params);
+    if (!where) throw new Error('DELETE needs a filter'); // as on Supabase, where a delete with no filter is refused
+    sql = `delete from ${t}${where} returning *`;
   } else throw new Error('method');
   const r = await pool.query(sql, params);
   const prefer = req.headers['prefer'] || '';
+  if (req.method === 'DELETE' && !prefer.includes('return=representation')) { res.writeHead(204); return res.end(); }
   res.writeHead(req.method === 'POST' ? 201 : 200, { 'Content-Type': 'application/json' });
   res.end(req.method === 'GET' || prefer.includes('return=representation') ? JSON.stringify(r.rows) : '');
 }

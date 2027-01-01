@@ -13,7 +13,7 @@ const json = (status, body) => new Response(JSON.stringify(body), {
 });
 
 export const ok = (body) => json(200, body);
-export const fail = (status, error) => json(status, { error });
+export const fail = (status, error, extra) => json(status, { ...(extra || {}), error });
 
 export function ref(prefix) {
   const d = new Date().toISOString().slice(2, 10).replace(/-/g, '');

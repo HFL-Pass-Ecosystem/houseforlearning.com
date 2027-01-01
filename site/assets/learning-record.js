@@ -29,7 +29,7 @@
     var certs = S.certificates || [];
     return (S.enrolments || []).map(function (e) {
       var c = (e.done || []).length, t = e.total || 0, cert = certs.filter(function (x) { return x.course === e.course; })[0];
-      var check = e.quiz ? e.quiz.pct + '%, ' + (e.quiz.passed ? 'passed' : 'not passed') : (e.hasQuiz ? 'not taken' : '-');
+      var check = e.quiz ? (typeof e.quiz.pct === 'number' ? e.quiz.pct + '%, ' : '') + (e.quiz.passed ? 'passed' : 'not passed') : (e.hasQuiz ? 'not taken' : '-');
       return {
         course: e.course, title: e.title || e.course, joined: e.enrolledAt, done: c, total: t,
         complete: e.status === 'completed' || (t > 0 && c >= t), passed: !!(e.quiz && e.quiz.passed),
