@@ -5,7 +5,7 @@ name: Quality gate
 
 on:
   pull_request:
-    branches: [main]
+    branches: [main, gate-check-before-20ffed83]
     paths: ['site/**', 'quality/**', '.github/workflows/quality-gate.yml']
   workflow_dispatch:
 
