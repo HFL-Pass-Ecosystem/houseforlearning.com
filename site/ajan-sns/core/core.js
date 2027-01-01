@@ -67,7 +67,7 @@
   // page asks the desk nothing and sends nothing, takes no words and no documents, says why, and offers the way back.
   // It knows a copy by the address it is shown under, or by the mark such a service leaves: a base address that is elsewhere.
   var COPY_HOSTS = /(^|\.)(translate\.goog|translate\.googleusercontent\.com|translatetheweb\.com|translatoruser-int\.com|microsofttranslator\.com|baiducontent\.com|fanyi\.baidu\.com|z5h64q92x9\.net|turbopages\.org|papago\.naver\.net)$|^translate\.(google|yandex)\./;
-  var AWAY = 'This is a copy of the page made by an outside service, such as a translation service. The desk does not work in such a copy, so that nothing you write passes through that service.', AWAY_SHORT = 'The desk works on the original page only.';
+  var AWAY = 'This is a copy of the page made by an outside service, such as a translation service. The desk does not work in such a copy, so that nothing you write passes through that service.', AWAY_SHORT = 'The desk works on the original page only.', ADDRESS = 'Please open this address in a new tab: ';
   var away = (function () {
     var host = String(location.hostname || '').toLowerCase(), base = '', home = '', m, u;
     try { base = String(document.baseURI || ''); if (!base || new URL(base).origin === new URL(location.href).origin) base = ''; } catch (e) { base = ''; }
@@ -78,8 +78,10 @@
     return { home: home };
   })();
   function awayNote() { // said once in the conversation, with the way back as a button (a plain link would be turned into a link to another copy)
+    // The button opens the page itself in the whole tab: such a service often shows its copy inside a frame of its own page, and the page itself
+    // does not open inside another site's frame. A frame that may not leave is given the address in words instead, so the button is never dead.
     var d = note(AWAY + (away.home ? '' : ' Please open the page itself on our website.')), row, b;
-    if (away.home) { row = document.createElement('div'); row.className = 'acts'; b = document.createElement('button'); b.type = 'button'; b.textContent = 'Open the original page'; b.onclick = function () { location.href = away.home; }; row.appendChild(b); d.appendChild(row); show(b); if (window.addEventListener) window.addEventListener('load', function () { show(b); }); } // on a very short screen the button is what must be seen: now, and again once the site's privacy bar, which comes after this script, has taken its room
+    if (away.home) { row = document.createElement('div'); row.className = 'acts'; b = document.createElement('button'); b.type = 'button'; b.textContent = 'Open the original page'; b.onclick = function () { try { (window.top || window).location.href = away.home; } catch (e) { row.textContent = ADDRESS + away.home; } }; row.appendChild(b); d.appendChild(row); show(b); if (window.addEventListener) window.addEventListener('load', function () { show(b); }); } // on a very short screen the button is what must be seen: now, and again once the site's privacy bar, which comes after this script, has taken its room
     $('status').textContent = AWAY_SHORT; msg.placeholder = 'Original page only'; document.body.classList.add('away');
     [msg, $('mic'), $('send'), $('pick'), $('speak'), $('lang')].forEach(function (e) { e.disabled = true; }); // nothing can be written or added there
   }

@@ -30,7 +30,8 @@ class El {
 }
 // "answers" is what the desk says to each request, in order: { status, json } or { status, text } or 'drop' (the line fails)
 // "env" is the kind of browser: speech: false (it cannot read aloud), copy: 'new' | 'old' | 'refused' (how copying goes; left out, the browser has no way to copy), mic: true (it can listen),
-// at: the address the page is shown under (left out: the site itself), base: the base address the document reports (a copy made by an outside service reports the page's own)
+// at: the address the page is shown under (left out: the site itself), base: the base address the document reports (a copy made by an outside service reports the page's own),
+// frame: 'open' (the page is shown inside a frame of another page, and may open an address in the whole tab) | 'shut' (inside a frame it may not leave); left out, it fills the tab
 const ABOUT = { studios: [{ id: 'summary', name: 'Summary Studio', blurb: 'The main points.' }, { id: 'actions', name: 'Action Plan Studio', blurb: 'Who does what.' }], limits: { files: 5, bytes: 10_000_000 } };
 function openPage(answers = [], about = ABOUT, env = {}) {
   const byId = new Map(), calls = [], copied = [], timers = [], loaded = [], at = new URL(env.at || 'https://houseforlearning.com/ajan-sns/core/');
@@ -47,10 +48,12 @@ function openPage(answers = [], about = ABOUT, env = {}) {
   const box = { document, navigator, location, fetch, FormData, Blob, URL, setTimeout: (fn) => timers.push(fn), clearTimeout() {} };
   if (env.speech !== false) { box.speechSynthesis = speech; box.SpeechSynthesisUtterance = Utterance; }
   if (env.mic) box.SpeechRecognition = Listener;
+  const tab = { href: 'https://service.example/view', tried: 0 }; // the address of the whole tab, when the page is only a frame in it
   box.window = box; box.addEventListener = (what, fn) => { if (what === 'load') loaded.push(fn); };
+  box.top = !env.frame ? box : { location: env.frame === 'open' ? tab : { get href() { throw new Error('SecurityError'); }, set href(v) { tab.tried++; throw new Error('SecurityError'); } } };
   vm.runInNewContext(CODE, box, { filename: 'core.js' });
   const $ = document.getElementById, settle = async () => { for (let i = 0; i < 6; i++) await new Promise((ok) => setImmediate(ok)); };
-  return { $, calls, settle, speech, copied, document, location, Listener, load: () => { for (const fn of loaded.splice(0)) fn(); }, later: () => { for (const fn of timers.splice(0)) fn(); }, // later(): the waiting clocks ring
+  return { $, calls, settle, speech, copied, document, location, tab, Listener, load: () => { for (const fn of loaded.splice(0)) fn(); }, later: () => { for (const fn of timers.splice(0)) fn(); }, // later(): the waiting clocks ring
     log: () => $('log').children, last: () => $('log').children[$('log').children.length - 1],
     say: async (text) => { $('msg').value = text; $('f').onsubmit({ preventDefault() {} }); await settle(); },
     pick: (files) => $('pick').onchange({ target: { files, value: 'x' } }) };
@@ -270,6 +273,36 @@ test('the way back from a copy is the page\'s own address, for every address the
     assert.match(p.log()[0].own, /so that nothing you write passes through that service\. Please open the page itself on our website\.$/, at); assert.deepEqual(buttons(p.log()[0]), [], at);
     await p.say('hello'); assert.equal(p.calls.length, 0, at); assert.equal(p.$('msg').disabled, true, at);
   }
+});
+
+test('a copy shown inside a frame: the way back opens the page itself in the whole tab, and a frame that may not leave is given the address in words', async () => {
+  // Several translation services show their copy inside a frame of their own page. The page itself does not open inside another
+  // site's frame, so a way back that only changed the frame would end in an empty frame: it has to change the whole tab.
+  const HOME = 'https://houseforlearning.com/ajan-sns/core/', framed = { at: 'https://z5h64q92x9.net/proxy_u/en-hi/https/houseforlearning.com/ajan-sns/core/', base: HOME };
+  const p = openPage([], ABOUT, { ...framed, frame: 'open' }); await p.settle();
+  assert.equal(p.calls.length, 0); assert.deepEqual(buttons(p.log()[0]), ['Open the original page']);
+  p.log()[0].all('button')[0].click();
+  assert.equal(p.tab.href, HOME, 'the whole tab must open the page itself'); assert.equal(p.location.href, framed.at, 'the frame alone was sent to the page, where it would stay empty');
+  // a frame that is not allowed to change the tab: the press must not be silent, and must not leave a dead button behind
+  const q = openPage([], ABOUT, { ...framed, frame: 'shut' }); await q.settle();
+  q.log()[0].all('button')[0].click();
+  assert.equal(q.tab.tried, 1); assert.equal(q.tab.href, 'https://service.example/view'); assert.equal(q.location.href, framed.at, 'the frame was sent to the page, where it would stay empty');
+  assert.deepEqual(buttons(q.log()[0]), [], 'a button that can do nothing was left on the page');
+  assert.equal(q.log()[0].all('div')[0].textContent, 'Please open this address in a new tab: ' + HOME);
+  assert.equal(q.calls.length, 0); await q.say('hello'); assert.equal(q.calls.length, 0, 'a message left the copy');
+  // shown in the whole tab, as the site's Language menu opens it, the tab is the page's own window: the same press changes that
+  const t = openPage([], ABOUT, { at: COPY }); await t.settle(); t.log()[0].all('button')[0].click(); assert.equal(t.location.href, HOME); assert.equal(t.tab.href, 'https://service.example/view');
+});
+
+test('with the script not running, nothing a visitor writes can be sent: no field of the page has a name, and the form has no address of its own', () => {
+  // A browser sends a form by itself when the page's script has not loaded, and puts every named field into the address it opens.
+  // In a copy made by an outside service that address is the service's. With no named field, such a press carries nothing.
+  const html = fs.readFileSync(path.join(pageDir, 'index.html'), 'utf8'), form = /<form\b[^>]*>[\s\S]*?<\/form>/i.exec(html);
+  assert.ok(form, 'the page has no form'); assert.equal((html.match(/<form\b/gi) || []).length, 1);
+  assert.match(form[0], /^<form id="f" autocomplete="off">/, 'the form must not name an address or a way of sending of its own');
+  for (const field of html.match(/<(?:input|textarea|select|button|output|object|fieldset)\b[^>]*>/gi) || []) assert.doesNotMatch(field, /\sname\s*=/i, 'a field with a name would be put into an address: ' + field);
+  assert.ok(/<textarea id="msg"/.test(form[0]) && /<input id="pick" type="file"/.test(form[0]), 'the message box and the document picker are the fields this is about');
+  assert.doesNotMatch(html, /\sform(?:action|method)?\s*=/i, 'no button or field may send the form somewhere by itself');
 });
 
 test('the page itself is never taken for a copy: the site, its second home, a test machine, and a name that only looks like one', async () => {
