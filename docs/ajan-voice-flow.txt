@@ -1,0 +1,23 @@
+AJAN SNS VOICE AND CHAT FLOW (offline draft, internal)
+
+What it does
+A clear greeting, a short menu of five choices (courses, jobs, orders, documents, help), a retry for silence or unclear input, and an offer of a typed or written alternative after two retries. Asking for a person gets an honest reply: no live person is connected here, so no agent, queue or wait time is promised. Saying stop closes politely.
+
+Where it lives
+netlify/functions/_ajan_voice.mjs (logic only) and tests/ajan-voice.test.mjs (9 tests). Nothing calls it from the live page yet.
+
+Recording notice
+Off by default. The owner sets FLOW_CONFIG.recordingNotice to the exact wording only when recording is really in place.
+
+Browser voice and telephony
+Browser voice: the microphone turns speech into text in the visitor's own browser or phone, and the flow above answers in text and read-aloud.
+Telephony: not built. A phone line, call routing, call recording and a live person are separate work and need the owner's decision and a provider.
+
+Decisions needed from the owner
+1. Final wording of the greeting, menu and recording notice.
+2. Whether a live person will ever take handoffs, and by which route.
+3. Whether any call or chat is recorded, and the exact notice.
+4. The alternative contact (a written message route) to show visitors.
+
+Not done
+No live routing, no external connection, no stored conversations, no real customer data, and no testing with a real phone line.

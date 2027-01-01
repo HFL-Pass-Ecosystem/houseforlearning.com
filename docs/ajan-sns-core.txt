@@ -1,0 +1,262 @@
+AJAN SNS DESK (draft for review, internal)
+
+Status
+The desk is a hidden draft. Its page is marked "noindex", carries the comment "INTERNAL DRAFT: not public until the founder
+certifies it", is linked from no page and is in no site map. Nothing in this change alters any other page of the site.
+Going live, linking it from a menu and opening it to search are the owner's decisions.
+
+1. What it is
+One desk that a visitor can type to, talk to, or send documents to. Our own code does all the work: no outside AI service is
+called. A question is answered from the site's own public pages and its own pathway lists. A document is read by our own
+readers and handed to a studio that makes something from it.
+
+2. Where things are
+Page          site/ajan-sns/core/ (index.html, core.js, core.css, manifest.webmanifest). It can be installed as an app from the browser.
+Door          /api/ajan -> netlify/functions/ajan.mjs
+Door-keeper   netlify/functions/_ajan_guard.mjs (how often, how much, from where)
+Engine        netlify/functions/_ajan_core.mjs (13 desks, 52 agents with working titles, the router, the nine studios)
+Knowledge     netlify/functions/_ajan_know.mjs (library search, career pathways, course pathways, the builder)
+Readers       _ajan_docs.mjs, _ajan_pdf.mjs, _ajan_office.mjs, _ajan_legacy.mjs, _ajan_table.mjs, _ajan_scan.mjs
+Worker        netlify/functions/_ajan_worker.mjs (documents are read beside the server, never on the thread that serves pages)
+Voice flow    netlify/functions/_ajan_voice.mjs (logic only, nothing calls it yet; see docs/ajan-voice-flow.txt)
+Data          data/ajan-index.json (the library), data/ajan-pathways.json (career pathways and course pathways)
+Builder       tools/build_ajan_index.mjs
+Tests         tests/ajan*.test.mjs (10 files) and tests/helpers/ajan-fixtures.mjs
+The only file of the site that existed before and is changed: netlify.toml, one line, so the two data files travel with the function.
+server.mjs is not changed.
+
+3. What a visitor can do
+Type a question, or press the microphone and speak. Speech is turned into text by the visitor's own browser or phone, and
+"Read answers aloud" uses the voice of that browser or phone. On some browsers the browser maker's service does the listening.
+Send up to 5 documents in one message, 10 megabytes (MB) in all. The desk reads: PDF; Word (.docx, .doc); Excel (.xlsx, .xls);
+PowerPoint (.pptx, .ppt); OpenDocument (.odt, .ods, .odp); Rich Text (.rtf); EPUB books; saved Outlook messages (.msg);
+web pages (.html); CSV and text tables; plain text, Markdown, JSON and XML.
+Nine studios make something from what was sent or typed: Summary, Action Plan, Facts and Figures, Data, Study Plan,
+Quote and Proposal, Letter and Email, Checklist and SOP (standard operating procedure), and Pathway.
+Each answer has Copy, Download and Read aloud. Links are listed under the answer. Each link opens in a new tab, and the desk
+says so before the links ("Each link opens in a new tab, so your conversation stays here."), because a link followed in the
+same tab would lose the conversation when the visitor came back.
+No button is ever dead. Send pressed with nothing to send says so in a line just above the message box ("Nothing to send
+yet. Type a question, speak, or add a document.") and puts the cursor in the box; the line goes as soon as there is
+something to send. Choosing a voice language says what that does, and what it does not do.
+
+4. What the desk knows
+a) The library: every public page of this site, 3,297 of the 4,445 pages on the day it was built. A page is left out when it
+   is marked noindex, when it only sends the visitor on to another page, or when it is the not-found page. So a page still
+   marked as a draft can never be shown or linked by the desk. Checked by a second, separate audit written in Python, which
+   decides by itself which pages are public: it agrees page for page.
+b) Career pathways: the 54 pathways of data/levels/pathways_snapshot.json with their roles level by level, and the 333 public
+   course pages that site/assets/levels/catalogue.json suggests for them. The pathway pages themselves are on hfl-phygital-markets.com.
+c) Course pathways: the site's own page "Pathways by sector" (/pathways-atlas.html) and its data file
+   site/assets/pathways/pathways-v2.json: 15 sectors, 96 course pathways, each with a career ladder of three roles and its
+   courses from Foundation to Professional, 2,351 public course pages in all. A course whose page is not public is left out,
+   a pathway with no public course is left out, and nothing is used at all if the page "Pathways by sector" is itself not public.
+Rebuild both data files after pages or pathway data change:   node tools/build_ajan_index.mjs
+It prints the three counts. On the live server, which holds the site on its own disk, the desk also makes its knowledge again
+from the pages once after each start (at the first request to the desk, in the background), so a page taken down later is not
+shown even if the data files are old.
+
+5. How a question is answered
+- A greeting, a thank-you, "what can you read", "who are you": a fixed short reply.
+- An instruction in front of pasted text ("Summarise this: ..."): the studio that was asked for works on the pasted text.
+- A studio asked for by name with nothing to work on: the desk asks for the document or the text.
+- A career question in everyday words ("I want to become a nurse", "what can I do after the electrician course"): the Pathway
+  Studio, when the career list is sure of its match, or when the words name a role, a trade or a course of one course pathway.
+- Anything else: the library is searched and the closest public pages are listed. When no page answers, the desk says so
+  plainly and links the contact page. It never says that somebody will come back to the visitor.
+- A document: it is read, and the studio the visitor chose (or the one the words ask for) makes the output.
+
+6. The Pathway Studio: course pathways connected to career pathways
+The answer has up to three parts, in this order:
+  1. The course pathway of House for Learning that the words name: its sector, how many courses and learning hours, its
+     career ladder, its courses by level, the first three courses, and a link that opens its own card on "Pathways by sector".
+     Up to two other course pathways with the same evidence are named under it.
+  2. The career pathway: levels, the roles it opens level by level, the course pages suggested for it, and the links to its
+     pathway page, marketplace and workplace floor.
+  3. The note that is already on the public pathway pages, word for word: "A level never replaces a licence the law requires.
+     Pathways are routes, not vacancies or promises of a job. Prices are shown only where an offer has one."
+Every sentence about a course pathway repeats what "Pathways by sector" itself shows for that card (name, sector, ladder,
+number of courses, learning hours, course titles and levels). The desk adds no claim of its own.
+
+A course pathway is named only on plain evidence, because a wrong one misleads:
+  1. its name said in full ("nursing", "data analysis", "renewable energy");
+  2. one of its roles said in full ("site supervisor", "staff nurse"). A role made only of words found on many ladders
+     ("lab technician", "plant operator", "process engineer") is too general and is not used;
+  3. a trade word: a role of one word, or the last word of two roles of one ladder, found on one or two ladders ("nurse",
+     "plumber", "chef", "electrician"), and the same word by its root ("plumbing"). A word that ends roles on many ladders
+     ("manager", "engineer", "technician") says nothing, except where the pathway's own name has the same root
+     ("teacher" and School teaching, "developer" and Software development);
+  4. one of its courses named in full, in a short request;
+  5. every word of a short request found in its name and in no other name ("water treatment", "public health");
+  6. a request about one thing only ("courses for accounting", "work in a hotel"), when that word is a part of the name by
+     itself or leads a name of two words, and is in no other name and on no other ladder.
+When two pathways have the same evidence, the other words of the request decide ("solar installer", "primary school teacher").
+A broad word that names one sector ("space", "healthcare", "energy") gives the sector and its pathways, not one guessed pathway.
+Anything else gets the career pathway, if there is one, and the link to "Pathways by sector".
+A career pathway that is only a guess is left out when a course pathway was found.
+
+Word lists in _ajan_know.mjs that a maintainer may need to extend:
+  FILLER       words about work or study in general ("job", "career", "course", "future")
+  EVERYDAY     words that are part of a pathway name but mean something else in most questions ("school", "test", "language")
+  SECTOR_SKIP  words of a sector name that say nothing by themselves ("science", "communication", "management")
+  ALSO         everyday words for a listed role (programmer, programming and coding are read as developer)
+Not used on purpose: the line "Trade for today" on each card. It is free text about today's work and would match many unrelated questions.
+Why a card link carries its sector (/pathways-atlas.html?sector=S07#P37): with no sector chosen, the page lists only the first
+60 of its 96 pathways, so 36 cards could not be opened by their number alone. Checked in a real browser for all 96.
+
+7. Safety (the live site is one small server that also serves every page)
+How often     one visitor: 30 questions, 8 documents and 60 information requests a minute. The whole desk: 1,200 questions,
+              60 documents and 1,800 information requests a minute. Documents also come in at a steady pace for the whole
+              desk: ten at once, then one a second. A visitor over the limit reads "Please wait a moment and try again.";
+              when the desk as a whole is at its limit: "The desk is busy just now. Please try again in a moment."
+How much      a message up to 4,000 letters; 5 files; 10 MB for one upload (setting AJAN_MAX_UPLOAD_MB, 1 to 32). The size a
+              sender states is not believed: the bytes are counted as they arrive, and a slow upload is given 60 seconds.
+From where    a page on another website may not use the desk through a visitor's browser, unless that website is listed in
+              AJAN_ALLOWED_ORIGINS.
+Documents     are read in a separate worker, one request at a time, at most 4 waiting (2 for one visitor). A request is given
+              5 seconds, then 2.5 more before the worker is stopped outright. The worker has its own memory ceiling (128 MB),
+              it is stopped if the server grows by more than 192 MB for one request or passes four fifths of the memory the
+              host allows, and no document is started while the server is past seven tenths of that memory. On a small host
+              the worker rests between stretches of work so the pages always find processor time.
+Refused uploads  an upload that is turned away is never cut off in the middle of its body by the server. When very many
+              uploads are turned away at once, or an upload is more than twice the limit or too slow, the answer closes that
+              connection. (Both cases have their own tests, run on the site's real server.)
+Text          whatever a visitor or a document contains is shown as text, never run. Only a link to this site or an https
+              address becomes a link.
+The desk's code stores nothing a visitor sends: no database, no file. The page keeps the conversation only on the screen.
+(With the setting AJAN_DEBUG on, the name of a file that a reader failed on is written to the server log.)
+
+8. Settings (all optional; the desk works with none of them set)
+AJAN_ALLOWED_ORIGINS   other websites whose pages may use the desk (addresses with a comma between them). Default: none.
+AJAN_CLIENT_IP_HEADER  the header in which the host gives the visitor's address. Default: the host's own (Render, Netlify).
+AJAN_MAX_UPLOAD_MB     size of one upload in MB, 1 to 32. Default 10.
+AJAN_WORKER            on or off: read documents in the separate worker. Default: on, on a server that stays running.
+AJAN_REFRESH           on or off: make the knowledge again from the pages once after each start. Default: on.
+AJAN_MODEL_URL         the https address of our own language model, when it exists. Default: not set, nothing is called.
+AJAN_MODEL_KEY         the key for that model.
+AJAN_DEBUG             write reader faults to the server log.
+SITE_ORIGIN            the site's own address, if the host does not pass it on.
+
+9. The live server, and what was measured
+houseforlearning.com runs as one Node process with 512 MB of memory and half a processor, and a commit to the main branch
+publishes by itself. The same server was rebuilt on the test machine (512 MB, half a processor) and the final code was
+measured on it on 1 January 2027:
+- pages alone: about 2 thousandths of a second each;
+- four floods of eight senders of 7 MB files: no page failed in any of them; the middle page took about a hundredth of a
+  second; the slowest page took 0.15, 0.27, 0.35 and 0.5 of a second; memory peaked at 336 MB; the memory limit was never hit;
+- six visitors asking career questions without a pause: no page failed, the slowest took a fifth of a second; the desk
+  answered 1,174 questions in 8 seconds and turned the rest away with "The desk is busy just now";
+- a career answer takes about 3 thousandths of a second; the first one after a start takes about half a second, once;
+- the longest hostile message that can be sent holds the server for less than a tenth of a second on the test machine.
+
+10. How it was checked
+node --test tests/*.test.mjs                 153 tests, all pass (also with the server's plain settings)
+node tools/build_ajan_index.mjs              3,297 public pages; 54 career pathways; 96 course pathways, 2,351 course pages
+python3 -I tools/add_site_choices.py         leaves no change in site/
+node quality/gate.mjs (this change against the main branch)   PASS: nothing lost on any page
+node quality/sitecheck.mjs, the desk's page alone, --budget 900   every control of the page pressed at computer and phone
+                                             size: Send, the message box, the microphone and the language chooser all work
+A real browser (desktop and phone size)      39 checks of the page; all 96 course pathway links and all 15 sector links open
+                                             the right card with the same ladder, course count and hours the desk states
+Small phones in a real browser               320 by 568 up to 390 by 844, while the privacy bar asks and after it is answered:
+                                             the message box and its buttons are never covered, the foot can always be reached
+A separate audit in Python                   every page and course the desk can name is public
+Three notes for whoever repeats this. The browser check of the page must run against a freshly started server, because the
+limit of eight documents a minute for one visitor is remembered in the server's memory. The tests that name pathways
+("Nursing", "Hotel operations") read the shipped data files, so they need a look when the owner's pathway data changes.
+And the gate presses the controls of a page for two minutes at each size. The site's language bar alone has several hundred
+buttons, so on a slow machine the time is over before the page's own controls are reached, and the gate still prints PASS.
+Read summary.json ("ranOutOfTime") and coverage.csv in the report, or press the one page with more time:
+  node quality/sitecheck.mjs --site hfl --dir site --pages <a file with the page's address> --out <folder> --budget 900
+This is how a dead Send button (pressed with an empty box, nothing happened) passed here first and was found by the
+automatic check on the draft. It is fixed and has its own test.
+
+11. Known limits (for the owner to approve, none is stated as final)
+- Scans and pictures are not read (no text recognition yet); sound and video, packed folders, Excel binary workbooks (.xlsb)
+  and PowerPoint 95 files are not read; a password-locked file is recognised and politely declined.
+- A very long file is read in its first part, and the desk says so.
+- Old-format PowerPoint tables come out one cell on a line.
+- The library and the pathway lists are in English, so the answers are in English. The language chooser on the page sets
+  the language of the microphone and of read-aloud only (English, Hindi, Kannada, Tamil, Telugu, Marathi, Arabic), and the
+  page says so when the chooser is used.
+- The library has no page on HFL Pass prices, bank transfer or refunds, so such questions get "did not find a page".
+- Everyday career words for which no course pathway is named get the career pathway and the link to "Pathways by sector" only:
+  "solar", "logistics", "farmer", "lawyer", "welder", "carpenter", "bookkeeper", "doctor", "agriculture", "construction",
+  "manufacturing", "IT jobs", "cybersecurity", "tour guide", "travel agent", "human resources".
+- "maths teacher" and "special needs teacher" give the three teaching pathways, not the one a person would pick.
+- A role that is on one ladder only is taken as written: "site engineer" gives Construction project management,
+  "curriculum developer" gives Mathematics and STEM tutoring.
+- The course pages suggested under a career pathway are matched by their words and can be loosely related
+  (for a nurse: "Blockchain Health-Record Concepts"). The course pathway above it is exact.
+- On the narrowest phones (320 wide) the hint in the message box is cut short.
+- On the smallest phones (320 by 568), while the site's privacy bar still asks its question, little of the conversation is
+  in view and the desk scrolls to reach its foot. Once the bar is answered everything fits.
+- The studios work by rules: plain and dependable, not free writing. Our own language model is a later step.
+- The 52 agent names and the level names are working titles until the owner confirms them.
+
+12. After going live: what to check on the real address
+- https://houseforlearning.com/ajan-sns/core/ opens, and https://houseforlearning.com/api/ajan lists 9 studios, 3,297 pages and 54 pathways.
+- "I want to become a nurse" names Nursing, and its first link opens the Nursing card.
+- A small PDF is read. A file over 10 MB is refused with the plain message, and the next question still works.
+- The server's memory and answer times in the host's own charts stay where they were before.
+- How the host in front of the server passes on a refused upload can only be seen there: try one 11 MB file and one 25 MB file.
+
+13. Not in this change
+No person-to-person handoff, no telephone line, no recording, no stored conversations, no store apps, no own language or
+speech model, and no content from the Pre HFL Years folder (those files are marked internal and wait for the owner).
+
+14. Before the desk is made public: for the owner
+a) The data notice. The foot of the page links to two Ajan SNS pages that are already on the site as hidden drafts:
+   "Safety and factuality" and "Data use" (site/ajan-sns/legal/). "Data use" says that requests and answers are kept for up
+   to 12 months, are used in anonymised form to improve the service, and that some requests go to outside AI providers.
+   The desk as built keeps nothing and calls no outside service. The notice and the desk have to agree before the desk is
+   public. Which of the two changes is the owner's decision. Neither legal page is changed here.
+b) Wording a visitor reads that is new in this draft, for the owner to confirm. These are the main sentences. Every
+   sentence a visitor can read is written in the page (index.html, core.js) and in ajan.mjs, _ajan_guard.mjs,
+   _ajan_core.mjs, _ajan_know.mjs and _ajan_docs.mjs; the tests quote the sentences, so a change of wording shows there.
+   - on the page: under the name "One desk. Talk, type or send a document."; the opening note "Hello, I am the Ajan SNS
+     desk. Ask a question, press the microphone and speak, or add a document and tell me what to make from it: a summary,
+     an action plan, a quotation, a study plan, a checklist or a reply letter. You can also ask which courses lead to a
+     career, or where a course leads."; "What should be made? (optional: the desk picks one if you leave this)"; the
+     buttons "Send", "Speak", "Add documents", "Copy", "Download", "Read aloud"; the tick box "Read answers aloud"
+   - Send pressed with nothing to send: "Nothing to send yet. Type a question, speak, or add a document."; pressed while
+     an answer is being made: "One moment. The desk is still working on your last message."
+   - a voice language chosen: "Voice language: <language>. The microphone and read-aloud use it. It does not translate
+     the answers."
+   - about voice: "Listening…"; "Your own browser or phone turns your speech into text, and some browsers send the sound
+     to their maker's speech service to do that. This page sends only the words to the desk."; "Voice input is not offered
+     by this browser. You can type instead, or use Chrome, Edge or Safari for voice." (this one names three outside
+     browsers); "The microphone is switched off for this page. Allow it in your browser settings, or type instead.";
+     "I could not hear that. Please try again or type."
+   - about documents, before anything is sent: "Up to 5 documents can go in one message. Send <name> in your next message.";
+     "<name> is empty."; "<name> would take this message over 10 MB. Send it in a message of its own."; "<name> is larger
+     than 10 MB. Please send a smaller copy, or the pages that matter."
+   - while waiting, and when something fails: "Working on it…"; "Reading what you sent…"; "Something went wrong. Please
+     try again."; "I could not reach the desk. Please check your connection and try again."; "The desk is not reachable
+     right now. You can still type, and we will try again when you send."; "That is too large for one message. Please
+     send a smaller file, or the pages that matter."
+   - the hint in the message box: "Ask anything…"
+   - "Hello, I am the Ajan SNS desk. Ask me anything, speak to me, or send a document, and tell me what you would like made from it."
+   - "I am the Ajan SNS desk." followed by what it can read and make
+   - "You are welcome. Ask me anything else, or send a document and tell me what to make from it."
+   - "All right. I am here when you need me: ask a question, or send a document."
+   - "... can help with this. These pages in our library are the closest to your question:"
+   - "... searched our library and did not find a page that answers this yet. Tell me a little more, or send a document and
+     choose what you want made from it. If it helps, the contact page is linked below."
+   - "... can do that with the <studio>. Send the document it should be made from, or type the text here (a few lines are enough)."
+   - "Each link opens in a new tab, so your conversation stays here."
+   - Pathway answers: "Course pathway on House for Learning: <name>", "Career ladder: <role>, then <role>, then <role>",
+     "Courses by level: Foundation 17, Diploma 16, Advanced 4", "First courses:", "…and 34 more in this course pathway.",
+     "Other course pathways close to your words", "Sector on House for Learning: <sector>", "Its 6 course pathways, each with
+     a career ladder and its courses: ...", "This course is a step of the course pathway below.", "Every course pathway of
+     House for Learning, with its career ladder and its courses, is on the page "Pathways by sector" (linked below)."
+   - "I could not match your words to one pathway yet. Tell me the career you have in mind, for example "data engineer",
+     "nurse" or "solar installer"."
+   - a quotation made by the desk is headed "Quotation draft for you to complete and send" and ends "Check every price and
+     total before you send this."; a reply letter is headed "Draft reply for you to check, sign and send"
+   - when the desk says no: "That is too large for one message. Send up to 10 MB at a time, or only the pages that matter.",
+     "The desk is busy just now. Please try again in a moment.", "Please wait a moment and try again."
+   - the foot of the page: "AI can be wrong, so check anything important. Please keep sensitive personal details out. Voice is
+     turned into text by your own browser or phone."
+c) The official names of the 52 agents and of the levels (working titles are in use).
+d) Whether the desk is linked from a menu and opened to search. Until then it stays hidden.
