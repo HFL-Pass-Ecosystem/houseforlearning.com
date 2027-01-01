@@ -4,6 +4,7 @@ Status
 The desk is a hidden draft. Its page is marked "noindex", carries the comment "INTERNAL DRAFT: not public until the founder
 certifies it", is linked from no page and is in no site map. Nothing in this change alters any other page of the site.
 Going live, linking it from a menu and opening it to search are the owner's decisions.
+Like every branch of this code store, the draft has a test address of its own on the site's second home (section 9).
 
 1. What it is
 One desk that a visitor can type to, talk to, or send documents to. Our own code does all the work: no outside AI service is
@@ -21,7 +22,7 @@ Worker        netlify/functions/_ajan_worker.mjs (documents are read beside the 
 Voice flow    netlify/functions/_ajan_voice.mjs (logic only, nothing calls it yet; see docs/ajan-voice-flow.txt)
 Data          data/ajan-index.json (the library), data/ajan-pathways.json (career pathways and course pathways)
 Builder       tools/build_ajan_index.mjs
-Tests         tests/ajan*.test.mjs (10 files) and tests/helpers/ajan-fixtures.mjs
+Tests         tests/ajan*.test.mjs (11 files) and tests/helpers/ajan-fixtures.mjs
 The only file of the site that existed before and is changed: netlify.toml, one line, so the two data files travel with the function.
 server.mjs is not changed.
 
@@ -115,6 +116,7 @@ How often     one visitor: 30 questions, 8 documents and 60 information requests
               when the desk as a whole is at its limit: "The desk is busy just now. Please try again in a moment."
 How much      a message up to 4,000 letters; 5 files; 10 MB for one upload (setting AJAN_MAX_UPLOAD_MB, 1 to 32). The size a
               sender states is not believed: the bytes are counted as they arrive, and a slow upload is given 60 seconds.
+              On the site's second home the host takes less for one request, so the limit there is 4 MB (section 9).
 From where    a page on another website may not use the desk through a visitor's browser, unless that website is listed in
               AJAN_ALLOWED_ORIGINS.
 Documents     are read in a separate worker, one request at a time, at most 4 waiting (2 for one visitor). A request is given
@@ -133,7 +135,7 @@ The desk's code stores nothing a visitor sends: no database, no file. The page k
 8. Settings (all optional; the desk works with none of them set)
 AJAN_ALLOWED_ORIGINS   other websites whose pages may use the desk (addresses with a comma between them). Default: none.
 AJAN_CLIENT_IP_HEADER  the header in which the host gives the visitor's address. Default: the host's own (Render, Netlify).
-AJAN_MAX_UPLOAD_MB     size of one upload in MB, 1 to 32. Default 10.
+AJAN_MAX_UPLOAD_MB     size of one upload in MB, 1 to 32. Default 10. On the second home: 4 at most, whatever is set.
 AJAN_WORKER            on or off: read documents in the separate worker. Default: on, on a server that stays running.
 AJAN_REFRESH           on or off: make the knowledge again from the pages once after each start. Default: on.
 AJAN_MODEL_URL         the https address of our own language model, when it exists. Default: not set, nothing is called.
@@ -152,9 +154,18 @@ measured on it on 1 January 2027:
   answered 1,174 questions in 8 seconds and turned the rest away with "The desk is busy just now";
 - a career answer takes about 3 thousandths of a second; the first one after a start takes about half a second, once;
 - the longest hostile message that can be sent holds the server for less than a tenth of a second on the test machine.
+The second home. The code store also sends every change to a copy of the site on Netlify by itself
+(.github/workflows/netlify-deploy.yml): the main branch to that copy's own address, and every other branch, a draft too,
+to a test address of its own. houseforlearning.com is not served from there. On that host the desk runs as a function:
+each request runs by itself, a document is read in place with the same limits on time, unpacked size and text, and the
+limits on how often are kept by each running copy of the function for itself. By the host's own documentation it takes
+6 MB for one request, about 4.5 MB when the request carries a file. So the desk asks for 4 MB at most there and says so
+itself; before this was put right it offered 10 MB there, and a larger file would have met the host's refusal instead of
+the desk's plain message. Read at this draft's test address on 1 January 2027: the desk answers there and knows 3,297
+pages and 54 career pathways.
 
 10. How it was checked
-node --test tests/*.test.mjs                 159 tests, all pass (also with the server's plain settings)
+node --test tests/*.test.mjs                 164 tests, all pass (also with the server's plain settings)
 node tools/build_ajan_index.mjs              3,297 public pages; 54 career pathways; 96 course pathways, 2,351 course pages
 python3 -I tools/add_site_choices.py         leaves no change in site/
 node quality/gate.mjs (this change against the main branch)   PASS: nothing lost on any page
@@ -168,6 +179,10 @@ The buttons under an answer, in a real browser   39 checks of Copy, Download, Re
                                              with no speech at all; and the new lines on a 320 by 568 phone
 Small phones in a real browser               320 by 568 up to 390 by 844, while the privacy bar asks and after it is answered:
                                              the message box and its buttons are never covered, the foot can always be reached
+The desk on the second home                  tests/ajan-function-host.test.mjs runs the desk the way that host does: it finds
+                                             its library from the two data files, answers, reads a document in place and
+                                             refuses a 5 MB file with its own message. The door was also packed with the
+                                             packer that host uses and asked the same things on the test machine
 A separate audit in Python                   every page and course the desk can name is public
 Three notes for whoever repeats this. The browser check of the page must run against a freshly started server, because the
 limit of eight documents a minute for one visitor is remembered in the server's memory. The tests that name pathways
@@ -184,6 +199,10 @@ browser instead. The independent check asked for this. It showed that unticking 
 begun and that nothing on the page could stop one, that the microphone could open while an answer was still being read,
 that Copy gave no sign of having copied, and that a device without a voice stayed silent without saying why. All of these
 are fixed. Each new test was seen to fail when the page was broken on purpose in the place it guards.
+A fifth note. The "deploy" check printed four warnings on every push of this draft: import.meta is empty where a file is
+packed as CommonJS. They came from the desk's helper files, which that host packs one by one although nothing calls
+them. The door itself is packed as a module and was not affected: the desk answered at the test address all along. The
+desk no longer reads import.meta bare, so that log is quiet, and the new test runs the desk with import.meta missing too.
 
 11. Known limits (for the owner to approve, none is stated as final)
 - Scans and pictures are not read (no text recognition yet); sound and video, packed folders, Excel binary workbooks (.xlsb)
@@ -207,6 +226,9 @@ are fixed. Each new test was seen to fail when the page was broken on purpose in
   reads each language, depends on the device. Some phones let a page speak on its own only after it has spoken once on a
   press, so the page speaks once without a sound on the first Send; this was not tried on an iPhone.
 - Download cannot tell whether the browser really saved the file. Inside the built-in browser of some apps it may not.
+- On the second home (the copy on Netlify) the desk could only be read from the test machine, at this draft's test
+  address. A question or a document could not be sent to it from there; that path was checked on a rebuilt copy of the
+  function (section 10).
 - On the narrowest phones (320 wide) the hint in the message box is cut short.
 - On the smallest phones (320 by 568), while the site's privacy bar still asks its question, little of the conversation is
   in view and the desk scrolls to reach its foot. Once the bar is answered everything fits.
@@ -219,6 +241,8 @@ are fixed. Each new test was seen to fail when the page was broken on purpose in
 - A small PDF is read. A file over 10 MB is refused with the plain message, and the next question still works.
 - The server's memory and answer times in the host's own charts stay where they were before.
 - How the host in front of the server passes on a refused upload can only be seen there: try one 11 MB file and one 25 MB file.
+- On the second home, at that copy's own address: the page opens, /api/ajan lists the same numbers and 4 MB as the size
+  limit, a question is answered, a small document is read, and a 5 MB file is refused with the desk's own message.
 - On a phone and on a computer, with the sound on: an answer is read aloud; "Read aloud" under it shows "Stop reading" and
   stops it; unticking "Read answers aloud" stops it at once; Copy says "Copied" and the text can be pasted.
 

@@ -71,7 +71,9 @@ export function makeGuard(o = {}) {
 }
 export const MAX_JSON = 5_000_000; // a request written as JSON (files inside it as text or base64)
 export const SMALL = 64_000; // a request this small cannot hold a large file
-export const maxUpload = () => Math.round(clampNum(process.env.AJAN_MAX_UPLOAD_MB, 10, 1, 32) * 1_000_000); // files sent as a form
+// Files sent as a form. A host that hands over each request whole (Netlify functions) takes 6 MB for one request and
+// less for files, so the desk asks for no more than 4 MB there and says so, instead of leaving the refusal to the host.
+export const maxUpload = () => { const whole = handedOverWhole(); return Math.round(clampNum(process.env.AJAN_MAX_UPLOAD_MB, whole ? 4 : 10, 1, whole ? 4 : 32) * 1_000_000); };
 
 // ---------- from where ----------
 // '' = our own page or no browser at all; an address = a listed website (it gets the headers that let its page read the answer);

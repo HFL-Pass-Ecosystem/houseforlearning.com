@@ -203,6 +203,12 @@ test('documents: the limits are explained before anything is sent', async () => 
   const sent = p.calls[1]; assert.ok(sent.opts.body instanceof FormData); assert.equal(sent.opts.headers, undefined); assert.equal(sent.opts.body.getAll('files').length, 4); // sent as a form, as they are
   assert.equal(p.log()[p.log().length - 2].own, '4 documents'); assert.equal(p.last().all('small')[0].textContent, 'Read: a.pdf (PDF document, 1 page). '); assert.equal(p.$('files').children.length, 0); });
 
+test('the size limit the page states is the one the desk gives (the site\'s second home takes less for one message)', async () => {
+  const p = openPage([], { ...ABOUT, limits: { files: 5, bytes: 4_000_000 } }); await p.settle();
+  p.pick([file('big.pdf', 5_000_000)]); assert.equal(p.last().own, 'big.pdf is larger than 4 MB. Please send a smaller copy, or the pages that matter.'); assert.equal(p.$('files').children.length, 0);
+  p.pick([file('a.pdf', 3_000_000), file('b.pdf', 2_000_000)]); assert.equal(p.last().own, 'b.pdf would take this message over 4 MB. Send it in a message of its own.'); assert.equal(p.$('files').children.length, 1);
+  assert.equal(p.calls.length, 1); }); // nothing has been sent
+
 test('the page leaves room for the privacy bar, and stays a draft that loads nothing from outside', () => {
   const css = fs.readFileSync(path.join(pageDir, 'core.css'), 'utf8'), html = fs.readFileSync(path.join(pageDir, 'index.html'), 'utf8');
   assert.match(css, /padding-bottom:calc\(env\(safe-area-inset-bottom,0px\) \+ var\(--sc-bottom,0px\)\)/); // the site's privacy bar tells its height in --sc-bottom while it asks

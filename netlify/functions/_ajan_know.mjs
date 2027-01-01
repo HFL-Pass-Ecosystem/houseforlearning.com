@@ -502,7 +502,9 @@ export function pathwayAnswer(P, text) {
 }
 
 // ---------- loading ----------
-const HERE = path.dirname(fileURLToPath(import.meta.url));
+// The folder of this file. Where a file is packed as CommonJS (the site's copy on Netlify packs the helper files so)
+// import.meta is empty: the working folder stands in, and the data files that travel with the function are found from it.
+const HERE = (() => { try { return path.dirname(fileURLToPath(import.meta.url)); } catch { return process.cwd(); } })();
 const dataDirs = () => [path.join(process.cwd(), 'data'), path.resolve(HERE, '..', '..', 'data'), '/var/task/data'];
 function readData(name) { for (const d of dataDirs()) { const j = readJsonFile(path.join(d, name)); if (j) return j; } return null; }
 // The folder that holds site/ and data/, when this server has the site on its own disk (it does on the live server).

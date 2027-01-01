@@ -16,7 +16,9 @@ import { answer } from './_ajan_core.mjs';
 import { makePacer } from './_ajan_scan.mjs';
 import { knowledge, setKnowledge, buildKnowledge, siteRoot } from './_ajan_know.mjs';
 
-const SELF = fileURLToPath(import.meta.url);
+// The file a worker is started from. Where this file is packed as CommonJS, import.meta is empty and there is none; none
+// is needed on such a host (Netlify functions): each request runs by itself there, so the engine runs in place.
+const SELF = (() => { try { return fileURLToPath(import.meta.url); } catch { return ''; } })();
 const serverless = () => !!(process.env.AWS_LAMBDA_FUNCTION_NAME || process.env.LAMBDA_TASK_ROOT || process.env.NETLIFY);
 const wanted = (name) => (process.env[name] === 'off' ? false : process.env[name] === 'on' ? true : !serverless());
 const IN_PLACE_MS = 2500, WORKER_MS = 5000, GRACE_MS = 2500, IDLE_MS = 60000;
