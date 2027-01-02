@@ -620,13 +620,16 @@
 })();
 /* WARM:END */
 
-/* MEERA-VAANI:START - House for Learning voice assistant widget */
+/* MEERA-VAANI:START - House for Learning voice assistant widget.
+   Its code and styles are this site's own files (assets/vaani/). Only the call itself goes to the voice service named in data-server. */
 (function () {
   if (document.querySelector('script[data-meera-vaani]')) return;
+  var me = document.currentScript, base = me && me.src ? me.src.replace(/site\.js(\?.*)?$/, '') : '/assets/';
   var s = document.createElement('script');
-  s.src = 'https://meera-vaani.onrender.com/static/widget.js';
+  s.src = base + 'vaani/widget.js';
   s.async = true;
   s.setAttribute('data-meera-vaani', '1');
+  s.setAttribute('data-server', 'https://meera-vaani.onrender.com');
   s.setAttribute('data-key', 'pk_ba78d3b98386496e811fb9fb0e9abf8b');
   s.setAttribute('data-label', 'Talk to Ajan');
   s.setAttribute('data-bottom', '88px');
